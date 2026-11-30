@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Your version of the quest text:** some quests say different things to different classes or races. In The Windshapers, for example, Shamans hear one thing and everyone else another. LorePath now keeps each version and shows you the one the game would show you. Where it only has another class or race's version, it shows that one with a note saying whose it is. Shared quest text now records which class and race saw it.
+- **Real class and race words kept when sharing:** `/lp share` no longer turns a class or race word into a placeholder just because another of your characters has that class or race (*The troll mage Deino* stays as it is). Placeholders are only put back for the character who saw the text, where the text talks to them.
 - **Latest AllTheThings data:** 165 quests added and 91 gone, with updated details for 255 more. Following WoW Forever's patch 1.60.1, the Tier 0.5 class quests have their new IDs, Khan Hratha is now one quest for everyone, and Kum'isha's Endeavors and Betrayed follow Forever's versions, with their lore chapters moved to match. A Quick Craft's first steps now show their quest givers, and all five of the Undermine Trader's quests in Stranglethorn are listed.
 - **More community quest text:** 441 more quests shared by players with `/lp share`, 70 of them WoW Forever's own. 729 quests in all.
 - **Lore kept up with the Warcraft Wiki:** six zone summaries and chapters follow what their articles now say, among them how Dalaran's trade with the Horde ends, what Mason Connery hid at Moonbrook, and who guards the statuette of King Terenas.

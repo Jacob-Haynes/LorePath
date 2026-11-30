@@ -40,6 +40,13 @@ Rules:
     of Dalaran"), where sharing may have replaced a real class or race word.
     Text that is the bundled text with such words replaced is left out, since
     the bundled text already has it right.
+  - Some quests say different things to different classes or races. Share
+    codes from version 2 on (and saved files) say which class and race saw each
+    text, and Data/CommunityText.lua keeps who shared each field (w). A text that
+    differs from ours, shared by someone of another class (same race) or another
+    race (same class), is kept as a version for them (v) rather than replacing
+    ours; see merge_text. Each such change gets a report line to check on
+    Wowhead before merging.
   - Saved gold, XP and reputation rewards are carried over too (m, x, r), within
     sane limits. LorePath doesn't display them yet.
   - Where a quest was offered (s: a creature, object or item, and the map and
@@ -73,6 +80,10 @@ HEADER = [
     "-- rewards m gold (copper), x XP, r reputation {{factionID, amount}};",
     "-- s where it was offered (issue #37): k \"u\" creature, \"o\" object, \"i\" item;",
     "-- n creature or object ID; m/x/y map ID and position (%), or i the instance.",
+    "-- The plain text fields are what everyone sees, except where v has a version",
+    "-- for their class or race: v={{cl={classIDs},rc={raceIDs},d=...}} (cl and rc",
+    "-- as in Quests.lua; either may be left out). w={d={classID,raceID}} is who",
+    "-- shared each plain field, so the merge tool can tell a version from rewording.",
     "-- $N/$C/$R/$G/$B are filled in game.",
     "local _, ns = ...",
     "ns.CommunityText = {",
@@ -122,6 +133,24 @@ def load_table(lua, path, name):
         start = start_value(entry["s"])
         if start is not None:
             out[int(qid)]["s"] = start
+        seen = {}
+        if entry["w"] is not None:
+            for k in VERSIONED:
+                seer = witness_value(entry["w"][k])
+                if seer is not None:
+                    seen[k] = seer
+        if seen:
+            out[int(qid)]["w"] = seen
+        versions = []
+        for v in (entry["v"].values() if entry["v"] is not None else []):
+            version = {k: v[k] for k in VERSIONED if isinstance(v[k], str)}
+            for tag in ("cl", "rc"):
+                if v[tag] is not None:
+                    version[tag] = [int(x) for x in v[tag].values()]
+            if version.keys() & set(VERSIONED) and version.keys() & {"cl", "rc"}:
+                versions.append(version)
+        if versions:
+            out[int(qid)]["v"] = versions
     return out
 
 
@@ -181,6 +210,14 @@ def entry_line(qid, entry):
         s = entry["s"]
         fields = [f'k="{s["k"]}"'] + [f"{k}={lua_number(s[k])}" for k in ("n", "m", "x", "y", "i") if k in s]
         parts.append("s={" + ",".join(fields) + "}")
+    if entry.get("w"):
+        parts.append("w={" + ",".join(f"{k}={{{entry['w'][k][0]},{entry['w'][k][1]}}}" for k in VERSIONED if k in entry["w"]) + "}")
+    if entry.get("v"):
+        versions = []
+        for v in entry["v"]:
+            tags = [f"{t}={{{','.join(str(x) for x in v[t])}}}" for t in ("cl", "rc") if t in v]
+            versions.append("{" + ",".join(tags + [f"{k}={lua_string(v[k])}" for k in VERSIONED if k in v]) + "}")
+        parts.append("v={" + ",".join(versions) + "}")
     return f"[{qid}]={{{','.join(parts)}}},"
 
 
@@ -281,6 +318,169 @@ def placeholder_words(value):
     return found
 
 
+VERSIONED = ("o", "d", "p", "c")  # text fields that can differ by class or race
+CLASS_NAMES = {1: "Warrior", 2: "Paladin", 3: "Hunter", 4: "Rogue", 5: "Priest", 7: "Shaman", 8: "Mage", 9: "Warlock", 11: "Druid"}
+RACE_NAMES = {1: "Human", 2: "Orc", 3: "Dwarf", 4: "Night Elf", 5: "Undead", 6: "Tauren", 7: "Gnome", 8: "Troll", 95: "Skyborne", 96: "Skyborne"}
+
+
+def witness_value(value):
+    """(classID, raceID) of who saw a text, from a share code's [c, r] or a Lua
+    table {c, r}, or None."""
+    if isinstance(value, (list, tuple)):
+        items = list(value)
+    elif value is not None and hasattr(value, "values") and not isinstance(value, dict):
+        items = list(value.values())
+    else:
+        return None
+    if len(items) == 2 and all(isinstance(v, int) and not isinstance(v, bool) and 0 < v < 1000 for v in items):
+        return (items[0], items[1])
+    return None
+
+
+def who(seer):
+    """'an Orc Mage'."""
+    words = f"{RACE_NAMES.get(seer[1], f'race {seer[1]}')} {CLASS_NAMES.get(seer[0], f'class {seer[0]}')}"
+    return ("an " if words[0] in "AEIOU" else "a ") + words
+
+
+def tag_name(version):
+    """Who a version is for: 'Shaman', 'Orc', 'Orc Shaman', 'Mage or Priest'."""
+    races = " or ".join(RACE_NAMES.get(r, f"race {r}") for r in version.get("rc", []))
+    classes = " or ".join(CLASS_NAMES.get(c, f"class {c}") for c in version.get("cl", []))
+    return " ".join(w for w in (races, classes) if w)
+
+
+def fits(version, seer):
+    """Whether a character of class and race `seer` gets `version`."""
+    return seer is not None and all(seer[i] in version[tag] for i, tag in ((0, "cl"), (1, "rc")) if tag in version)
+
+
+def _set_seer(target, field, seer):
+    seen = target.setdefault("w", {})
+    if seer is not None and field in VERSIONED:
+        seen[field] = seer
+    else:
+        seen.pop(field, None)
+    if not seen:
+        del target["w"]
+
+
+def _drop(target, version, field):
+    del version[field]
+    if not version.keys() & set(VERSIONED):
+        target["v"].remove(version)
+    if not target["v"]:
+        del target["v"]
+
+
+def _add_version(target, tag, field, text):
+    for version in target.setdefault("v", []):
+        if {k: version.get(k) for k in ("cl", "rc")} == {k: tag.get(k) for k in ("cl", "rc")}:
+            version[field] = text
+            return
+    target["v"].append({**tag, field: text})
+
+
+def merge_text(target, qid, field, value, seer, replace, notes):
+    """Merges one shared text `value`, seen by `seer` ((classID, raceID) or None),
+    into `target`, one quest of the community text. Its plain field is what
+    everyone sees (shared by target["w"][field]); target["v"] holds versions for
+    some classes or races. Returns "added", "replaced" or None (no change), and
+    adds report lines to `notes` for anything about versions.
+
+    One share can't show a quest has versions, so a version needs two texts
+    from people who differ in class only, or in race only. Which of the two is
+    the special one can't be told yet: ours stays everyone's and the new one is
+    kept for the sharer's class (or race). A third share sorts it out: someone
+    outside a version's class who sees its text makes it everyone's (swap)."""
+    ref, link = f"`{qid}.{field}`", f"https://www.wowhead.com/forever/quest={qid}"
+    default = target.get(field)
+    shared_by = target.get("w", {}).get(field)
+    versions = [v for v in target.get("v", []) if field in v] if field in VERSIONED else []
+    if field not in VERSIONED:
+        seer = None
+
+    # Ours already: nothing to do, unless it's the sharer's own version that
+    # now reads the same as everyone's.
+    if default is not None and (default == value or same_text(value, default)):
+        if shared_by is None and seer is not None:
+            _set_seer(target, field, seer)
+        for v in versions:
+            if fits(v, seer):
+                _drop(target, v, field)
+                notes.append(f"- {ref}: the {tag_name(v)} version now reads the same as everyone's, so it was dropped.")
+                return "replaced"
+        return None
+
+    # A version we have.
+    for v in versions:
+        if v[field] == value or same_text(value, v[field]):
+            if seer is None or fits(v, seer):
+                return None
+            if default is None:
+                _drop(target, v, field)
+                target[field] = value
+                _set_seer(target, field, seer)
+                notes.append(f"- {ref}: {who(seer)} sees the {tag_name(v)} text too, so it's now everyone's.")
+                return "replaced"
+            kind, i = ("cl", 0) if "cl" in v else ("rc", 1)
+            if shared_by is not None and shared_by[i] != seer[i]:
+                old_tag = {kind: [shared_by[i]]}
+                _drop(target, v, field)
+                _add_version(target, old_tag, field, default)
+                target[field] = value
+                _set_seer(target, field, seer)
+                notes.append(f"- {ref}: {who(seer)} sees the {tag_name(v)} text too, so it's now everyone's, and the earlier "
+                             f"text is kept for {tag_name(old_tag)} characters. Check {link} before merging.")
+                return "replaced"
+            notes.append(f"- {ref}: {who(seer)} shared the text LorePath keeps for {tag_name(v)} characters. "
+                         f"Check {link} and fix the versions by hand.")
+            return None
+
+    # New wording of the sharer's own version.
+    for v in versions:
+        if fits(v, seer):
+            if not replace:
+                return None
+            v[field] = value
+            notes.append(f"- {ref}: the {tag_name(v)} version's wording was replaced.")
+            return "replaced"
+
+    if default is None:
+        target[field] = value
+        _set_seer(target, field, seer)
+        if versions:
+            notes.append(f"- {ref}: now has the text everyone but {' and '.join(tag_name(v) for v in versions)} characters "
+                         f"see, from {who(seer) if seer else 'a player'}. Check {link} before merging.")
+        return "added"
+
+    # Rewording, or a newer patch's text: as before, the newest wins with --replace.
+    if seer is None or shared_by is None or shared_by == seer:
+        if not replace:
+            return None
+        target[field] = value
+        _set_seer(target, field, seer)
+        return "replaced"
+
+    if shared_by[0] == seer[0] or shared_by[1] == seer[1]:
+        kind, i = ("rc", 1) if shared_by[0] == seer[0] else ("cl", 0)
+        tag = {kind: [seer[i]]}
+        _add_version(target, tag, field, value)
+        notes.append(f"- {ref}: {who(seer)}'s text differs from {who(shared_by)}'s, so LorePath keeps both: the new one "
+                     f"for {tag_name(tag)} characters. Check {link} before merging; if it's what everyone but "
+                     f"{tag_name({kind: [shared_by[i]]})} characters see, swap them.")
+        return "added"
+
+    # Both class and race differ: a version or a patch, can't tell.
+    if not replace:
+        return None
+    notes.append(f"- {ref}: replaced {who(shared_by)}'s text with {who(seer)}'s; if both are right, it's a class or race "
+                 f"version: check {link} and put the earlier one back under `v`.")
+    target[field] = value
+    _set_seer(target, field, seer)
+    return "replaced"
+
+
 def read_share_codes(text):
     """Every share code in `text` -> {questID: {field: value}}. Raises ValueError
     on a code that doesn't decode."""
@@ -290,11 +490,13 @@ def read_share_codes(text):
         if start < 0:
             continue
         payload = json.loads(line[start + len(SHARE_PREFIX):].strip().strip("`"))
-        if not isinstance(payload, dict) or payload.get("v") != 1 or not isinstance(payload.get("q"), dict):
-            raise ValueError("not a version 1 share code")
+        if not isinstance(payload, dict) or payload.get("v") not in (1, 2) or not isinstance(payload.get("q"), dict):
+            raise ValueError("not a version 1 or 2 share code")
         for qid, entry in payload["q"].items():
             if isinstance(entry, dict):
                 quests[qid] = {k: entry.get(k) for k in FIELDS + REWARDS + ("s",)}
+                seen = entry.get("w") if isinstance(entry.get("w"), dict) else {}
+                quests[qid]["w"] = {k: witness_value(seen.get(k)) for k in VERSIONED if witness_value(seen.get(k))}
     return quests
 
 
@@ -322,7 +524,12 @@ def read_submission(lua, path):
         quests = {}
         for qid, e in lorepath["questCache"].items():
             quests[qid] = {"o": e["obj"], "d": e["text"], "p": e["prog"], "c": e["done"],
-                           "m": e["money"], "x": e["xp"], "r": e["rep"], "s": e["start"]}
+                           "m": e["money"], "x": e["xp"], "r": e["rep"], "s": e["start"], "w": {}}
+            if e["who"] is not None:
+                for field, key in (("o", "obj"), ("d", "text"), ("p", "prog"), ("c", "done")):
+                    seer = witness_value(e["who"][key])
+                    if seer is not None:
+                        quests[qid]["w"][field] = seer
         names = set()
         if lorepath["characters"] is not None:
             names.update(str(n) for n in lorepath["characters"].keys())
@@ -376,7 +583,7 @@ def main():
             report.append("- No share code found. It starts with `LP1:`; copy it with /lp share in game.")
             continue
         clean = cleaner(names)
-        new_quests, fields, skipped, changed, warnings, placeholders = 0, 0, 0, [], [], []
+        new_quests, fields, skipped, changed, warnings, placeholders, versions = 0, 0, 0, [], [], [], []
         for key, entry in quests.items():
             try:
                 qid = int(key)
@@ -395,10 +602,13 @@ def main():
                 # placeholders ("The troll $c Deino" for pfQuest's "troll mage").
                 if not value or vanilla == value or matches_bundled(value, vanilla) or matches_bundled(vanilla, value):
                     continue
-                if field not in target or (args.replace and target[field] != value and not same_text(value, target[field])):
-                    if field in target:
+                seen = entry.get("w") if isinstance(entry.get("w"), dict) else {}
+                noted = len(versions)
+                had_field = field in target
+                result = merge_text(target, qid, field, value, seen.get(field), args.replace, versions)
+                if result:
+                    if result == "replaced" and had_field and len(versions) == noted:
                         changed.append(f"{qid}.{field}")
-                    target[field] = value
                     fields += 1
                     if field in ("d", "p", "c"):
                         warnings.extend(f"`{qid}.{field}` \"{w}\"" for w in player_words(value))
@@ -438,6 +648,11 @@ def main():
             print(f"{path}: check these class and race words: " + ", ".join(warnings))
             report.append("- Class or race words that may be the sharing player's own (the game fills in `$C` and `$R`), "
                           "to check before merging: " + ", ".join(warnings[:30]) + (" and more" if len(warnings) > 30 else ""))
+        if versions:
+            print(f"{path}: class and race versions:\n" + "\n".join(versions))
+            report.extend(versions[:20])
+            if len(versions) > 20:
+                report.append(f"- and {len(versions) - 20} more version changes")
         if placeholders:
             print(f"{path}: check these placeholders: " + ", ".join(placeholders))
             report.append("- Placeholders that may be a real class or race word (sharing replaces every use of the player's own), "

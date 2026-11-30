@@ -1757,18 +1757,30 @@ check(e["c"] == "Well done, $N." and e["p"] == "Back so soon?" and e["t"] == f"Q
 check(e["m"] == 150 and e["x"] == 900 and e["r"] == [[72, 250]], "and gold, XP and reputation")
 check(str(6) not in payload["q"] and str(cid) not in payload["q"], "text LorePath already has isn't shared again")
 
-# The share code puts class and race back too, using every character on the
-# account, and leaves out vanilla text the bundled text has with placeholders.
+# Class and race are put back once, when the text is saved, for the character
+# who saw it (the game only fills in your own). The share code doesn't put them
+# back again for every character on the account: that turned real words into
+# placeholders ("The troll $c Deino", "a powerful $c"). It still leaves out
+# vanilla text the bundled text has with placeholders.
 g.LorePathDB["characters"] = lua.eval('{ Notah = { class = "Mage", race = "Orc" }, Altie = true }')
 g.LorePathDB["questCache"] = lua.eval("{}")
 cache = g.LorePathDB["questCache"]
-cache[F] = lua.eval("""{ done = "Your skill is impressive, mage; well done.", obj = "Kill 3 Dalaran Mage." }""")
+cache[F] = lua.eval("""{ done = "The troll mage Deino waits. Find a powerful mage that can help you.", obj = "Kill 3 Dalaran Mage." }""")
 cache[874] = lua.table_from({"text": v874})
 codes, count = ns.BuildShareCodes()
 payload = json.loads(list(codes.values())[0][4:])
 e = payload["q"][str(F)]
-check(e["c"] == "Your skill is impressive, $c; well done." and e["o"] == "Kill 3 Dalaran Mage.",
-      f"/lp share puts $c back for a class on the account, not in objectives: {e!r}")
+check(e["c"] == "The troll mage Deino waits. Find a powerful mage that can help you." and e["o"] == "Kill 3 Dalaran Mage.",
+      f"/lp share keeps real class words, even when another character on the account is that class: {e!r}")
+saved_class_fn = g.UnitClass
+g.UnitClass = lua.eval("function() return 'Mage', 'MAGE', 8 end")
+g.GetQuestID = lua.eval(f"function() return {F} end")
+g.GetRewardText = lua.eval("function() return 'The troll mage Deino waits. Thanks, mage.' end")
+ns.CaptureQuestComplete()
+check(cache[F]["done"] == "The troll mage Deino waits. Thanks, $c.",
+      f"a Mage saving quest text gets $c where it's addressed, but keeps a title before a name: {cache[F]['done']!r}")
+g.UnitClass = saved_class_fn
+cache[F] = lua.eval("""{ done = "The troll mage Deino waits. Find a powerful mage that can help you.", obj = "Kill 3 Dalaran Mage." }""")
 check("874" not in payload["q"], "and leaves out vanilla text that matches the bundled text once filled in")
 cache[874] = lua.table_from({"text": v874.replace("Not even the sea.", "Not even the Forever sea.")})
 payload = json.loads(list(ns.BuildShareCodes()[0].values())[0][4:])
@@ -1897,6 +1909,176 @@ with tempfile.TemporaryDirectory() as tmp:
                          capture_output=True, text=True)
     report = open(rep).read() if os.path.exists(rep) else out.stderr
 check(out.returncode == 0 and "1 new quests" in report, f"a dry run reports what the code adds: {report.strip()[:120]}")
+
+# --- Quest text that differs by class or race ---
+# Some quests say different things to different classes or races (92595, The
+# Windshapers: Shamans hear one thing, everyone else another). LorePath keeps
+# who saw each text, shares it, merges versions and shows you your own.
+def text_for(*args):
+    r = ns.QuestTextFor(*args)
+    return r if not isinstance(r, tuple) else r[0]
+def theirs_for(*args):
+    r = ns.QuestTextFor(*args)
+    return r[2] if isinstance(r, tuple) and len(r) > 2 else None
+
+saved_char = (char["class"], char["race"])
+char["class"], char["race"] = 8, 2
+g.LorePathDB["questCache"] = lua.eval("{}")
+g.GetQuestID = lua.eval(f"function() return {F} end")
+g.GetProgressText = lua.eval("function() return 'Back so soon?' end")
+ns.CaptureQuestProgress()
+who = g.LorePathDB["questCache"][F]["who"]["prog"]
+check(who is not None and who[1] == 8 and who[2] == 2, "saving quest text records the class and race IDs that saw it")
+payload = json.loads(list(ns.BuildShareCodes()[0].values())[0][4:])
+check(payload["v"] == 2 and payload["q"][str(F)]["w"] == {"p": [8, 2]}, f"/lp share's code is version 2, with who saw each text: {payload['q'][str(F)]}")
+g.LorePathDB["questCache"] = lua.eval(f"{{ [{F}] = {{ prog = 'Back so soon?' }} }}")
+payload = json.loads(list(ns.BuildShareCodes()[0].values())[0][4:])
+check("w" not in payload["q"][str(F)], "text saved before LorePath recorded who saw it is shared without w")
+
+# Showing the right version.
+saved_ct = ns.CommunityText[F]
+ns.CommunityText[F] = lua.eval('{ d = "Everyone hears this.", c = "Bye, $N.", v = { { cl = { 7 }, d = "Shamans hear this." } } }')
+g.LorePathDB["questCache"] = lua.eval("{}")
+char["class"] = 7
+check(text_for(F, "d") == "Shamans hear this." and theirs_for(F, "d") is None, "a Shaman gets the Shaman version")
+char["class"] = 8
+check(text_for(F, "d") == "Everyone hears this." and text_for(F, "c") == "Bye, $N.", "a Mage gets everyone's text")
+g.LorePathDB["questCache"] = lua.eval(f"{{ [{F}] = {{ text = 'Everyone hears this, says my Mage.', who = {{ text = {{ 8, 2 }} }} }} }}")
+char["class"] = 7
+check(text_for(F, "d") == "Shamans hear this.", "a Shaman gets the Shaman version over text a Mage on the account saved")
+char["class"] = 8
+check(text_for(F, "d") == "Everyone hears this, says my Mage.", "and the Mage gets what it saved")
+g.LorePathDB["questCache"] = lua.eval(f"{{ [{F}] = {{ text = 'Shamans hear this.' }} }}")
+check(text_for(F, "d") == "Everyone hears this.", "saved text known to be another class's version isn't shown to a Mage")
+g.LorePathDB["questCache"] = lua.eval(f"{{ [{F}] = {{ text = 'Some text from before.' }} }}")
+check(text_for(F, "d") == "Some text from before.", "saved text from before LorePath recorded who saw it still beats community text")
+ns.CommunityText[F] = lua.eval('{ t = "Q%d", c = "Bye.", v = { { cl = { 7 }, d = "Shamans hear this." } } }' % F)
+g.LorePathDB["questCache"] = lua.eval("{}")
+check(text_for(F, "d") == "Shamans hear this." and theirs_for(F, "d") is not None,
+      "with only the Shaman version known, a Mage gets it, marked as someone else's")
+check("Shaman characters" in ns.VersionNote(theirs_for(F, "d")) and "/lp share" in ns.VersionNote(theirs_for(F, "d")),
+      f"the note says whose text it is: {ns.VersionNote(theirs_for(F, 'd'))}")
+check("Skyborne Shaman characters" in ns.VersionNote(lua.eval("{ cl = { 7 }, rc = { 95 } }")), "and names WoW Forever's own race")
+char["completed"][F] = True
+ns.RefreshCompleted()
+ns.ShowDetail(F)
+texts = detail_texts()
+check(any("Shamans hear this." in s for s in texts) and any("only has what Shaman characters see" in s for s in texts),
+      "the detail panel shows the Shaman version with the note")
+char["class"] = 7
+ns.RefreshDetail()
+check(not any("only has what" in s for s in detail_texts()), "and a Shaman sees it without one")
+char["completed"][F] = None
+ns.RefreshCompleted()
+
+# Sharing: a text matching a version LorePath has isn't shared again; a new one is.
+char["class"] = 8
+g.LorePathDB["questCache"] = lua.eval(f"{{ [{F}] = {{ text = 'Shamans hear this.', who = {{ text = {{ 7, 2 }} }} }} }}")
+check(ns.BuildShareCodes()[1] == 0, "/lp share leaves out text that is a version LorePath has")
+g.LorePathDB["questCache"] = lua.eval(f"{{ [{F}] = {{ text = 'Others hear this.', who = {{ text = {{ 8, 2 }} }} }} }}")
+payload = json.loads(list(ns.BuildShareCodes()[0].values())[0][4:])
+check(payload["q"][str(F)]["d"] == "Others hear this." and payload["q"][str(F)]["w"] == {"d": [8, 2]},
+      "and shares text that differs from every version, with who saw it")
+ns.CommunityText[F] = saved_ct
+g.LorePathDB["questCache"] = lua.eval("{}")
+char["class"], char["race"] = saved_char
+
+# The real case: 92595's description is the Shaman version only, until a
+# player shares what everyone else sees.
+w = ns.CommunityText[92595]
+check(w["d"] is None and w["v"][1]["cl"][1] == 7 and "Even for a Shaman" in w["v"][1]["d"] and w["c"] is not None,
+      "92595 keeps its description as the Shaman version, with no text for everyone else yet")
+
+# The merge tool reads version 2 codes and merges versions.
+q = mqt.read_share_codes('LP1:{"v":2,"q":{"5":{"d":"Hi.","w":{"d":[8,2],"x":[1,1]}}}}')
+check(q["5"]["d"] == "Hi." and q["5"]["w"] == {"d": (8, 2)}, f"the merge tool reads a version 2 code and who saw each text: {q['5']}")
+try:
+    mqt.read_share_codes('LP1:{"v":3,"q":{}}')
+    bad = False
+except ValueError:
+    bad = True
+check(bad, "and rejects version 3")
+
+def merged(target, value, seer, replace=True):
+    notes = []
+    result = mqt.merge_text(target, 92595, "d", value, seer, replace, notes)
+    return result, notes
+SHAMAN, MAGE, WARRIOR, ORC_MAGE, TAUREN_DRUID = (7, 95), (8, 95), (1, 95), (8, 2), (11, 6)
+
+t = {"d": "Shaman words."}
+r, n = merged(t, "Shaman words.", SHAMAN)
+check(r is None and t["w"] == {"d": SHAMAN}, "1: the same text changes nothing, but records who shared ours if we didn't know")
+r, n = merged(t, "Other words.", MAGE)
+check(r == "added" and t["d"] == "Shaman words." and t["v"] == [{"cl": [8], "d": "Other words."}]
+      and "differs from a Skyborne Shaman's" in n[0] and "quest=92595" in n[0],
+      f"7: another class's different text is kept as a version for that class, with a report line: {n}")
+r, n = merged(t, "Other words.", WARRIOR)
+check(r == "replaced" and t["d"] == "Other words." and t["w"] == {"d": WARRIOR} and t["v"] == [{"cl": [7], "d": "Shaman words."}]
+      and "now everyone's" in n[0] and "kept for Shaman" in n[0],
+      f"2: a third class seeing the version's text makes it everyone's, and ours becomes the Shaman version: {t}, {n}")
+r, n = merged(t, "Shaman words.", SHAMAN)
+check(r is None and not n, "2: a Shaman sharing the Shaman version changes nothing")
+r, n = merged(t, "New Shaman words.", SHAMAN)
+check(r == "replaced" and t["v"] == [{"cl": [7], "d": "New Shaman words."}] and "wording was replaced" in n[0],
+      "3: new wording from the version's own class replaces the version")
+r, n = merged(t, "Other words.", SHAMAN)
+check(r == "replaced" and "v" not in t and "dropped" in n[0], "1: a version that now reads like everyone's is dropped")
+r, n = merged(t, "Newer words.", WARRIOR)
+check(r == "replaced" and t["d"] == "Newer words." and not n, "6: the same class and race with new text is rewording: the newest wins")
+r, n = merged(t, "Newest words.", WARRIOR, replace=False)
+check(r is None and t["d"] == "Newer words.", "and without --replace, only missing text is added, as before")
+t = {"d": "Some words."}
+r, n = merged(t, "Reworded.", ORC_MAGE)
+check(r == "replaced" and t["d"] == "Reworded." and not n, "5: text we don't know the sharer of is replaced, as before")
+t = {"d": "Orc words.", "w": {"d": ORC_MAGE}}
+r, n = merged(t, "Skyborne words.", MAGE)
+check(r == "added" and t["v"] == [{"rc": [95], "d": "Skyborne words."}], "7: another race's different text is kept as a version for that race")
+t = {"d": "Druid words.", "w": {"d": TAUREN_DRUID}}
+r, n = merged(t, "Mage words.", ORC_MAGE)
+check(r == "replaced" and t["d"] == "Mage words." and "v" not in t and "if both are right" in n[0],
+      f"8: when class and race both differ, the newest wins, with a report line to check: {n}")
+t = {"o": "Listen.", "v": [{"cl": [7], "d": "Shaman words."}]}
+r, n = merged(t, "Everyone's words.", WARRIOR)
+check(r == "added" and t["d"] == "Everyone's words." and t["w"] == {"d": WARRIOR} and "everyone but Shaman" in n[0],
+      f"4: with only a version known (92595 now), another class's text becomes everyone's: {n}")
+t = {"o": "Listen.", "v": [{"cl": [7], "d": "Shaman words."}]}
+r, n = merged(t, "Shaman words.", WARRIOR)
+check(r == "replaced" and t["d"] == "Shaman words." and "v" not in t, "2: and if another class sees the version's text, it's everyone's")
+
+# Versions and who shared each field survive a write and a read of the file.
+with tempfile.TemporaryDirectory() as tmp:
+    path = os.path.join(tmp, "CommunityText.lua")
+    entry = {"t": "T", "d": "Everyone.", "w": {"d": (1, 95), "c": (8, 2)}, "c": "Bye.",
+             "v": [{"cl": [7], "d": "Shaman.\nTwo lines."}, {"rc": [95, 96], "cl": [8], "c": "Skyborne mage bye."}]}
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(mqt.HEADER + [mqt.entry_line(92595, entry), "}"]) + "\n")
+    back = mqt.load_table(mqt.LuaRuntime(unpack_returned_tuples=True, register_eval=False), path, "CommunityText")[92595]
+check(back == entry, f"the merge tool writes and reads back versions (v) and who shared each field (w): {back}")
+
+# The whole tool, end to end: a Warrior's code, then a Mage's, for 92595.
+with tempfile.TemporaryDirectory() as tmp:
+    real_out = mqt.OUT
+    mqt.OUT = os.path.join(tmp, "CommunityText.lua")
+    shutil.copy(real_out, mqt.OUT)
+    sub, rep = os.path.join(tmp, "code.txt"), os.path.join(tmp, "report.md")
+    argv = sys.argv
+    reports = []
+    try:
+        for seer, words in (([1, 95], "Do you find these words surprising?"), ([8, 95], "Do you find these words surprising?")):
+            with open(sub, "w", encoding="utf-8") as f:
+                f.write("LP1:" + json.dumps({"v": 2, "q": {"92595": {"d": words, "w": {"d": seer}}}}) + "\n")
+            sys.argv = ["merge_quest_text.py", "--replace", "--report", rep, sub]
+            with contextlib.redirect_stdout(io.StringIO()):
+                mqt.main()
+            reports.append(open(rep).read())
+        end = mqt.load_table(mqt.LuaRuntime(unpack_returned_tuples=True, register_eval=False), mqt.OUT, "CommunityText")[92595]
+    finally:
+        sys.argv = argv
+        mqt.OUT = real_out
+check(end["d"] == "Do you find these words surprising?" and end["w"]["d"] == (1, 95) and end["v"][0]["cl"] == [7],
+      f"a shared non-Shaman description becomes 92595's text for everyone, keeping the Shaman version: {end.get('w')}")
+check("everyone but Shaman characters" in reports[0] and "Nothing new" in reports[1],
+      f"the report says so, and a second class with the same text adds nothing: {reports}")
 
 # The share page (share/worker.js) checks codes and opens the issues the merge
 # tool reads. Its own checks run under node, or macOS's jsc where node is missing.
@@ -3315,6 +3497,14 @@ story = list(ns.StorySoFar(mg)[0].values())
 check([e["id"] for e in story] == [first_q, second_q], f"Story so far lists the finished quests in storyline order: {[e['id'] for e in story]}")
 check(story[0]["d"] == "Take this to the elders, $N." and story[0]["c"] == "The elders thank you.",
       "with the description and completion text you saw")
+saved_ct, saved_qt = ns.CommunityText[second_q], ns.QuestText[second_q]
+ns.CommunityText[second_q] = lua.eval('{ v = { { cl = { 7 }, d = "Shaman story." } } }')
+ns.QuestText[second_q] = None
+story = list(ns.StorySoFar(mg)[0].values())
+check(story[1]["d"] == "Shaman story." and story[1]["dFor"] is not None,
+      "Story so far picks quest text the same way as the details, marking another class's version")
+ns.CommunityText[second_q], ns.QuestText[second_q] = saved_ct, saved_qt
+story = list(ns.StorySoFar(mg)[0].values())
 ns.Toggle(True)
 ns.FocusQuest(first_q)
 header = next(f for f in harness["all"].values() if f["key"] == "s" + str(mg["first"]) and f.IsShown(f))

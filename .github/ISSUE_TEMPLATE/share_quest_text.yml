@@ -18,6 +18,6 @@ body:
     attributes:
       label: Share code
       description: Starts with `LP1:`. Paste the whole thing.
-      placeholder: LP1:{"v":1,"q":{...}}
+      placeholder: LP1:{"v":2,"q":{...}}
     validations:
       required: true
