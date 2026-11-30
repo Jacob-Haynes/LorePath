@@ -1,5 +1,5 @@
 title: Riverglades
-revision: 6945869
+revision: 6990004
 part: whole
 url: https://warcraft.wiki.gg/wiki/Riverglades
 
@@ -27,7 +27,7 @@ Emboldened by their victories, the Horde forces sent a force south to finish the
 === Forever ===
  This section concerns content related to Forever.
  Please add any available information to this section.
-By year 25 ADP, Sunnyglade is in ruins and occupied by the Twilight's Hammer. Its mage tower still stands. The Brotherhood of the Horse is still fighting to reclaim their lands. Meanwhile, the Bolder'ok ogres have left the Twilight's Hammer in the area and allied with the Horde.
+By year 25 ADP, Sunnyglade is in ruins and occupied by the Twilight's Hammer, who are searching for something in the caves under the town. Sunnyglade's mage tower still stands. The Brotherhood of the Horse is still fighting to reclaim their lands. Meanwhile, the Bolder'ok ogres have left the Twilight's Hammer in the area and allied with the Horde.
 
 
 == Geography ==
@@ -78,7 +78,7 @@ Despite these similarities, the Riverglades are located much further south than 
 
 
 == Patch changes ==
- Patch 1.60.1 (Beta): Added.   
+ Patch 1.60.1 (2026-11-04): Added.   
 
 
 == References ==

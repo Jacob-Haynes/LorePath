@@ -1,5 +1,5 @@
 title: More Valuable Than Gold
-revision: 6973590
+revision: 6989321
 part: whole
 quest: 96337
 url: https://warcraft.wiki.gg/wiki/More_Valuable_Than_Gold
@@ -27,16 +27,41 @@ You will receive:
 11,550 XP
 
 
+== Progress ==
+<You find a small, gold chest buried in a shallow hole in the ground. Whatever this contains, it isn't large.>
+
+
+== Completion ==
+<You find a chest filled with documents, maps, and other materials. You see the insignias of Stormwind, Gilneas, Lordaeron, and other official-looking seals you aren't familiar with.
+Most of the contents of these documents make little sense to you. You see a map of a place called Kalidar, a blurry painting of what appears to be a female ogre, and a partially-burned survey report labeled 'A. Crater; Kalimdor'.
+It doesn't make much sense to you, but these might be worth something to someone, maybe?>
+
+
 == Progression ==
-A Bit of Wet Work
-A Little Payback (Alcaz Prison)
-The Honor of the Kor'kron → Bad News for Fokar → Thrall Needs to Know
-Blood Red Bandanas
-Our Man in Theramore → Watch Yer Back (Alcaz Prison) → The Return of the King? → The Secret Prison
-Shaw Needs to Know
-The Dragon's Journal
- [53D] The Man in the Iron Chains →  [53D] More Valuable Than Gold →  [53] State Secrets
-The Missing Kor'kron → The Elite of the Elite → Right Place, Wrong Time → No Orc Left Behind (Alcaz Prison)
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
 
 
 == Patch changes ==

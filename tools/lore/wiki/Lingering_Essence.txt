@@ -1,5 +1,5 @@
 title: Lingering Essence
-revision: 6971620
+revision: 6989294
 part: whole
 quest: 94997
 url: https://warcraft.wiki.gg/wiki/Lingering_Essence
@@ -7,7 +7,7 @@ url: https://warcraft.wiki.gg/wiki/Lingering_Essence
 == Objectives ==
 Bring the Satchel of Cursed Mementos to Ashe Amberhall in Farholde Keep.
 
-Satchel of Cursed Mementos
+Satchel of Cursed Mementos (provided)
 
 
 == Description ==

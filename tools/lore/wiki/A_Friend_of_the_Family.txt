@@ -1,5 +1,5 @@
 title: A Friend of the Family
-revision: 6943560
+revision: 6989967
 part: whole
 quest: 98190
 url: https://warcraft.wiki.gg/wiki/A_Friend_of_the_Family
@@ -29,11 +29,15 @@ You have my gratitude for recovering this. I am relieved it did not fall into th
 
 
 == Progression ==
-...
+ [10-30] Reclaiming Goods
+ [10-30] Claws from the Deep (side quest)
+ [10-30] The Search Continues
+ [10-30] Search More Hovels
+ [10-30] Return the Statuette
 
 
 == Patch changes ==
- Patch 1.60.1 (Beta): Added.   
+ Patch 1.60.1 (2026-11-04): Added.   
 
 
 == External links ==

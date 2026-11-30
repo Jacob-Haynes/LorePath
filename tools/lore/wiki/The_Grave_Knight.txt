@@ -1,5 +1,5 @@
 title: The Grave Knight
-revision: 6911610
+revision: 6989335
 part: whole
 quest: 96986
 url: https://warcraft.wiki.gg/wiki/The_Grave_Knight
@@ -24,6 +24,14 @@ You will also receive:
 
 1
 9,400 XP
+
+
+== Progress ==
+Have you done it?
+
+
+== Completion ==
+Excellent work. That beast is unworthy to walk among the dead. Let him lie beneath them.
 
 
 == Progression ==

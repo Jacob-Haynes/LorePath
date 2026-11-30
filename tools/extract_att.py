@@ -5,7 +5,7 @@ AllTheThings (https://github.com/ATTWoWAddon/AllTheThings) is MIT-licensed. Its
 WoW Forever data lives in db/Camelot ("camelot" is the game type Forever uses).
 
 This script loads ATT's zone, instance, profession and PvP files (and header names
-from LocalizationDB.lua) inside a sandboxed Lua runtime (no os/io/load), walks
+from NameDB.lua or LocalizationDB.lua) inside a sandboxed Lua runtime (no os/io/load), walks
 them, and writes the quest records LorePath needs to Data/Quests.lua and ATT's
 notes about quests to Data/QuestNotes.lua.
 
@@ -304,6 +304,9 @@ def main():
         if icon:
             map_icons.setdefault(page, icon)
 
+    # Live quests ATT keeps in ExpansionFeatures.lua (see extract_expansion_features).
+    expansion_added = extract_expansion_features(att_root, lua, lua_type, add_quest, quests, zones, unavailable_pre)
+
     fixed = settle_chains(quests, unavailable_pre, vendor_items)
 
     try:
@@ -328,6 +331,7 @@ def main():
     print(f"Wrote {len(quests)} quests in {len(zones)} zones to {out_path}")
     print(f"Profession quests: {sum(1 for q in quests.values() if q.get('sk'))} "
           f"({profession_added} from Professions.lua)")
+    print(f"From ExpansionFeatures.lua: {expansion_added} quests")
     print(f"Notes: {len(notes)} quests")
     print(f"Repeatable: {sum(1 for q in quests.values() if q.get('rp'))}")
     print(f"Skipped: {skipped}")
@@ -424,6 +428,63 @@ def settle_chains(quests, unavailable_pre, vendor_items):
 # more (Blacksmithing and Leatherworking specialisations). They go on the page of
 # the zone where they start, and keep their profession (requireSkill, which may
 # be set on a header above them) and skill level (learnedAt).
+
+# ATT keeps some live quests in ExpansionFeatures.lua (its 2026-11-30 data moved
+# A Quick Craft's starts there, and the Undermine Trader's quests live there).
+# Most of the file is Trade Logistics, Craftsman's Writs and Waylaid Crates, which
+# LorePath leaves out, so only two kinds of quest are taken from it: those under
+# the Undermine Trader header, and any that a quest LorePath has names as a
+# prerequisite (followed back until none is new). Each is placed by its first
+# coordinate, on a zone LorePath already has, as with Professions.lua.
+EXPANSION_HEADERS = {-825}  # Undermine Trader
+
+
+def extract_expansion_features(att_root, lua, lua_type, add_quest, quests, zones, unavailable_pre):
+    path = os.path.join(att_root, "db", "Camelot", "Categories", "ExpansionFeatures.lua")
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding="utf-8-sig") as f:
+        loaded = lua.execute(LOADER, f.read())
+    nodes, wanted = {}, []
+
+    def visit(node, keep):
+        if lua_type(node) != "table":
+            return
+        if node["__kind"] == "Quest":
+            qid = int(node["__id"])
+            nodes.setdefault(qid, node)
+            if keep:
+                wanted.append(qid)
+        keep = keep or number(node["__id"]) in EXPANSION_HEADERS and node["__kind"] != "Quest"
+        kids = node["g"]
+        if lua_type(kids) == "table":
+            for child in kids.values():
+                visit(child, keep)
+
+    for root in loaded.values():
+        visit(root, False)
+    added = 0
+
+    def take(qid):
+        nonlocal added
+        node = nodes.get(qid)
+        coord = node and first_coord(node["coords"])
+        if qid in quests or not coord or coord[0] not in zones:
+            return
+        add_quest(node, zones[coord[0]], coord[0])
+        added += qid in quests
+
+    for qid in wanted:
+        take(qid)
+    while True:
+        before = len(quests) + len(unavailable_pre)
+        named = {p for q in list(quests.values()) for rec in [q] + list(q.get("fv", {}).values()) for p in rec.get("pre") or []}
+        named |= {p for pres in list(unavailable_pre.values()) for p in pres}
+        for qid in sorted(named - set(quests)):
+            take(qid)
+        if len(quests) + len(unavailable_pre) == before:
+            return added
+
 
 def extract_professions(att_root, lua, lua_type, add_quest, quests, zones):
     path = os.path.join(att_root, "db", "Camelot", "Categories", "Professions.lua")
@@ -526,19 +587,25 @@ def extract_battlegrounds(att_root, lua, lua_type, add_quest, quests):
 # Quests under a top-level header instead of an instance (Tier 0.5 Sets, the
 # Dungeon Set 2 chain that spans several dungeons) get one page keyed by -headerID.
 
-# English names for the header pages (from ATT's LocalizationDB).
+# English names for the header pages (from ATT's NameDB, or LocalizationDB).
 HEADER_NAMES = {-318: "Tier 0.5 Sets"}
 
 
 def read_header_names(att_root):
-    """English names of ATT's custom headers ([-361] = "Graveyard", ...), from
-    LocalizationDB.lua."""
-    path = os.path.join(att_root, "db", "Camelot", "LocalizationDB.lua")
+    """English names of ATT's custom headers ([-361] = "Graveyard", ...). ATT
+    keeps them in NameDB.lua's L.HEADER_NAMES block (only that block: the file's
+    L.HEADER_DESCRIPTIONS uses the same form); before 2026-11-30 they were in
+    LocalizationDB.lua, which is still read for older ATT commits."""
     names = {}
-    if os.path.exists(path):
+    for fname in ("NameDB.lua", "LocalizationDB.lua"):
+        path = os.path.join(att_root, "db", "Camelot", fname)
+        if not os.path.exists(path):
+            continue
         with open(path, encoding="utf-8-sig") as f:
-            for key, name in re.findall(r'\[(-\d+)\]\s*=\s*"([^"\n]*)"', f.read()):
-                names.setdefault(int(key), name)
+            text = f.read()
+        block = re.search(r"localize\(L\.HEADER_NAMES,\s*\{(.*?)\n\}\)", text, re.S)
+        for key, name in re.findall(r'\[(-\d+)\]\s*=\s*"([^"\n]*)"', block.group(1) if block else text):
+            names.setdefault(int(key), name)
     return names
 
 

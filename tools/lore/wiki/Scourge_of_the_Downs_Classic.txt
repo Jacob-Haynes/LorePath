@@ -1,5 +1,5 @@
 title: Scourge of the Downs (Classic)
-revision: 6176957
+revision: 6985928
 part: whole
 quest: 3523
 url: https://warcraft.wiki.gg/wiki/Scourge_of_the_Downs_%28Classic%29
@@ -16,9 +16,9 @@ Listen... rather than just flee, I want to make a difference for all of our sake
 
 
 == Rewards ==
-Upon completion of this quest you will gain:
+You will receive:
 
-370 XP (or a 2 10 compensation at max level)
+370 XP (or 2 10 at max level)
 
 
 == Progress ==

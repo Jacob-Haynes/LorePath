@@ -1,5 +1,5 @@
 title: Excavation Site: Wetlands
-revision: 6950105
+revision: 6986875
 part: whole
 url: https://warcraft.wiki.gg/wiki/Excavation_Site%3A_Wetlands
 
@@ -37,6 +37,9 @@ Relic Guardian
 
 
 === Boss drops ===
+
+
+=== Trash mob drops ===
 
 
 === Quest rewards ===

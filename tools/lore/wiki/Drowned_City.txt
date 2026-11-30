@@ -1,9 +1,13 @@
 title: Drowned City
-revision: 6978965
+revision: 6986851
 part: whole
 url: https://warcraft.wiki.gg/wiki/Drowned_City
 
 The Drowned City is a Forever-exclusive dungeon, intended for level 35-42 players located in Stranglethorn Vale. Quests are available starting at level 30, but the final boss is at level 40, so don't go in early.
+
+
+== History ==
+The Drowned City is the city of I'lalai spoken of in  [The Third Troll Legend].
 
 
 == Getting there ==
@@ -34,6 +38,7 @@ Deathless Marrow
 Min'loth the Serpent
 Umbra (rare)
 Gill (rare)
+"Pyromancer" Braxton (rare)
 
 
 == Loot ==
@@ -52,6 +57,9 @@ Gill (rare)
  Hotfix (2026-11-13): Non-boss enemies now respawn 2 hours after being killed (was 1 hour). 
  Hotfix (2026-11-09): Fixed an issue that was causing creatures inside the Drowned City to do about 30% more damage than intended. 
  Patch 1.60.1 (2026-11-04): Added.   
+
+
+== References ==
 
 
 == External links ==

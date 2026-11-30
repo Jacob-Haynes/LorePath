@@ -1,11 +1,8 @@
 title: Agmond's Fate
-revision: 6930303
+revision: 6993709
 part: whole
 quest: 704
 url: https://warcraft.wiki.gg/wiki/Agmond%27s_Fate
-
-This quest is part of the Ironband Wants You! quest chain.  This quest chain starts with  [37] Ironband Wants You!
-
 
 == Objectives ==
 Bring 4 Carved Stone Urns to Prospector Ironband in Loch Modan.
@@ -21,11 +18,9 @@ I need you to get those urns for our studies. Go to the Uldaman site, gather the
 == Rewards ==
 You will receive:
 
+2850 XP (or 17 40 at max level)
++100 or +250 reputation with Ironforge
  [Prospector Gloves]
-You will also receive:
-
-2850 XP (or 17 40 at level 70)
-+250 reputation with Ironforge
 
 
 == Progress ==

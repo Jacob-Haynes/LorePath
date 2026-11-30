@@ -1,5 +1,5 @@
 title: Destruction in Deadmines
-revision: 6881849
+revision: 6990284
 part: whole
 quest: 92753
 url: https://warcraft.wiki.gg/wiki/Destruction_in_Deadmines
@@ -24,11 +24,11 @@ You will receive:
 
 
 == Progress ==
-...
+Everything rests on you now, <name>.
 
 
 == Completion ==
-...
+So you found the forge, and planted the bomb... only one thing remains to be done.
 
 
 == Notes ==

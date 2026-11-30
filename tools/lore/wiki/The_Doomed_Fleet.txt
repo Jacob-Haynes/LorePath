@@ -1,5 +1,5 @@
 title: The Doomed Fleet
-revision: 6304393
+revision: 6988486
 part: whole
 quest: 270
 url: https://warcraft.wiki.gg/wiki/The_Doomed_Fleet
@@ -18,9 +18,9 @@ Go to Menethil Harbor and speak with my dwarven colleague Glorin Steelbrow. If t
 
 
 == Rewards ==
-You will gain:
+You will receive:
 
-1200 XP (or 7 at level 70)
+1200 XP (or 7 at max level)
 +75 reputation with Stormwind
 
 

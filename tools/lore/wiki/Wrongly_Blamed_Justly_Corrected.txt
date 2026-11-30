@@ -1,5 +1,5 @@
 title: Wrongly Blamed, Justly Corrected
-revision: 6957168
+revision: 6989279
 part: whole
 quest: 97250
 url: https://warcraft.wiki.gg/wiki/Wrongly_Blamed%2C_Justly_Corrected
@@ -26,6 +26,10 @@ You will be able to choose one of these rewards:
 You will also receive:
 
 2,300 XP
+
+
+== Progress ==
+Any word from the border? 
 
 
 == Completion ==

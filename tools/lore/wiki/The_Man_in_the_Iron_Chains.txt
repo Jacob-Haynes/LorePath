@@ -1,5 +1,5 @@
 title: The Man in the Iron Chains
-revision: 6973169
+revision: 6989316
 part: whole
 quest: 96335
 url: https://warcraft.wiki.gg/wiki/The_Man_in_the_Iron_Chains
@@ -27,16 +27,40 @@ You will receive:
 2,850 XP
 
 
+== Progress ==
+What do you say we cut the chit-chat and focus on getting me out of here!
+
+
+== Completion ==
+It feels good to get those shackles off. I can't even remember how long it's been. Now I just need an Inn, a shower, a shave... and the feel of a suit.
+Maybe a haircut, too. Feeling a little grungy.
+
+
 == Progression ==
-A Bit of Wet Work
-A Little Payback (Alcaz Prison)
-The Honor of the Kor'kron → Bad News for Fokar → Thrall Needs to Know
-Blood Red Bandanas
-Our Man in Theramore → Watch Yer Back (Alcaz Prison) → The Return of the King? → The Secret Prison
-Shaw Needs to Know
-The Dragon's Journal
- [53D] The Man in the Iron Chains →  [53D] More Valuable Than Gold →  [53] State Secrets -or-  [53] State Secrets
-The Missing Kor'kron → The Elite of the Elite → Right Place, Wrong Time → No Orc Left Behind (Alcaz Prison)
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
 
 
 == Patch changes ==

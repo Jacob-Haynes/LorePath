@@ -1,5 +1,5 @@
 title: Locked Away (2)
-revision: 5638943
+revision: 6984727
 part: whole
 quest: 5060
 url: https://warcraft.wiki.gg/wiki/Locked_Away_%282%29
@@ -22,7 +22,9 @@ The key taken from Farmer Dalson's ghoulish remains fits the lock perfectly. The
 You will receive:
 
 2 50
-10,200 XP
+7,050 XP
+ [Farmer Dalson's Shotgun]
+ [Dalson Family Wedding Ring]
 
 
 == Notes ==

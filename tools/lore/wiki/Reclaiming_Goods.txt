@@ -1,5 +1,5 @@
 title: Reclaiming Goods
-revision: 5636171
+revision: 6989969
 part: whole
 quest: 25802
 url: https://warcraft.wiki.gg/wiki/Reclaiming_Goods
@@ -10,11 +10,16 @@ Search the crates and barrels at the coastal Murloc camps.
 
 == Description ==
 Not long ago a merchant vessel, the Blind Princess, was raided by Murlocs. Although the ship escaped intact, much of its cargo was dragged overboard by the creatures, including a very valuable statuette of Terenas Menethil. We want that statuette recovered.
-Search the coastal Murloc hovels for crates, barrels and other evidence of lost cargo. Find the  [Menethil Statuette] and return it to me.
+Search the coastal murloc hovels for crates, barrels and other evidence of lost cargo. Find the  [Menethil Statuette] and return it to me.
 
 
 == Rewards ==
- [Healing Potion] x5
+You will receive:
+
+7
+1,300 XP
++75 reputation with Stormwind
+5  [Healing Potion]
 
 
 == Completion ==
@@ -52,6 +57,3 @@ From First Mate Fitzsimmons:
 
 
 == External links ==
-
-Wowhead
-WoWDB

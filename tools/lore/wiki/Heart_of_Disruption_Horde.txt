@@ -1,5 +1,5 @@
 title: Heart of Disruption (Horde)
-revision: 6911666
+revision: 6989287
 part: whole
 quest: 96984
 url: https://warcraft.wiki.gg/wiki/Heart_of_Disruption_%28Horde%29
@@ -26,6 +26,15 @@ You will be able to choose one of these rewards:
 You will also receive:
 
 9,400 XP
+
+
+== Progress ==
+You were right to come straight back to me. Have you found anything in Dalaran?
+
+
+== Completion ==
+Oh my, a shade of the archmage? How utterly embarrassing for them.
+And the Kirin Tor allowed you into their inner chambers? Interesting. This could provide an opportunity...
 
 
 == Progression ==

@@ -1,10 +1,10 @@
 title: Khan Jehn (quest)
-revision: 6176770
+revision: 6982566
 part: whole
 quest: 1374
 url: https://warcraft.wiki.gg/wiki/Khan_Jehn_%28quest%29
 
-This quest is part of the Strange Alliance quest chain. This quest chain starts with  [35] Strange Alliance
+This quest is part of the Strange Alliance quest chain. This quest chain starts with  [35] Strange Alliance.
 
 
 == Objectives ==
@@ -20,7 +20,9 @@ Bring me the head of the Magram Khan, Jehn!
 
 
 == Rewards ==
-2850 XP or 22 20 at Level 80
+You will receive:
+
+2850 XP (or 22 20 at max level)
 
 
 == Progress ==

@@ -1,5 +1,5 @@
 title: The Dragon's Eye (quest)
-revision: 5965951
+revision: 6991523
 part: whole
 quest: 6501
 url: https://warcraft.wiki.gg/wiki/The_Dragon%27s_Eye_%28quest%29
@@ -8,7 +8,7 @@ This is part of the Great Masquerade quest chain.
 
 
 == Objectives ==
-You must search the world for a being capable of restoring the power to the  [Fragment of the Dragon's Eye]. The only information you possess about such a being is that they exist.
+You must search the world for a being capable of restoring the power to the Fragment of the Dragon's Eye. The only information you possess about such a being is that they exist.
 
  [Fragment of the Dragon's Eye] (provided)
 
@@ -20,9 +20,9 @@ Where to find other flights willing to help? Sadly, I do not know... They are sa
 
 
 == Rewards ==
-Upon completion of this quest you will gain:
+You will receive:
 
-9550 XP (or 39 at level 70)
+9550 XP (or 39 at max level)
 
 
 == Progress ==
