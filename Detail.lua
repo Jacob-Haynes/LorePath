@@ -221,6 +221,34 @@ local function Saved(id)
     return entry
 end
 
+-- Who you are, as quest text versions name it: {classID, raceID}, or nil.
+local function Me()
+    local function Third(fn)
+        if type(fn) == "function" then
+            local ok, _, _, id = pcall(fn, "player")
+            if ok and not IsSecret(id) then
+                return id
+            end
+        end
+    end
+    local class, race = Third(UnitClass), Third(UnitRace)
+    if type(class) == "number" and type(race) == "number" then
+        return { class, race }
+    end
+end
+ns.QuestTextSeer = Me
+
+-- Saves one field of quest text, and which class and race saw it (entry.who),
+-- since some quests say different things to different classes or races.
+local function Keep(entry, field, value)
+    if value == nil then
+        return
+    end
+    entry[field] = value
+    entry.who = type(entry.who) == "table" and entry.who or {}
+    entry.who[field] = Me()
+end
+
 local function AfterCapture(id)
     if panel and panel:IsShown() and ns.detailQuest == id then
         ns.RefreshDetail()
@@ -295,8 +323,8 @@ function ns.CaptureQuestDetail()
         return
     end
     local entry = Saved(id)
-    entry.text = GetStory(GetQuestText) or entry.text
-    entry.obj = GetText(GetObjectiveText) or entry.obj
+    Keep(entry, "text", GetStory(GetQuestText))
+    Keep(entry, "obj", GetText(GetObjectiveText))
     entry.money = Get(GetRewardMoney) or entry.money
     entry.xp = Get(GetRewardXP) or entry.xp
     entry.start = ns.BetterStart(entry.start, SeenStart())
@@ -311,7 +339,7 @@ function ns.CaptureQuestProgress()
         return
     end
     local entry = Saved(id)
-    entry.prog = GetStory(GetProgressText) or entry.prog
+    Keep(entry, "prog", GetStory(GetProgressText))
     AfterCapture(id)
 end
 
@@ -323,7 +351,7 @@ function ns.CaptureQuestComplete()
         return
     end
     local entry = Saved(id)
-    entry.done = GetStory(GetRewardText) or entry.done
+    Keep(entry, "done", GetStory(GetRewardText))
     entry.money = Get(GetRewardMoney) or entry.money
     entry.xp = Get(GetRewardXP) or entry.xp
     AfterCapture(id)
@@ -337,8 +365,8 @@ function ns.CaptureLogQuest(id)
     end
     local entry = Saved(id)
     local text, objectives = LogQuestText(id)
-    entry.text = ns.PutPlaceholders(Unfill(text), { ns.CurrentPerson() }) or entry.text
-    entry.obj = Unfill(objectives) or entry.obj
+    Keep(entry, "text", ns.PutPlaceholders(Unfill(text), { ns.CurrentPerson() }))
+    Keep(entry, "obj", Unfill(objectives))
     local money, xp = Get(GetQuestLogRewardMoney, id), Get(GetQuestLogRewardXP, id)
     if (money and money > 0) or (xp and xp > 0) then
         entry.money, entry.xp = money or 0, xp or 0
@@ -441,6 +469,103 @@ function ns.FillQuestText(text)
     text = text:gsub("%$C", class):gsub("%$c", class:lower())
     text = text:gsub("%$R", race):gsub("%$r", race:lower())
     return text
+end
+
+-- ============================================================================
+-- Quest text versions
+-- ============================================================================
+-- Some quests say different things to different classes or races. Community
+-- text keeps what most players see in its plain fields, and the rest as
+-- versions: v = { {cl = {classIDs}, rc = {raceIDs}, d = ..., c = ...}, ... }.
+
+local CACHE_FIELD = { o = "obj", d = "text", p = "prog", c = "done" }
+
+local function Has(list, value)
+    if type(list) ~= "table" then
+        return true -- no list: any
+    end
+    for _, x in ipairs(list) do
+        if x == value then
+            return true
+        end
+    end
+    return false
+end
+
+local function Fits(version, me)
+    return me ~= nil and Has(version.cl, me[1]) and Has(version.rc, me[2])
+end
+
+-- Quest text for field `field` (o, d, p or c) of quest `id`, as the game would
+-- show it to you: `live` (the quest log's, when you have it), then text saved
+-- on a character of your class and race, then a community version for you,
+-- then saved text (unless it's a version for someone else), then community
+-- text, then (with `bundledOK`) the bundled vanilla text. Failing all that,
+-- another class or race's version. Returns the text, where it's from ("live",
+-- "saved", "community", "bundled") and, when it's someone else's version,
+-- that version (for ns.VersionNote).
+function ns.QuestTextFor(id, field, live, bundledOK)
+    if live then
+        return live, "live"
+    end
+    local me = Me()
+    local cached = Cache()[id] or {}
+    local saved = cached[CACHE_FIELD[field]]
+    local seen = type(cached.who) == "table" and cached.who[CACHE_FIELD[field]] or nil
+    if saved and me and type(seen) == "table" and seen[1] == me[1] and seen[2] == me[2] then
+        return saved, "saved"
+    end
+    local community = ns.CommunityText and ns.CommunityText[id] or {}
+    local others = {}
+    for _, version in ipairs(type(community.v) == "table" and community.v or {}) do
+        if type(version) == "table" and type(version[field]) == "string" then
+            if Fits(version, me) then
+                return version[field], "community"
+            end
+            table.insert(others, version)
+        end
+    end
+    if saved then
+        local theirs = false
+        for _, version in ipairs(others) do
+            theirs = theirs or version[field] == saved or ns.MatchesBundled(saved, version[field])
+        end
+        if not theirs then
+            return saved, "saved"
+        end
+    end
+    if community[field] then
+        return community[field], "community"
+    end
+    local bundled = ns.QuestText and ns.QuestText[id] or {}
+    if bundledOK and bundled[field] then
+        return bundled[field], "bundled"
+    end
+    if others[1] then
+        return others[1][field], "community", others[1]
+    end
+end
+
+local CLASS_NAMES = { "Warrior", "Paladin", "Hunter", "Rogue", "Priest", "Death Knight", "Shaman", "Mage", "Warlock", "Monk", "Druid" }
+local RACE_NAMES = { "Human", "Orc", "Dwarf", "Night Elf", "Undead", "Tauren", "Gnome", "Troll", [95] = "Skyborne", [96] = "Skyborne" }
+
+local function Named(list, lookup, fallback)
+    local names = {}
+    for _, id in ipairs(type(list) == "table" and list or {}) do
+        local info = lookup and Get(lookup, id)
+        local name = type(info) == "table" and (info.className or info.raceName) or fallback[id]
+        table.insert(names, type(name) == "string" and name or ("#" .. tostring(id)))
+    end
+    return table.concat(names, " or ")
+end
+
+-- The note shown under another class or race's version of quest text.
+function ns.VersionNote(version)
+    local races = Named(version.rc, C_CreatureInfo and C_CreatureInfo.GetRaceInfo, RACE_NAMES)
+    local classes = Named(version.cl, C_CreatureInfo and C_CreatureInfo.GetClassInfo, CLASS_NAMES)
+    local who = (races ~= "" and races .. " " or "") .. classes
+    return string.format("LorePath only has what %s characters see here; yours is different. It's saved when a "
+        .. "quest giver shows it to you, and /lp share sends it to LorePath.", who:match("^%s*(.-)%s*$"))
 end
 
 -- The quest's link tooltip (what you see hovering a quest link in chat): its
@@ -880,12 +1005,11 @@ local function Render(id)
         AddText(note, "GameFontHighlightSmall", { 0.65, 0.82, 1 }, 4)
     end
 
-    -- Quest text, best source first: what the game showed you (saved as you play),
-    -- then LorePath's community text (real Forever text other players collected),
+    -- Quest text, best source first (ns.QuestTextFor): what the game showed you
+    -- (saved as you play), then LorePath's community text (real Forever text
+    -- other players collected, in your class or race's version if it has one),
     -- then the quest link tooltip's goal, then the bundled vanilla text (pfQuest).
     local logText, logObjectives = LogQuestText(id)
-    local cached = Cache()[id] or {}
-    local community = ns.CommunityText and ns.CommunityText[id] or {}
     local bundled = ns.QuestText and ns.QuestText[id] or {}
     local done = status == S.DONE
     local active = status == S.ACTIVE
@@ -920,7 +1044,7 @@ local function Render(id)
     else
         -- Otherwise the quest's one-line goal: saved from the game, else the quest
         -- link's tooltip (the game's own current wording, done or not), else bundled.
-        local summary = logObjectives or cached.obj or community.o or tipSummary
+        local summary = ns.QuestTextFor(id, "o", logObjectives) or tipSummary
         if not summary and bundled.o then
             summary, usedBundled = bundled.o, true
         end
@@ -937,27 +1061,33 @@ local function Render(id)
     end
 
     AddHeader("Description")
-    local description = logText or cached.text or community.d
-    if not description and bundled.d then
-        description, usedBundled = bundled.d, true
+    local description, source, theirs = ns.QuestTextFor(id, "d", logText, true)
+    usedBundled = usedBundled or source == "bundled"
+    local function VersionNote(version)
+        if version then
+            AddText(ns.VersionNote(version), "GameFontDisableSmall", { 0.55, 0.55, 0.55 }, 2)
+        end
     end
     if description then
         AddText(ns.FillQuestText(description), "GameFontHighlightSmall", { 0.9, 0.86, 0.75 }, 4)
+        VersionNote(theirs)
     elseif done then
         AddText("You completed this before LorePath could save its text, and LorePath's quest text doesn't have it yet.", "GameFontDisableSmall", nil, 4)
     else
         AddText("Saved the first time a quest giver shows you this quest.", "GameFontDisableSmall", nil, 4)
     end
-    local progress = cached.prog or community.p
+    local progress, _, progressTheirs = ns.QuestTextFor(id, "p")
     if progress then
         AddHeader("Progress")
         AddText(ns.FillQuestText(progress), "GameFontHighlightSmall", { 0.9, 0.86, 0.75 }, 4)
+        VersionNote(progressTheirs)
     end
-    local completion = cached.done or community.c
+    local completion, _, completionTheirs = ns.QuestTextFor(id, "c")
     if completion then
         AddHeader("Completion")
         if done or revealed then
             AddText(ns.FillQuestText(completion), "GameFontHighlightSmall", { 0.9, 0.86, 0.75 }, 4)
+            VersionNote(completionTheirs)
         else
             -- In your log: how it ends stays hidden until you turn it in (or reveal it).
             AddText("Find out when you turn it in.", "GameFontDisableSmall", nil, 4)
@@ -1045,13 +1175,10 @@ function ns.StorySoFar(storyline)
     local ids, goesOn = ns.StoryQuests(storyline)
     for _, id in ipairs(ids) do
         if not ns.IsRepeatable(id) and ns.GetStatus(id) == S.DONE then
-            local cached = Cache()[id] or {}
-            local community = ns.CommunityText and ns.CommunityText[id] or {}
-            local bundled = ns.QuestText and ns.QuestText[id] or {}
-            local entry = { id = id, z = ns.Quests[id].z, d = cached.text or community.d, c = cached.done or community.c }
-            if not entry.d and bundled.d then
-                entry.d, entry.bundled = bundled.d, true
-            end
+            local d, source, dTheirs = ns.QuestTextFor(id, "d", nil, true)
+            local c, _, cTheirs = ns.QuestTextFor(id, "c")
+            local entry = { id = id, z = ns.Quests[id].z, d = d, c = c, bundled = source == "bundled" or nil,
+                            dFor = dTheirs, cFor = cTheirs }
             table.insert(list, entry)
         end
     end
@@ -1104,12 +1231,18 @@ local function RenderStory(storyline)
         AddHeader(ns.GetQuestNameOrID(e.id))
         if e.d then
             AddText(ns.FillQuestText(e.d), "GameFontHighlightSmall", STORY_TEXT, 4)
+            if e.dFor then
+                AddText(ns.VersionNote(e.dFor), "GameFontDisableSmall", { 0.55, 0.55, 0.55 }, 2)
+            end
         else
             AddText("LorePath doesn't have this quest's text yet.", "GameFontDisableSmall", nil, 4)
         end
         if e.c then
             AddText("On turning it in:", "GameFontDisableSmall", nil, 8)
             AddText(ns.FillQuestText(e.c), "GameFontHighlightSmall", STORY_TEXT, 2)
+            if e.cFor then
+                AddText(ns.VersionNote(e.cFor), "GameFontDisableSmall", { 0.55, 0.55, 0.55 }, 2)
+            end
         end
         -- The lore chapter this quest unlocks: a note set apart from the quest's
         -- own words, indented, with its Sources (the wiki articles it came from).

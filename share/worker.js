@@ -38,6 +38,14 @@ function checkEntry(e) {
       if (!Array.isArray(v) || v.length > 20 || !v.every((p) => Array.isArray(p) && p.length === 2 && isCount(p[0]) && Number.isInteger(p[1]) && Math.abs(p[1]) < 1e7)) {
         return "field r isn't a reputation list";
       }
+    } else if (key === "w") {
+      // Who saw each text (version 2): {"d": [classID, raceID], ...}.
+      if (!v || typeof v !== "object" || Array.isArray(v)) return "field w isn't a list of who saw each text";
+      for (const [wk, wv] of Object.entries(v)) {
+        if (!["o", "d", "p", "c"].includes(wk) || !Array.isArray(wv) || wv.length !== 2 || !wv.every((n) => Number.isInteger(n) && n > 0 && n < 1000)) {
+          return "field w isn't a list of who saw each text";
+        }
+      }
     } else if (key === "s") {
       if (!v || typeof v !== "object" || !START_KINDS.includes(v.k)) return "field s isn't a quest start";
       for (const [sk, sv] of Object.entries(v)) {
@@ -75,7 +83,7 @@ export function readCodes(text) {
     } catch {
       return { error: `${which}it doesn't decode. Copy it again with /lp share and paste the whole thing.` };
     }
-    if (!payload || payload.v !== 1 || !payload.q || typeof payload.q !== "object" || Array.isArray(payload.q)) {
+    if (!payload || (payload.v !== 1 && payload.v !== 2) || !payload.q || typeof payload.q !== "object" || Array.isArray(payload.q)) {
       return { error: `${which}it isn't a LorePath share code.` };
     }
     const ids = Object.keys(payload.q);
@@ -87,7 +95,7 @@ export function readCodes(text) {
     }
     // Re-encoded from what was parsed, with backticks escaped so the issue's
     // code block can't be closed early.
-    const code = PREFIX + JSON.stringify({ v: 1, q: payload.q }).replace(/`/g, "\\u0060");
+    const code = PREFIX + JSON.stringify({ v: payload.v, q: payload.q }).replace(/`/g, "\\u0060");
     if (code.length > MAX_CODE) return { error: `${which}it's too long for one issue. LorePath splits big collections into several codes: send each one.` };
     codes.push(code);
     quests += ids.length;
@@ -206,7 +214,7 @@ code { font-family: ui-monospace, Menlo, Consolas, monospace; }
 </ol>
 <form id="form">
 <label for="codes" class="muted">Share code (starts with <code>LP1:</code>)</label>
-<textarea id="codes" name="codes" spellcheck="false" autocomplete="off" placeholder='LP1:{"v":1,"q":{...}}' required></textarea>
+<textarea id="codes" name="codes" spellcheck="false" autocomplete="off" placeholder='LP1:{"v":2,"q":{...}}' required></textarea>
 <div class="row">
 <div class="cf-turnstile" data-sitekey="${key}"></div>
 </div>

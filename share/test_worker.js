@@ -22,7 +22,14 @@ check(r.codes && r.codes.length === 2, "so are codes pasted back to back");
 
 check(readCodes("hello").error, "text with no code is refused");
 check(readCodes("LP1:{not json").error, "a broken code is refused");
-check(readCodes('LP1:{"v":2,"q":{"1":{}}}').error, "an unknown version is refused");
+check(readCodes('LP1:{"v":3,"q":{"1":{"d":"x"}}}').error, "an unknown version is refused");
+const v2 = 'LP1:{"v":2,"q":{"92595":{"d":"Hello.","c":"Bye.","w":{"d":[1,95],"c":[8,95]}}}}';
+r = readCodes(v2);
+check(r.codes && r.codes.length === 1, "a version 2 code, with who saw each text, is read");
+check(r.codes && JSON.parse(r.codes[0].slice(4)).v === 2 && JSON.parse(r.codes[0].slice(4)).q["92595"].w.c[0] === 8,
+  "and re-encoded as version 2, keeping who saw each text");
+check(readCodes('LP1:{"v":2,"q":{"1":{"d":"x","w":{"d":[1]}}}}').error, "a malformed w is refused");
+check(readCodes('LP1:{"v":2,"q":{"1":{"d":"x","w":{"zz":[1,2]}}}}').error, "and so is w for a field that isn't quest text");
 check(readCodes('LP1:{"v":1,"q":{"abc":{"d":"x"}}}').error, "a quest ID that isn't a number is refused");
 check(readCodes('LP1:{"v":1,"q":{"1":{"evil":"x"}}}').error, "an unknown field is refused");
 check(readCodes('LP1:{"v":1,"q":{"1":{"d":' + JSON.stringify("x".repeat(4001)) + "}}}").error, "over-long text is refused");

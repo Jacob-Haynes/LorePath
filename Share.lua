@@ -4,9 +4,12 @@
 -- it to Data/CommunityText.lua for everyone (tools/merge_quest_text.py).
 --
 -- The code is "LP1:" followed by JSON, one line:
---   LP1:{"v":1,"q":{"<questID>":{"t":title,"o":objectives,"d":description,
+--   LP1:{"v":2,"q":{"<questID>":{"t":title,"o":objectives,"d":description,
 --        "p":progress,"c":completion,"m":copper,"x":xp,"r":[[factionID,amount],...],
---        "s":{"k":"u"|"o"|"i","n":creature or object ID,"m":mapID,"x":x,"y":y,"i":instance}}}}
+--        "s":{"k":"u"|"o"|"i","n":creature or object ID,"m":mapID,"x":x,"y":y,"i":instance},
+--        "w":{"<o|d|p|c>":[classID,raceID],...}}}}
+-- w (new in version 2) is the class and race of the character who saw each
+-- text, since some quests say different things to different classes or races.
 -- s is where the quest was offered (issue #37), shared only for quests whose
 -- start LorePath's own data doesn't have.
 -- A big collection is split into several codes, each small enough for one
@@ -121,12 +124,23 @@ end
 local function ShareEntry(id, saved, names, people)
     local shipped = ns.CommunityText and ns.CommunityText[id] or {}
     local bundled = ns.QuestText and ns.QuestText[id] or {}
+    local versions = type(shipped.v) == "table" and shipped.v or {}
     local out = {}
-    local function New(field, value)
-        return value ~= nil and value ~= shipped[field] and value ~= bundled[field]
-            and not ns.MatchesBundled(value, bundled[field], people)
-            and not ns.MatchesBundled(value, shipped[field], people)
+    local function Known(value, text)
+        return value == text or ns.MatchesBundled(value, text, people)
     end
+    local function New(field, value)
+        if value == nil or Known(value, shipped[field]) or Known(value, bundled[field]) then
+            return false
+        end
+        for _, version in ipairs(versions) do
+            if type(version) == "table" and Known(value, version[field]) then
+                return false -- another class or race's version LorePath has
+            end
+        end
+        return true
+    end
+    local who = type(saved.who) == "table" and saved.who or {}
     local title = ns.GetQuestName(id)
     if New("t", title) then
         out.t = title
@@ -135,6 +149,11 @@ local function ShareEntry(id, saved, names, people)
         local value = Scrub(saved[pair[2]], names, pair[1] ~= "o" and people or nil)
         if New(pair[1], value) then
             out[pair[1]] = value
+            local seer = who[pair[2]]
+            if type(seer) == "table" and type(seer[1]) == "number" and type(seer[2]) == "number" then
+                out.w = out.w or {}
+                out.w[pair[1]] = seer
+            end
         end
     end
     for field, key in pairs({ m = "money", x = "xp" }) do
@@ -148,8 +167,8 @@ local function ShareEntry(id, saved, names, people)
     end
     out.s = ShareStart(id, saved.start, shipped.s)
     local fields = 0
-    for _ in pairs(out) do
-        fields = fields + 1
+    for key in pairs(out) do
+        fields = fields + (key ~= "w" and 1 or 0)
     end
     -- A title on its own only matters for quests with no name in LorePath yet.
     if fields == 0 or (fields == 1 and out.t and (shipped.t or bundled.t)) then
@@ -197,6 +216,16 @@ local function EncodeEntry(id, e)
     if e.s then
         table.insert(parts, '"s":' .. EncodeStart(e.s))
     end
+    if e.w then
+        local seen = {}
+        for _, field in ipairs({ "o", "d", "p", "c" }) do
+            local seer = e.w[field]
+            if seer then
+                table.insert(seen, string.format('"%s":[%d,%d]', field, seer[1], seer[2]))
+            end
+        end
+        table.insert(parts, '"w":{' .. table.concat(seen, ",") .. "}")
+    end
     return '"' .. id .. '":{' .. table.concat(parts, ",") .. "}"
 end
 
@@ -212,7 +241,7 @@ function ns.BuildShareCodes(limit)
         end
     end
     table.sort(ids)
-    local head, tail = ns.SHARE_PREFIX .. '{"v":1,"q":{', "}}"
+    local head, tail = ns.SHARE_PREFIX .. '{"v":2,"q":{', "}}"
     local codes, current, length, count = {}, {}, 0, 0
     for _, id in ipairs(ids) do
         local entry = ShareEntry(id, cache[id], names, people)

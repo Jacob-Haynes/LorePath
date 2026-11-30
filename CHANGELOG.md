@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Your version of the quest text:** some quests say different things to different classes or races. In The Windshapers, for example, Shamans hear one thing and everyone else another. LorePath now keeps each version and shows you the one the game would show you. Where it only has another class or race's version, it shows that one with a note saying whose it is. Shared quest text now records which class and race saw it.
 - **Class and race words in shared quest text:** some shared quest text named your own class where the quest names someone else's, such as *a powerful warrior that can enchant the agave* in Sacred Fire, or called you by another player's class or race (*Thanks shaman.*). It now has the right words again.
 
 ## 1.4.2
