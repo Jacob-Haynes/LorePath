@@ -48,7 +48,8 @@ end
 -- Every character name this account has used (LorePathDB.characters), longest
 -- first, so text saved on one character doesn't carry another's name. And their
 -- classes and races (older saves have just `true` for each name), with the
--- character you're on, for ns.PutPlaceholders.
+-- character you're on, to recognise text LorePath already has with its
+-- placeholders filled in (ns.MatchesBundled).
 local function AccountNames()
     local names, people = {}, { ns.CurrentPerson() }
     for name, who in pairs(LorePathDB and LorePathDB.characters or {}) do
@@ -63,9 +64,12 @@ local function AccountNames()
     return names, people
 end
 
--- Text as it should be shared: names back to $N, no colour codes or links, and
--- for story text (not objectives) class and race back to $C and $R.
-local function Scrub(text, names, people)
+-- Text as it should be shared: names back to $N, no colour codes or links.
+-- Class and race aren't touched here: saving the text already put $C and $R
+-- back for the character who saw it (the game only fills in your own), so a
+-- class or race word left in is a real one ("The troll mage Deino"), even if
+-- another character on the account has that class.
+local function Scrub(text, names)
     if type(text) ~= "string" then
         return nil
     end
@@ -73,7 +77,6 @@ local function Scrub(text, names, people)
     for _, name in ipairs(names) do
         text = text:gsub("%f[%w]" .. name:gsub("[%^%$%(%)%%%.%[%]%*%+%-%?]", "%%%0") .. "%f[%W]", "$N")
     end
-    text = ns.PutPlaceholders(text, people)
     text = text:gsub("\r", ""):match("^%s*(.-)%s*$")
     return text ~= "" and text or nil
 end
@@ -146,7 +149,7 @@ local function ShareEntry(id, saved, names, people)
         out.t = title
     end
     for _, pair in ipairs(TEXT_FIELDS) do
-        local value = Scrub(saved[pair[2]], names, pair[1] ~= "o" and people or nil)
+        local value = Scrub(saved[pair[2]], names)
         if New(pair[1], value) then
             out[pair[1]] = value
             local seer = who[pair[2]]

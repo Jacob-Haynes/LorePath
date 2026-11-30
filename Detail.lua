@@ -82,8 +82,8 @@ end
 -- would call everyone a mage. Quest text also uses these words in general
 -- ("the blood of a hunter", "we tauren"), so only the uses that address you are
 -- replaced:
---   class: any use except after an article ("a hunter") or inside a name
---          ("Defias Mage");
+--   class: any use except after an article ("a hunter"), inside a name
+--          ("Defias Mage") or before one ("the troll mage Deino");
 --   race:  only when said to you: ", orc." or "Orc, ..." at the start.
 -- Objectives aren't touched: they're full of creature names. Gendered wording
 -- ($Ghe:she;) can't be told apart from the rest; ns.MatchesBundled catches it
@@ -102,6 +102,10 @@ local function ReplaceClass(text, word, upper, lower)
         text = source:gsub("()(%f[%w]" .. Escape(form) .. "%f[%W])", function(at, found)
             local before = source:sub(1, at - 1):match("(%a+)%s+$")
             if before and (ARTICLES[before] or (form ~= form:lower() and before:match("^%u"))) then
+                return found
+            end
+            -- A title before a name: "the troll mage Deino".
+            if source:sub(at + #found):match("^ %u%l") then
                 return found
             end
             return placeholder

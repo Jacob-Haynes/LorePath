@@ -1757,18 +1757,30 @@ check(e["c"] == "Well done, $N." and e["p"] == "Back so soon?" and e["t"] == f"Q
 check(e["m"] == 150 and e["x"] == 900 and e["r"] == [[72, 250]], "and gold, XP and reputation")
 check(str(6) not in payload["q"] and str(cid) not in payload["q"], "text LorePath already has isn't shared again")
 
-# The share code puts class and race back too, using every character on the
-# account, and leaves out vanilla text the bundled text has with placeholders.
+# Class and race are put back once, when the text is saved, for the character
+# who saw it (the game only fills in your own). The share code doesn't put them
+# back again for every character on the account: that turned real words into
+# placeholders ("The troll $c Deino", "a powerful $c"). It still leaves out
+# vanilla text the bundled text has with placeholders.
 g.LorePathDB["characters"] = lua.eval('{ Notah = { class = "Mage", race = "Orc" }, Altie = true }')
 g.LorePathDB["questCache"] = lua.eval("{}")
 cache = g.LorePathDB["questCache"]
-cache[F] = lua.eval("""{ done = "Your skill is impressive, mage; well done.", obj = "Kill 3 Dalaran Mage." }""")
+cache[F] = lua.eval("""{ done = "The troll mage Deino waits. Find a powerful mage that can help you.", obj = "Kill 3 Dalaran Mage." }""")
 cache[874] = lua.table_from({"text": v874})
 codes, count = ns.BuildShareCodes()
 payload = json.loads(list(codes.values())[0][4:])
 e = payload["q"][str(F)]
-check(e["c"] == "Your skill is impressive, $c; well done." and e["o"] == "Kill 3 Dalaran Mage.",
-      f"/lp share puts $c back for a class on the account, not in objectives: {e!r}")
+check(e["c"] == "The troll mage Deino waits. Find a powerful mage that can help you." and e["o"] == "Kill 3 Dalaran Mage.",
+      f"/lp share keeps real class words, even when another character on the account is that class: {e!r}")
+saved_class_fn = g.UnitClass
+g.UnitClass = lua.eval("function() return 'Mage', 'MAGE', 8 end")
+g.GetQuestID = lua.eval(f"function() return {F} end")
+g.GetRewardText = lua.eval("function() return 'The troll mage Deino waits. Thanks, mage.' end")
+ns.CaptureQuestComplete()
+check(cache[F]["done"] == "The troll mage Deino waits. Thanks, $c.",
+      f"a Mage saving quest text gets $c where it's addressed, but keeps a title before a name: {cache[F]['done']!r}")
+g.UnitClass = saved_class_fn
+cache[F] = lua.eval("""{ done = "The troll mage Deino waits. Find a powerful mage that can help you.", obj = "Kill 3 Dalaran Mage." }""")
 check("874" not in payload["q"], "and leaves out vanilla text that matches the bundled text once filled in")
 cache[874] = lua.table_from({"text": v874.replace("Not even the sea.", "Not even the Forever sea.")})
 payload = json.loads(list(ns.BuildShareCodes()[0].values())[0][4:])
