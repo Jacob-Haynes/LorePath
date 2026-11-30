@@ -66,7 +66,7 @@ source: A Fishy Peril @ 6625930
 Murlocs have swum up the streams of eastern Elwynn, but Marshal Dughan, busy with gnolls and bandits, wanted a soldier's report before he would believe they were a danger. Guard Thomas, posted at the eastern bridge, had sent two footmen up the river, and both are dead: Malakai Stone on the riverbank, and Rolf Hartford in a murloc village on the shore of Stone Cairn Lake. Dughan is convinced now, but his defences were stretched thin before he lost them, and he fears there will be fighting in Goldshire within the week.
 
 after 147 Manhunt
-source: Manhunt (Classic) @ 6729459
+source: Manhunt (Classic) @ 6988554
 source: The Collector (Classic) @ 6177009
 
 A pickup schedule taken from the Defias showed that someone known only as the Collector was receiving shipments of gold from Elwynn's mines, from a hideout at the Brackwell Pumpkin Patch. The Collector is dead, and on him was a membership ring of Stormwind's old Stonemason's Guild. Why a common thief would wear an artisan guild's ring, and why the Defias are stealing gold from the kingdom's mines, Marshal Dughan cannot yet say.
@@ -166,7 +166,7 @@ Zenn Foulhoof, who paid well for nightsaber fangs, owl feathers and spider silk,
 after 2499 Oakenscowl
 source: Oakenscowl (Classic) @ 6346471
 source: Return to Denalan @ 6346470
-source: Tumors @ 6608577
+source: Tumors @ 6992410
 source: Rellian Greenspyre (Classic) @ 6825820
 
 A sickness is spreading among Teldrassil's timberlings: mossy tumours full of poison grow on them, and even their seeds carry the taint. Rellian Greenspyre in Darnassus could do nothing for them, and the worst afflicted, around Wellspring Lake, had to be cut down. Denalan, who studies the tree's plant life at Lake Al'Ameth, traced the corruption there to Oakenscowl, once a great leader of the timberlings, poisoned by a gargantuan tumour. Oakenscowl is dead and Denalan has the tumour to study, but the disease itself is still a mystery.
@@ -387,14 +387,14 @@ source: Rear Guard Patrol (Forever) @ 6966328
 The Bulwark holds the line between Tirisfal and the Plaguelands, and it can only hold if no Scourge strike from behind or cut its supplies; the Balnir Farmstead had become a haven for those that slipped past. Then a rogue abomination, Riptear, was seen near Venomweb Vale, and abominations don't simply slip through the Bulwark unnoticed. Riptear is dead, but the Deathguard are keeping the matter quiet: something is wrong.
 
 == 2521 Zephras Isle
-source: Zephras Isle @ 6972596
-source: Skyborne @ 6974881
+source: Zephras Isle @ 6979867
+source: Skyborne @ 6986649
 
 Zephras Isle is a flying island in Skywall, the Elemental Plane of Air, and the home of the Skyborne. The air elementals who once lived there beside them vanished years ago, and since then the magic holding the island up has been fading.
 
 The Skyborne's other islands, Anvilas and Siroccas, have fallen silent and are collapsing, and their refugees are fleeing to Zephras. But Zephras is starting to fall apart too.
 
-The Skyborne, who call themselves the shen'dorei, descend from Highborne who left Eldre'Thalas some ten thousand years ago, and lived beside the wind spirits ever since. An elected Council of Elders governs them, led on Zephras by High Elder Talaanis Shadowsong. Two orders guide their people: the Windshapers, shaman who honour the elements, and the High Order, heirs of the Highborne magisters, who seek the arcane lore of their forebears.
+The Skyborne, who call themselves the shen'dorei, descend from Highborne who left Eldre'Thalas thousands of years ago, and lived beside the wind spirits ever since. An elected Council of Elders governs them, led on Zephras by High Elder Talaanis Shadowsong. Two orders guide their people: the Windshapers, shaman who honour the elements, and the High Order, heirs of the Highborne magisters, who seek the arcane lore of their forebears.
 
 after 92465 Agitators
 source: Agitators @ 6889220
@@ -404,56 +404,56 @@ Not every shen'dorei is willing to wait for the spirits to return. The Al'Aketh 
 
 after 92472 The Next Step (Skyborne)
 source: The Next Step (Skyborne) @ 6889335
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 The Al'Aketh are zealots devoted to Al'Akir the Windlord, the elemental ruler of Skywall, a name the wind spirits rarely spoke. Their leaders are what remains of an older order of his priests, grown strong on the fear the spirits' disappearance left behind, and some of the refugees from the failing islands have joined them just to survive. Brutal and single-minded, they now threaten Shen'dar Village to the south.
 
 after 94411 Meddlesome Mages
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 In the Shen'dar Highlands, the old quarrel between the two orders has turned ugly. Apprentices of the High Order keep meddling at the Windshapers' sacred standing stones, whatever they are told, and Elder Illaya Amberwind, loath as she is to see shen'dorei blood spilled, has had them driven off by force. To the Windshapers, the magic that binds the island is fragile, and one careless spell could bring it down.
 
 after 94413 (Alliance quest in the Shen'dar Highlands; name unknown)
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 In the Shen'dar Highlands, the old quarrel between the two orders has turned ugly. As Zephras cracks, ley lines have begun breaking through the ground: raw arcane power to the High Order, scars to be healed to the Windshapers. When Windshaper novices set out to close them, Elder Rathiril Sunlance of the High Order had them killed.
 
 after 93927 A Last Request
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 Shen'dar Village tolerated an Al'Aketh missionary, Sania Silverstream, to keep the peace, but that peace was always an illusion. Posing as a new recruit in the cult's stronghold of Falaath Village, the hero learned that High Priestess Lorthuna, the leader of the whole cult, had come in person to plan attacks on Shen'dar and its western watchtower. By the time help reached the tower, its peacekeepers lay dead, burned by storm-wielding priests who had brought a great cache of windstones to do something to the anchor pylon there. Why the cult wants the pylon, no one yet knows.
 
 after 93746 A Firm Response
-source: A Firm Response @ 6882907
-source: Skyborne @ 6974881
+source: A Firm Response @ 6989281
+source: Skyborne @ 6986649
 
 The crisis has strained the bond between the two orders. One of the few working constructs the wind spirits left in Valanaar was found stripped of its parts by Belathaan Brightwish, a High Order magister whose own mother was a Windshaper, and Grand Skyseer Ayessa Dawnsinger sent someone to frighten him off. On the road to the Shrine of Akir, Belathaan turned out to be meeting High Priestess Lorthuna, sent by the High Order's Supreme Magister, Elaadrin Evengale, to talk peace. Lorthuna had him killed instead, and his death is one more grievance between the orders.
 
 after 92703 Deliver the News
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 In the lowlands west of Valanaar, a gang of bandits led by Ferauu has been preying on Windfield Orchard. Alvarion Windfield, badly wounded, went to the city for fighters, while his wife Aamelia stayed to make her stand. With a stranger's help she faced Ferauu's thugs and won, aided by the old cyclone construct that has wandered her fields for decades: a relic of the wind spirits whose purpose no one remembers.
 
 after 94568 The Cult's True Plans
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 source: High Priestess Lorthuna (Forever) @ 6974630
 
 The cult struck the eastern watchtower too, led by Belguilos the Breaker, once a peacekeeper herself, and only just failed. A turncoat who offered to reveal the cult's plans was murdered before he could be brought in, but he left behind a damaged recall crystal: Lorthuna had ordered her forces to march. The anchor pylons do more than hold Zephras up; they also hide it from the eyes of Skywall. High Elder Shadowsong concluded that Lorthuna means to bring down the wards and let the Windlord in.
 
 after 94491 The Fate of the Den
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 Deep in Shadowgale Forest, not far from the ruins of fallen Ban'aethal, the secretive Nightclaw druids keep a conclave in a cave. The Al'Aketh fell on it without warning, led by Haalien, a druid of the circle and a cousin of Elegael Thornpaw, and many of the druids died. A missive found on Haalien's body showed that the cult had come for a pylon nearby, and that its orders came from Valanaar: someone in the city is feeding the cult. Lotheluum Starbreeze has taken the evidence to the High Elder.
 
 after 92646 Confront Lorthuna
 source: High Priestess Lorthuna (Forever) @ 6974630
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 The Peacekeepers, Windshapers and High Order stormed the Shrine of Akir together, under a truce both orders swore would be only temporary, and many died on both sides. Above the shrine, Ayessa and Elaadrin found Lorthuna, Ayessa's own sister, lighting a beacon: the wards had been down for days. Rohash of Al'Akir's Conclave of Wind answered it, promised that the Windlord's judgement would come, and knocked Lorthuna away into the endless sky for her presumption. When his elementals attacked, the Earthen Ring and the Kirin Tor came through a portal to help, and Muln Earthfury persuaded Rohash to withdraw; but Rohash left vowing to tell Al'Akir everything.
 
 after 93835 (Alliance version of Confront Lorthuna; name unknown)
 source: High Priestess Lorthuna (Forever) @ 6974630
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 The Peacekeepers, High Order and Windshapers stormed the Shrine of Akir together, under a truce both orders swore would be only temporary, and many died on both sides. Above the shrine, Elaadrin and Ayessa found Lorthuna, Ayessa's own sister, lighting a beacon: the wards had been down for days. Rohash of Al'Akir's Conclave of Wind answered it, promised that the Windlord's judgement would come, and knocked Lorthuna away into the endless sky for her presumption. When his elementals attacked, the Kirin Tor and the Earthen Ring came through a portal Archmage Ansirem Runeweaver had opened, and Muln Earthfury persuaded Rohash to withdraw; but Rohash left vowing to tell Al'Akir everything.
 
@@ -464,7 +464,7 @@ With the Al'Aketh defeated, the Windshapers have found new friends in the Earthe
 
 after 93089 What Comes Next (Alliance)
 source: What Comes Next (Alliance) @ 6957218
-source: Skyborne @ 6974881
+source: Skyborne @ 6986649
 
 With the Al'Aketh defeated, the High Order has found new friends in the Kirin Tor of Dalaran and, through them, joined the Alliance. With High Elder Shadowsong's blessing, its magisters are leaving Zephras to recover the lost arcane knowledge of their Highborne forebears on Azeroth, and with it an answer to the island's failing magic. Archmage Ansirem Runeweaver has helped open a skycutter route between Zephras and Dalaran, and after much testing, the High Order's vanguard is ready to depart.
 
@@ -522,7 +522,7 @@ source: Revenge of Gann (2) @ 6230154
 The dwarves of Bael Modan have blasted and torn at the land where Gann Stonespire's tribe once lived, killing many tauren and driving the rest from their birthplace, and every attempt at talks failed. Gann, who now wanders those roads alone, struck back: Prospector Khazgorm was killed, and the dig's flying machine was blown apart with explosives made from the dwarves' own supplies. The keep at Bael Modan still stands, built to guard the dig and now ready for war.
 
 after 97250 Wrongly Blamed, Justly Corrected
-source: Wrongly Blamed, Justly Corrected @ 6957168
+source: Wrongly Blamed, Justly Corrected @ 6989279
 
 Tension is rising along the eastern coast. Alliance soldiers have crossed into the Barrens at the border with Dustwallow Marsh, toppling the landmarks the tauren pathfinders left behind and blaming the Horde for a tavern burned to the ground. Camp Taurajo drove them back, though even its grunts doubt the Horde had a hand in the fire: too many of its own people rely on that road.
 
@@ -601,11 +601,11 @@ source: The People's Militia (2) @ 5586956
 Gryan Stoutmantle came home from the tainted lands of Lordaeron to find Westfall in a grim state, and raised the People's Militia to win it back. Its recruits earn their place in blood: Defias trappers and smugglers at the Jangolode Mine and the abandoned farms, pillagers at the Gold Coast Quarry and Moonbrook, and highwaymen plotting in the Dagger Hills of the south. Stoutmantle has seen enough to induct new blood into the Militia, and still believes there is hope for Westfall.
 
 after 92748 Explosive Consultation
-source: Explosive Consultation @ 6881825
-source: Testing the Wells @ 6881830
-source: Murloc Gills @ 6881829
-source: The State of the Mines @ 6881828
-source: Moonbrook Espionage @ 6881827
+source: Explosive Consultation @ 6990276
+source: Testing the Wells @ 6990268
+source: Murloc Gills @ 6990271
+source: The State of the Mines @ 6990272
+source: Moonbrook Espionage @ 6990274
 
 An elf named Alba Fairmoon has come to Westfall to find out what is poisoning its soil. Water drawn from the wells of the Jansen Stead and the Molsen Farm was laced with toxic metals, and she feared the taint had reached the sea and its fish. The Defias have put kobolds and gnolls to work stripping the Jangolode Mine and the Gold Coast Quarry, but the poison did not come from there: supplies found in Moonbrook point to a vast industrial works in the Deadmines beneath the town, abandoned since the First War. Alba is certain this is the source, and has sent for explosives from Stormwind's Dwarven District.
 
@@ -670,7 +670,7 @@ source: Messenger to Darkshire @ 6237779
 Magistrate Solomon begged Stormwind for reinforcements, and General Marcus Jonathan promised the army's support once the King gave the word; but the reply that followed left Solomon uneasy that something was amiss in the kingdom. He turned to Gryan Stoutmantle in Westfall and Lord Ebonlocke of Darkshire, and both refused: Stormwind had deserted them too, the army withdrawn from Westfall and the guards from Darkshire, and they could spare no one. Lakeshire stands alone, and Solomon suspects treachery and means to get to the bottom of it.
 
 after 219 Missing In Action
-source: Missing In Action @ 6859975
+source: Missing In Action @ 6981315
 
 In a cave in the hills, the Blackrock orcs held a wounded prisoner: Corporal Keeshan of the 12th Sabre Regiment, the last survivor of a company the orcs overpowered and cut down. Too badly hurt to escape alone, he was helped back to Lakeshire, where he reported to Marshal Marris for duty.
 
@@ -718,7 +718,7 @@ source: Sven's Revenge @ 5586634
 source: The Shadowy Figure @ 5586993
 source: Return to Sven @ 6176946
 source: Seeking Wisdom @ 6304450
-source: The Doomed Fleet @ 6304393
+source: The Doomed Fleet @ 6988486
 source: Armed and Ready (Classic) @ 5582073
 source: Morbent Fel @ 6947851
 
@@ -796,8 +796,8 @@ source: The Algaz Gauntlet @ 5586697
 The Dragonmaw orcs, who usually keep to the Wetlands hills, have pushed south into the pass of Dun Algaz, threatening to cut Loch Modan off from Menethil Harbor, the dwarves' port in the north. A stranger fought through their scouts and grunts to bring Valstag Ironjaw word in Menethil. Ironjaw counts it as bad news, and no one yet knows what has driven the orcs to surge into Algaz.
 
 after 704 Agmond's Fate
-source: Agmond's Fate @ 6930303
-source: Find Agmond @ 6930301
+source: Agmond's Fate @ 6993709
+source: Find Agmond @ 6993561
 
 Prospector Agmond, who ran the dwarves' digs in the Badlands, stopped sending reports, and was found at the southernmost site picked to the bones. His last report spoke of ancient urns uncovered at Uldaman, and Ironband fears they drove the troggs into a frenzy, just as the carved idols at his own site did. The urns have been brought to Ironband, who hopes to learn what links the troggs to these ancient relics, and promises Agmond will not be forgotten.
 
@@ -812,13 +812,13 @@ The Wetlands are a cold, grey marsh north of Loch Modan, walled by mountains and
 The land has seen war after war. The Wildhammer dwarves once held it, and the Dark Irons nearly seized their fortress of Grim Batol in the War of the Three Hammers. In the Second War the Dragonmaw orcs took Grim Batol and enslaved red dragons there, until the dragons broke free and burned them out; the survivors fled into the mountains, and the red dragonflight now guards Grim Batol from all comers.
 
 after 98191 A Friend of the Family
-source: A Friend of the Family (2) @ 6896139
-source: A Friend of the Family @ 6943560
-source: Return the Statuette @ 6850664
-source: Reclaiming Goods @ 5636171
-source: Claws from the Deep @ 6898577
+source: A Friend of the Family (2) @ 6989976
+source: A Friend of the Family @ 6989967
+source: Return the Statuette @ 6989973
+source: Reclaiming Goods @ 6989969
+source: Claws from the Deep @ 6989968
 
-Murlocs are building villages along Menethil's coast and raiding its merchants, and when they attacked the merchant ship Blind Princess, they dragged her cargo overboard, among it a silver statuette of King Terenas Menethil as a young paladin. Found at last in a barrel in the muck by the murloc hovels, it was too precious to keep in a harbor ringed by enemies, and Captain Stoutfist feared what the Dragonmaw would do with it. Highlord Bolvar Fordragon sensed that the Light had gathered in it, and had it kept in Stormwind's Cathedral of Light, in memory of a king who hated such memorials.
+Murlocs are building villages along Menethil's coast and raiding its merchants, and when they attacked the merchant ship Blind Princess, they dragged her cargo overboard, among it a silver statuette of King Terenas Menethil as a young paladin. Found at last in a barrel in the muck by the murloc hovels, it was too precious to keep in a harbor ringed by enemies, and Captain Stoutfist feared what the Dragonmaw would do with it. Highlord Bolvar Fordragon sensed that the Light had gathered in it, a rare memorial to a humble king who hated such things, and sent it to Lord Grayson Shadowbreaker in Stormwind's Cathedral of Light. There the paladin order keeps it under guard, to learn more of its gifts; perhaps it may aid them in dark times ahead.
 
 after 275 Blisters on The Land
 source: Blisters on The Land @ 6878484
@@ -879,10 +879,10 @@ Stormwind City, on the northwest coast above Elwynn Forest, is the capital of th
 King Varian Wrynn is away, and his young son Anduin sits on the throne in Stormwind Keep, with Highlord Bolvar Fordragon ruling as regent and the noblewoman Lady Katrana Prestor at his side. Mathias Shaw's spies, SI:7, keep watch over the city from Old Town.
 
 after 92752 Explosive Consultation
-source: Explosive Consultation (2) @ 6881846
-source: A Dynamite Plan @ 6881834
-source: Detonation at a Distance @ 6881843
-source: Detonation at a Distance (2) @ 6881844
+source: Explosive Consultation (2) @ 6990282
+source: A Dynamite Plan @ 6989280
+source: Detonation at a Distance @ 6990278
+source: Detonation at a Distance (2) @ 6990280
 
 Alba Fairmoon's errand found a willing helper in Sprite Jumpsprocket of the Dwarven District, who was delighted by the idea of industrial sabotage, but had no remote detonator for a blast safely set off from outside. SI:7 did, and its agent Jasper Fel already knew about the stranger's work in Moonbrook, since SI:7 keeps track of everything in the kingdom's lands. He handed over a prototype on one condition: that Alba never hear of SI:7's part. The bomb is ready.
 
@@ -1296,9 +1296,9 @@ source: Seeping Corruption (1) @ 6735767
 The tauren Thersa Windsong came to the Undercity because she had heard its alchemists were seeking a cure for their own condition: she had drunk from a tide pool in Azshara's Ruins of Eldarath and something was tearing her apart from inside, and no priest or shaman could help. Chemist Cuely was very accommodating, disturbingly so. His elixir turned her green and killed her almost at once, and Cuely, delighted at how quickly it took hold, set to work on the rest of the tide pool samples for the Dark Lady.
 
 after 4642 Melding of Influences
-source: Melding of Influences @ 6176841
-source: A Sample of Slime... @ 6029929
-source: ... and a Batch of Ooze @ 5637702
+source: Melding of Influences @ 6989921
+source: A Sample of Slime... @ 6989821
+source: ... and a Batch of Ooze @ 6989820
 
 The apothecaries study oozes, and Chemist Fuely wanted to know what the demonic corruption of Felwood would do to the untouched life of Un'Goro Crater. Corrupted slime from Felwood, sealed in a case, was released beside a pure primal ooze in the crater to see what the two would make of each other. Fuely was thrilled with the result, and means to study how the land changes such creatures.
 
@@ -1339,7 +1339,7 @@ source: Better Late Than Never (Classic) @ 6738619
 The ghost of Janice Felstone still haunts her farmhouse, frantic to deliver a package before the plague takes her. The package, found in the barn by her horse, was meant for her sibling, who escaped the plague and now lives far away, in Stormwind or the Undercity. The sibling sent back half of a good luck charm whose other half belonged to Janice's husband John, and with the charm made whole again, perhaps Janice's spirit can rest.
 
 after 5060 Locked Away
-source: Locked Away (2) @ 5638943
+source: Locked Away (2) @ 6984727
 source: Locked Away @ 6926795
 source: Mrs. Dalson's Diary (quest) @ 5648454
 
@@ -1436,7 +1436,7 @@ The Badlands is a cracked desert of dry earth, scattered boulders and winding ca
 Dustbelcher ogres camp across the wastes, and black dragons roost in Lethlor Ravine in the east. In the northwest the Horde holds Kargath, its only outpost in Khaz Modan, sent by Thrall to find a way through to Blackrock Mountain and the renegade Blackrock orcs of Rend Blackhand.
 
 after 739 Murdaloc
-source: Murdaloc (quest) @ 6930305
+source: Murdaloc (quest) @ 6993708
 
 Agmond, a dwarf of Prospector Ironband's from Loch Modan, never came back from the Badlands. His trail of blood ended where he died, with the name "Murdaloc" scratched into the sandstone beside his hand. The trogg who killed him is dead now, and Ironband, grieving, comforts himself that thick-skulled Agmond surely took plenty of troggs down with him.
 
@@ -1547,14 +1547,14 @@ source: Sha'ni Proudtusk @ 6071586
 The Firegut captured Sha'ni Proudtusk's whole platoon and killed every one of them but her, because the ogre mage Krom'Grul wanted her for a ritual. She died chained to his altar atop Dreadmaul Rock, and he took her wedding nose-ring for his own finger. Krom'Grul is dead and the ring has gone back to Thal'trak at Kargath, but he wants nothing to do with it: this was to have been her last mission before they moved to the Hinterlands.
 
 after 4224 The True Masters
-source: The True Masters (6) @ 6177068
-source: The True Masters @ 6841628
-source: The True Masters (3) @ 5748906
+source: The True Masters (6) @ 6988201
+source: The True Masters @ 6991528
+source: The True Masters (3) @ 6988194
 
 At Morgan's Vigil, Helendis Riverhorn found that the Blackrock orcs are not savages acting alone: the black dragonflight controls them and feeds their rage. Magistrate Solomon knew Lakeshire could never stand against both, but Highlord Bolvar Fordragon, advised by the learned Lady Prestor, would send no troops on speculation, and named a stranger an acting deputy instead. Back at the Vigil, Marshal Maxwell only laughed: others had come before, and all the Vigil knew of the Blackrock was lost with Marshal Windsor, ambushed inside Blackrock Mountain. Ragged John, who escaped that ambush, swears that Windsor was dragged off alive to a prison.
 
 after 4241 Marshal Windsor
-source: Marshal Windsor (quest) @ 6176832
+source: Marshal Windsor (quest) @ 6988203
 source: Reginald Windsor @ 6952744
 
 Maxwell sent his new deputy into Blackrock Depths to bring Windsor back, or proof that he was dead. Marshal Reginald Windsor is alive, locked in a cell in the Dark Irons' prison and in a towering rage, but for now he cannot be set free.
@@ -1782,7 +1782,7 @@ source: A Lost Master (2) @ 6595151
 Terenthis of Auberdine set out to learn how far the furbolgs' corruption had spread, and found a maddened Blackwood camp just south of the village. Worse, the druid Volcor had gone missing among them; only his bear companion Grimclaw came back. Cloaked in an enchanted moonstalker hide, a stranger slipped past the furbolgs to Volcor's hiding place in a cave, and fought a way out with him to the road. Volcor is safe, but no cure for the corruption has yet been found, and the Blackwood camps grow ever closer to Auberdine.
 
 after 951 Mathystra Relics
-source: Mathystra Relics @ 6434534
+source: Mathystra Relics @ 6989246
 source: The Master's Glaive (quest) @ 5586908
 source: The Twilight Camp @ 5587060
 source: Return to Onu @ 6595157
@@ -1857,7 +1857,7 @@ source: Elune's Tear (Classic) @ 6592183
 Relara, the young daughter of Pelturas Whitemoon of Astranaar, fell gravely ill with a sickness of the spirit. The herbalist Orendil Broadleaf brewed a cure from Bathran's Hair, and the stranger who gathered it found Forsaken lurking in the ruins of Bathran's Haunt. The cure only slowed the disease, but Elune's Tear, a stone from Iris Lake, broke her fever, and a moonstone taken from the Shadethicket Oracle at Fallen Sky Lake gave back her strength. Relara is saved.
 
 after 1017 Mage Summoner
-source: Mage Summoner @ 6176817
+source: Mage Summoner @ 6985798
 source: Elemental Bracers (quest) @ 6342069
 
 Water elementals were defiling the lakes around Silverwind Refuge, and Sentinel Velene Starstrike used a divining scroll on their bracers to learn who had made them. Their creator was Sarilus Foulborne, a Forsaken mage who mocked the Sentinels from the top of Dreadmist Peak in the Barrens. He is dead, killed in the heart of Horde territory, and Velene has seen his smile wiped away for good.
@@ -1898,7 +1898,7 @@ source: The Ashenvale Hunt (Orgrimmar) @ 5586749
 To bring glory to the Horde's new frontier, Senani Thunderheart of Splintertree Post called young hunters to a great hunt of Ashenvale. Its three quarry were the beasts Sharptalon, who had long preyed on the peons travelling from the lumber camps, Ursangous and Shadumbra. All three are dead, and songs of the hunt will be heard at the camps and mills.
 
 after 6621 King of the Foulweald
-source: King of the Foulweald (Classic) @ 6978353
+source: King of the Foulweald (Classic) @ 6982090
 source: Between a Rock and a Thistlefur @ 6271999
 
 From Zoram'gar, Karang Amakkar wants a clear path to Splintertree Post that bypasses Astranaar, and the furbolg villages stand in the way. The Thistlefur were thinned, and a banner planted on the Foulweald totem mound drew out their chief, Murgut, to defend his tribe's pride. Murgut is dead and his totem taken, a strong message to the Foulweald and a step toward the Horde claiming the whole forest.
@@ -2030,7 +2030,7 @@ Kravel Koalbeard, a dwarf at the raceway, runs errands for both teams while quie
 
 == 1443 Desolace
 source: Desolace (Classic) @ 5782334
-source: Valley of Bones @ 6884964
+source: Valley of Bones @ 6986500
 
 Desolace is a grey, ash-covered wasteland in western Kalimdor, where the skulls of ancient kodo stare from the dust and dead trees jut from the ground. It is the homeland of the centaur, born from the depths of Maraudon in its western canyons. Legend says the first khans were the children of Zaetar, a son of Cenarius, and the earth elemental princess Theradras, and their clans, the Kolkar, Gelkis, Magram and Maraudine, war on one another as fiercely as on outsiders.
 
@@ -2076,7 +2076,7 @@ source: Khan Hratha (Gelkis) @ 6974682
 source: Raid on the Kolkar @ 5586349
 source: Stealing Supplies @ 5586602
 source: Ongeku (quest) @ 5586246
-source: Khan Jehn (quest) @ 6176770
+source: Khan Jehn (quest) @ 6982566
 
 The Gelkis, led by the shaman Uthek the Wise, revere their centaur mother Theradras, and were willing to accept outsiders who fought their brother clan, the Magram. For them a stranger raided the Kolkar, stole the Magram's meat stores, brought a shard of draenethyst from the Swamp of Sorrows to strengthen Uthek's magic, and killed Khan Jehn of the Magram. Then, at the Maraudine war horn in the Valley of Spears, Khan Hratha of the Maraudine was drawn out and slain, and the piece of a key he carried is now Uthek's. The Gelkis believe they will rule the land.
 
@@ -2142,7 +2142,7 @@ Marg Nighteye, Nazeer's agent outside Theramore, never came back; only his last 
 
 after 1320 The Black Shield
 source: The Black Shield (Alliance 3) @ 5640375
-source: They Call Him Smiling Jim @ 6554679
+source: They Call Him Smiling Jim @ 6986950
 source: The Black Shield (Alliance) @ 5639420
 
 "Smiling Jim", James Hyal, once ran the Shady Rest Inn at the edge of the marsh, too stubborn to give up his dream for the safety of Theramore's walls after the ogres took the roads. The inn was burned to the ground. On its crumbling chimney hung an iron shield, blackened by the fire, made by no smith on this side of the sea, and with a strap sized for someone very large, perhaps a tauren. It is little to go on, and Captain Vimes hopes other pieces of the mystery will fall into place.
@@ -2171,19 +2171,19 @@ Orgrimmar, named for the legendary Orgrim Doomhammer, is the capital of the orcs
 Orcs and Darkspear trolls live within its walls beside tauren and the newly welcomed Forsaken. Thrall rules from Grommash Hold, elder shamans teach the new generation, and warriors spar in the Valley of Honor, while warlocks keep to the Cleft of Shadow.
 
 after 97249 Favorite Food
-source: Favorite Food @ 6909048
+source: Favorite Food @ 6986888
 source: Meal Appeal @ 6909051
 
 Thatog's son Migi spends his days playing with friends behind Grommash Hold and almost never picks up the lunch his parents arrange for him at Borstan's Firepit. Borstan had an idea: a sweetglazed hog belly sandwich with crispy crumbs on top, the boy's favourite with a twist. Migi loved it, and thinks his friends had better stop their game and come for lunch together.
 
 after 97326 Rocks to Rests
-source: Rocks to Rests @ 6909055
+source: Rocks to Rests @ 6986916
 
 The children's spot behind Grommash Hold is clear enough to set up the figures for their game, but they had nothing to sit on but the dirt. Thra asked a passing stranger to carry back smooth boulders, and now the children can shift their seats and tables wherever they want them.
 
 after 97275 Whuut's the Rush
-source: Whuut's the Rush @ 6911484
-source: Yelmak's Medley @ 6911482
+source: Whuut's the Rush @ 6986966
+source: Yelmak's Medley @ 6986881
 
 Whuut, the young apprentice at Yelmak's Alchemy and Potions, is a prodigy, but too proud to ask for help, and he was using up the rarest reagents in the shop without first mastering the basics. Yelmak brewed him a potion from nothing but the cattails and speargrass growing by the water in the Valley of Honor. Surprised that such common plants could be so potent, Whuut admits there may be a lot he has been missing.
 
@@ -2208,7 +2208,7 @@ Thunder Bluff is the tauren capital, built atop a series of windswept mesas in n
 Cairne built the city as a refuge where tauren of every tribe are welcome, and most have united under him, though a few tribes, such as the Grimtotem, disagree with the path he has chosen. Its rises hold tents, longhouses, totems and spirit lodges, and hunters, traders and artisans gather there.
 
 after 264 Until Death Do Us Part
-source: Until Death Do Us Part @ 5749647
+source: Until Death Do Us Part @ 6988572
 
 Clarice Foster, one of the Forsaken, still burns with anger at her husband Yuriv, who left her and their children for his crusade against the undead. He died for it, and she became the very thing he fought. She wanted nothing more to do with his pendant, and it was laid on his neglected, overgrown tomb at the Sepulcher in Silverpine Forest, where its gem grew dull.
 
@@ -2274,7 +2274,7 @@ source: Freedom for All Creatures @ 5632966
 The Grimtotem have been catching faerie dragons and penning them in their camp, for what purpose no one knows. Two night elves watching from the cliffs, Kindal Moonweaver and the priestess Jer'kai, were too few to fight their way in, until a stranger helped Kindal free the sprite darters from their cage, and then the three took the fight to the Grimtotem camps. Jer'kai's signet ring went to High Priestess Tyrande Whisperwind in Darnassus, who was glad to hear that dragonkind and one of her own priestesses had been helped.
 
 after 7732 Zukk'ash Report
-source: Zukk'ash Report @ 6308907
+source: Zukk'ash Report @ 6981321
 source: Zukk'ash Infestation (Classic) @ 6822770
 
 The Woodpaw gnolls' raids on Camp Mojache had grown fevered, and too well coordinated to be the gnolls' own doing. Hadoken Swiftstrider had their alphas struck down and their battle plans seized, and the plans pointed south, to an insect-like race in a place called the Writhing Deep that was driving the gnolls into a frenzy; its largest beast, Stinglasher, is dead. The report went to Zilzibin Drumlore in Orgrimmar, who named the creatures for what they are: silithid, an ancient threat the Horde keeps choosing to ignore, and far worse than anything the Alliance could muster.
@@ -2335,7 +2335,7 @@ Yeh'kinya, an old troll at Steamwheedle Port, sought the spirits of the vale scr
 
 after 3444 The Stone Circle
 source: The Stone Circle @ 6177052
-source: The Sunken Temple (Alliance) @ 6177053
+source: The Sunken Temple (Alliance) @ 6986889
 source: The Sunken Temple (Horde) @ 6702271
 
 The goblin scholar Marvon Rivetseeker left Ratchet long ago to study the troll ruins of Tanaris. He once entered the Sunken Temple, a place banished deep below the earth by great powers, and barely found his way out through the ooze on its floors, remembering only a great round chamber full of serpent statues. A stone bearing the same serpent symbol, shipped home to his workshop in Ratchet, has brought it all back to him.
@@ -2464,7 +2464,7 @@ Trull Failbane at Bloodvenom Post heard that the wildkin of Winterspring guard t
 
 after 8481 The Root of All Evil
 source: The Root of All Evil @ 6394599
-source: Timbermaw Ally @ 6947642
+source: Timbermaw Ally @ 6981296
 source: The Brokering of Peace (Alliance) @ 6346303
 source: The Brokering of Peace (Horde) @ 6346302
 
@@ -2629,7 +2629,7 @@ The goblin Krakle in Un'Goro suspected that its hot springs are heated by the vo
 
 after 4901 Guardians of the Altar
 source: Guardians of the Altar @ 6151903
-source: Find Ranshalla @ 5612048
+source: Find Ranshalla @ 6989620
 source: Moontouched Wildkin @ 5612049
 
 Erelas Ambersky of Rut'theran Village found that wildkin feathers carry a magic that is part of the creatures' very essence. His colleague Ranshalla, studying the wildkin of Winterspring, found an altar of Elune atop a ridge, and with incantations copied from the ruins of Kel'Theril and five torches lit, it woke. The spirits of its priestesses told of a gem through which Elune once spoke to them, and of the wildkin the goddess gave them to guard all her sacred places. Without her guidance the wildkin have grown feral and confused, but wherever they gather, they still guard something of importance.
@@ -2643,7 +2643,7 @@ source: The Ruins of Kel'Theril (Classic) @ 6307976
 The Highborne of Kel'Theril once stole a sacred artifact, the Crystal of Zin-Malor, hoping to siphon its power, but it shattered in a great explosion, driving its pieces under the ice of the lake and cursing them to haunt the place forever. With its fragments dug from the ice and the crystal recovered, one remorseful spirit found peace and begged that it be returned. Its temple lies in ruin, so it went to Arch Druid Fandral Staghelm in Darnassus, who will keep it safe from those who would abuse its power, and may the spirits that guarded it rest at last.
 
 == 2548 Riverglades
-source: Riverglades @ 6945869
+source: Riverglades @ 6990004
 source: Brotherhood of the Horse @ 6978592
 source: A Wartorn Land and The Brotherhood @ 6928568
 source: Powderfuse Port @ 6928595
@@ -2672,7 +2672,7 @@ At Rog'mar the orcs fight the humans with axes, but the troll headhunter Tan'jan
 
 after 94556 Jom-Jom's Escape
 source: Jom-Jom's Escape @ 6971449
-source: Riverglades @ 6945869
+source: Riverglades @ 6990004
 
 The Bolder'ok ogres have left the Twilight's Hammer and thrown in with the Horde. One of them, Jom-Jom, went out looking for a friend and got into trouble too deep to escape on his own. A Horde escort brought him safely home to Clugfist at Bolder'ok, and the ogres now count that "little one" as a friend.
 
@@ -2682,11 +2682,11 @@ source: The Monster Surfaces @ 6971519
 Fresh wreckage keeps turning up in the waters around the murloc islands off Powderfuse Port, and Argo Brinewhistle, more often drunk than not, swore a sea monster was to blame. Lured to the surface with his big ball of bait, the beast lost its head to a stranger's blade. Argo means to mount it on his boat's stern, and the drinks are on him.
 
 == 2652 Shen'dralas
-source: Shen'dralas @ 6974293
-source: Valley of Bones @ 6884964
+source: Shen'dralas @ 6988387
+source: Valley of Bones @ 6986500
 source: Mordent Evenshade @ 6888033
 
-Shen'dralas is contested country in the heart of Kalimdor, southeast of Desolace, between Feralas and Mulgore. It is reached on foot from Desolace through the Valley of Bones, a cursed crag where two colossal skeletons lie against the cliffs and most centaur clans will not go; outcast centaur necromancers raise the dead among the bones.
+Shen'dralas is contested country in the heart of Kalimdor, southeast of Desolace, between Feralas and Mulgore. It is reached on foot from Desolace through the Valley of Bones, a crag haunted by ghosts of the Magram clan, where two colossal skeletons lie against the cliffs; some Gelkis centaurs have deserted their clan to join the Magram in their necromancy, and skeletons infest the bones.
 
 The Magram centaur hold the valley and the Magram Front beyond it, and the Bristleback quilboar have dug in at Bristleback Retreat. At Evenshade Overlook, north of Dire Maul, the Highborne archmage Mordent Evenshade keeps watch over the land his people named.
 
@@ -2713,7 +2713,7 @@ source: Durgen Dirgehammer @ 6952362
 The Dark Iron map that Earthseer Farsen read in Dun Morogh was no idle plan. The Dark Irons had broken through into the Hall of Thanes, coming up out of the depths in mole machines, and their commander, Durgen Dirgehammer, led the push into the lower vaults. His head is in King Magni Bronzebeard's hands now; the guards are clearing out the rest, and the breaches are being sealed so that no such incursion can happen again.
 
 after 96395 An Ancient Grudge
-source: An Ancient Grudge @ 6973631
+source: An Ancient Grudge @ 6989992
 source: The Restless Dead (Forever) @ 6974477
 
 The Dark Irons' coming woke the dead of the hall, and the keepers would no longer go down among angry ghosts. A faithful attendant's spirit, barely able to speak, begged for help for its thane, Faldrim Anvilmar, who could find no rest, consumed by an ancient grudge. Faldrim has been laid to rest at last, and his attendant with him.
@@ -2755,9 +2755,9 @@ source: Unending Torment (4) @ 6914805
 The abomination called the Baron, which stalked the ruins, had lost its head and had it stitched back on many times. Master Apothecary Faranell knew the head: it had once belonged to Othmar Garithos, a Grand Marshal of the Alliance whom the Dark Lady killed herself. Joined to a fresh body in the Apothecarium, Garithos woke reliving his last moments and refused to serve, so Faranell fed him a hissing serum of poisons to bend him to Sylvanas's will. The apothecary has many plans for him.
 
 == -2998 Excavation Site: Wetlands
-source: Excavation Site: Wetlands @ 6950105
+source: Excavation Site: Wetlands @ 6986875
 source: Songblade Search @ 6938349
-source: Lost in the Thicket Things @ 6945808
+source: Lost in the Thicket Things @ 6989338
 
 In the highlands of the Wetlands, Prospector Whelgar's dwarves have dug into a mountain gully where no dwarf had set foot before, opening ruins of some bygone age. The highland behind them is a world of its own, of towering grasses, thicket raptors and strange creatures, and the dig drew in diggers, herbalists and the curious from across the Alliance.
 
@@ -2793,35 +2793,35 @@ source: Relic Guardian @ 6952375
 The Horde, too, carried a shard of the Relic Guardian out of the ruins, and the elders of Thunder Bluff sent it to Muln Earthfury of the Earthen Ring. He heard the voice of the world in it: the light inside is a memory of the past, held by a titan machine that had waited lifetimes to be understood. The Earthen Ring will keep it safe and study it until it can share its truths.
 
 == -2959 City of Dalaran
-source: City of Dalaran @ 6973452
-source: Power Overwhelming (Forever) @ 6911592
+source: City of Dalaran @ 6987065
+source: Power Overwhelming (Forever) @ 6989339
 source: Key to the City (Forever) @ 6911656
 
 Dalaran, the city of the Kirin Tor beside Lordamere Lake, was flattened by the archdemon Archimonde in the Third War. Its surviving mages have been rebuilding it behind magical wards, reclusive and distrustful of outsiders, while the Forsaken watch from Tarren Mill, uneasy at a city of Alliance mages rising on the Dark Lady's doorstep.
 
 after 92459 Friend of the Kirin Tor
-source: Friend of the Kirin Tor @ 6911954
-source: Heart of Disruption (Alliance) @ 6911670
+source: Friend of the Kirin Tor @ 6989290
+source: Heart of Disruption (Alliance) @ 6989286
 source: An Alarming Request @ 6911669
-source: Shade of the Archmage @ 6952384
+source: Shade of the Archmage @ 6985869
 
 Something disrupted Dalaran's ley lines with a thunderous crash in the parlours atop the Violet Citadel, and the city's constructs and enchantments turned wild. The high council ordered the matter kept quiet, but Archmage Modera quietly sent for outside help and slipped it into the city through the sewers. With the arcane mote at the source recovered from the Shade of the Archmage, the city is calming, the wards can be lowered, and the council will have to accept the results, however it feels about the subterfuge.
 
 after 96986 The Grave Knight
-source: The Grave Knight @ 6911610
+source: The Grave Knight @ 6989335
 
 Beneath Dalaran, in the city's underbelly, a necromancer of disturbing talent was raising an army of the dead right under the Kirin Tor's noses. To the Forsaken he was a traitor to their kind, Atrexis the Grave Knight. Melisara of Tarren Mill cared nothing for the mages' fate, but she wanted him to learn that no one is beyond the Dark Lady's reach, and now he has.
 
 after 97287 Shrewd Negotiations
-source: Shrewd Negotiations @ 6911953
+source: Shrewd Negotiations @ 6989288
 source: Blood in the Streets @ 6911952
-source: Heart of Disruption (Horde) @ 6911666
+source: Heart of Disruption (Horde) @ 6989287
 
-When Dalaran's barrier fell, Magus Wordeen Voidglare of Tarren Mill sent agents in through a sewer key found at the mages' lakeside camp. Archmage Modera, desperate, let them help: if Dalaran fell, it would take the Undercity with it. But Wordeen kept the arcane mote taken from the citadel, meaning to trade it back to the Kirin Tor for the one thing he wants, a way into their vast store of arcane knowledge.
+When Dalaran's barrier fell, Magus Wordeen Voidglare of Tarren Mill sent agents in through a sewer key found at the mages' lakeside camp. Archmage Modera, desperate, let them help: if Dalaran fell, it would take the Undercity with it. But Wordeen kept the arcane mote taken from the citadel, meaning to trade it back to the Kirin Tor for the one thing he wants, a way into their vast store of arcane knowledge. Archmage Celindra, surprised to see it handed over willingly, owned the value of the Horde's help but could grant no access to the city, not yet; for now, the Kirin Tor's thanks will have to suffice.
 
 == -3039 Krol'dok Stronghold
-source: Krol'dok Stronghold @ 6977896
-source: Riverglades @ 6945869
+source: Krol'dok Stronghold @ 6989420
+source: Riverglades @ 6990004
 
 Krol'dok Stronghold is an ogre fortress in the mountains of the Riverglades, north of Sunnyglade, hidden in a network of caves. It was here that the Horde's broken army fled after the Siege of Farholde, and today it is a stronghold of the Twilight's Hammer, its ogres led by Overlord Mugg.
 
@@ -2836,26 +2836,26 @@ source: Eye of Mugg (Horde) @ 6971579
 The Horde's scouts found the Twilight's Hammer foothold at Krol'dok far larger than anyone had feared, and the cultists were making sacrifices of the Horde's allies. Krom'rosh of the Horde would not stand by: he sent fighters to slaughter the stronghold's forces and bring back proof that its leader was dead. Overlord Mugg's eye is that proof, and a message to the Hammer.
 
 after 94997 Lingering Essence
-source: Lingering Essence @ 6971620
+source: Lingering Essence @ 6989294
 
 Sergeant Riftan has battled the Twilight's Hammer for years, and the mementos his men took from the cultists unsettled him enough to send them to Farholde Keep at once. Ashe Amberhall, the keep's mage, worried that fatigue was wearing on the old soldier's mind, but on looking at the satchel she admitted his fears might be founded.
 
 == -2970 Drowned City
-source: Drowned City @ 6978965
+source: Drowned City @ 6986851
 
 The Drowned City lies beneath the waves off the western coast of Stranglethorn Vale, south of the Haunted Isle and due west of Grom'gol Base Camp, and the only way in is underwater. Its sunken ruins, with a ship beached among them, draw adventurers from Booty Bay, Grom'gol and the Rebel Camp alike.
 
 == -2994 Alcaz Prison
-source: Alcaz Prison @ 6975601
+source: Alcaz Prison @ 6991396
 source: Alcaz Island @ 6674203
 
 Alcaz Prison stands on Alcaz Island, a tropical island off the northeast coast of Dustwallow Marsh that the Strashaz naga once controlled. Its keepers include a torturer known only as the Questioner, and both Theramore and Orgrimmar have reasons to want to know what goes on behind its walls.
 
 after 96337 More Valuable Than Gold
-source: More Valuable Than Gold @ 6973590
-source: The Man in the Iron Chains @ 6973169
+source: More Valuable Than Gold @ 6989321
+source: The Man in the Iron Chains @ 6989316
 
-Deep in the prison, after its dragon fell, a prisoner named Mason Connery sat in a ball and chain, and the key was on the Questioner's belt. Freed, Connery had no gold to give, only a note leading to something worth more, hidden beneath a loose floorboard in the inn at Moonbrook in Westfall. He asked one thing in return: if anyone asks, say he died, vaporised by dragonfire and blown out to sea.
+Deep in the prison, after its dragon fell, a prisoner named Mason Connery sat in a ball and chain, and the key was on the Questioner's belt. Freed, Connery had no gold to give, only a note leading to something worth more, hidden beneath a loose floorboard in the inn at Moonbrook in Westfall. He asked one thing in return: if anyone asks, say he died, vaporised by dragonfire and blown out to sea. The hiding place held a small gold chest of documents and maps under the seals of Stormwind, Gilneas, Lordaeron and others less familiar, among them a map of a place called Kalidar and a half-burned survey report labelled "A. Crater; Kalimdor". Little of it makes sense, but it might be worth something to someone.
 
 == -318 Tier 0.5 Sets
 source: Bodley @ 6348332
@@ -2864,7 +2864,7 @@ source: Anthion Harmon @ 6572984
 Deliana in Ironforge and Mokvar in Orgrimmar seek out seasoned adventurers who have proven themselves in Azeroth's deadliest places, offering better arms for help with a matter they do not explain at first. The work leads far: to a goblin tinkerer in Gadgetzan, the haunted gates of Stratholme, the halls of Dire Maul, and the heights of Blackrock Spire.
 
 after 8928 A Shifty Merchant
-source: A Shifty Merchant @ 6544153
+source: A Shifty Merchant @ 6981948
 source: The Ectoplasmic Distiller @ 6544148
 source: Hunting for Ectoplasm @ 6544152
 source: A Portable Power Source @ 5611988
@@ -2880,7 +2880,7 @@ Before the gates of Stratholme waits the ghost of Anthion Harmon. His wife Ysida
 
 after 9015 The Challenge
 source: The Challenge (quest) @ 6197156
-source: Anthion's Strange Request @ 5611050
+source: Anthion's Strange Request @ 6981350
 source: Anthion's Old Friend @ 6425631
 source: Falrin's Vendetta @ 6922645
 source: Theldren @ 6960049
@@ -2999,18 +2999,18 @@ source: Collecting Memories @ 6956524
 Wilder Thistlenettle of the Explorers' League was surveying the mine under Moonbrook when a tunnel collapsed on his crew; he got out, but the others were never heard from. His brother is dead: the foreman now walks the flooded tunnels as one of the undead, his Explorers' League badge still on him. Wilder has his answer, grim as it is, and the lost miners' union cards are going back to their families.
 
 after 92819 Destruction in Deadmines
-source: Destruction in Deadmines (2) @ 6881850
-source: Destruction in Deadmines @ 6881849
-source: Detonation at a Distance (2) @ 6881844
-source: Moonbrook Espionage @ 6881827
-source: The State of the Mines @ 6881828
+source: Destruction in Deadmines (2) @ 6990288
+source: Destruction in Deadmines @ 6990284
+source: Detonation at a Distance (2) @ 6990280
+source: Moonbrook Espionage @ 6990274
+source: The State of the Mines @ 6990272
 
-The poison in Westfall's wells and soil did not come from the mines the Defias work above ground. Alba Fairmoon, an elf studying the blight, traced it to the Deadmines, where a great forge was pouring toxic metals into the land. With explosives built by a gnome engineer in Stormwind, and a remote detonator quietly supplied by SI:7, adventurers planted a bomb by the forge and set it off from the hills behind Moonbrook. Alba hopes that with the forge gone, the land can begin to heal.
+The poison in Westfall's wells and soil did not come from the mines the Defias work above ground. Alba Fairmoon, an elf studying the blight, traced it to the Deadmines, where a great forge was pouring toxic metals into the land. With explosives built by a gnome engineer in Stormwind, and a remote detonator quietly supplied by SI:7, adventurers planted a bomb by the forge and set it off from the hills behind Moonbrook. Alba hopes that with the forge gone, the land can begin to heal, but she is left reeling that Stormwind would put its military ambitions over the livelihood of its own people.
 
 after 166 The Defias Brotherhood
 source: The Defias Brotherhood (7) @ 6958216
 source: The Defias Brotherhood (6) @ 5586805
-source: Red Silk Bandanas @ 6956520
+source: Red Silk Bandanas @ 6988459
 
 A Defias traitor led adventurers through Moonbrook to the Brotherhood's hideout, and at the bottom of the Deadmines they found a hidden cove where goblins were building a great ship for the Defias. Their leader, Edwin VanCleef, is dead, and Gryan Stoutmantle of the People's Militia has his head. Stoutmantle calls it the beginning of the end for the Brotherhood, and hopes peace will come back to Westfall soon.
 
@@ -3171,7 +3171,7 @@ Ambassador Malcin, the Scourge's envoy, waited in a hut outside Razorfen Downs, 
 
 after 3525 Extinguishing the Idol
 source: Extinguishing the Idol (Classic) @ 6774622
-source: Scourge of the Downs (Classic) @ 6176957
+source: Scourge of the Downs (Classic) @ 6985928
 
 In a cage deep in the downs sat Belnistrasz, a stranger who cared nothing for Horde or Alliance, only for stopping a threat to all the races. The Scourge had made a deal with the quilboar, he said, and near the entrance stood an idol where the quilboar cooked and ate the people they carried off from the Barrens. His rescuers held off the quilboar while he shut the idol down for good; then he vanished, leaving a brazier in which a great red dragon appeared, and spoke with his voice to thank the heroes he had hoped they would be.
 
@@ -3217,7 +3217,7 @@ source: The Lost Dwarves (quest) @ 6703372
 When the troggs overran the dig, a small band of dwarves led by Baelog was cut off deep inside, and Prospector Stormpike feared them lost. They are alive, holed up and trading bets on how long they will wait, but unable to leave. Baelog's journal told how to open the sealed door of the Chamber of Khaz'mul, a secret vault he was sure existed, and it has now been found. Stormpike hopes the discovery will stir Ironforge's leaders to retake Uldaman, so that the chamber's secrets can be theirs.
 
 after 2278 The Platinum Discs
-source: The Platinum Discs (neutral) @ 6554281
+source: The Platinum Discs (neutral) @ 6986638
 source: Lore Keeper of Norgannon @ 6580141
 source: Discs of Norgannon @ 6928630
 
@@ -3229,7 +3229,7 @@ source: Return to Ironforge @ 6528197
 source: The Stone Watcher @ 6554275
 source: Seeing What Happens (Alliance) @ 6528196
 source: Portents of Uldum (Alliance) @ 6528195
-source: The Platinum Discs (Alliance) @ 6528192
+source: The Platinum Discs (Alliance) @ 6986639
 
 To the Explorers' League the miniature discs were the find of the century, proof at last of the dwarves' enchanted creation, and Historian Karnik tied them to the Valley of the Watchers in Tanaris. Carried to the sealed gates of Uldum, they woke another stone watcher, which refused entry without the Plates of Uldum, discs that the Creators keep for themselves. The League has no idea where the plates might be, so the search is on hold; Uldum will have to wait.
 
@@ -3351,9 +3351,9 @@ Royal Historian Archesonus of Ironforge sent a stranger to the smouldering ruins
 after 4322 Jail Break!
 source: Jail Break! @ 6972895
 source: A Shred of Hope @ 6831729
-source: Abandoned Hope @ 6227466
-source: Marshal Windsor (quest) @ 6176832
-source: The True Masters @ 6841628
+source: Abandoned Hope @ 6988204
+source: Marshal Windsor (quest) @ 6988203
+source: The True Masters @ 6991528
 
 In the Burning Steppes, the Alliance learned that the black dragonflight drives the Blackrock orcs, and the trail led to Marshal Reginald Windsor, a prisoner in the Depths. Windsor had been gathering proof for Highlord Bolvar, whom he calls blind to a reptile standing two feet away from him, but his evidence was lost, until a crumpled note showed that General Angerforge and Golem Lord Argelmach held it. With his tablets back, Windsor broke out with his gear and his fellow prisoners and stormed past Morgan's Vigil, bound for Stormwind to confront Bolvar and Lady Prestor.
 
@@ -3405,7 +3405,7 @@ The image of Vaelan, of the red dragonflight, guides those who would break into 
 after 4974 For The Horde!
 source: For The Horde! (quest) @ 6956925
 source: Eitrigg's Wisdom @ 6176522
-source: Warlord's Command @ 6853237
+source: Warlord's Command @ 6989411
 
 Among the documents taken from the lower spire's leaders was news that shook Warlord Goretooth: Rend Blackhand, son of Blackhand, thought slain decades ago, lives and calls himself Warchief. Eitrigg, who once followed Rend and lost both his sons in the Blackrock's wars with the Dark Irons, knew him for a stubborn, power-hungry fool, and Thrall ordered him destroyed. The false Warchief is dead; his head hangs beside Thrall's throne, and Thrall blessed all of Orgrimmar with his power in honour of the deed.
 
@@ -3416,13 +3416,13 @@ source: General Drakkisath's Command (quest) @ 6501009
 A letter found on Overlord Wyrmthalak, written by his superior General Drakkisath, made its way to Marshal Maxwell at Morgan's Vigil. Maxwell fights the black dragonflight on two fronts, from the Burning Steppes and inside Stormwind itself, and wanted Drakkisath, ruler of Nefarian's dragonspawn armies, destroyed. The general is dead, and Maxwell is already looking to strike at the dragon lords next.
 
 after 7761 Blackhand's Command
-source: Blackhand's Command (quest) @ 6501000
+source: Blackhand's Command (quest) @ 6988219
 
 A letter from Rend Blackhand, found on the Scarshield Quartermaster, gave away how to reach Nefarian's lair, Blackwing: an orb in the Spire carries visitors there, but only those branded with the Mark of Drakkisath may use it, and the general guards the brand himself. That brand has now been pressed into a stranger's hand, and the way to Blackwing Lair is open.
 
 after 6502 Drakefire Amulet
-source: Drakefire Amulet (quest) @ 6907316
-source: The Dragon's Eye (quest) @ 5965951
+source: Drakefire Amulet (quest) @ 6991524
+source: The Dragon's Eye (quest) @ 6991523
 
 Bolvar's fragment of the shattered medallion needed someone of dragon blood to reforge it, and the help came from Haleh of the blue dragonflight, in the mountains above Mazthoril in Winterspring. She found the piece of Onyxia revolting, but explained that whole, it had been a key to her lair, and that repairing it needed the blood of a black dragon champion: General Drakkisath. With his blood she made the Drakefire Amulet, and while its bearer holds it, Onyxia's wards cannot keep them out of her lair in Dustwallow Marsh.
 
@@ -3447,12 +3447,12 @@ source: A Reliquary of Purity @ 5608058
 Eldre'Thalas once flourished around the Fruit of Fertility, a vine of protection and growth, until the satyr Alzzin the Wildshaper corrupted it into the Felvine. Rabine Saturna of the Cenarion Circle needed a Reliquary of Purity to hold anything so vile, and the last one known was recovered from the ruins of Southwind in Silithus. Alzzin is dead and a shard of the Felvine sealed inside it, so the Circle can study the taint and seek new ways to fight corruption.
 
 after 7482 Elven Legends
-source: Elven Legends (Alliance) @ 6176529
+source: Elven Legends (Alliance) @ 6982516
 
 A high elf master fled the ruin of Quel'Thalas carrying ancient elven artifacts, and the scholars at Feathermoon Stronghold tracked him across the sea to Feralas, where he sought sanctuary in Eldre'Thalas. His bones lie in the Shen'dralar's library, beside Lorekeeper Lydros, who admits that the Prince took exception to a high elf in his domain. Lydros wants no more attention drawn to his people, so word went back that nothing was found; in return, he will share the dead master's secrets.
 
 after 7481 Elven Legends
-source: Elven Legends (Horde) @ 6176530
+source: Elven Legends (Horde) @ 6982517
 
 A high elf master fled the ruin of Quel'Thalas carrying ancient elven artifacts, and the scholars at Camp Mojache tracked him across the sea to Feralas, where he sought sanctuary in Eldre'Thalas. His bones lie in the Shen'dralar's library, beside Lorekeeper Lydros, who admits that the Prince took exception to a high elf in his domain. Lydros wants no more attention drawn to his people, so word went back that nothing was found; in return, he will share the dead master's secrets.
 
