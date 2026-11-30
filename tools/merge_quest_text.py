@@ -239,11 +239,13 @@ def matches_bundled(value, bundled):
 
 
 def same_text(new, old):
-    """Whether `new` says the same as `old`, which LorePath already has: `old`
-    with its placeholders filled in, spacing aside. Then `old` is kept even with
-    --replace, so a code from an older LorePath (which left the player's class
-    and race in) can't undo placeholders already put back."""
-    return matches_bundled(new, old)
+    """Whether `new` says the same as `old`, which LorePath already has, apart
+    from class, race and gender words against placeholders, and spacing. Then
+    `old` is kept even with --replace, both ways round: a code from an older
+    LorePath (which left the player's class and race in) can't undo
+    placeholders already put back, and a code that turned a real quest word
+    into a placeholder ("a great $c and scholar") can't undo the word."""
+    return matches_bundled(new, old) or matches_bundled(old, new)
 
 
 def player_words(value):

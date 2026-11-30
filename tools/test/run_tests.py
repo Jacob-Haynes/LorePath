@@ -1854,7 +1854,10 @@ with tempfile.TemporaryDirectory() as tmp:
     old_p = community[qid]["p"]
     sub = os.path.join(tmp, "code.txt")
     with open(sub, "w", encoding="utf-8") as f:
-        f.write("LP1:" + json.dumps({"v": 1, "q": {str(qid): {"p": old_p.replace("$c", "mage", 1), "c": "Brand new closing words."}}}) + "\n")
+        # And the other way round: Hidden Secrets' real "mage", which a mage's code turns into $c.
+        old_1949 = community[1949]["d"]
+        f.write("LP1:" + json.dumps({"v": 1, "q": {str(qid): {"p": old_p.replace("$c", "mage", 1), "c": "Brand new closing words."},
+                                                    "1949": {"d": old_1949.replace("great mage", "great $c")}}}) + "\n")
     argv = sys.argv
     sys.argv = ["merge_quest_text.py", "--replace", sub]
     try:
@@ -1866,6 +1869,8 @@ with tempfile.TemporaryDirectory() as tmp:
         mqt.OUT = real_out
 check(merged[qid]["p"] == old_p and merged[qid]["c"] == "Brand new closing words.",
       f"--replace keeps quest {qid}'s $c rather than an older code's 'mage', but still takes new wording")
+check("great mage and scholar" in old_1949 and merged[1949]["d"] == old_1949,
+      "and keeps a real class word rather than a code's placeholder for it")
 check(ns.MatchesBundled(old_p.replace("$c", "mage", 1), old_p, lua.eval('{ { class = "Mage" } }')),
       "in game, /lp share also leaves out text that's LorePath's community text with placeholders filled in")
 check(mqt.player_words("Yes, mighty mage. Fear not the waters, orc. The blood of a hunter; we tauren; Defias Mage.") == ["mage", "orc"],
