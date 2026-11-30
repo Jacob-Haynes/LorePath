@@ -49,10 +49,10 @@ ns.RefreshCompleted()
 check(ns.IsEligible(783), "Alliance quest 783 (A Threat Within) is eligible for a Human")
 horde = [qid for qid, q in ns.Quests.items() if q["f"] == 1]
 check(horde and not ns.IsEligible(horde[0]), "a Horde-only quest is not eligible for an Alliance character")
-# A Quick Craft (95818, Ironforge) comes after 95817, which ATT marks unavailable,
-# after 95816 (Redridge), started by an item an Alliance vendor sells.
-check(ns.IsEligible(95818) and ns.MissingPrereq(95818) == 95816,
-      "A Quick Craft is open to the Alliance and waits on 95816, a quest you can see, first")
+# A Quick Craft (95818, Ironforge) comes after 95817, after 95816 (Redridge), both
+# from the same quest giver; ATT keeps those two in ExpansionFeatures.lua.
+check(ns.IsEligible(95818) and ns.MissingPrereq(95818) == 95817 and ns.MissingPrereq(95817) == 95816
+      and ns.IsEligible(95816), "A Quick Craft is open to the Alliance and waits on 95817, then 95816, quests you can see")
 
 # --- Status ---
 S = ns.STATUS
@@ -2869,7 +2869,6 @@ ns.RefreshPlayer()
 import re as _re
 from collections import defaultdict
 SEPARATE = [  # same name, but really different quests (or known data gaps, left alone for now)
-    {1380, 1381},              # Khan Hratha: one for each centaur faction (Magram, Gelkis)
     {1471, 1474, 1795},        # The Binding (Undercity): Voidwalker, Succubus, Felhunter
     {1504, 1513, 1795},        # The Binding (Orgrimmar)
     {1689, 1739, 1795},        # The Binding (Stormwind)
@@ -2879,7 +2878,7 @@ SEPARATE = [  # same name, but really different quests (or known data gaps, left
     {1471, 1474, 1504, 1513},  # The Binding: Undercity's and Orgrimmar's are different demons
     {2951, 2952, 4601, 4602, 4605, 4606},  # The Sparklematic 5200!: one for each item you clean, with its second step
     {2278, 2279, 2280, 2439, 2440},  # The Platinum Discs: one chain, but the data doesn't link 2278 to the item it gives you
-    {78823, 78830},            # Terror of the Desert Skies: the Primitive Drawing to Hemet, then Hemet sends you to Gharrik
+    {1251, 1276, 1321, 1322, 1323},  # The Black Shield: one chain, but ATT links 1276 only to Questioning Reethe (1273), not to 1323
 ]
 
 def quest_titles():
@@ -3010,16 +3009,18 @@ stale = [sorted(s) for i, s in enumerate(SEPARATE) if all(q in TITLES for q in s
          and not find_duplicates(PLAIN, TITLES, EXTRA, SEPARATE[:i] + SEPARATE[i + 1:])]
 check(not stale, f"every SEPARATE entry is still needed: {stale}")
 # --- Tier 0.5 (Dungeon Set 2): on the Class page, whole, with no page of its own ---
+# Forever renumbered the class starts (ATT, 2026-11-30): the Alliance Warrior's is
+# 84154 (was 8912), the Alliance Druid's 84147 (was 8905); the shared steps kept theirs.
 char["race"], char["class"], char["faction"], char["level"] = 1, 1, "Alliance", 60
 char["completed"], char["log"] = lua.table(), lua.table()
 ns.RefreshPlayer(); ns.RefreshCompleted()
 check(all(z["id"] != -318 for z in ns.GetZones().values()), "there's no Tier 0.5 Sets page in the zone list")
 cls_page = set(ns.GetZoneQuests("class").values())
-check(8912 in cls_page and 8922 in cls_page and 8921 in cls_page and 8905 not in cls_page,
+check(84154 in cls_page and 8922 in cls_page and 8921 in cls_page and 84147 not in cls_page,
       "the Class page has a Warrior's Tier 0.5 chain, with the steps every class shares, and not other classes' steps")
-t05 = next(st for st in ns.BuildStorylines("class")[0].values() if 8912 in [n["id"] for n in st["nodes"].values()])
+t05 = next(st for st in ns.BuildStorylines("class")[0].values() if 84154 in [n["id"] for n in st["nodes"].values()])
 t05_ids = {n["id"] for n in t05["nodes"].values()}
-check({8912, 8922, 8921, 8924} <= t05_ids, f"and it's one storyline, from An Earnest Proposition on ({len(t05_ids)} quests)")
+check({84154, 8922, 8921, 8924} <= t05_ids, f"and it's one storyline, from An Earnest Proposition on ({len(t05_ids)} quests)")
 check(ns.HomePage(8921) == "class" and ns.HomePage(783) == ns.Quests[783]["z"], "a Tier 0.5 quest's home page is the Class page")
 ns.Toggle(True)
 ns.FocusQuest(8921)
