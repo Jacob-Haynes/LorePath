@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Latest AllTheThings data:** 165 quests added and 91 gone, with updated details for 255 more. Following WoW Forever's patch 1.60.1, the Tier 0.5 class quests have their new IDs, Khan Hratha is now one quest for everyone, and Kum'isha's Endeavors and Betrayed follow Forever's versions, with their lore chapters moved to match. A Quick Craft's first steps now show their quest givers, and all five of the Undermine Trader's quests in Stranglethorn are listed.
 - **More community quest text:** 441 more quests shared by players with `/lp share`, 70 of them WoW Forever's own. 729 quests in all.
 - **Class and race words in shared quest text:** some shared quest text named your own class where the quest names someone else's, such as *a powerful warrior that can enchant the agave* in Sacred Fire, or called you by another player's class or race (*Thanks shaman.*). It now has the right words again.
 
