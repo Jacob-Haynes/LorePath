@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.5.0
+
+Quest text that follows your class and race, and the quest data for WoW Forever's patch 1.60.1.
 
 - **Your version of the quest text:** some quests say different things to different classes or races. In The Windshapers, for example, Shamans hear one thing and everyone else another. LorePath now keeps each version and shows you the one the game would show you. Where it only has another class or race's version, it shows that one with a note saying whose it is. Shared quest text now records which class and race saw it.
 - **Real class and race words kept when sharing:** `/lp share` no longer turns a class or race word into a placeholder just because another of your characters has that class or race (*The troll mage Deino* stays as it is). Placeholders are only put back for the character who saw the text, where the text talks to them.
