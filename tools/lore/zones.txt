@@ -1623,7 +1623,7 @@ The Blasted Lands were once the southern Black Morass, until the magic that brou
 
 On the only road in, Nethergarde Keep keeps grim watch. Built at Archmage Khadgar's urging after the Second War and manned by the mages of Dalaran, it has depended on Stormwind since Dalaran fell, and its wizards study the taint the Portal left on the land.
 
-after 2522 Kum'isha's Endeavors
+after 93686 Kum'isha's Endeavors
 source: Kum'isha's Endeavors (Classic) @ 6709355
 source: To Serve Kum'isha @ 6947617
 source: Kum'isha the Collector @ 6947391
@@ -2071,23 +2071,11 @@ source: The Kolkar of Desolace @ 6230229
 
 The Kolkar centaur have spread from Desolace into the Barrens, and Regthar Deathgate sent agents to Ghost Walker Post to deal with them at the source. Felgur Twocuts reasons that the centaur clans are dangerous mostly because they might one day unite. Khan Dez'hepah of the Kolkar is dead, and centaur of every clan have been hunted since, until the centaur know the name of the banner their hunter serves: the Horde.
 
-after 1380 Khan Hratha
+after 96222 Khan Hratha
 source: Khan Hratha (Gelkis) @ 6974682
-source: Raid on the Kolkar @ 5586349
-source: Stealing Supplies @ 5586602
-source: Ongeku (quest) @ 5586246
-source: Khan Jehn (quest) @ 6982566
-
-The Gelkis, led by the shaman Uthek the Wise, revere their centaur mother Theradras, and were willing to accept outsiders who fought their brother clan, the Magram. For them a stranger raided the Kolkar, stole the Magram's meat stores, brought a shard of draenethyst from the Swamp of Sorrows to strengthen Uthek's magic, and killed Khan Jehn of the Magram. Then, at the Maraudine war horn in the Valley of Spears, Khan Hratha of the Maraudine was drawn out and slain, and the piece of a key he carried is now Uthek's. The Gelkis believe they will rule the land.
-
-after 1381 Khan Hratha
 source: Khan Hratha (Magram) @ 6974681
-source: Assault on the Kolkar @ 6029945
-source: Broken Tears (quest) @ 6029963
-source: Gizmo for Warug @ 6176632
-source: Khan Shaka (quest) @ 6176771
 
-The Magram mock their brothers the Gelkis for trusting in Theradras, and through their spokesman Warug they took on outsiders who proved themselves against the other clans. For them a stranger slaughtered Kolkar, smashed the crystal tears of Theradras hoarded in the Gelkis' cave, found Warug a new target dummy to break, and brought him the head of Khan Shaka of the Gelkis. Then, at the Maraudine war horn in the Valley of Spears, Khan Hratha of the Maraudine was drawn out and slain, and the piece of a key he carried is now Warug's. The Magram boast they are the strongest of the centaur.
+While the Gelkis and Magram feud, the third centaur clan, the Maraudine, keeps to the Valley of Spears. At the Maraudine war horn high on its bluffs, a stranger drew out Khan Hratha, the Maraudine's khan, and slew him, carrying off the piece of a key he held.
 
 after 5581 Portals of the Legion
 source: Portals of the Legion (Classic) @ 5842322
@@ -2379,12 +2367,12 @@ source: Breaking the Ward @ 5619904
 
 Only a weapon bearing a demon's true name can harm him and those he commands. Lord Arkkoroc, a lesser god in a temple beneath Azshara's waters, gave up the name, Rakh'likh, once the self-styled sea queen Hetaera, who preyed on his children, was slain, and he squeezed her three heads into a temper. With that and azsharite, a hard crystal left behind by the southern cliff giants that eat the stone, Loramus readied the weapons' materials and sent them to Galvan the Ancient of the Mithril Order in Stranglethorn Vale, who had not heard Loramus's name in many years.
 
-after 3507 Betrayed
+after 3505 Betrayed
 source: Betrayed (4) @ 6858199
 source: Betrayed (3) @ 5995254
 source: Betrayed @ 6031939
 
-Belgrom Rockmaul of Orgrimmar trusted a blood elf, Magus Rimtori, who promised him great riches in Azshara if he lent her warriors for protection; she killed them all. Ag'tor Bloodfist at Valormok led the vengeance against her workers on the northern bluffs, and her own camp held a circle of arcane focusing crystals, one tied to her and the rest to something far more sinister. Destroying hers brought her out to fight, and her head went to Belgrom in a sack, so the spirits of dozens of slain warriors can rest.
+Belgrom Rockmaul of Orgrimmar trusted a blood elf, Magus Rimtori, who promised him great riches in Azshara if he lent her warriors for protection; she killed them all. Ag'tor Bloodfist at Valormok led the vengeance against her workers on the northern bluffs, and her own camp held a circle of arcane focusing crystals, one tied to her and the rest to something far more sinister.
 
 after 3517 Stealing Knowledge
 source: Stealing Knowledge @ 6237230

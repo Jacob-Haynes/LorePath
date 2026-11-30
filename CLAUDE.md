@@ -20,8 +20,10 @@ All checked in game. The client is mainline-based, but don't assume retail behav
   - `ResolveQuestData({aqd = Alliance, hqd = Horde, shared})` is one quest with per-faction fields; it's extracted into `fv`.
   - `qss` is the item that starts a quest (`si`); `crs` lists creatures, but ATT rarely says where creatures are.
   - A quest with no recorded giver isn't necessarily picked up inside an instance; only mark `di` when ATT names a giver.
-  - Instance wings are headers with their own `lvl`; their names are in `LocalizationDB.lua`.
-  - `u=1` (never implemented) also marks hidden steps of real chains: A Quick Craft (95818) needs 95817, `u=1`, after 95816. ATT often gives such a chain no faction (`r`); only the vendor (`n(..., {r=2})`) selling its start item says whose it is. `settle_chains` in the extractor fills both in.
+  - Instance wings are headers with their own `lvl`; their names are in `NameDB.lua`'s `L.HEADER_NAMES` (in `LocalizationDB.lua` before ATT's 2026-11-30 data).
+  - `u=1` (never implemented) also marks hidden steps of real chains. ATT often gives such a chain no faction (`r`); only the vendor (`n(..., {r=2})`) selling its start item says whose it is. `settle_chains` in the extractor fills both in.
+  - Some live quests are in `ExpansionFeatures.lua` (A Quick Craft's starts 95816/95817 and 95819/95820, the Undermine Trader's). The extractor takes only the Undermine Trader's and any a known quest names as a prerequisite; the rest of that file (Trade Logistics, Craftsman's Writs, Waylaid Crates) is left out.
+  - Quests WoW Forever removed have `rwp=16001, u=2` (Khan Hratha 1380/1381, now 96222). Renumbered ones simply vanish: the Tier 0.5 class starts became 84147 and up.
   - ATT files some quests under an instance they aren't given in (Quel'Serrar is under Onyxia's Lair, given in Dire Maul).
   - Places that aren't zones are headers straight under a continent, with the maps they span: Timbermaw Hold is `h(-388, {maps = {1448, 1452}})` under Kalimdor. Their quests go in the zone they start in, if it's one of those maps, else the first; without that they'd land on the continent's page.
 - **pfQuest** (`tools/extract_pfquest.py`, `tools/extract_quest_starts.py`): creatures and objects are placed by the game's zone **area** IDs, not map IDs; `AREA_TO_MAP` converts them. A creature can spawn both outdoors and in an instance (Blackfathom Tide Priestess), so a dungeon quest's item source is placed in the dungeon.
