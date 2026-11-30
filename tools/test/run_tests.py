@@ -1870,6 +1870,18 @@ check(ns.MatchesBundled(old_p.replace("$c", "mage", 1), old_p, lua.eval('{ { cla
       "in game, /lp share also leaves out text that's LorePath's community text with placeholders filled in")
 check(mqt.player_words("Yes, mighty mage. Fear not the waters, orc. The blood of a hunter; we tauren; Defias Mage.") == ["mage", "orc"],
       "and its report flags class and race words that may be the player's own")
+# Sharing replaces every use of the sharer's classes and races, real quest words too.
+check(mqt.placeholder_words("The troll $c Deino. Earn your $c's wand. Ur was a great $c of Dalaran.")
+      == ["troll $c Deino", "your $c's", "great $c of"]
+      and mqt.placeholder_words("Well done, $c. You have done well $c; go. Make no mistake, $c--go. Lower your voice, $C.") == [],
+      "and placeholders inside a phrase, where sharing may have replaced a real class or race word")
+check(mqt.matches_bundled("The troll mage Deino needs you, $N.", "The troll $c Deino needs you, $N.")
+      and not mqt.matches_bundled("The troll mage Deino needs you, $N.", "The troll $c Deino needs you now, $N."),
+      "the merge tool can tell pfQuest's text from the same text with its class words replaced")
+replaced = [f"{q}.{f}" for q, e in sorted(ns.CommunityText.items()) for f in ("o", "d")
+            if e[f] and ns.QuestText[q] and ns.QuestText[q][f] and e[f] != ns.QuestText[q][f]
+            and mqt.matches_bundled(ns.QuestText[q][f], e[f])]
+check(not replaced, f"no community text is pfQuest's with real class or race words replaced: {replaced}")
 with tempfile.TemporaryDirectory() as tmp:
     sub, rep = os.path.join(tmp, "issue.txt"), os.path.join(tmp, "report.md")
     with open(sub, "w") as f:

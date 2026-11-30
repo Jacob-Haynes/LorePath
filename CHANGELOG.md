@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Class words in shared quest text:** some shared quest text named your own class where the quest names someone else's, such as *a powerful warrior that can enchant the agave* in Sacred Fire. It now says the right class again.
+
 ## 1.4.2
 
 - **Latest AllTheThings data:** 335 more quests, among them 159 in a new zone and 16 in two new dungeons, and updated rewards, prerequisites, factions or start points for 37 more.

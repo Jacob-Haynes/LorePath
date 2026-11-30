@@ -36,6 +36,10 @@ Rules:
   - The report warns about class and race names left in new story text, which
     may be the sharing player's own (the game fills in $C and $R): check them,
     and put the placeholder back by hand if the text was talking to the player.
+    It also warns about the opposite: a placeholder inside a phrase ("a great $c
+    of Dalaran"), where sharing may have replaced a real class or race word.
+    Text that is the bundled text with such words replaced is left out, since
+    the bundled text already has it right.
   - Saved gold, XP and reputation rewards are carried over too (m, x, r), within
     sane limits. LorePath doesn't display them yet.
   - Where a quest was offered (s: a creature, object or item, and the map and
@@ -255,6 +259,24 @@ def player_words(value):
     return found
 
 
+# A placeholder inside a phrase ("a great $c of Dalaran", "your $c's wand")
+# rather than said to you ("Well done, $c."). Sharing replaces every use of the
+# sharer's own classes and races, so these may be real quest words.
+_PLACEHOLDER = re.compile(r"(?<=[A-Za-z]\s)\$[CcRr](?=\s*[A-Za-z']|'s)")
+_ADDRESS = ("you", "young", "dear", "brave", "fellow", "friend", "well", "mistake")
+
+
+def placeholder_words(value):
+    """Placeholders that may stand for a real class or race word."""
+    found = []
+    for m in _PLACEHOLDER.finditer(value):
+        before = re.search(r"([A-Za-z]+)\s+$", value[:m.start()]).group(1)
+        if before.lower() not in _ADDRESS:
+            after = re.match(r"'s|\s*[A-Za-z]+", value[m.end():]).group(0)
+            found.append(before + " " + m.group(0) + after)
+    return found
+
+
 def read_share_codes(text):
     """Every share code in `text` -> {questID: {field: value}}. Raises ValueError
     on a code that doesn't decode."""
@@ -350,7 +372,7 @@ def main():
             report.append("- No share code found. It starts with `LP1:`; copy it with /lp share in game.")
             continue
         clean = cleaner(names)
-        new_quests, fields, skipped, changed, warnings = 0, 0, 0, [], []
+        new_quests, fields, skipped, changed, warnings, placeholders = 0, 0, 0, [], [], []
         for key, entry in quests.items():
             try:
                 qid = int(key)
@@ -364,7 +386,10 @@ def main():
             for field in FIELDS:
                 value = clean(entry.get(field))
                 vanilla = bundled.get(qid, {}).get(field)
-                if not value or vanilla == value or matches_bundled(value, vanilla):
+                # Either way round: the bundled text with its placeholders filled
+                # in, or with real class or race words that sharing turned into
+                # placeholders ("The troll $c Deino" for pfQuest's "troll mage").
+                if not value or vanilla == value or matches_bundled(value, vanilla) or matches_bundled(vanilla, value):
                     continue
                 if field not in target or (args.replace and target[field] != value and not same_text(value, target[field])):
                     if field in target:
@@ -373,6 +398,7 @@ def main():
                     fields += 1
                     if field in ("d", "p", "c"):
                         warnings.extend(f"`{qid}.{field}` \"{w}\"" for w in player_words(value))
+                        placeholders.extend(f"`{qid}.{field}` \"{w}\"" for w in placeholder_words(value))
             for field in REWARDS:
                 value = reward_value(field, entry.get(field))
                 if value is not None and (field not in target or (args.replace and target[field] != value)):
@@ -408,6 +434,10 @@ def main():
             print(f"{path}: check these class and race words: " + ", ".join(warnings))
             report.append("- Class or race words that may be the sharing player's own (the game fills in `$C` and `$R`), "
                           "to check before merging: " + ", ".join(warnings[:30]) + (" and more" if len(warnings) > 30 else ""))
+        if placeholders:
+            print(f"{path}: check these placeholders: " + ", ".join(placeholders))
+            report.append("- Placeholders that may be a real class or race word (sharing replaces every use of the player's own), "
+                          "to check before merging: " + ", ".join(placeholders[:30]) + (" and more" if len(placeholders) > 30 else ""))
 
     if args.report:
         with open(args.report, "w", encoding="utf-8") as f:
