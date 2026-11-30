@@ -16,8 +16,8 @@ Come on, we'll have to save him ourselves, and it sounds like we don't have much
 == Rewards ==
 You will be able to choose one of these rewards: 
 
-Curly's Chopper
-Hurley's Felling Axe
+ [Curly's Chopper]
+ [Hurley's Felling Axe]
 You will also receive:
 
 3000 XP

@@ -1,5 +1,5 @@
 title: ... and a Batch of Ooze
-revision: 5637702
+revision: 6989820
 part: whole
 quest: 4294
 url: https://warcraft.wiki.gg/wiki/..._and_a_Batch_of_Ooze
@@ -20,7 +20,7 @@ I would like to test the slimes or oozes there. If it is true—that they are un
 You will receive:
 
 65
-5800 XP (or 34 50 at level 70)
+5800 XP (or 34 50 at max level)
 +100 or +250 reputation with Undercity
 
 
@@ -32,6 +32,12 @@ Yes, <name>? How goes your search?
 Truly amazing, <name>. This Un'Goro Crater is holding many more secrets than I expected. I wonder what else we will discover as we test further.
 Simply amazing... look at the purity of these samples. Hmm, I wonder what it could mean. They seem to be elemental in nature, but... something more. They remind me of... of the Old Gods. We've found traces of them throughout Azeroth, and now I wonder if these creatures aren't related to them somehow.
 We shall have to test further. 
+
+
+== Progression ==
+ [52] A Sample of Slime...
+ [56] ... and a Batch of Ooze
+ [55] Melding of Influences
 
 
 == Patch changes ==

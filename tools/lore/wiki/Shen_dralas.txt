@@ -1,9 +1,16 @@
 title: Shen'dralas
-revision: 6974293
+revision: 6988387
 part: whole
 url: https://warcraft.wiki.gg/wiki/Shen%27dralas
 
 Shen'dralas is a contested zone in World of Warcraft: Forever, south-east of Desolace and between Feralas and Mulgore.
+
+
+== History ==
+The southern valley of the region, south of the Valley of Bones, was once a garden in Eldre'Thalas.
+About 7,000 years ago, Mordent Evenshade traveled north from Eldre'Thalas and discovered two massive dying serpentine creatures in the Valley of Bones, their black blood being consumed by a festering wound in the world. Though horrified by the creatures, he thought their magic could be used to sate his people's, the Shen'dralar's, magic addiction. However when he returned to the city he found that Prince Tortheldrin had allied with demons to sate their addiction instead.
+With Tortheldrin's summoning of Immol'thar and the Shal'nan's attack in an attempt to stop it, the city of Eldre'Thalas broke into chaos, and many died. Mordent fled the fighting and retreated back to Shen'dralas. He repurposed some of the crystal pylons throughout the region, which had been created to contain Immol'thar, to instead anchor the spirits of his dead people to Azeroth so they could continue to experience the world almost as if they were still alive.
+By year 25 ADP, some Gelkis clan centaur have left their clan to practice necromancy among their rival clan, the Magram. Meanwhile, Mordent Evenshade has continued to dwell in the ruins for thousands of years ever since fleeing Eldre'Thalas, and has an adventurer help him repair the damaged pylons to keep the Shen'dralar spirits in the world.
 
 
 == Geography ==
@@ -25,9 +32,9 @@ Highborne ruins can be found on Lake Dumont's northern shore, which may have bee
  Patch 1.60.1 (2026-11-04): Added.   
 
 
+== References ==
+
+
 == External links ==
 
 Wowhead
-WoWDB
-
-Wago

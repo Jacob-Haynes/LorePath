@@ -1,5 +1,5 @@
 title: Explosive Consultation (2)
-revision: 6881846
+revision: 6990282
 part: whole
 quest: 92752
 url: https://warcraft.wiki.gg/wiki/Explosive_Consultation_%282%29
@@ -23,11 +23,11 @@ You will receive:
 
 
 == Progress ==
-...
+Were your efforts in Stormwind fruitful?
 
 
 == Completion ==
-...
+I'm glad you've returned, <name>.
 
 
 == Notes ==

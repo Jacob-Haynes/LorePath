@@ -1,5 +1,5 @@
 title: They Call Him Smiling Jim
-revision: 6554679
+revision: 6986950
 part: whole
 quest: 27251
 url: https://warcraft.wiki.gg/wiki/They_Call_Him_Smiling_Jim
@@ -14,9 +14,9 @@ Look, I don't really want to talk about it. Bring it up with Captain Vimes if yo
 
 
 == Rewards ==
-Upon completion of this quest you will gain:
+You will receive:
 
-280 XP (or 1 50 at level 70)
+280 XP (or 1 50 at max level)
 
 
 == Completion ==

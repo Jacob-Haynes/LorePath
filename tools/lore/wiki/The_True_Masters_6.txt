@@ -1,5 +1,5 @@
 title: The True Masters (6)
-revision: 6177068
+revision: 6988201
 part: whole
 quest: 4224
 url: https://warcraft.wiki.gg/wiki/The_True_Masters_%286%29
@@ -22,10 +22,10 @@ He was last seen in a cave to the north.
 
 
 == Rewards ==
-Upon completion of this quest you will gain:
+You will receive:
 
-550 XP (or 3 30 at level 70)
-+250 Stormwind reputation
+550 XP (or 3 30 at max level)
++250 reputation with Stormwind
 
 
 == Progress ==

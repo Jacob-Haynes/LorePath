@@ -1,5 +1,5 @@
 title: Mage Summoner
-revision: 6176817
+revision: 6985798
 part: whole
 quest: 1017
 url: https://warcraft.wiki.gg/wiki/Mage_Summoner
@@ -17,11 +17,11 @@ Destroy him and bring me his head. Be wary though, the Horde may be watching for
 
 
 == Reward ==
+You will receive:
 
-Upon will also gain:
-
-2550 XP (or 15 60 at level 70)
-350 reputation with Darnassus
+2550 XP (or 15 60 at max level)
++150 or +350 reputation with Darnassus
+ [Light of Elune]
 
 
 == Progress ==

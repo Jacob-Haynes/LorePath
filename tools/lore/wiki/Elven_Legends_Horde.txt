@@ -1,5 +1,5 @@
 title: Elven Legends (Horde)
-revision: 6176530
+revision: 6982517
 part: whole
 quest: 7481
 url: https://warcraft.wiki.gg/wiki/Elven_Legends_%28Horde%29
@@ -40,6 +40,15 @@ Lorekeeper Lydros says: I very much doubt that he will have anything to say, str
 Lorekeeper Lydros says: I personally didn't mind him. It was the Prince who took exception to a high elf in his domain. Alas, I am not one to question the Prince. In his defense, he did not incinerate Master Winthalus immediately.
 Lorekeeper Lydros says: We most definitely do not need anymore attention drawn to us, stranger. Return to those that sent you in search of the lost master and tell them that nothing could be found. When this is done - and I will know when it is so - return and I shall reveal the secrets of the deceased.
 Completing this quest is required to be able to turn in librams to Lorekeeper Lydros in Dire Maul.
+
+
+== Progression ==
+ [60D] Elven Legends
+Repeatable turn-in quests:
+ [60D] Libram of Focus
+ [60D] Libram of Protection
+ [60D] Libram of Rapidity
+ [60D] Libram of Binding ( only)
 
 
 == Patch changes ==

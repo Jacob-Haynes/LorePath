@@ -1,5 +1,5 @@
 title: Friend of the Kirin Tor
-revision: 6911954
+revision: 6989290
 part: whole
 quest: 92459
 url: https://warcraft.wiki.gg/wiki/Friend_of_the_Kirin_Tor
@@ -20,6 +20,16 @@ You will receive:
 
 270 XP
 +10 reputation with Kirin Tor
+
+
+== Progress ==
+Archmage Modera speaks highly of you. What brings you to Dalaran?
+
+
+== Completion ==
+Where did you find this? The parlor?
+<Archmage Celindra's expression darkens momentarily before regaining her composure.>
+I think it is best you dispel this from your thoughts, friend. For now, the Kirin Tor welcomes a competent <Class> such as yourself. Welcome to Dalaran.
 
 
 == Progression ==

@@ -1,5 +1,5 @@
 title: Power Overwhelming (Forever)
-revision: 6911592
+revision: 6989339
 part: whole
 url: https://warcraft.wiki.gg/wiki/Power_Overwhelming_%28Forever%29
 
@@ -24,6 +24,15 @@ You will also receive:
 
 1
 9,400 XP
+
+
+== Progress ==
+The Kirin Tor do not have time to spare, <name>. Go to the city of Dalaran and put down the threat.
+
+
+== Completion ==
+A creature of pure mana? Whatever is causing this disturbance is more powerful than initial reports suggested.
+Your aid bought them precious time and reminded the Kirin Tor who their allies are. Good work, <name>.
 
 
 == Progression ==

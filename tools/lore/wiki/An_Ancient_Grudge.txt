@@ -1,5 +1,5 @@
 title: An Ancient Grudge
-revision: 6973631
+revision: 6989992
 part: whole
 quest: 96395
 url: https://warcraft.wiki.gg/wiki/An_Ancient_Grudge
@@ -24,6 +24,10 @@ You will be able to choose one of these rewards:
 You will also receive:
 
 2,300 XP
+
+
+== Progress ==
+<The ghostly figure stares blankly past you. Its mouth is moving, but only low inaudible rasps can be heard.>
 
 
 == Completion ==

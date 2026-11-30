@@ -1,5 +1,5 @@
 title: City of Dalaran
-revision: 6973452
+revision: 6987065
 part: whole
 url: https://warcraft.wiki.gg/wiki/City_of_Dalaran
 
@@ -45,6 +45,9 @@ Shade of the Archmage
 
 
 === Boss drops ===
+
+
+=== Trash mob drops ===
 
 
 === Quest rewards ===

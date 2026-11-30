@@ -1,5 +1,5 @@
 title: Krol'dok Stronghold
-revision: 6977896
+revision: 6989420
 part: whole
 url: https://warcraft.wiki.gg/wiki/Krol%27dok_Stronghold
 
@@ -38,12 +38,16 @@ War Handler Ashka
 Nar'gurk
 Bossman Toof
 Overlord Mugg
+Kroog (rare)
 
 
 == Loot ==
 
 
 === Boss drops ===
+
+
+=== Trash mob drops ===
 
 
 === Quest rewards ===

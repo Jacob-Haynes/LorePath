@@ -1,5 +1,5 @@
 title: The Sunken Temple (Alliance)
-revision: 6177053
+revision: 6986889
 part: whole
 quest: 3445
 url: https://warcraft.wiki.gg/wiki/The_Sunken_Temple_%28Alliance%29
@@ -18,9 +18,9 @@ Good luck finding him; he hasn't been heard from in some time.
 
 
 == Rewards ==
-You will gain:
+You will receive:
 
-5300 XP (or 31 50 at level 70)
+5300 XP (or 31 50 at max level)
 
 
 == Completion ==

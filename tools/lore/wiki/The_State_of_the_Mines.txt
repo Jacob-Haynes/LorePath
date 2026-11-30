@@ -1,5 +1,5 @@
 title: The State of the Mines
-revision: 6881828
+revision: 6990272
 part: whole
 quest: 92745
 url: https://warcraft.wiki.gg/wiki/The_State_of_the_Mines
@@ -25,11 +25,11 @@ You will receive:
 
 
 == Progress ==
-...
+Do you have news from the mines?
 
 
 == Completion ==
-...
+Well done, <name>. But I fear the source of the poison may lie somewhere else...
 
 
 == Notes ==

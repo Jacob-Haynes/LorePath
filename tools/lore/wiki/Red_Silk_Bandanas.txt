@@ -1,11 +1,16 @@
 title: Red Silk Bandanas
-revision: 6956520
+revision: 6988459
 part: whole
 quest: 214
 url: https://warcraft.wiki.gg/wiki/Red_Silk_Bandanas
 
+Red Silk Bandanas is a Deadmines quest started atop Sentinel Hill in Westfall. Scout Riell will offer the quest after completing the Defias Brotherhood quest chain.
+
+
 == Objectives ==
-Gather 10  [Red Silk Bandana] from Defias in The Deadmines.
+Gather 10 Red Silk Bandana from Defias in The Deadmines.
+
+ [Red Silk Bandana] (10)
 
 
 == Description ==
@@ -20,10 +25,10 @@ You will be able to choose one of these rewards:
  [Scrimshaw Dagger]
  [Piercing Axe]
  [Monastic Hammer] 
-You will gain:
+You will also receive:
 
-1250 XP (or 7 80 at level 60)
-100 reputation with Stormwind
+1250 XP (or 7 80 at max level)
++100 or +250 reputation with Stormwind
 
 
 == Progress ==

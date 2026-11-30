@@ -1,5 +1,5 @@
 title: A Dynamite Plan
-revision: 6881834
+revision: 6989280
 part: whole
 quest: 92749
 url: https://warcraft.wiki.gg/wiki/A_Dynamite_Plan
@@ -24,11 +24,11 @@ You will receive:
 
 
 == Progress ==
-...
+Show me those explosives, <name>!
 
 
 == Completion ==
-...
+This is a great start! Now to tie it all together... and add a little extra zing...
 
 
 == Notes ==

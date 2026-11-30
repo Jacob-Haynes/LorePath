@@ -1,5 +1,5 @@
 title: Tumors
-revision: 6608577
+revision: 6992410
 part: whole
 quest: 923
 url: https://warcraft.wiki.gg/wiki/Tumors
@@ -15,7 +15,7 @@ There is a malevolence growing in the timberlings. We are trying to find the sou
 Destroy the Timberlings you find there, and gather the mossy tumors growing upon them. Bring the tumors to me so that they may be burned.
 
 
-== Reward ==
+== Rewards ==
 You will receive:
 
  [Pruning Knife]

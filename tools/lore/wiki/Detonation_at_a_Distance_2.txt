@@ -1,5 +1,5 @@
 title: Detonation at a Distance (2)
-revision: 6881844
+revision: 6990280
 part: whole
 quest: 92751
 url: https://warcraft.wiki.gg/wiki/Detonation_at_a_Distance_%282%29
@@ -25,11 +25,11 @@ You will receive:
 
 
 == Progress ==
-...
+Did you get a remote detonator? A normal one simply won't do!
 
 
 == Completion ==
-...
+Great--that's exactly what we need!
 
 
 == Notes ==
