@@ -280,7 +280,12 @@ ns.RefreshCompleted()
 g.C_TooltipInfo = None
 
 # Community text (Forever quests other players collected) fills gaps; your own saved text wins.
-cid = next(k for k, v in ns.CommunityText.items() if v["d"] is not None and v["c"] is not None)
+# A quest with no bundled (pfQuest) text: players also share vanilla quests, and
+# where their text leaves a gap (say, no objective) the bundled text rightly fills
+# it and is labelled, so a vanilla pick would make the label check below depend
+# on which quests have been shared.
+cid = next(k for k, v in ns.CommunityText.items()
+           if v["d"] is not None and v["c"] is not None and ns.QuestText[k] is None)
 g.LorePathDB["questCache"][cid] = None
 ns.ShowDetail(cid)
 texts = detail_texts()
@@ -2855,6 +2860,7 @@ SEPARATE = [  # same name, but really different quests (or known data gaps, left
     {1471, 1474, 1504, 1513},  # The Binding: Undercity's and Orgrimmar's are different demons
     {2951, 2952, 4601, 4602, 4605, 4606},  # The Sparklematic 5200!: one for each item you clean, with its second step
     {2278, 2279, 2280, 2439, 2440},  # The Platinum Discs: one chain, but the data doesn't link 2278 to the item it gives you
+    {78823, 78830},            # Terror of the Desert Skies: the Primitive Drawing to Hemet, then Hemet sends you to Gharrik
 ]
 
 def quest_titles():
@@ -2979,7 +2985,10 @@ fake[999001] = dict(PLAIN[783], pre=set(), nx=set(), alt=set())
 fake_titles = dict(TITLES)
 fake_titles[999001] = TITLES[783]
 check((783, 999001) in find_duplicates(fake, fake_titles, EXTRA, SEPARATE), "a new copy of a quest under another ID is caught")
-stale = [sorted(s) for i, s in enumerate(SEPARATE) if not find_duplicates(PLAIN, TITLES, EXTRA, SEPARATE[:i] + SEPARATE[i + 1:])]
+# An entry can be added before players have shared its quests' names (the share
+# workflow tests against them), so it's only checked once every quest is named.
+stale = [sorted(s) for i, s in enumerate(SEPARATE) if all(q in TITLES for q in s)
+         and not find_duplicates(PLAIN, TITLES, EXTRA, SEPARATE[:i] + SEPARATE[i + 1:])]
 check(not stale, f"every SEPARATE entry is still needed: {stale}")
 # --- Tier 0.5 (Dungeon Set 2): on the Class page, whole, with no page of its own ---
 char["race"], char["class"], char["faction"], char["level"] = 1, 1, "Alliance", 60
