@@ -202,10 +202,12 @@ def reward_value(kind, value):
 
 SHARE_PREFIX = "LP1:"
 
-# English clients only (see CLAUDE.md). WoW Forever's own races (95, 96) aren't
-# known by name here; in game, Share.lua uses the account's own races.
+# English clients only (see CLAUDE.md). WoW Forever's own race (95 Alliance, 96
+# Horde) is the Skyborne; quest text also calls them shen'dorei, but that's
+# their people's own word, not what the game fills in for $R. In game,
+# Share.lua uses the account's own races.
 CLASSES = ("Warrior", "Paladin", "Hunter", "Rogue", "Priest", "Shaman", "Mage", "Warlock", "Druid")
-RACES = ("Human", "Dwarf", "Night Elf", "Gnome", "Orc", "Undead", "Tauren", "Troll")
+RACES = ("Human", "Dwarf", "Night Elf", "Gnome", "Orc", "Undead", "Tauren", "Troll", "Skyborne")
 _WORD = lambda words: "|".join(re.escape(w) for w in words)
 
 

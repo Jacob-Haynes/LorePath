@@ -1870,6 +1870,8 @@ check(ns.MatchesBundled(old_p.replace("$c", "mage", 1), old_p, lua.eval('{ { cla
       "in game, /lp share also leaves out text that's LorePath's community text with placeholders filled in")
 check(mqt.player_words("Yes, mighty mage. Fear not the waters, orc. The blood of a hunter; we tauren; Defias Mage.") == ["mage", "orc"],
       "and its report flags class and race words that may be the player's own")
+check(mqt.player_words("I thank you for one of our traditions, skyborne. Many skyborne adorn their hair.") == ["skyborne"],
+      "WoW Forever's own race, the Skyborne, too")
 # Sharing replaces every use of the sharer's classes and races, real quest words too.
 check(mqt.placeholder_words("The troll $c Deino. Earn your $c's wand. Ur was a great $c of Dalaran.")
       == ["troll $c Deino", "your $c's", "great $c of"]

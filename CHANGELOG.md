@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- **Class and race words in shared quest text:** some shared quest text named your own class where the quest names someone else's, such as *a powerful warrior that can enchant the agave* in Sacred Fire, or named another player's race where the quest names yours. It now has the right words again.
+- **Class and race words in shared quest text:** some shared quest text named your own class where the quest names someone else's, such as *a powerful warrior that can enchant the agave* in Sacred Fire, or called you by another player's class or race (*Thanks shaman.*). It now has the right words again.
 
 ## 1.4.2
 
