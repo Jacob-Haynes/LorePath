@@ -1,5 +1,5 @@
 title: A Friend of the Family (2)
-revision: 6896139
+revision: 6989976
 part: whole
 quest: 98191
 url: https://warcraft.wiki.gg/wiki/A_Friend_of_the_Family_%282%29
@@ -27,11 +27,15 @@ You will also receive:
 
 
 == Progress ==
-...
+Light be with you, <class>. You are clearly not here for small talk--what is it?
 
 
 == Completion ==
-...
+By the Light... it looks just like his boy...
+<Lord Grayson Shadowbreaker pauses for a moment.>
+This statuette has indeed been blessed. Its connection to Terenas, its survival of what that monster did to him... this carries great power for those who believe in its strength.
+It is best kept here for now, under guard of the paladin order. We will meditate on it further to learn more of its gifts, and perhaps it may aid us in dark times ahead.
+Thank you, <class>. Light bless you.
 
 
 == Notes ==

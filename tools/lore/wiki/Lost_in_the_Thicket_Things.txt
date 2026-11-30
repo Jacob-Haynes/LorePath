@@ -1,5 +1,5 @@
 title: Lost in the Thicket Things
-revision: 6945808
+revision: 6989338
 part: whole
 url: https://warcraft.wiki.gg/wiki/Lost_in_the_Thicket_Things
 
@@ -19,6 +19,10 @@ If you learn anything of him, I'd be grateful.
 You will receive:
 
 4,900 XP
+
+
+== Completion ==
+I thought we were done for! Something upset the wildlife around here and our excavation team was overwhelmed. Thank you for helping us with those spiders.
 
 
 == Progression ==

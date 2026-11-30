@@ -1,14 +1,12 @@
 title: Murdaloc (quest)
-revision: 6930305
+revision: 6993708
 part: whole
 quest: 739
 url: https://warcraft.wiki.gg/wiki/Murdaloc_%28quest%29
 
-This quest is part of the Ironband Wants You! quest chain.  This quest chain starts with  [37] Ironband Wants You!
-
-
 == Objectives ==
-Slay Agmond's killer, Murdaloc.Slay 12 Stonevault Bonesnappers.
+Slay Agmond's killer, Murdaloc.
+Slay 12 Stonevault Bonesnappers.
 Report to Prospector Ironband in Loch Modan.
 
 Murdaloc slain
@@ -23,11 +21,15 @@ Scrawled next to Agmond's dead hand.
 
 
 == Rewards ==
+You will receive:
 
-You will also receive:
+3450 XP (or 21 at max level)
++100 or +250 reputation with Ironforge
+ [Rock Pulverizer]
 
-3450 XP (or 21 at level 70)
-250 reputation with Ironforge
+
+== Progress ==
+Do you have news of Agmond's fate? Did you find him?
 
 
 == Completion ==

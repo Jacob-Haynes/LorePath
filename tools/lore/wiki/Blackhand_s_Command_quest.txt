@@ -1,5 +1,5 @@
 title: Blackhand's Command (quest)
-revision: 6501000
+revision: 6988219
 part: whole
 quest: 7761
 url: https://warcraft.wiki.gg/wiki/Blackhand%27s_Command_%28quest%29
@@ -22,9 +22,9 @@ P.S. Destroy this letter, idiot.
 
 
 == Rewards ==
-Upon completion of this quest you will gain:
+You will receive:
 
-6600 XP (or 39 at level 70)
+6600 XP (or 39 at max level)
 
 
 == Completion ==

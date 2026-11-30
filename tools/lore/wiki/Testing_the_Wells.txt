@@ -1,5 +1,5 @@
 title: Testing the Wells
-revision: 6881830
+revision: 6990268
 part: whole
 quest: 92742
 url: https://warcraft.wiki.gg/wiki/Testing_the_Wells
@@ -14,7 +14,7 @@ Well Water Sample Kit (provided)
 
 == Description ==
 We must determine the source and nature of the poison corrupting this land. Let us begin with the groundwater under the farms in the area.
-Go to the Jansen Stead and the Molsen Farm, and collect samples from the wells there.
+Go to the Jansen Stead in the north and the Molsen Farm northwest of here, and collect samples from the wells there.
 
 
 == Rewards ==
@@ -26,11 +26,11 @@ You will receive:
 
 
 == Progress ==
-...
+Did you collect the samples?
 
 
 == Completion ==
-...
+Thank you. Let me see...
 
 
 == Notes ==

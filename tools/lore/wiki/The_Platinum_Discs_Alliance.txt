@@ -1,5 +1,5 @@
 title: The Platinum Discs (Alliance)
-revision: 6528192
+revision: 6986639
 part: whole
 quest: 2279
 url: https://warcraft.wiki.gg/wiki/The_Platinum_Discs_%28Alliance%29
@@ -19,7 +19,7 @@ No doubt, an item of this sort would be invaluable for someone interested in the
 == Rewards ==
 You will receive:
 
-5250 XP (or 31 50 at level 70)
+5250 XP (or 31 50 at max level)
 +350 reputation with Ironforge
 
 

@@ -1,5 +1,5 @@
 title: Find Ranshalla
-revision: 5612048
+revision: 6989620
 part: whole
 quest: 979
 url: https://warcraft.wiki.gg/wiki/Find_Ranshalla
@@ -17,9 +17,9 @@ A colleague of mine recently traveled into Winterspring to observe the wildkin t
 
 
 == Rewards ==
-Upon completion of this quest you will gain:
+You will receive:
 
-4350 XP (or 26 40 at level 70)
+4350 XP (or 26 40 at max level)
 +75 reputation with Darnassus
 
 

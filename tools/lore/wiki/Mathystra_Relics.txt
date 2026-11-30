@@ -1,5 +1,5 @@
 title: Mathystra Relics
-revision: 6434534
+revision: 6989246
 part: whole
 quest: 951
 url: https://warcraft.wiki.gg/wiki/Mathystra_Relics
@@ -16,11 +16,14 @@ Travel to the ruins of Mathystra to the northeast, and search for ancient relics
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
 
-You will gain:
+ [Woodsman Sword]
+ [Hardwood Cudgel]
+You will also receive:
 
-1950 XP (or 12 at level 70)
-350 reputation with Darnassus
+1950 XP (or 12 at max level)
++150 or +350 reputation with Darnassus
 
 
 == Progress ==

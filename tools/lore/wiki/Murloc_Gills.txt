@@ -1,5 +1,5 @@
 title: Murloc Gills
-revision: 6881829
+revision: 6990271
 part: whole
 quest: 92744
 url: https://warcraft.wiki.gg/wiki/Murloc_Gills
@@ -24,11 +24,11 @@ You will receive:
 
 
 == Progress ==
-...
+I hope the murlocs did not give you too much trouble?
 
 
 == Completion ==
-...
+I see... these gills appear to be healthy, for now. But we must not be complacent.
 
 
 == Notes ==
@@ -50,7 +50,7 @@ You will receive:
 
 
 == Patch changes ==
- Patch 1.60.1 (Beta): Added.   
+ Patch 1.60.1 (2026-11-04): Added.   
 
 
 == External links ==

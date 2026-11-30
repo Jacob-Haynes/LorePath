@@ -1,5 +1,5 @@
 title: Return the Statuette
-revision: 6850664
+revision: 6989973
 part: whole
 quest: 25805
 url: https://warcraft.wiki.gg/wiki/Return_the_Statuette
@@ -11,8 +11,8 @@ Bring Karl Boran the Menethil Statuette.
 
 
 == Description ==
-After pulling the barrel free from the muck and opening it, a silvery figurine is found packed in fine straw. It depicts a young, long-haired Paladin with hammer upraised.
-This must be the Menethil Statuette! You must now return it to Karl Boran in Menethil Harbor.
+<After pulling the barrel free from the muck and opening it, a silvery figurine is found packed in fine straw. It depicts a young, long-haired paladin with hammer upraised.
+This must be the Menethil Statuette! You must now return it to Karl Boran in Menethil Harbor.>
 
 
 == Rewards ==
@@ -29,8 +29,8 @@ Do you have the statuette?
 
 
 == Completion ==
-The captain of the Blind Princess will be relieved to hear this precious cargo has been recovered.  You have well earned this payment for services rendered.
-It is good to see dependable folk like you, especially in trying times such as these. 
+The captain of the Blind Princess will be relieved to hear this precious cargo has been recovered.  You've well earned this payment for services rendered.
+It's good to see dependable folk like you, especially in trying times such as these.
 
 
 == Progression ==
@@ -60,6 +60,3 @@ From First Mate Fitzsimmons:
 
 
 == External links ==
-
-Wowhead
-WoWDB

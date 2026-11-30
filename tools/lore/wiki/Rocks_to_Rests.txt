@@ -1,5 +1,5 @@
 title: Rocks to Rests
-revision: 6909055
+revision: 6986916
 part: whole
 quest: 97326
 url: https://warcraft.wiki.gg/wiki/Rocks_to_Rests
@@ -38,6 +38,10 @@ It's nice to not have to always sit in the dirt!
 How can you even hold all of those boulders!
 Those are great. Most even have a nice flat side, too. Now that you carried them all the way over here we can scoot them around in the dirt, right where we want 'em.
 Thanks, <name>!
+
+
+== Notes ==
+The rocks are in front of Grommash Hold.
 
 
 == Progression ==

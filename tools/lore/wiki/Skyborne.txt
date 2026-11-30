@@ -1,5 +1,5 @@
 title: Skyborne
-revision: 6979408
+revision: 6986649
 part: whole
 url: https://warcraft.wiki.gg/wiki/Skyborne
 
@@ -13,7 +13,7 @@ After their elemental benefactors vanished, however, the pylons that held their 
 
 === The Shal'nan's rebellion ===
 
-The Skyborne originated among the people of Eldre'Thalas, the ancient city of the Shen'dralar Highborne, now known as Dire Maul. Valennia Stormfist places the Shal'nan's rebellion there nearly ten thousand years before the Skyborne's return to Azeroth. After the Great Sundering, the loss of the Well of Eternity left its inhabitants suffering magic addiction withdrawals. The ruling House Tortheldrin eventually sought another source of power: Prince Tortheldrin proposed a network of crystalline foci through which power could be drawn from a demon world within the Twisting Nether.
+The Skyborne originated among the people of Eldre'Thalas, the ancient city of the Shen'dralar Highborne, now known as Dire Maul. Valennia Stormfist places the Shal'nan's rebellion there nearly seven thousand years before the Skyborne's return to Azeroth. After the Great Sundering, the loss of the Well of Eternity left its inhabitants suffering magic addiction withdrawals. The ruling House Tortheldrin eventually sought another source of power: Prince Tortheldrin proposed a network of crystalline foci through which power could be drawn from a demon world within the Twisting Nether.
 When Tortheldrin began this project, a faction of Highborne opposed it on the basis that it could once again give the Burning Legion a foothold into the world. Many of the detractors were members of influential noble families who attempted to turn public sentiment against Tortheldrin. Tortheldrin grew increasingly frustrated and worried that the days of debate would simply make Eldre'Thalas fall further into ruin. In response, he carried out a swift and brutal purge over a single bloody night, seeing the destruction of dozens of noble families. All who publicly opposed him were silenced, and entire lineages destroyed overnight.
 Tortheldrin's brutal methods worked for a time, but his harsh methods also sparked further resistance. Some Shen'dralar scholars did not wish to see Tortheldrin repeat Queen Azshara's mistakes and met in secret to plant the seeds of rebellion. The leader of the rebels was someone whose name was unknown, called the Shal'nan, or "the Veiled One", who wore a featureless golden mask to conceal his identity. The Shal'nan became a symbol among the citizens of rising against oppression, and his name became a battle cry synonymous with rebellion. Through sabotage, coercion, and according to some rumors, even assassination, the Shal'nan's rebels disrupted Tortheldrin's plans to construct his crystal pylons. The Prince faced daily embarrassment from the rebels, and news of resistance spread through Eldre'Thalas.
 At the same time, awareness of druidism, practiced by the non-Highborne night elves to the north, had begun to spread in Eldre'Thalas due to heavy influence from the Cenarion Circle. Rumors spread that the Shal'nan and his rebels were even supported by covert agents sent by Malfurion Stormrage. Tortheldrin denounced calls to embrace druidism as propaganda from usurpers seeking Queen Azshara's vacant throne. He and his supporters dismissed nature magic as base and barbaric, but its practice spread on the fringes of Eldre'Thalas as the rebellion grew.
@@ -184,6 +184,7 @@ Siroccas and Sirocca "Swimmers" Starfeather resemble the Sirocco, a warm souther
 New Eldre'naar appears to commemorate Eldre'narr, the port from which the Skyborne's ancestors departed Kalimdor after fleeing Eldre'Thalas.
 Anvilas and Duke Anvillaxx, an air elemental summoned by Rohash, may refer to the anvil-shaped upper portion of a cumulonimbus incus cloud; the Latin word incus means "anvil".
 Shen'dramar resembles Shen'dralar and Shen'dralas, while its ending also recalls Suramar.
+Ban'aethal resembles Ban'ethil.
 
 
 == Rumors and speculation ==

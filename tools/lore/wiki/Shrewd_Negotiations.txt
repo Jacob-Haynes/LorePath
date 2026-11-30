@@ -1,5 +1,5 @@
 title: Shrewd Negotiations
-revision: 6911953
+revision: 6989288
 part: whole
 quest: 97287
 url: https://warcraft.wiki.gg/wiki/Shrewd_Negotiations
@@ -20,6 +20,15 @@ Take the mote you acquired. They will surely give anything to get it back. Anyth
 You will receive:
 
 270 XP
+
+
+== Progress ==
+Oh, you are back.
+
+
+== Completion ==
+You would give this... willingly?
+I do not know your game, <Race>, but I cannot deny the value of your interference during this delicate time for our people. It's not within my power to grant you access to the city at this time, but someday... perhaps. For now, our thanks will have to suffice.
 
 
 == Progression ==

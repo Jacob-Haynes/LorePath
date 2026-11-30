@@ -1,5 +1,5 @@
 title: Heart of Disruption (Alliance)
-revision: 6911670
+revision: 6989286
 part: whole
 quest: 92458
 url: https://warcraft.wiki.gg/wiki/Heart_of_Disruption_%28Alliance%29
@@ -27,6 +27,15 @@ You will also receive:
 
 9,400 XP
 +100 reputation with Kirin Tor
+
+
+== Progress ==
+What good is our pride if there isn't a city left standing to be proud of?
+
+
+== Completion ==
+I don't know what you saw up there, <name>, but it does not matter. What matters now is containing this mote and putting an end to this madness.
+You did your part well. Now the rest is up to us.
 
 
 == Progression ==

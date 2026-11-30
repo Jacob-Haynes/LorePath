@@ -1,5 +1,5 @@
 title: Whuut's the Rush
-revision: 6911484
+revision: 6986966
 part: whole
 quest: 97275
 url: https://warcraft.wiki.gg/wiki/Whuut%27s_the_Rush
@@ -19,8 +19,8 @@ Give him this potion I've brewed with a quick tonic method. He'll reconsider eve
 == Rewards ==
 You will be able to choose one of these rewards:
 
- [Lesser Mana Potion] (2)
- [Healing Potion] (2)
+2  [Lesser Mana Potion]
+2  [Healing Potion]
 You will also receive:
 
 800 XP

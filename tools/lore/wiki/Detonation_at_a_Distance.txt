@@ -1,5 +1,5 @@
 title: Detonation at a Distance
-revision: 6881843
+revision: 6990278
 part: whole
 quest: 92750
 url: https://warcraft.wiki.gg/wiki/Detonation_at_a_Distance
@@ -22,7 +22,7 @@ You will receive:
 
 
 == Completion ==
-...
+Hmm... Looking for something specific, are you?
 
 
 == Notes ==

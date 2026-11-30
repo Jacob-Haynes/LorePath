@@ -1,5 +1,5 @@
 title: Yelmak's Medley
-revision: 6911482
+revision: 6986881
 part: whole
 quest: 97242
 url: https://warcraft.wiki.gg/wiki/Yelmak%27s_Medley
@@ -24,7 +24,7 @@ You will receive:
 
 
 == Progress ==
-We discover formulations and recipes by showing old ingredients to new generations, who experiment with it in their own way.
+We discover formulations and recipes by showing old ingredients to new generations, who experiment with them in their own way.
 
 
 == Completion ==

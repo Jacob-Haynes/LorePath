@@ -1,5 +1,5 @@
 title: Moonbrook Espionage
-revision: 6881827
+revision: 6990274
 part: whole
 quest: 92747
 url: https://warcraft.wiki.gg/wiki/Moonbrook_Espionage
@@ -25,11 +25,11 @@ You will receive:
 
 
 == Progress ==
-...
+Did you find anything?
 
 
 == Completion ==
-...
+What is all this?
 
 
 == Notes ==

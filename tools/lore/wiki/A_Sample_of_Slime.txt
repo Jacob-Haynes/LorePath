@@ -1,5 +1,5 @@
 title: A Sample of Slime...
-revision: 6029929
+revision: 6989821
 part: whole
 quest: 4293
 url: https://warcraft.wiki.gg/wiki/A_Sample_of_Slime...
@@ -19,8 +19,8 @@ Gather samples of Felwood slimes and we will use the testing equipment next to m
 You will receive:
 
 60
-5100 XP (or 30 at level 70)
-+250 reputation with Undercity
+5100 XP (or 30 at max level)
++100 or +250 reputation with Undercity
 
 
 == Progress ==
@@ -36,6 +36,12 @@ Once we've gathered all the samples of slimes, we'll be able to determine more. 
 Kill any of the various oozes in Felwood. Each one will drop a  [Felwood Slime Sample].
 Then, return to the Undercity, and use the Testing Equipment (via the repeatable quest  [52] Testing for Corruption - Felwood) on each sample. This turns each Felwood Slime Sample into a  [Corrupt Tested Sample]. Open all the tested samples, which will hopefully give at least 5 Corrupted Felwood Samples for this quest.
 It is recommended to get at least 20 Felwood Slime Samples, and to test them all before turning in this quest. Not every one will result in the required quest item (rate is about 30%), but each will at least contain some junk to sell, or useful consumables, and cannot be tested once this quest is complete.
+
+
+== Progression ==
+ [52] A Sample of Slime...
+ [56] ... and a Batch of Ooze
+ [55] Melding of Influences
 
 
 == Patch changes ==

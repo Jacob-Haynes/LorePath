@@ -1,24 +1,43 @@
 title: Alcaz Prison
-revision: 6975601
+revision: 6991396
 part: whole
 url: https://warcraft.wiki.gg/wiki/Alcaz_Prison
 
-Alcaz Prison is a Forever-exclusive dungeon, intended for level 48-53 players located on Alcaz Island in Dustwallow Marsh. Quests are available starting at level 48, but the final boss is at level 51, so don't go in early.
+Alcaz Prison is a Forever-exclusive dungeon, intended for level 48-55 players located on Alcaz Island in Dustwallow Marsh. Quests are available starting at level 48, but the final boss is at level 51, so don't go in early.
 
 
 == Getting there ==
 
+Alliance players should fly or take the ship from Menethil Harbor in the Wetlands to Theramore Isle, then swim to Alcaz Island, which is off the northeast coast of Dustwallow Marsh. Horde players should connect through Brackenwall Village, or Ratchet if they don't have the Brackenwall flight path.
+Enter the island from the western edge, circle around to the northern side to enter the keep, then head to the basement to find the instance line at .
+
 
 == Quests ==
-A Bit of Wet Work
-A Little Payback (Alcaz Prison)
-The Honor of the Kor'kron → Bad News for Fokar → Thrall Needs to Know
-Blood Red Bandanas
-Our Man in Theramore → Watch Yer Back (Alcaz Prison) → The Return of the King? → The Secret Prison
-Shaw Needs to Know
-The Dragon's Journal
- [53D] The Man in the Iron Chains →  [53D] More Valuable Than Gold →  [53] State Secrets -or-  [53] State Secrets
-The Missing Kor'kron → The Elite of the Elite → Right Place, Wrong Time → No Orc Left Behind (Alcaz Prison)
+Alliance quests start in Dalaran or Stormwind City. Horde quests start in Orgrimmar. There's additionally one neutral quest inside the dungeon, available by skipping The Questioner and picking up a quest after defeating the final boss, then returning to him.
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
 
 
 == Encounters ==
@@ -33,6 +52,9 @@ Blazeroar
 
 
 === Boss drops ===
+
+
+=== Trash mob drops ===
 
 
 === Quest rewards ===

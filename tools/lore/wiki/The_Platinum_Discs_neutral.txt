@@ -1,5 +1,5 @@
 title: The Platinum Discs (neutral)
-revision: 6554281
+revision: 6986638
 part: whole
 quest: 2278
 url: https://warcraft.wiki.gg/wiki/The_Platinum_Discs_%28neutral%29
@@ -20,6 +20,11 @@ You have uncovered a wealth of previously undiscovered worldly lore!
 You will receive:
 
 4200 XP (or 25 20 at max level)
+
+
+== Progress ==
+The voice of the stone watcher seems to resonate within your very inner being:
+"You must first satisfy the data assimilation prerequisite of Discs of Norgannon; once you fulfill this requirement, you will then be permitted to obtain a portable version of the stored data.  Please be sure you have fully explored the information within this repository first."
 
 
 == Completion ==

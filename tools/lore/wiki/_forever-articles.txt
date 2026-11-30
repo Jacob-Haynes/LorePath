@@ -15,6 +15,7 @@ Forever instances: Hall of Thanes (instance)
 Forever instances: Hyjal Summit (instance)
 Forever instances: Krol'dok Stronghold
 Forever instances: Ruins of Lordaeron (instance)
+Forever instances: Shaper's Terrace (instance)
 Forever subzones: Ashwood's Fall
 Forever subzones: Bandarion Keep
 Forever subzones: Bolder'ok
@@ -30,6 +31,7 @@ Forever subzones: Thendal Village
 Forever subzones: Valanaar Port Authority
 Forever subzones: Wheeler's Grange
 Forever subzones: Windstead
+Forever lore articles: Al'Aketh Rising
 Forever lore articles: Cost of Honor
 Forever lore articles: Forever short stories
 Forever lore articles: New Horizons (cinematic)

@@ -1,5 +1,5 @@
 title: Claws from the Deep
-revision: 6898577
+revision: 6989968
 part: whole
 url: https://warcraft.wiki.gg/wiki/Claws_from_the_Deep
 
@@ -69,10 +69,7 @@ From First Mate Fitzsimmons:
 
 == Patch changes ==
  Patch 7.0.3 (2016-07-19):  [Merchant Marine Greaves] and  [Merchant Marine Stompers] added as rewards.   
- Patch 4.0.3a (2010-11-23): Added.   
+ Patch 4.0.3a (2010-11-23): Objective updated, rewards and new ID added.   
 
 
 == External links ==
-
-Wowhead
-WoWDB

@@ -1,13 +1,13 @@
 title: Melding of Influences
-revision: 6176841
+revision: 6989921
 part: whole
 quest: 4642
 url: https://warcraft.wiki.gg/wiki/Melding_of_Influences
 
 == Objectives ==
-Bring a  [Merged Ooze Sample] to Chemist Fuely in Undercity. 
+Bring a Merged Ooze Sample to Chemist Fuely in Undercity. 
 
- [Encased Corrupt Ooze](Provided)
+ [Encased Corrupt Ooze] (Provided)
  [Merged Ooze Sample]
 
 
@@ -17,9 +17,14 @@ After the experiment concludes, bring me a sample of whatever is left over. I wi
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
 
-7050 XP (or 42 at level 70)
-350 reputation with Undercity
+ [Chemist's Ring]
+ [Chemist's Smock]
+You will also receive:
+
+7050 XP (or 4 23 at max level)
++150 or +350 reputation with Undercity
 
 
 == Progress ==
@@ -34,6 +39,12 @@ I will continue my research for now. Perhaps we will speak again soon. Until the
 
 == Notes ==
 Find a Primal Ooze and let it attack you. Then use the provided quest item that releases a Captured Felwood Ooze which merges with the Primal Ooze, creating a Gargantuan Ooze. Kill it for the final quest item.
+
+
+== Progression ==
+ [52] A Sample of Slime...
+ [56] ... and a Batch of Ooze
+ [55] Melding of Influences
 
 
 == Patch changes ==

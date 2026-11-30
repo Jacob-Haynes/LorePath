@@ -1,5 +1,5 @@
 title: A Firm Response
-revision: 6882907
+revision: 6989281
 part: whole
 quest: 93746
 url: https://warcraft.wiki.gg/wiki/A_Firm_Response
@@ -28,11 +28,14 @@ You will receive:
 
 
 == Progress ==
-...
+I don't like having to employ intimidation or violence, but the point must be made. The High Order has grown too bold, too fast. We can ill afford direct conflict with them, but neither can we live our lives worried that their meddling will hasten the destruction of our home.
 
 
 == Completion ==
-...
+Wait--what?! Belathaan... is dead? 
+<Ayessa listens as you give your account of what occurred.> 
+The High Order was meeting with the Al'Aketh to discuss peace? There is no peace with the cult, they are murderous zealots. What was Elaadrin thinking sending Belathaan to treat with them alone?
+Pay this no mind, <name>. You are not at fault for this. The arrogance of the High Order is to blame, yet again. You were merely in the right place at the wrong time.
 
 
 == Notes ==

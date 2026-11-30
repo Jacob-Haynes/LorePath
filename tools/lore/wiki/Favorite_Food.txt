@@ -1,5 +1,5 @@
 title: Favorite Food
-revision: 6909048
+revision: 6986888
 part: whole
 quest: 97249
 url: https://warcraft.wiki.gg/wiki/Favorite_Food
@@ -30,7 +30,7 @@ I think we can win this one...
 Borstan's Meats? Is that for one of us?
 Oh!
 Wow... this smells really good! Yummy.
-Thanks for bringing me my lunch. I can tell what Borstan is going to be serving daily when my friends and I walk the road to Grommash Hold, by the smells alone. This tastes like my favorite, the sweetglaze! But it's different. I like the strong flavored crumbs.
+Thanks for bringing me my lunch. I can tell what Borstan is going to be serving daily when my friends and I walk the road to Grommash Hold, by the smells alone. This tastes like my favorite, the sweetglaze! But it's different. I like the strong-flavored crumbs.
 If it's going to be this tasty every day, I think we need to stop our game to take our lunch together!
 
 

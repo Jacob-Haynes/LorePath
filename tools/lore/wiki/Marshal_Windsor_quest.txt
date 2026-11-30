@@ -1,5 +1,5 @@
 title: Marshal Windsor (quest)
-revision: 6176832
+revision: 6988203
 part: whole
 quest: 4241
 url: https://warcraft.wiki.gg/wiki/Marshal_Windsor_%28quest%29
@@ -8,28 +8,26 @@ Marshal Windsor is a quest in the Great Masquerade quest chain.
 
 
 == Objectives ==
-Travel to Blackrock Mountain in the northwest and enter
-Blackrock Depths. Find out what became of Marshal Windsor.
+Travel to Blackrock Mountain in the northwest and enter Blackrock Depths. Find out what became of Marshal Windsor.
 You recall Ragged John talking about Windsor being dragged off to a prison.
 
 
 == Description ==
 So that good for nothing coward says that Windsor is alive, eh?
-Suit up, deputy, you are going in to find him. If Windsor is alive, you are
-to bring him back. If he's dead, I want proof.
+Suit up, deputy, you are going in to find him. If Windsor is alive, you are to bring him back. If he's dead, I want proof.
 <Maxwell laughs.>
-I bet you are getting tired of hearing that, aren't you? 
+I bet you are getting tired of hearing that, aren't you?
+
+
+== Rewards ==
+You will receive:
+
+5450 XP (or 33 at max level)
++250 reputation with Stormwind
 
 
 == Completion ==
 Where is he! I'll murder him! 
-
-
-== Rewards ==
-Upon completion of this quest you will gain:
-
-5450 XP (or 33 at level 70)
-250  reputation with Stormwind
 
 
 == Notes ==
