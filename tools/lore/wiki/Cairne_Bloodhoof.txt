@@ -1,0 +1,6 @@
+title: Cairne Bloodhoof
+revision: 6988569
+part: intro
+url: https://warcraft.wiki.gg/wiki/Cairne_Bloodhoof
+
+Cairne Bloodhoof was the High Chieftain of the united tauren tribes of Mulgore, chieftain of the Bloodhoof, leader of Thunder Bluff, and the final wielder of the Bloodhoof Runespear. Allying with the Horde upon its arrival on the shores of Kalimdor, Cairne stood as one of its wisest and most venerated leaders, until his unfortunate death in a duel against Garrosh Hellscream, the new Warchief of the Horde. He was succeeded as chief by his son Baine Bloodhoof.

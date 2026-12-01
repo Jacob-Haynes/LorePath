@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Who's who:** the quest panel's quest giver is now a link to their page in the side panel: who they are, their story as you uncover it (chapters unlock as you finish quests, as zone lore does), their quests, and the pages whose lore mentions them. Names of people with lore are links in zone lore too. 39 story figures to start with, among them Thrall, Bolvar Fordragon, Sylvanas Windrunner and WoW Forever's own Skyborne leaders. Quest givers you haven't met yet are now named too.
+
 ## 1.5.0
 
 Quest text that follows your class and race, and the quest data for WoW Forever's patch 1.60.1.

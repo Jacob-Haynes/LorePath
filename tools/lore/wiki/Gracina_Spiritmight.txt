@@ -1,0 +1,8 @@
+title: Gracina Spiritmight
+revision: 6822957
+part: intro
+url: https://warcraft.wiki.gg/wiki/Gracina_Spiritmight
+
+Gracina Spiritmight is a night elf priest located in the Temple of the Moon in Darnassus.
+She is a scholar and historian. She's spent a lot of time studying life forms that are unique to the ecology of Azeroth and knows the silithid. She is an associate of something called the Protectorate.
+It is unknown whether she survived the Burning of Teldrassil or not.

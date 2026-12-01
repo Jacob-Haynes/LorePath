@@ -1,0 +1,7 @@
+title: Prospector Ironband
+revision: 6350398
+part: intro
+url: https://warcraft.wiki.gg/wiki/Prospector_Ironband
+
+Prospector Darteus Ironband is a dwarf quest giver located at Ironband's Excavation Site in Loch Modan.
+He is a stout, honest dwarf who values results.

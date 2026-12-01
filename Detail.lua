@@ -12,8 +12,8 @@ local TEXT_W = PANEL_W - 44
 local ICON = 30
 
 local panel
-local pools = { texts = {}, buttons = {}, items = {}, sources = {}, loreSources = {} }
-local used = { texts = 0, buttons = 0, items = 0, sources = 0, loreSources = 0 }
+local pools = { texts = {}, buttons = {}, items = {}, sources = {}, loreSources = {}, npcLinks = {}, zoneLinks = {} }
+local used = { texts = 0, buttons = 0, items = 0, sources = 0, loreSources = 0, npcLinks = 0, zoneLinks = 0 }
 ns.detailQuest = nil
 
 -- ============================================================================
@@ -599,17 +599,22 @@ function QuestLinkText(id)
     return #summary > 0 and table.concat(summary, " ") or nil, goals
 end
 
--- Name of an NPC by ID, from the game's creature tooltip (nil until it's cached).
-local function NPCName(npcID)
-    if not (C_TooltipInfo and C_TooltipInfo.GetHyperlink) then
-        return nil
+-- An NPC's one-line tooltip: their name and title, and what a click does.
+function ns.ShowNPCTooltip(owner, npcID)
+    local lore = ns.GetNPCLore(npcID)
+    GameTooltip:SetOwner(owner, "ANCHOR_RIGHT")
+    GameTooltip:AddLine(ns.NPCName(npcID) or ("NPC " .. npcID), 1, 0.82, 0)
+    if lore and lore.title then
+        GameTooltip:AddLine(lore.title, 0.75, 0.75, 0.75)
     end
-    local ok, data = pcall(C_TooltipInfo.GetHyperlink, ("unit:Creature-0-0-0-0-%d-0000000000"):format(npcID))
-    local line = ok and data and data.lines and data.lines[1]
-    if not line or IsSecret(line.leftText) then
-        return nil
-    end
-    return line.leftText ~= "" and line.leftText or nil
+    GameTooltip:AddLine(lore and "Click to read about them." or "Click to see their quests.", 0.5, 0.8, 1)
+    GameTooltip:Show()
+end
+
+-- The first sentence of a text (up to its first full stop followed by a space).
+local function FirstSentence(text)
+    local first = string.match(text or "", "^(.-[%.!?])%s")
+    return first or text
 end
 
 -- ============================================================================
@@ -686,6 +691,67 @@ end
 
 local function AddHeader(text)
     return AddText(text, "GameFontNormal", { 1, 0.82, 0 }, 14)
+end
+
+-- "Quest giver: <name>": click the name for their page (ns.ShowNPC).
+local function AddNPCLink(npcID, label, indent)
+    used.npcLinks = used.npcLinks + 1
+    local b = pools.npcLinks[used.npcLinks]
+    if not b then
+        b = CreateFrame("Button", nil, content)
+        b.text = b:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+        b.text:SetPoint("LEFT", 0, 0)
+        b.text:SetJustifyH("LEFT")
+        b.text:SetWordWrap(false)
+        local hl = b:CreateTexture(nil, "HIGHLIGHT")
+        hl:SetAllPoints()
+        hl:SetColorTexture(1, 1, 1, 0.08)
+        b:SetScript("OnClick", function(self)
+            ns.ShowNPC(self.npcID)
+        end)
+        b:SetScript("OnEnter", function(self)
+            ns.ShowNPCTooltip(self, self.npcID)
+        end)
+        b:SetScript("OnLeave", GameTooltip_Hide)
+        pools.npcLinks[used.npcLinks] = b
+    end
+    b.npcID = npcID
+    cursor = cursor + 2
+    b:ClearAllPoints()
+    b:SetPoint("TOPLEFT", content, "TOPLEFT", 8 + (indent or 0), -cursor)
+    b:SetSize(TEXT_W - (indent or 0), 16)
+    b.text:SetText((label or "") .. "|cff8cc4ff" .. (ns.NPCName(npcID) or ("NPC " .. npcID)) .. "|r")
+    b:Show()
+    cursor = cursor + 16
+    return b
+end
+
+-- A page (zone) whose lore names an NPC: click to open it in the main window.
+local function AddZoneLink(zone, indent)
+    used.zoneLinks = used.zoneLinks + 1
+    local b = pools.zoneLinks[used.zoneLinks]
+    if not b then
+        b = CreateFrame("Button", nil, content)
+        b.text = b:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+        b.text:SetPoint("LEFT", 0, 0)
+        b.text:SetJustifyH("LEFT")
+        local hl = b:CreateTexture(nil, "HIGHLIGHT")
+        hl:SetAllPoints()
+        hl:SetColorTexture(1, 1, 1, 0.08)
+        b:SetScript("OnClick", function(self)
+            ns.OpenZone(self.zone)
+        end)
+        pools.zoneLinks[used.zoneLinks] = b
+    end
+    b.zone = zone
+    cursor = cursor + 2
+    b:ClearAllPoints()
+    b:SetPoint("TOPLEFT", content, "TOPLEFT", 8 + (indent or 10), -cursor)
+    b:SetSize(TEXT_W - (indent or 10), 16)
+    b.text:SetText(ns.GetMapName(zone))
+    b:Show()
+    cursor = cursor + 16
+    return b
 end
 
 -- A clickable line: jumps to the quest in the graph and shows its details.
@@ -898,6 +964,24 @@ local function CreatePanel()
     content = CreateFrame("Frame", nil, scroll)
     content:SetSize(PANEL_W - 14, 10)
     scroll:SetScrollChild(content)
+    -- Names in lore text are links to their NPC's page (issue #5), where the
+    -- client lets a frame's text hold links; elsewhere the text stays plain.
+    if ns.CanLink(content) then
+        content:SetHyperlinksEnabled(true)
+        content:SetScript("OnHyperlinkClick", function(_, link)
+            local npcID = ns.LinkedNPC(link)
+            if npcID then
+                ns.ShowNPC(npcID)
+            end
+        end)
+        content:SetScript("OnHyperlinkEnter", function(self, link)
+            local npcID = ns.LinkedNPC(link)
+            if npcID then
+                ns.ShowNPCTooltip(self, npcID)
+            end
+        end)
+        content:SetScript("OnHyperlinkLeave", GameTooltip_Hide)
+    end
     ns.ui.MakeScrollable(scroll, false)
     p.scroll = scroll
 
@@ -905,6 +989,7 @@ local function CreatePanel()
     p:SetScript("OnHide", function()
         ns.detailStory = nil
         ns.detailZone = nil
+        ns.detailNPC = nil
         if ns.detailQuest then
             ns.detailQuest = nil
             if main:IsShown() then
@@ -965,9 +1050,13 @@ local function Render(id)
         end
     end
     if q.qg then
-        local name = NPCName(q.qg)
-        if name then
-            AddText("Quest giver: " .. name, "GameFontHighlightSmall", nil, 2)
+        -- Click the name for their page: their lore (issue #5) and their quests.
+        if ns.NPCName(q.qg) then
+            AddNPCLink(q.qg, "Quest giver: ")
+            local lore = ns.GetNPCLore(q.qg)
+            if lore then
+                AddText(FirstSentence(lore.text), "GameFontHighlightSmall", { 0.78, 0.85, 0.95 }, 2, 8)
+            end
         end
     end
     -- An item that starts the quest, and where it comes from.
@@ -1253,7 +1342,7 @@ local function RenderStory(storyline)
         local chapter = ns.GetChapter(e.id)
         if chapter then
             AddText("Lore", "GameFontNormalSmall", LORE_HEADING, 10, LORE_INDENT)
-            AddText(chapter.text, "GameFontHighlightSmall", LORE_TEXT, 2, LORE_INDENT)
+            AddText(ns.ChapterText(chapter, nil, ns.CanLink(content)), "GameFontHighlightSmall", LORE_TEXT, 2, LORE_INDENT)
             AddLoreSources(chapter.articles, LORE_INDENT)
         end
         usedBundled = usedBundled or e.bundled
@@ -1352,6 +1441,7 @@ function ns.ShowDetail(id)
     EnsurePanel()
     ns.detailStory = nil -- a quest replaces a storyline's story
     ns.detailZone = nil
+    ns.detailNPC = nil
     if C_QuestLog.RequestLoadQuestByID then
         C_QuestLog.RequestLoadQuestByID(id)
     end
@@ -1390,10 +1480,11 @@ local function RenderZoneStory(zone)
     local lore = ns.GetZoneLore(zone)
     AddText(ns.GetMapName(zone), "GameFontNormalLarge", { 1, 0.82, 0 }, 4)
     if lore then
-        AddText(lore.text, "GameFontHighlightSmall", STORY_TEXT, 10)
+        local linkable = ns.CanLink(content)
+        AddText(ns.LinkPeople(lore.text, lore.people, linkable), "GameFontHighlightSmall", STORY_TEXT, 10)
         AddLoreSources(lore.articles)
         for _, item in ipairs(ns.ZoneChapters(lore)) do
-            AddText(ns.ChapterText(item.chapter, item.by), "GameFontHighlightSmall", LORE_TEXT, 12)
+            AddText(ns.ChapterText(item.chapter, item.by, linkable), "GameFontHighlightSmall", LORE_TEXT, 12)
             AddLoreSources(item.chapter.articles)
         end
         local _, _, more = ns.GetLoreView(lore)
@@ -1416,6 +1507,7 @@ function ns.ToggleZoneStory(zone)
     ns.detailZone = zone
     ns.detailStory = nil
     ns.detailQuest = nil
+    ns.detailNPC = nil
     ns.revealedQuest = nil
     panel:Show()
     panel.scroll:SetVerticalScroll(0)
@@ -1434,10 +1526,73 @@ function ns.ToggleStory(storyline)
     ns.detailStory = storyline
     ns.detailZone = nil
     ns.detailQuest = nil
+    ns.detailNPC = nil
     ns.revealedQuest = nil
     panel:Show()
     panel.scroll:SetVerticalScroll(0)
     ns.Refresh() -- drops the quest highlight in the graph, and draws the story
+end
+
+-- An NPC's page in the panel (issue #5): who they are, their chapters you or
+-- your characters have unlocked (all with Show spoilers), their quests, and
+-- the pages whose lore names them. Every quest giver has one, lore or not.
+local function RenderNPC(npcID)
+    Reset()
+    panel.titleText:SetText("Who's who")
+    for _, b in ipairs({ panel.mapButton, panel.logButton, panel.revealButton, panel.linkBox }) do
+        b:Hide()
+    end
+    local lore = ns.GetNPCLore(npcID)
+    AddText(ns.NPCName(npcID) or ("NPC " .. npcID), "GameFontNormalLarge", { 1, 0.82, 0 }, 4)
+    if lore and lore.title then
+        AddText(lore.title, "GameFontDisableSmall", nil, 2)
+    end
+    if lore then
+        local linkable = ns.CanLink(content)
+        AddText(ns.LinkPeople(lore.text, lore.people, linkable), "GameFontHighlightSmall", STORY_TEXT, 10)
+        AddLoreSources(lore.articles)
+        for _, item in ipairs(ns.ZoneChapters(lore)) do
+            AddText(ns.ChapterText(item.chapter, item.by, linkable), "GameFontHighlightSmall", LORE_TEXT, 12)
+            AddLoreSources(item.chapter.articles)
+        end
+        local _, _, more = ns.GetLoreView(lore)
+        if more then
+            AddText("More of " .. ns.Possessive(lore.name) .. " story to uncover.", "GameFontDisableSmall", nil, 14)
+        end
+    else
+        AddText("LorePath has no lore about them yet.", "GameFontDisableSmall", nil, 10)
+    end
+    local quests = ns.NPCQuests(npcID)
+    if #quests > 0 then
+        AddHeader("Quests")
+        for _, qid in ipairs(quests) do
+            AddQuestLink(qid)
+        end
+    end
+    local pages = ns.NPCAppearsIn(npcID)
+    if #pages > 0 then
+        AddHeader("In the lore of")
+        for _, page in ipairs(pages) do
+            AddZoneLink(page)
+        end
+    end
+    content:SetHeight(cursor + 12)
+end
+
+-- Shows an NPC's page in the panel, opening it if needed.
+function ns.ShowNPC(npcID)
+    if not ns.mainFrame or not npcID then
+        return
+    end
+    EnsurePanel()
+    ns.detailNPC = npcID
+    ns.detailZone = nil
+    ns.detailStory = nil
+    ns.detailQuest = nil
+    ns.revealedQuest = nil
+    panel:Show()
+    panel.scroll:SetVerticalScroll(0)
+    ns.Refresh()
 end
 
 function ns.HideDetail()
@@ -1448,6 +1603,10 @@ end
 
 function ns.RefreshDetail()
     if not panel or not panel:IsShown() then
+        return
+    end
+    if ns.detailNPC then
+        RenderNPC(ns.detailNPC)
         return
     end
     if ns.detailZone then

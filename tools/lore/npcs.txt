@@ -1,0 +1,365 @@
+# NPC lore, summarised by hand from the Warcraft Wiki (CC BY-SA 4.0).
+# tools/wiki_lore.py snapshot <title> fetches an article to write from, and
+# fetch keeps every source's snapshot in tools/lore/wiki/ up to date;
+# tools/wiki_lore.py build turns this file into Data/NPCLore.lua. See the
+# script's help for the format.
+#
+# The rules are zones.txt's. Write for WoW Forever, as of the Classic era:
+# wiki openings run through every expansion ("former Warchief"), so leave out
+# what came after vanilla. WoW Forever's own NPCs come from their Forever
+# articles.
+#
+# The summary is the premise: who they are and where they stand, setting only,
+# nothing a quest reveals. A disguise stays a disguise until a chapter after the
+# quest that reveals it. Story outcomes go in chapters ("after <quest ID> <quest
+# name>"), each citing the quest's own article.
+#
+# "== <NPC ID>[,<NPC ID>...] <name>": the name as the game shows it, and every
+# NPC ID the person has. "alias:" lines are the other names the lore calls them
+# (zone and NPC text mentioning them links to their page in game), so only
+# names that can't mean anyone else. "title:" is a short title of the time.
+
+== 4949 Thrall
+title: Warchief of the Horde
+source: Thrall @ 6986955
+
+Thrall, born Go'el, is the son of Durotan and Draka, who were killed by Gul'dan's assassins soon after his birth. Found and raised by Aedelas Blackmoore, who gave him his name, he grew up a slave and a gladiator, until he joined Orgrim Doomhammer in freeing the orcs held in the internment camps after the Second War, and became Warchief when Doomhammer fell.
+
+He led the Horde out of the Eastern Kingdoms to Kalimdor, winning the Darkspear trolls and the Bloodhoof tauren as allies on the way, and turned it against its old demonic masters at the battle of Mount Hyjal. Since then he has founded the nation of Durotar, sought peace between the Horde and the Alliance, and welcomed the Forsaken of the Undercity into the Horde.
+
+== 10181 Lady Sylvanas Windrunner
+title: Banshee Queen of the Forsaken
+alias: Sylvanas Windrunner
+alias: Lady Sylvanas
+alias: Sylvanas
+alias: Dark Lady
+alias: Banshee Queen
+source: Sylvanas Windrunner @ 6970867
+
+In life Sylvanas Windrunner was the ranger-general of Silvermoon, who fought bravely to defend Quel'Thalas when Arthas Menethil led the Scourge against it in the Third War. Rather than grant her a quick death, Arthas tore out her soul and made her a banshee, a vengeful servant of the Scourge.
+
+When the Lich King's hold on his minions weakened, she broke free and took back her body. Gathering other renegade undead as the Forsaken, she leads them as the Banshee Queen in their war of revenge on the Scourge, and has pledged her people to Warchief Thrall's Horde against the Alliance.
+
+== 3057 Cairne Bloodhoof
+title: High Chieftain of the Tauren
+alias: Cairne
+source: Cairne Bloodhoof @ 6988569
+
+Cairne Bloodhoof is the High Chieftain of the united tauren tribes of Mulgore, chieftain of the Bloodhoof tribe and leader of Thunder Bluff, and he wields the Bloodhoof Runespear. He allied with the Horde when it arrived on Kalimdor's shores, and is one of its wisest and most venerated leaders.
+
+== 11878 Nathanos Blightcaller
+title: Champion of the Banshee Queen
+alias: Nathanos
+alias: Nathanos Marris
+source: Nathanos Blightcaller @ 6857643
+
+Nathanos Blightcaller, born Nathanos Marris, is the champion and bodyguard of the Banshee Queen, and a teacher of new Forsaken hunters. In life he was close to Sylvanas Windrunner, and the first and only human ranger lord, trained by the high elves of Quel'Thalas.
+
+He died in the Third War and soon joined Sylvanas's renegade Forsaken. Now he stands at the Marris Stead in the Eastern Plaguelands, fighting the Alliance heroes sent to kill him.
+
+== 10182 Rexxar
+title: Champion of the Horde
+source: Rexxar @ 6995933
+
+Rexxar is a beastmaster of the Mok'Nathal clan, half ogre and half orc, and perhaps one of its last. He helped the Horde found Durotar and saved Orgrimmar from Admiral Proudmoore. A towering, heavily muscled warrior who fights with two huge axes, he is never without his loyal bear Misha, and now wanders the wilds of Kalimdor, from the Stonetalon Mountains through Desolace to Feralas.
+
+== 2425 Varimathras
+source: Varimathras @ 6911266
+
+Varimathras is a dreadlord of the Burning Legion. When he and his brothers were overcome by Sylvanas Windrunner's undead, he swore allegiance to her in exchange for his life, and now serves the Forsaken under her direct control.
+
+== 2055 Master Apothecary Faranell
+title: Master of the Royal Apothecary Society
+alias: Faranell
+source: Faranell @ 6938451
+
+Master Apothecary Faranell is one of the Forsaken and the master of the Royal Apothecary Society. Some kind of doctor, he delights in experimenting with brews and tinctures, trying one thing and another to cure an ailment or improve a life. His alchemists brew the society's newest toxins and build ever more powerful abominations for the Forsaken, and in the Apothecarium he oversees their most ambitious work.
+
+== 3216 Neeru Fireblade
+alias: Neeru
+source: Neeru Fireblade @ 6986979
+
+Neeru Fireblade is an orc warlock who keeps to the Cleft of Shadow in Orgrimmar, with his assistant Ak'Zeloth. He also knows how to prepare herb mixtures.
+
+after 5730 Hidden Enemies
+source: Hidden Enemies (5) @ 6854040
+source: Hidden Enemies (2) @ 6176690
+
+Neeru is in truth the leader of the Burning Blade, there to further the Shadow Council's plans in the heart of the Horde. Thrall has known it all along, and leaves him in place to use against his masters. Neeru now counts one of Thrall's own agents among his trusted lieutenants, and every scheme he lets slip, from the Barrens to Ashenvale, goes straight to the Warchief.
+
+== 4046 Magatha Grimtotem
+title: Matriarch of the Grimtotem
+alias: Magatha
+source: Magatha Grimtotem @ 6988570
+
+Magatha Grimtotem is the elder crone and matriarch of the Grimtotem, a tribe that was once mighty. A powerful shaman and a cunning leader, she is High Chieftain Cairne Bloodhoof's chief rival for the leadership of all the tauren.
+
+== 4485 Belgrom Rockmaul
+source: Belgrom Rockmaul @ 6581467
+
+Belgrom Rockmaul is an orc of the Valley of Honor in Orgrimmar. He would gladly travel in the Warchief's name, but Thrall needs his skills in the city, speaks with him often and values his opinions greatly. From Orgrimmar he directs warriors across Kalimdor: Korran watches the land in the Barrens, Moktar Krin leads a party in Thousand Needles, and Krueg Skullsplitter has gone to Feralas, where Belgrom takes an interest in the Grimtotem tribe.
+
+== 3188 Master Gadrin
+alias: Gadrin
+source: Gadrin @ 6948347
+
+Master Gadrin is an elderly jungle troll of the Darkspear tribe, living in Sen'jin Village in Durotar. Bom'bay is his assistant.
+
+== 2216 Apothecary Lydon
+alias: Lydon
+source: Lydon @ 6595024
+
+Apothecary Lydon is a member of the Royal Apothecary Society, devoted to the Dark Lady and to the advancement of the Forsaken. He suffers from a deep and lasting gloom, and the only thing that lifts his spirits is the suffering of the living.
+
+== 5770 Nara Wildmane
+source: Nara Wildmane @ 6644304
+
+Nara Wildmane is a tauren druid in the Hall of Elders on the Elder Rise in Thunder Bluff. Young and fierce of spirit, she has already seen something of the world, as far as the Valley of the Watchers in the Tanaris desert. With Sage Truthseeker she works to uncover the mysteries of Uldum and the objects tied to it.
+
+== 1748 Highlord Bolvar Fordragon
+title: Regent of Stormwind
+alias: Bolvar Fordragon
+alias: Bolvar
+source: Bolvar Fordragon @ 6939395
+
+Highlord Bolvar Fordragon is one of the Alliance's most honoured paladins. While King Varian Wrynn is away, he rules Stormwind as regent for the young Anduin, from the throne room of Stormwind Keep.
+
+after 6403 The Great Masquerade
+source: The Great Masquerade @ 6741025
+
+Bolvar learned in his own throne room that Lady Prestor was Onyxia, and that for years she had worked him like a puppet through a medallion that held his mind and body. The spell broke when she fled and the medallion shattered in his hands. He admits he was powerless, but the bond that bound him also showed him glimpses of her mind, and he means to turn what he remembers against her.
+
+== 2784 King Magni Bronzebeard
+title: King of Ironforge
+alias: Magni Bronzebeard
+alias: King Magni
+alias: Magni
+source: Magni Bronzebeard @ 6980601
+
+King Magni Bronzebeard rules the dwarven kingdom of Khaz Modan from Ironforge, as its Thane and the head of the Bronzebeard clan. He held Ironforge against the orcs in the Second War and brought the dwarves into the Alliance of Lordaeron. He helped found the Explorers' League, which his brother Brann leads.
+
+after 4363 The Princess's Surprise
+source: The Princess's Surprise @ 5586967
+source: The Fate of the Kingdom @ 5610680
+
+Magni sent a rescuer to free his daughter Moira from Emperor Dagran Thaurissan, his old enemy, whose death alone could break the spell on her. The emperor is dead, but Moira mourns him and has sent word that the child she carries, the heir to Ironforge, will be a Dark Iron. The king took the news slumped on his throne, conceding that Thaurissan has won even in death.
+
+== 3516 Arch Druid Fandral Staghelm
+title: Arch Druid of Darnassus
+alias: Fandral Staghelm
+alias: Fandral
+source: Fandral Staghelm @ 6943490
+
+Arch Druid Fandral Staghelm leads the druids of Darnassus while Malfurion Stormrage is missing. He was one of the minds behind the planting of Teldrassil, and he lost his only son, Valstann, to the qiraji General Rajaxx in the War of the Shifting Sands. He wants the night elves to expand and arm themselves, and his temper often sets him openly against the High Priestess, Tyrande Whisperwind.
+
+== 4968 Lady Jaina Proudmoore
+title: Ruler of Theramore
+alias: Jaina Proudmoore
+alias: Jaina
+source: Jaina Proudmoore @ 6971998
+
+Lady Jaina Proudmoore, daughter of Admiral Daelin Proudmoore of Kul Tiras, is one of the finest mages in Azeroth, trained as Archmage Antonidas's agent in Dalaran. She saw the plague take hold in Lordaeron in the Third War, led what survivors she could across the sea to Kalimdor, and fought beside the night elves and Thrall's Horde to defeat the Burning Legion at Mount Hyjal. She then founded Theramore, a port city that stands with the Alliance while keeping the peace with the Horde.
+
+== 234 Gryan Stoutmantle
+title: Leader of the People's Militia
+source: Gryan Stoutmantle @ 6989267
+
+Gryan Stoutmantle is a human paladin of the Order of the Silver Hand. From Sentinel Hill in Westfall he leads the People's Militia, which he raised to stand against the Defias Brotherhood and win the farmland back.
+
+after 166 The Defias Brotherhood
+source: The Defias Brotherhood (7) @ 6958216
+
+Stoutmantle took no joy in condemning any man, but he asked for Edwin VanCleef's death for the good of Westfall's people. With VanCleef's head in his hands, he believes the Brotherhood's end has begun, and that his Militia may yet see peace return to the plains.
+
+== 1344 Prospector Ironband
+source: Prospector Ironband @ 6350398
+
+Prospector Darteus Ironband is a dwarf who runs Ironband's Excavation Site in Loch Modan. He is stout and honest, and values results above all.
+
+== 482 Elling Trias
+source: Elling Trias @ 6908379
+
+Elling Trias owns Trias' Cheese, a shop in the Trade District of Stormwind City. He runs it with his family, his wife Elaine and their son Ben.
+
+== 332 Master Mathias Shaw
+title: Master of SI:7
+alias: Mathias Shaw
+source: Mathias Shaw @ 6952762
+
+Master Mathias Shaw leads SI:7, Stormwind's intelligence service, and is the kingdom's master of spies. A rogue skilled in stealth and infiltration, he calls himself the master of all assassins and is thought to lead Stormwind's Assassin's Guild. His covert work is in the service of the Alliance, and his loyalty to Stormwind and the House of Wrynn is unshakeable.
+
+== 928 Lord Grayson Shadowbreaker
+title: Lord of the Silver Hand
+alias: Grayson Shadowbreaker
+source: Grayson Shadowbreaker @ 6939629
+
+Lord Grayson Shadowbreaker is a human, among the foremost paladins of Stormwind and the Alliance: a tall, powerful man who lost his right eye in battle. As one of the lords of the Order of the Silver Hand, he trains its young paladins and helps them win their holy chargers.
+
+== 264 Commander Althea Ebonlocke
+title: Commander of the Night Watch
+alias: Althea Ebonlocke
+alias: Commander Ebonlocke
+source: Althea Ebonlocke @ 6578890
+
+Commander Althea Ebonlocke leads the Night Watch, the militia of Darkshire in Duskwood, sworn to protect the town's people. She is kin to Darkshire's mayor, Lord Ello Ebonlocke.
+
+== 7999 Tyrande Whisperwind
+title: High Priestess of Elune
+alias: Tyrande
+source: Tyrande Whisperwind @ 6971981
+
+Tyrande Whisperwind is the chosen high priestess of the goddess Elune and head of her Sisterhood, and with her beloved, the archdruid Malfurion Stormrage, she has led the night elves since the fall of Queen Azshara ten thousand years ago. Through the Long Vigil, while the druids slept, she guarded Kalimdor as General of the Sentinels. After leading her people against the Burning Legion at Mount Hyjal, she passed that command to her adopted daughter Shandris Feathermoon, to give herself wholly to leading the night elves.
+
+== 1749 Lady Katrana Prestor
+title: Royal Councilor
+alias: Katrana Prestor
+alias: Lady Prestor
+source: Katrana Prestor @ 6992271
+
+Lady Katrana Prestor is a noblewoman of Stormwind and a royal councilor to the boy king, Anduin Wrynn. At court she stands beside the regent, Highlord Bolvar Fordragon, and advises him on the kingdom's affairs.
+
+after 6403 The Great Masquerade
+source: The Great Masquerade @ 6741025
+
+Lady Prestor was a mask. Read aloud in Stormwind Keep, Marshal Windsor's tablets forced her to show her true form: Onyxia, brood of Deathwing and twin of Nefarian, who had ruled the kingdom through its regent for years. Her royal guards were dragonspawn. She cut Windsor down, mocked Bolvar as her puppet, and fled.
+
+== 3946 Velinde Starsong
+source: Velinde Starsong @ 6696210
+
+Velinde Starsong was a priestess and Sentinel of the night elves, charged with clearing Ashenvale Forest of demons. For a time she seemed to have Ashenvale and Felwood in hand, until her efforts faltered and one day she was simply gone. The Sentinels trusted her, and believe she left for reasons of her own and may yet return.
+
+after 1043 The Scythe of Elune
+source: The Scythe of Elune (Classic) @ 5586986
+
+Velinde never came home. Her spirit lingers in the mine of Roland's Doom in Duskwood, where the worgen were first found, grieving that she failed her duty and her people. The Scythe of her goddess is lost, the worgen she let loose run wild, and she does not know whose hand now wields the power Elune gave her.
+
+== 9023 Marshal Windsor
+title: Marshal of Stormwind
+alias: Reginald Windsor
+source: Reginald Windsor @ 6952744
+source: The Great Masquerade @ 6741025
+
+Marshal Reginald Windsor is a human knight of Stormwind and one of the kingdom's marshals. An old soldier, he served under Turalyon alongside General Marcus Jonathan.
+
+after 4242 Abandoned Hope
+source: Abandoned Hope @ 6988204
+
+Windsor had been gathering proof for Highlord Bolvar when the Dark Irons caught him, and his findings are lost. He calls Bolvar a blind fool who cannot see what stands two feet from him, and swears to put his hammer between the reptile's eyes if he ever escapes. Marshal Maxwell believes the once proud warrior has gone mad.
+
+after 4322 Jail Break!
+source: Jail Break! @ 6972895
+source: A Shred of Hope @ 6831729
+
+Windsor's lost information turned out to be two tablets held by General Angerforge and Golem Lord Argelmach, and once they were back in his hands he wanted only to get out. He reclaimed his gear, freed his fellow prisoners and broke out of the Depths, then stormed past Morgan's Vigil, bound for Stormwind with his evidence.
+
+after 6403 The Great Masquerade
+source: The Great Masquerade @ 6741025
+
+Windsor marched through Stormwind to cheering guards, foreseeing that he would not survive the day. In the keep he read his tablets aloud, in the ancient tongue of dragons, and Lady Prestor was revealed as Onyxia. She struck him down before she fled, but his sacrifice broke her hold on Bolvar and freed the kingdom.
+
+== 10936 Joseph Redpath
+alias: Redpath the Corrupted
+source: Joseph Redpath @ 6853332
+source: Battle of Darrowshire @ 6955578
+
+Joseph Redpath was a captain of Darrowshire, in the Eastern Plaguelands, who led the village's hastily gathered militia when the Scourge came during the Third War. Darrowshire fell, and his little daughter Pamela's ghost still waits at home for her father to return.
+
+after 5154 The Annals of Darrowshire
+source: The Annals of Darrowshire @ 6291681
+source: Battle of Darrowshire @ 6955578
+
+The Annals of Darrowshire tell an ugly tale of Joseph. In the battle, the death knight Marduk the Black twisted his spirit, and the corrupted captain joined the Scourge and turned on the very defenders he had rallied; it was his betrayal that doomed the village. Chromie thinks his fate might yet be changed.
+
+after 5721 The Battle of Darrowshire
+source: The Battle of Darrowshire (quest) @ 6404678
+
+When the battle was fought again by Darrowshire's spirits, Joseph lived long enough to be corrupted once more, and Redpath the Corrupted was struck down. That set his spirit free. He has come home to Pamela at last, and she has him back for stories and tea.
+
+== 1842 Highlord Taelan Fordring
+title: Highlord of the Scarlet Crusade
+alias: Taelan
+source: Taelan Fordring @ 6709046
+
+Taelan Fordring is a human paladin and the lord of Mardenholde Keep in Hearthglen, in the Western Plaguelands. Once a member of the Order of the Silver Hand, he rose high in the Scarlet Crusade after the Third War and is now its Highlord, though he knows little of the true scale of the atrocities the Crusade commits.
+
+after 5944 In Dreams
+source: In Dreams @ 6969274
+source: Taelan Fordring @ 6709046
+
+Taelan had spent decades as the Grand Crusader's puppet, kept going only by his memories of his father. At last he turned on the Crusade, fought his way out of Mardenholde Keep and rode for the forest's edge to be taken to him. Grand Inquisitor Isillien was waiting at the scout tower on the road, and killed him there for his betrayal, with a single blow of holy fire.
+
+== 1855 Tirion Fordring
+alias: Tirion
+source: Tirion Fordring @ 6966318
+
+An old man lives in seclusion in the Eastern Plaguelands, a hermit cut off from the world he once knew. He is a man of the Light and welcomes travellers of any race, but he gives little away about who he is.
+
+after 5742 Redemption
+source: Redemption (Classic) @ 5639135
+source: Tirion Fordring @ 6966318
+
+The hermit is Tirion Fordring, one of the first five paladins of the Order of the Silver Hand and a hero of the Second War, who was once Lord of Mardenholde Keep in Hearthglen. He was stripped of his titles, cast out of the order and exiled for treason: he had defended an old orc, Eitrigg. He stayed close by to watch over his son, Taelan, who took his place as lord of Mardenholde, only to join the Scarlet Crusade and become its Highlord. Tirion still believes Taelan is a good man who needs to remember what honour is.
+
+after 5944 In Dreams
+source: In Dreams @ 6969274
+source: Tirion Fordring @ 6966318
+
+Tirion came too late to save his son from Grand Inquisitor Isillien, though he easily bested the Inquisitor himself. Holding Taelan's body, he cast off the long malaise of his exile and vowed that Taelan's death would not be in vain. He has taken his place as Highlord of a new Order of the Silver Hand, sworn to put an end to the evil that plagues the world.
+
+== 10667 Chromie
+source: Chromie @ 6986003
+
+Chromie appears to be a charming gnome, found among the ruins of Andorhal in the Western Plaguelands. Her real interest is time itself: she works to keep the timelines of Azeroth's recent history as they should be, and to set them right where they have gone astray.
+
+== 6546 Tabetha
+source: Tabetha @ 6677531
+
+Tabetha is a powerful human mage who lives on her farm deep in the Quagmire of Dustwallow Marsh, north of the Stonemaul Ruins, with two apprentices. She has trained many apprentices there, from the Alliance and the Horde alike, and works with vials like an alchemist. She and Menara Voidrender share some history.
+
+== 7010 Zilzibin Drumlore
+alias: Zilzibin
+source: Zilzibin Drumlore @ 6823813
+
+Zilzibin Drumlore is a jungle troll who keeps to the Mighty Pen, a shop on the upper level of the Drag in Orgrimmar, where he is often deep in talk with Nerog. His friends call him Zil.
+
+== 7740 Gracina Spiritmight
+alias: Gracina
+source: Gracina Spiritmight @ 6822957
+
+Gracina Spiritmight is a night elf priestess of the Temple of the Moon in Darnassus. A scholar and historian, she has long studied the forms of life found nowhere but on Azeroth, the silithid among them, and she is an associate of something called the Protectorate.
+
+== 5594 Alchemist Pestlezugg
+alias: Pestlezugg
+source: Alchemist Pestlezugg @ 6988237
+
+Pestlezugg is a goblin alchemist who sells his wares in Gadgetzan, in Tanaris. He and Senior Surveyor Fizzledowser of the Gadgetzan Water Company have known each other for years.
+
+== 251968 Ayessa Dawnsinger
+title: Grand Skyseer of the Windshapers
+alias: Ayessa
+source: Ayessa Dawnsinger @ 6985804
+source: Skyborne @ 6986649
+
+Ayessa Dawnsinger is a Skyborne of Valanaar on Zephras Isle and the leader of the Windshapers, the shaman who honour the elements. She was the apprentice of Elder Illaya Amberwind, who sees in her a hope for their people: as skysight fades among the shen'dorei, Ayessa can still faintly hear the song of the vanished wind spirits.
+
+== 252475 Elaadrin Evengale
+title: Supreme Magister of the High Order
+alias: Elaadrin
+source: Elaadrin Evengale @ 6985803
+source: Skyborne @ 6986649
+
+Elaadrin Evengale is a Skyborne of Valanaar on Zephras Isle and the leader of the High Order, heirs of the Highborne magisters who seek the arcane lore of their forebears. He admits that the order's powers have waned in their long years in Skywall, but holds that Highborne magic can do what the wind spirits once did to keep the Skyborne's islands aloft, without leaning on any power from outside.
+
+== 246378 Danitha Morr
+alias: Danitha
+source: Danitha Morr @ 6968149
+
+Danitha Morr was a Knight of the Silver Hand who died in the fall of Lordaeron. Risen among the Forsaken, she lost her connection to the Light, until a friend's sacrifice moved her to seek it again. She gathered other knights who had lost their way and leads them now as an order of Forsaken paladins at Bandarion Keep in Tirisfal Glades, teaching them to embrace the Light even as it burns them, and to serve in undeath.
+
+== 257558 Demar Brant
+title: Knight Commander of the Brotherhood of the Horse
+alias: Commander Brant
+source: Demar Brant @ 6980032
+source: Riverglades @ 6990004
+
+Demar Brant is a human knight and the leader of the Brotherhood of the Horse, which holds Farholde Keep in the Riverglades. The Brotherhood came to the Riverglades late in the Second War to fight the Horde forces there, and has been fighting to win back the land ever since, long after Stormwind gave it up for lost.

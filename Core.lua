@@ -897,6 +897,169 @@ function ns.GetZoneLore(page)
     return type(page) == "number" and ns.ZoneLore and ns.ZoneLore[page] or nil
 end
 
+-- NPC lore (issue #5, Data/NPCLore.lua): { name, title, ids, articles, text,
+-- chapters, people } for any of the NPC's IDs (one person can have several, such
+-- as one for each faction), or nil. Built the first time it's needed;
+-- ns.ClearNPCIndex rebuilds it (the tests swap the lore).
+local npcIndex
+
+function ns.ClearNPCIndex()
+    npcIndex = nil
+end
+
+function ns.GetNPCLore(npcID)
+    if not npcIndex then
+        npcIndex = {}
+        for id, lore in pairs(ns.NPCLore or {}) do
+            npcIndex[id] = lore
+            for _, other in ipairs(lore.ids or {}) do
+                npcIndex[other] = lore
+            end
+        end
+    end
+    return npcID and npcIndex[npcID] or nil
+end
+
+-- An NPC's IDs: every ID their lore lists, or just this one.
+function ns.NPCIDs(npcID)
+    local lore = ns.GetNPCLore(npcID)
+    if lore and lore.ids then
+        return lore.ids
+    end
+    return { npcID }
+end
+
+-- An NPC's English name: the client's own (from its cache of NPCs you've met),
+-- else LorePath's lore or its list of quest givers (Data/NPCNames.lua, from
+-- pfQuest). The client can't look a name up by ID otherwise. nil if unknown.
+function ns.NPCName(npcID)
+    if not npcID then
+        return nil
+    end
+    if C_TooltipInfo and C_TooltipInfo.GetHyperlink then
+        local ok, data = pcall(C_TooltipInfo.GetHyperlink, ("unit:Creature-0-0-0-0-%d-0000000000"):format(npcID))
+        local line = ok and data and data.lines and data.lines[1]
+        local text = line and line.leftText
+        if type(text) == "string" and text ~= "" and not (ns.IsSecret and ns.IsSecret(text)) then
+            return text
+        end
+    end
+    local lore = ns.GetNPCLore(npcID)
+    if lore then
+        return lore.name
+    end
+    return ns.NPCNames and ns.NPCNames[npcID] or nil
+end
+
+-- The quests an NPC gives (any of their IDs as quest giver, either faction's
+-- version), that this character can see, sorted by zone then level.
+function ns.NPCQuests(npcID)
+    local ids = {}
+    for _, id in ipairs(ns.NPCIDs(npcID)) do
+        ids[id] = true
+    end
+    local list = {}
+    for qid, q in pairs(ns.Quests) do
+        local gives = q.qg and ids[q.qg]
+        for _, side in pairs(q.fv or {}) do
+            gives = gives or (side.qg and ids[side.qg])
+        end
+        if gives and ns.IsEligible(qid) then
+            list[#list + 1] = qid
+        end
+    end
+    table.sort(list, function(a, b)
+        local qa, qb = ns.Quests[a], ns.Quests[b]
+        local za, zb = ns.GetMapName(qa.z) or "", ns.GetMapName(qb.z) or ""
+        if za ~= zb then
+            return za < zb
+        end
+        if (qa.l or 0) ~= (qb.l or 0) then
+            return (qa.l or 0) < (qb.l or 0)
+        end
+        return a < b
+    end)
+    return list
+end
+
+-- The pages whose lore mentions an NPC (a zone's summary or chapters linking to
+-- them), sorted by name.
+function ns.NPCAppearsIn(npcID)
+    local ids = {}
+    for _, id in ipairs(ns.NPCIDs(npcID)) do
+        ids[id] = true
+    end
+    local function mentions(people)
+        for _, person in ipairs(people or {}) do
+            if ids[person[1]] then
+                return true
+            end
+        end
+    end
+    local pages = {}
+    for page, lore in pairs(ns.ZoneLore or {}) do
+        local found = mentions(lore.people)
+        for _, chapter in ipairs(lore.chapters or {}) do
+            found = found or mentions(chapter.people)
+        end
+        if found then
+            pages[#pages + 1] = page
+        end
+    end
+    table.sort(pages, function(a, b) return (ns.GetMapName(a) or "") < (ns.GetMapName(b) or "") end)
+    return pages
+end
+
+-- Links in lore text (issue #5): the first mention of each person with lore, as
+-- a "lorepath:npc:<id>" link the panel opens their page from. Only where the
+-- frame showing it can click links (ns.CanLink); otherwise the text is plain.
+local LINK_COLOR = "|cff8cc4ff"
+
+function ns.CanLink(frame)
+    return frame ~= nil and frame.SetHyperlinksEnabled ~= nil
+end
+
+-- Whether position `at` in text is inside a link made earlier: after its "|H"
+-- and before its closing "|h|r".
+local function InsideLink(text, at)
+    local before = string.sub(text, 1, at - 1)
+    local open, close = 0, 0
+    for i in string.gmatch(before, "()|H") do
+        open = i
+    end
+    for i in string.gmatch(before, "()|h|r") do
+        close = i
+    end
+    return open > close
+end
+
+function ns.LinkPeople(text, people, linkable)
+    if not linkable or not text or not people then
+        return text
+    end
+    for _, person in ipairs(people) do
+        local id, words = person[1], person[2]
+        if ns.GetNPCLore(id) then
+            local first, last = string.find(text, words, 1, true)
+            -- Not inside a link already made (one name can contain another).
+            while first and InsideLink(text, first) do
+                first, last = string.find(text, words, last + 1, true)
+            end
+            if first then
+                text = string.sub(text, 1, first - 1)
+                    .. LINK_COLOR .. "|Hlorepath:npc:" .. id .. "|h" .. words .. "|h|r"
+                    .. string.sub(text, last + 1)
+            end
+        end
+    end
+    return text
+end
+
+-- The NPC ID in a "lorepath:npc:<id>" link, or nil.
+function ns.LinkedNPC(link)
+    return tonumber(string.match(link or "", "^lorepath:npc:(%d+)$"))
+end
+
 -- Whether a lore chapter is shown, and the name of the other character who
 -- unlocked it if it wasn't this one. Shown once this character, or any of your
 -- characters, has finished its quest; with Show spoilers, always.
@@ -916,11 +1079,13 @@ function ns.ChapterShown(chapter)
 end
 
 -- A chapter's text, marked with who unlocked it when that was another character.
-function ns.ChapterText(chapter, by)
+-- With linkable, the people it mentions are links (ns.LinkPeople).
+function ns.ChapterText(chapter, by, linkable)
+    local text = ns.LinkPeople(chapter.text, chapter.people, linkable)
     if by then
-        return chapter.text .. "\n|cff8c8c8cUnlocked by " .. by .. "|r"
+        return text .. "\n|cff8c8c8cUnlocked by " .. by .. "|r"
     end
-    return chapter.text
+    return text
 end
 
 -- The shown chapters for these quests, in their order: { chapter, by } each.
@@ -986,10 +1151,12 @@ function ns.RecordLoreUnlocks()
     end
     LorePathDB.loreUnlocks = LorePathDB.loreUnlocks or {}
     local unlocks = LorePathDB.loreUnlocks
-    for _, lore in pairs(ns.ZoneLore or {}) do
-        for _, chapter in ipairs(lore.chapters or {}) do
-            if not unlocks[chapter.after] and ns.IsDone(chapter.after) then
-                unlocks[chapter.after] = name
+    for _, source in ipairs({ ns.ZoneLore or {}, ns.NPCLore or {} }) do
+        for _, lore in pairs(source) do
+            for _, chapter in ipairs(lore.chapters or {}) do
+                if not unlocks[chapter.after] and ns.IsDone(chapter.after) then
+                    unlocks[chapter.after] = name
+                end
             end
         end
     end
@@ -1062,6 +1229,7 @@ function ns.GetChapter(questID)
             for _, chapter in ipairs(lore.chapters or {}) do
                 chapterIndex[chapter.after] = {
                     after = chapter.after, articles = chapter.articles, text = chapter.text, zone = zone,
+                    people = chapter.people,
                 }
             end
         end

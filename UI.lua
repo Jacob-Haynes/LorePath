@@ -1287,7 +1287,7 @@ RenderZone = function()
             local body = AcquireText(canvas, "GameFontHighlight")
             body:SetPoint("TOPLEFT", canvas, "TOPLEFT", PAD + 8, -top)
             body:SetWidth(width - 16)
-            body:SetText(lore.text)
+            body:SetText(ns.LinkPeople(lore.text, lore.people, ns.CanLink(canvas)))
             top = top + (body:GetStringHeight() or 0) + 8
             if more then
                 -- Names no quest, so it gives nothing away.
@@ -1766,6 +1766,13 @@ end
 
 -- Shows a quest in the window: switches to its zone, opens the storyline (or
 -- "Other quests") it belongs to, scrolls to it and highlights it for a moment.
+-- Opens a page in the main window, as picking it from the list does.
+function ns.OpenZone(zoneID)
+    if frame and zoneID then
+        SelectZone(zoneID)
+    end
+end
+
 function ns.FocusQuest(id)
     local q = id and ns.Quests[id]
     if not q or not frame then
@@ -2064,6 +2071,24 @@ local function CreateMainFrame()
     MakeScrollable(graphScroll, true)
     f.graphScroll = graphScroll
     f.canvas = canvas
+    -- Names in the About section's lore are links to their NPC's page (issue #5),
+    -- where the client lets a frame's text hold links.
+    if ns.CanLink(canvas) then
+        canvas:SetHyperlinksEnabled(true)
+        canvas:SetScript("OnHyperlinkClick", function(_, link)
+            local npcID = ns.LinkedNPC(link)
+            if npcID then
+                ns.ShowNPC(npcID)
+            end
+        end)
+        canvas:SetScript("OnHyperlinkEnter", function(self, link)
+            local npcID = ns.LinkedNPC(link)
+            if npcID then
+                ns.ShowNPCTooltip(self, npcID)
+            end
+        end)
+        canvas:SetScript("OnHyperlinkLeave", GameTooltip_Hide)
+    end
 
     -- Zone story: the About section's button, opening the zone's lore chapters
     -- (those you and your characters have unlocked) in the side panel.

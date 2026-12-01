@@ -1,4 +1,4 @@
-# Checks the Warcraft Wiki for changes to the articles LorePath's zone lore is
+# Checks the Warcraft Wiki for changes to the articles LorePath's zone and NPC lore is
 # written from, and for new WoW Forever articles (issue #5). If anything
 # changed, opens (or updates) a PR from the data/wiki-lore branch with the new
 # snapshots in tools/lore/wiki/ (so the diff is what changed on the wiki) and a
@@ -75,14 +75,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C "$SYNC_BRANCH"
           git add tools/lore/wiki
-          git commit -m "Update Warcraft Wiki snapshots for zone lore"
+          git commit -m "Update Warcraft Wiki snapshots for zone and NPC lore"
           # Rebuilt from the default branch on every run, so it always holds
           # exactly one snapshot commit on top of it.
           git push --force origin "$SYNC_BRANCH"
 
           body="$RUNNER_TEMP/body.md"
           {
-            echo "The Warcraft Wiki has changed since the last check. This PR updates the snapshots in \`tools/lore/wiki/\`, so its diff shows what changed in each article LorePath's zone lore is written from, and in the list of WoW Forever's own articles."
+            echo "The Warcraft Wiki has changed since the last check. This PR updates the snapshots in \`tools/lore/wiki/\`, so its diff shows what changed in each article LorePath's zone and NPC lore is written from, and in the list of WoW Forever's own articles."
             echo
             cat "$RUNNER_TEMP/report.md"
             echo
