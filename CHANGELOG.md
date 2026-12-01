@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.6.0-alpha1
+
+An early look at who's who: lore for the people and bosses of WoW Forever. Not yet checked in game, so links in the lore may show as plain text.
 
 - **Bosses:** every dungeon and raid's About section lists its bosses in order, each a link to their page: who they are and why they're there, and how they met their end once you've done the quest that sends you after them. 154 bosses have lore, and two of WoW Forever's own dungeons, Blackmaw Hold and Shaper's Terrace, now have their own summaries.
 - **Who's who:** the quest panel's quest giver is now a link to their page in the side panel: who they are, their story as you uncover it (chapters unlock as you finish quests, as zone lore does), their quests, and the pages whose lore mentions them. Names of people with lore are links in zone lore too. 39 story figures to start with, among them Thrall, Bolvar Fordragon, Sylvanas Windrunner and WoW Forever's own Skyborne leaders. Quest givers you haven't met yet are now named too.
