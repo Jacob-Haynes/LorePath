@@ -9,7 +9,7 @@ import sys
 from lupa import LuaRuntime
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", ".."))
-FILES = ["Data/Quests.lua", "Data/QuestNotes.lua", "Data/QuestStarts.lua", "Data/QuestText.lua", "Data/CommunityText.lua", "Data/BreadcrumbNPCs.lua", "Data/Attunements.lua", "Data/Lore.lua", "Core.lua", "UI.lua", "Detail.lua", "QuestLog.lua", "Share.lua", "Settings.lua", "Pins.lua", "Main.lua"]
+FILES = ["Data/Quests.lua", "Data/QuestNotes.lua", "Data/QuestStarts.lua", "Data/QuestText.lua", "Data/CommunityText.lua", "Data/BreadcrumbNPCs.lua", "Data/NPCNames.lua", "Data/Attunements.lua", "Data/Lore.lua", "Data/NPCLore.lua", "Core.lua", "UI.lua", "Detail.lua", "QuestLog.lua", "Share.lua", "Settings.lua", "Pins.lua", "Main.lua"]
 
 lua = LuaRuntime(unpack_returned_tuples=True)
 lua.execute("unpack = table.unpack")  # WoW runs Lua 5.1, which has a global unpack
@@ -795,14 +795,106 @@ check(ns.GetZoneLore("class") is None, "special pages have no lore")
 back_row = [r for r in zone_rows() if r["zoneID"] is not None and ns.GetMapName(r["zoneID"]) == zone_before_lore][0]
 back_row["__scripts"]["OnClick"](back_row)
 
+# --- NPC lore in game (issue #5): the quest giver's page, chapters, and links in lore ---
+MCBRIDE = 197
+saved_npc_lore, saved_zone_lore = ns.NPCLore, ns.ZoneLore[lore_zone]
+saved_char = (char["race"], char["class"], char["faction"], char["level"])
+char["race"], char["class"], char["faction"], char["level"] = 1, 1, "Alliance", 10  # a Human, for McBride's quests
+ns.RefreshPlayer()
+ns.NPCLore = lua.table_from({MCBRIDE: lua.table_from({
+    "name": "Marshal McBride", "title": "Marshal of Northshire", "articles": lua.table_from(["Marshal McBride"]),
+    "text": "The marshal keeps Northshire Abbey. He answers to Stormwind.",
+    "chapters": lua.table_from([lua.table_from({"after": 15, "articles": lua.table_from(["Investigate Echo Ridge"]),
+                                                "text": "Echo Ridge taught him to trust you."})])})})
+ns.ClearNPCIndex()
+char["completed"][15] = None
+ns.RefreshCompleted()
+g.C_TooltipInfo = None
+check(ns.NPCName(MCBRIDE) == "Marshal McBride" and ns.NPCName(823) == ns.NPCNames[823] and ns.NPCName(999999) is None,
+      "an NPC's name comes from their lore, else the shipped list of quest givers, when the client hasn't cached it")
+check(ns.GetNPCLore(MCBRIDE)["title"] == "Marshal of Northshire" and ns.GetNPCLore(1) is None, "NPC lore is found by NPC ID")
+ns.Toggle(True)
+ns.ShowDetail(7)
+def npc_links():
+    return [f for f in harness["all"].values() if f["npcID"] is not None and f.IsShown(f) and in_detail(f)]
+giver = [b for b in npc_links() if b["npcID"] == MCBRIDE]
+check(giver and "Quest giver: " in giver[0]["text"]["__text"] and "Marshal McBride" in giver[0]["text"]["__text"],
+      "the quest panel's quest giver is a link, named even when the client hasn't met them")
+check(panel_has("The marshal keeps Northshire Abbey.") and not panel_has("He answers to Stormwind."),
+      "and a quest giver with lore gets the first sentence of who they are")
+check("Marshal of Northshire" in tooltip_of(giver[0]) and "Click to read about them." in tooltip_of(giver[0]),
+      "hovering the name shows their title")
+giver[0]["__scripts"]["OnClick"](giver[0])
+check(ns.detailNPC == MCBRIDE and g.LorePathDetailFrame.titleText["__text"] == "Who's who", "clicking it opens their page in the panel")
+check(panel_has("Marshal McBride") and panel_has("Marshal of Northshire") and panel_has("He answers to Stormwind."),
+      "the page shows their name, title and who they are")
+check(not panel_has("Echo Ridge taught him") and panel_has("More of Marshal McBride's story to uncover."),
+      "a chapter stays hidden until its quest is done, with a hint that there's more")
+page_quests = {f["questID"] for f in harness["all"].values() if f["questID"] is not None and f["sub"] is None
+               and f.IsShown(f) and in_detail(f)}
+check({7, 15, 21} <= page_quests, f"the page lists the quests they give ({sorted(page_quests)[:6]})")
+char["completed"][15] = True
+ns.RefreshCompleted()
+ns.Refresh()
+check(panel_has("Echo Ridge taught him to trust you.") and not panel_has("story to uncover"),
+      "finishing the chapter's quest shows it on their page")
+char["completed"][15] = None
+ns.RefreshCompleted()
+ns.SetSetting("showSpoilers", True)
+ns.Refresh()
+check(panel_has("Echo Ridge taught him to trust you."), "Show spoilers shows every chapter")
+ns.SetSetting("showSpoilers", False)
+quest_row = [f for f in harness["all"].values() if f["questID"] == 21 and f["sub"] is None and f.IsShown(f) and in_detail(f)][0]
+quest_row["__scripts"]["OnClick"](quest_row)
+check(ns.detailQuest == 21 and ns.detailNPC is None and ns.focusedQuest == 21, "a quest on their page opens that quest")
+ns.ShowNPC(823)
+check(panel_has("LorePath has no lore about them yet.") and panel_has("Quests"),
+      "an NPC with no lore still has a page, listing their quests")
+
+# Links in lore text: the first mention of each person with lore.
+people = lua.table_from([lua.table_from([MCBRIDE, "Marshal McBride"])])
+linked = ns.LinkPeople("Marshal McBride sent word; Marshal McBride waits.", people, True)
+check(linked.count("|Hlorepath:npc:197|h") == 1 and linked.startswith("|cff8cc4ff|Hlorepath:npc:197|hMarshal McBride|h|r"),
+      "only the first mention of a person is a link")
+check(ns.LinkPeople("Marshal McBride sent word.", people, False) == "Marshal McBride sent word.",
+      "where the client can't show links, the text is plain")
+check(ns.LinkedNPC("lorepath:npc:197") == 197 and ns.LinkedNPC("item:5") is None, "a link names its NPC")
+nested = ns.LinkPeople("Warchief Thrall and Thrall.", lua.table_from([lua.table_from([MCBRIDE, "Warchief Thrall"]), lua.table_from([MCBRIDE, "Thrall"])]), True)
+check("|hWarchief Thrall|h|r" in nested and nested.count("|H") == 2,
+      "a name inside a link already made isn't linked again")
+check(not ns.CanLink(lua.table()) and ns.CanLink(frame["canvas"]), "links need a frame that can show them")
+ns.ZoneLore[lore_zone] = lua.table_from({"articles": lua.table_from(["Test Article"]),
+                                         "text": "Long ago, Marshal McBride held the abbey.", "people": people})
+ns.HideDetail()
+g.LorePathDB["collapsed"] = lua.table()
+ns.OpenZone(lore_zone)
+check(any("|Hlorepath:npc:197|hMarshal McBride|h" in t for t in canvas_texts()),
+      "a person in the About section's lore is a link")
+frame["canvas"]["__scripts"]["OnHyperlinkClick"](frame["canvas"], "lorepath:npc:197")
+check(ns.detailNPC == MCBRIDE, "clicking it opens their page")
+check(lore_zone in list(ns.NPCAppearsIn(MCBRIDE).values()) and panel_has("In the lore of"),
+      "their page lists the pages whose lore names them")
+zone_link = [f for f in harness["all"].values() if f["zone"] == lore_zone and f.IsShown(f) and in_detail(f)]
+check(len(zone_link) == 1, "with a link to each")
+ns.HideDetail()
+ns.NPCLore, ns.ZoneLore[lore_zone] = saved_npc_lore, saved_zone_lore
+char["race"], char["class"], char["faction"], char["level"] = saved_char
+ns.RefreshPlayer()
+ns.ClearNPCIndex()
+ns.ClearChapterIndex()
+ns.Refresh()
+back_row = [r for r in zone_rows() if r["zoneID"] is not None and ns.GetMapName(r["zoneID"]) == zone_before_lore][0]
+back_row["__scripts"]["OnClick"](back_row)
+
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import tempfile
 import wiki_lore
 with open(os.path.join(ROOT, "tools", "lore", "zones.txt"), encoding="utf-8") as f:
     lore_entries = wiki_lore.parse_zones(f.read())
+npc_entries = wiki_lore.read_npcs()
 with open(os.path.join(ROOT, "Data", "Lore.lua"), encoding="utf-8") as f:
-    check(f.read() == wiki_lore.render_lua(lore_entries),
-          "Data/Lore.lua is up to date with tools/lore/zones.txt (run tools/wiki_lore.py build)")
+    check(f.read() == wiki_lore.render_lua(lore_entries, npc_entries),
+          "Data/Lore.lua is up to date with tools/lore/zones.txt and npcs.txt (run tools/wiki_lore.py build)")
 check(all(rev for e in lore_entries if e["text"] for _, rev in e["sources"]),
       "every lore summary names its articles and the revisions it was written from")
 check("Data\\Lore.lua" in open(os.path.join(ROOT, "LorePath.toc")).read(), "the TOC loads Data/Lore.lua")
@@ -930,6 +1022,67 @@ check(not wiki_lore.chapter_problems(lore_entries, known_quests),
 
 check(wiki_lore.render_forever_list({"Forever zones": ["B", "A"]}).endswith("Forever zones: A\nForever zones: B\n"),
       "the Forever article list is sorted, so its diff shows only new articles")
+
+# --- NPC lore (issue #5): tools/lore/npcs.txt -> Data/NPCLore.lua, and links from zone lore ---
+with open(os.path.join(ROOT, "Data", "NPCLore.lua"), encoding="utf-8") as f:
+    check(f.read() == wiki_lore.render_npc_lua(npc_entries),
+          "Data/NPCLore.lua is up to date with tools/lore/npcs.txt (run tools/wiki_lore.py build)")
+check("Data\\NPCLore.lua" in open(os.path.join(ROOT, "LorePath.toc")).read()
+      and "Data\\NPCNames.lua" in open(os.path.join(ROOT, "LorePath.toc")).read(), "the TOC loads the NPC lore and names")
+check(all(rev for e in npc_entries if e["text"] for _, rev in e["sources"])
+      and all(wiki_lore.read_snapshot(t) for e in npc_entries for t, _ in e["sources"]),
+      "every NPC summary names its articles' revisions, and each has a snapshot")
+givers = {int(g) for g in re.findall(r"qg=(\d+)", open(os.path.join(ROOT, "Data", "Quests.lua")).read())}
+check(all(ns.NPCNames[i] == e["name"] for e in npc_entries for i in e["ids"] if i < 200000),
+      "every vanilla NPC with lore has the name pfQuest gives that ID (so the ID is right); WoW Forever's own aren't in pfQuest")
+check(not wiki_lore.unknown_chapters(npc_entries, known_quests) and not wiki_lore.chapter_problems(npc_entries, known_quests),
+      "every NPC chapter's quest is in Data/Quests.lua, and its quest article is its own")
+check(not wiki_lore.npc_problems(npc_entries), "every NPC entry's article is about them")
+npc_parsed = wiki_lore.parse_npcs("== 4949,99001 Thrall\ntitle: Warchief of the Horde\nalias: Warchief Thrall\n"
+                                  "source: Thrall @ 5\n\nThe warchief.\n\nafter 100 Some Quest\nsource: Some Quest @ 9\n\nLater.\n"
+                                  "== 1748 Highlord Bolvar Fordragon\nalias: Bolvar\nsource: Bolvar @ 1\n\nRegent; Thrall is far.\n")
+check(npc_parsed[0]["ids"] == [4949, 99001] and npc_parsed[0]["title"] == "Warchief of the Horde"
+      and npc_parsed[0]["aliases"] == ["Warchief Thrall"] and npc_parsed[0]["chapters"][0]["after"] == 100,
+      "npcs.txt entries can have several NPC IDs, a title, aliases and chapters")
+for bad, why in [("== 1 A\nsource: X @ 1\n\nT.\n== 1 B\nsource: Y @ 1\n\nT.\n", "two entries for one NPC"),
+                 ("== 1,2 A\nsource: X @ 1\n\nT.\n== 2 B\nsource: Y @ 1\n\nT.\n", "an NPC ID in two entries"),
+                 ("== 1\nsource: X @ 1\n\nT.\n", "an NPC with no name"), ("== 1 A\n\nT.\n", "no source"),
+                 ("== 1 A\nalias:\nsource: X @ 1\n\nT.\n", "an empty alias"), ("== x A\nsource: X @ 1\n", "a bad ID")]:
+    try:
+        wiki_lore.parse_npcs(bad)
+        refused = False
+    except SystemExit:
+        refused = True
+    check(refused, "npcs.txt refuses " + why)
+check(wiki_lore.find_people("Warchief Thrall met Bolvar. Thrall again; Thralls aren't him, nor Bolvarr.", npc_parsed)
+      == [(4949, "Warchief Thrall"), (1748, "Bolvar")],
+      "people in lore text: whole words, a longer name over a shorter one, each once, in order of first mention")
+npc_lua = wiki_lore.render_npc_lua(npc_parsed)
+check('[4949]={name="Thrall",title="Warchief of the Horde",ids={4949,99001},articles={"Thrall"},text="The warchief."' in npc_lua
+      and '[1748]={name="Highlord Bolvar Fordragon",articles={"Bolvar"},text="Regent; Thrall is far.",people={{4949,"Thrall"}}}' in npc_lua,
+      "Data/NPCLore.lua keeps each NPC's name, title, IDs, articles and the people their text mentions")
+check(',people={{4949,"Warchief Thrall"}}' in wiki_lore.render_lua(wiki_lore.parse_zones("== 7 Somewhere\nsource: Z @ 1\n\nWarchief Thrall came.\n"), npc_parsed),
+      "Data/Lore.lua records the NPCs a zone's text mentions, for links in game")
+check(wiki_lore.npcbox_id("{{Npcbox\n| name = X\n| id = 4949\n| image = {{a| id = 5}}\n}}") == 4949
+      and wiki_lore.npcbox_id("{{Npcbox\n| name = Thrall\n}}") is None and wiki_lore.npcbox_id("{{Questbox| id = 7}}") is None,
+      "an NPC article's ID is read from its own Npcbox field (a major figure's box has none)")
+with tempfile.TemporaryDirectory() as tmp:
+    saved_snapshots = wiki_lore.SNAPSHOTS
+    wiki_lore.SNAPSHOTS = tmp
+    try:
+        with open(wiki_lore.snapshot_path("Someone Else"), "w", encoding="utf-8") as f:
+            f.write(wiki_lore.render_snapshot("Someone Else", 3, "intro", "Text.", None, 555))
+        with open(wiki_lore.snapshot_path("Thrall"), "w", encoding="utf-8") as f:
+            f.write(wiki_lore.render_snapshot("Thrall", 5, "intro", "Text.", None, 777))
+        check(wiki_lore.read_snapshot("Someone Else")["npc"] == 555, "a snapshot keeps an NPC article's NPC ID")
+        wrong = wiki_lore.parse_npcs("== 4949 Thrall\nsource: Someone Else @ 3\n\nT.\n")
+        named = wiki_lore.parse_npcs("== 4949 Thrall\nsource: Thrall @ 5\n\nT.\n")
+        check(len(wiki_lore.npc_problems(wrong)) == 1 and not wiki_lore.npc_problems(named),
+              "the report finds an NPC entry whose article is someone else's; one named after them counts as theirs")
+        md, _ = wiki_lore.report(wrong, {}, quests=set())
+        check("### NPCs to check" in md and "Someone Else" in md, "and lists it")
+    finally:
+        wiki_lore.SNAPSHOTS = saved_snapshots
 
 ns.SetSetting("showLevels", False)
 # Level-locked tiles always show the level (it's why they're locked), so pick an open one.
@@ -3625,7 +3778,8 @@ def in_detail(f):
     return p is not None
 story_sources = [b for b in harness["all"].values() if b["articles"] is not None and b["text"] is not None
                  and b.IsShown(b) and in_detail(b)]
-check(keep["text"] in texts and texts.count("Lore") == 1 and len(story_sources) == 1
+keep_shown = ns.LinkPeople(keep["text"], keep["people"], True)  # as the panel shows it, names linked
+check(keep_shown in texts and texts.count("Lore") == 1 and len(story_sources) == 1
       and 'From the Warcraft Wiki articles "Bandarion Keep (quest)" and "Bandarion Keep" (CC BY-SA 4.0)' in tooltip_of(story_sources[0]),
       "Story so far shows the chapter after its finished quest, under Lore, with Sources to hover for its credit")
 def detail_order(wanted):
@@ -3639,8 +3793,8 @@ def detail_order(wanted):
         if p is not None:
             out.append(str(f["__text"]))
     return out
-order = detail_order((quest_name, "Lore", keep["text"]))
-check(order.index(quest_name) < order.index("Lore") < order.index(keep["text"]),
+order = detail_order((quest_name, "Lore", keep_shown))
+check(order.index(quest_name) < order.index("Lore") < order.index(keep_shown),
       "placed after the quest's own text: " + " / ".join(o[:20] for o in order))
 check(not any("Garek" in t for t in texts), "a chapter whose quest isn't done stays out of the story")
 ns.HideDetail()

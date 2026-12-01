@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Zone lore from the Warcraft Wiki (issue #5).
+"""Zone and NPC lore from the Warcraft Wiki (issue #5).
 
 The summaries LorePath shows at the top of a zone's page are written by hand in
-tools/lore/zones.txt, from one or more wiki articles each. Around that:
+tools/lore/zones.txt, and those for notable NPCs in tools/lore/npcs.txt, from
+one or more wiki articles each. Around that:
 
   python3 tools/wiki_lore.py fetch [--report FILE]
       Refreshes tools/lore/wiki/: a snapshot of the text of every article a
@@ -17,13 +18,19 @@ tools/lore/zones.txt, from one or more wiki articles each. Around that:
   python3 tools/wiki_lore.py status
       The same report from the committed snapshots, without fetching.
 
+  python3 tools/wiki_lore.py snapshot <title>...
+      Fetches just these articles' snapshots, to write a new summary from (a
+      full fetch reads every source). Prints each one's revision, for its
+      "source:" line, and its quest or NPC ID.
+
   python3 tools/wiki_lore.py build
-      Writes Data/Lore.lua from tools/lore/zones.txt. Entries with no text yet
-      are left out.
+      Writes Data/Lore.lua from tools/lore/zones.txt and Data/NPCLore.lua from
+      tools/lore/npcs.txt. Entries with no text yet are left out. Zone and NPC
+      text records the NPCs with lore it mentions (people), for links in game.
 
 The Warcraft Wiki's text is CC BY-SA 4.0, and so are summaries made from it:
-Data/Lore.lua says so in its header, and Data/WarcraftWiki-LICENSE.txt has
-the notice. LorePath's code stays MIT.
+Data/Lore.lua and Data/NPCLore.lua say so in their headers, and
+Data/WarcraftWiki-LICENSE.txt has the notice. LorePath's code stays MIT.
 
 zones.txt format: an entry starts with "== <map ID> <name>" (the name is for
 people), then one "source: <article title> @ <revision>" line for each article
@@ -38,6 +45,14 @@ name is for people), then its own "source:" lines and its text, as for an
 entry. Every chapter's quest must be in Data/Quests.lua; when one of its
 sources is the quest's own wiki article, fetch and status check that the
 article's quest ID is the chapter's.
+
+npcs.txt format: the same, but an entry starts with "== <NPC ID>[,<NPC ID>...]
+<name>" (one person can have several IDs, such as a version for each faction),
+and its header can also have a "title: <title>" line ("Warchief of the Horde")
+and "alias: <name>" lines, for other names the lore calls them by ("Bolvar").
+The name and aliases are how zone and NPC text is matched to them. When an
+entry's source is the NPC's own article, fetch and status check that the
+article's NPC ID is one of the entry's.
 """
 
 import json
@@ -51,9 +66,11 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ZONES = os.path.join(ROOT, "tools", "lore", "zones.txt")
+NPCS = os.path.join(ROOT, "tools", "lore", "npcs.txt")
 SNAPSHOTS = os.path.join(ROOT, "tools", "lore", "wiki")
 FOREVER_LIST = os.path.join(SNAPSHOTS, "_forever-articles.txt")
 OUT = os.path.join(ROOT, "Data", "Lore.lua")
+NPC_OUT = os.path.join(ROOT, "Data", "NPCLore.lua")
 QUESTS = os.path.join(ROOT, "Data", "Quests.lua")
 
 WIKI = "https://warcraft.wiki.gg"
@@ -88,16 +105,28 @@ def _paragraphs(body):
     return "\n\n".join(paragraphs)
 
 
-def _check_sources(part, label):
+def _check_sources(part, label, where="zones.txt"):
     if not part["sources"]:
-        raise SystemExit(f"zones.txt: {label} has no source")
+        raise SystemExit(f"{where}: {label} has no source")
     if part["text"] and any(rev is None for _, rev in part["sources"]):
-        raise SystemExit(f"zones.txt: {label} has text but a source with no revision")
+        raise SystemExit(f"{where}: {label} has text but a source with no revision")
 
 
 def parse_zones(text):
     """Entries in file order: {id, name, sources: [(title, revision or None)], text,
     chapters: [{after, name, sources, text}]}."""
+    return _parse(text, "zones.txt")
+
+
+def parse_npcs(text):
+    """npcs.txt entries, as parse_zones's plus ids (every NPC ID the person has;
+    id is the first), title (or "") and aliases (other names the lore uses)."""
+    return _parse(text, "npcs.txt")
+
+
+def _parse(text, where):
+    npc = where == "npcs.txt"
+    what = "NPC ID" if npc else "map ID"
     entries, entry, part, body = [], None, None, []
     in_header = False
 
@@ -112,16 +141,19 @@ def parse_zones(text):
             finish_part()
             parts = line[3:].split(None, 1)
             try:
-                map_id = int(parts[0])
+                # npcs.txt: one person can have several NPC IDs ("== 4949,23456 Thrall").
+                ids = [int(i) for i in parts[0].split(",")] if npc else [int(parts[0])]
             except (IndexError, ValueError):
-                raise SystemExit(f"zones.txt line {number}: expected '== <map ID> <name>'")
-            entry = {"id": map_id, "name": parts[1] if len(parts) > 1 else "", "sources": [], "chapters": []}
+                raise SystemExit(f"{where} line {number}: expected '== <{what}> <name>'")
+            entry = {"id": ids[0], "name": parts[1].strip() if len(parts) > 1 else "", "sources": [], "chapters": []}
+            if npc:
+                entry.update(ids=ids, title="", aliases=[])
             entries.append(entry)
             part, body, in_header = entry, [], True
             continue
         if entry is None:
             if line.strip():
-                raise SystemExit(f"zones.txt line {number}: text before the first entry")
+                raise SystemExit(f"{where} line {number}: text before the first entry")
             continue
         after = AFTER.match(line)
         if after:
@@ -130,35 +162,48 @@ def parse_zones(text):
             entry["chapters"].append(part)
             body, in_header = [], True
             continue
-        if in_header and line.startswith("source:"):
+        if in_header and npc and part is entry and (line.startswith("title:") or line.startswith("alias:")):
+            key, value = line.split(":", 1)
+            value = value.strip()
+            if not value:
+                raise SystemExit(f"{where} line {number}: '{key}:' needs a value")
+            if key == "title":
+                entry["title"] = value
+            else:
+                entry["aliases"].append(value)
+        elif in_header and line.startswith("source:"):
             value = line.split(":", 1)[1]
             title, _, revision = value.partition("@")
             title, revision = title.strip(), revision.strip()
             if not title:
-                raise SystemExit(f"zones.txt line {number}: a source needs an article title")
+                raise SystemExit(f"{where} line {number}: a source needs an article title")
             if revision and not revision.isdigit():
-                raise SystemExit(f"zones.txt line {number}: '{revision}' isn't a revision number")
+                raise SystemExit(f"{where} line {number}: '{revision}' isn't a revision number")
             part["sources"].append((title, int(revision) if revision else None))
         else:
             in_header = False
             body.append(line)
     finish_part()
 
+    noun = "NPC" if npc else "map"
     seen = set()
     for e in entries:
-        if e["id"] in seen:
-            raise SystemExit(f"zones.txt: map {e['id']} has two entries")
-        seen.add(e["id"])
-        _check_sources(e, f"map {e['id']} ({e['name']})")
+        for i in e.get("ids", [e["id"]]):
+            if i in seen:
+                raise SystemExit(f"{where}: {noun} {i} has two entries")
+            seen.add(i)
+        if npc and not e["name"]:
+            raise SystemExit(f"{where}: NPC {e['id']} needs a name")
+        _check_sources(e, f"{noun} {e['id']} ({e['name']})", where)
         quests = set()
         for c in e["chapters"]:
-            label = f"map {e['id']} ({e['name']}), the chapter after quest {c['after']}"
-            _check_sources(c, label)
+            label = f"{noun} {e['id']} ({e['name']}), the chapter after quest {c['after']}"
+            _check_sources(c, label, where)
             if c["after"] in quests:
-                raise SystemExit(f"zones.txt: map {e['id']} ({e['name']}) has two chapters after quest {c['after']}")
+                raise SystemExit(f"{where}: {noun} {e['id']} ({e['name']}) has two chapters after quest {c['after']}")
             quests.add(c["after"])
             if c["text"] and not e["text"]:
-                raise SystemExit(f"zones.txt: {label} has text but the zone has no summary to go under")
+                raise SystemExit(f"{where}: {label} has text but the {'NPC' if npc else 'zone'} has no summary to go under")
     return entries
 
 
@@ -191,11 +236,53 @@ def read_zones():
         return parse_zones(f.read())
 
 
+def read_npcs():
+    try:
+        with open(NPCS, encoding="utf-8") as f:
+            return parse_npcs(f.read())
+    except FileNotFoundError:
+        return []
+
+
+def read_all():
+    """zones.txt's entries, then npcs.txt's: everything with sources."""
+    return read_zones() + read_npcs()
+
+
+def find_people(text, npcs, skip=()):
+    """[(NPC ID, the words matched)] for each NPC entry the text mentions, by its
+    name or an alias as whole words, in order of first mention. A longer name
+    wins where two overlap ("Warchief Thrall" over "Thrall"), and an entry in
+    `skip` (an NPC's own text) isn't matched."""
+    found = []
+    for e in npcs:
+        if e["id"] in skip or not e["text"]:
+            continue
+        for name in [e["name"]] + e["aliases"]:
+            for m in re.finditer(r"(?<![\w'])" + re.escape(name) + r"(?![\w'])", text):
+                found.append((m.start(), m.end(), e["id"], m.group(0)))
+    found.sort(key=lambda f: (f[0], -(f[1] - f[0])))
+    taken, people, seen = [], [], set()
+    for start, end, npc_id, words in found:
+        if any(start < t_end and end > t_start for t_start, t_end in taken):
+            continue
+        taken.append((start, end))
+        if npc_id not in seen:
+            seen.add(npc_id)
+            people.append((npc_id, words))
+    return people
+
+
 def lua_string(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"'
 
 
-def render_lua(entries):
+def _people_lua(text, npcs, skip=()):
+    people = find_people(text, npcs, skip)
+    return ",people={" + ",".join(f"{{{i},{lua_string(w)}}}" for i, w in people) + "}" if people else ""
+
+
+def render_lua(entries, npcs=()):
     lines = [
         "-- Generated by tools/wiki_lore.py from tools/lore/zones.txt. Do not edit by hand.",
         "-- Zone lore summarised from the Warcraft Wiki (https://warcraft.wiki.gg), whose text is",
@@ -210,26 +297,63 @@ def render_lua(entries):
 
     for e in sorted((e for e in entries if e["text"]), key=lambda e: e["id"]):
         chapters = [c for c in e["chapters"] if c["text"]]
-        line = f"[{e['id']}]={{articles={articles(e)},text={lua_string(e['text'])}"
+        line = f"[{e['id']}]={{articles={articles(e)},text={lua_string(e['text'])}" + _people_lua(e["text"], npcs)
         if chapters:
             line += ",chapters={" + ",".join(
-                f"{{after={c['after']},articles={articles(c)},text={lua_string(c['text'])}}}" for c in chapters) + "}"
+                f"{{after={c['after']},articles={articles(c)},text={lua_string(c['text'])}"
+                + _people_lua(c["text"], npcs) + "}" for c in chapters) + "}"
+        lines.append(line + "},")
+    lines.append("}")
+    return "\n".join(lines) + "\n"
+
+
+def render_npc_lua(npcs):
+    """Data/NPCLore.lua: each NPC with text, keyed by its first ID (ids lists the
+    rest), with the people its own text mentions."""
+    lines = [
+        "-- Generated by tools/wiki_lore.py from tools/lore/npcs.txt. Do not edit by hand.",
+        "-- NPC lore summarised from the Warcraft Wiki (https://warcraft.wiki.gg), whose text is",
+        "-- CC BY-SA 4.0; these summaries are under the same licence (see Data/WarcraftWiki-LICENSE.txt).",
+        "-- Each entry names the articles it was summarised from; a chapter is shown once its quest",
+        "-- (after) is done.",
+        "local _, ns = ...",
+        "ns.NPCLore = {",
+    ]
+
+    def articles(part):
+        return "{" + ",".join(lua_string(title) for title, _ in part["sources"]) + "}"
+
+    for e in sorted((e for e in npcs if e["text"]), key=lambda e: e["id"]):
+        chapters = [c for c in e["chapters"] if c["text"]]
+        line = (f"[{e['id']}]={{name={lua_string(e['name'])}"
+                + (f",title={lua_string(e['title'])}" if e["title"] else "")
+                + (",ids={" + ",".join(str(i) for i in e["ids"]) + "}" if len(e["ids"]) > 1 else "")
+                + f",articles={articles(e)},text={lua_string(e['text'])}" + _people_lua(e["text"], npcs, {e["id"]}))
+        if chapters:
+            line += ",chapters={" + ",".join(
+                f"{{after={c['after']},articles={articles(c)},text={lua_string(c['text'])}"
+                + _people_lua(c["text"], npcs, {e["id"]}) + "}" for c in chapters) + "}"
         lines.append(line + "},")
     lines.append("}")
     return "\n".join(lines) + "\n"
 
 
 def build():
-    entries = read_zones()
-    unknown = unknown_chapters(entries, quest_ids())
+    entries, npcs = read_zones(), read_npcs()
+    unknown = unknown_chapters(entries + npcs, quest_ids())
     if unknown:
-        raise SystemExit("zones.txt: these chapters' quests aren't in Data/Quests.lua: " + ", ".join(
+        raise SystemExit("These chapters' quests aren't in Data/Quests.lua: " + ", ".join(
             f"{c['after']} {c['name']} ({e['name']})" for e, c in unknown))
     with open(OUT, "w", encoding="utf-8") as f:
-        f.write(render_lua(entries))
+        f.write(render_lua(entries, npcs))
     written = sum(1 for e in entries if e["text"])
     chapters = sum(1 for e in entries if e["text"] for c in e["chapters"] if c["text"])
     print(f"Wrote {OUT}: {written} of {len(entries)} zones have lore, with {chapters} chapters.")
+    with open(NPC_OUT, "w", encoding="utf-8") as f:
+        f.write(render_npc_lua(npcs))
+    written = sum(1 for e in npcs if e["text"])
+    chapters = sum(1 for e in npcs if e["text"] for c in e["chapters"] if c["text"])
+    print(f"Wrote {NPC_OUT}: {written} of {len(npcs)} NPCs have lore, with {chapters} chapters.")
 
 
 # ---------------------------------------------------------------------------
@@ -244,15 +368,16 @@ def article_url(title):
     return f"{WIKI}/wiki/{urllib.parse.quote(title.replace(' ', '_'))}"
 
 
-def render_snapshot(title, revision, part, text, quest=None):
-    quest_line = f"quest: {quest}\n" if quest else ""
-    return (f"title: {title}\nrevision: {revision}\npart: {part}\n{quest_line}url: {article_url(title)}\n\n"
+def render_snapshot(title, revision, part, text, quest=None, npc=None):
+    box_lines = (f"quest: {quest}\n" if quest else "") + (f"npc: {npc}\n" if npc else "")
+    return (f"title: {title}\nrevision: {revision}\npart: {part}\n{box_lines}url: {article_url(title)}\n\n"
             f"{text.strip()}\n")
 
 
 def read_snapshot(title):
-    """{title, revision, part, quest, text}, or None if there's no snapshot. quest is
-    the quest ID in a quest article's Questbox (None for other articles)."""
+    """{title, revision, part, quest, npc, text}, or None if there's no snapshot.
+    quest is the quest ID in a quest article's Questbox, npc the NPC ID in an NPC
+    article's Npcbox (None for other articles)."""
     try:
         with open(snapshot_path(title), encoding="utf-8") as f:
             content = f.read()
@@ -262,7 +387,7 @@ def read_snapshot(title):
     fields = dict(line.split(": ", 1) for line in head.splitlines() if ": " in line)
     return {"title": fields.get("title", title), "revision": int(fields.get("revision", 0)),
             "part": fields.get("part", ""), "quest": int(fields["quest"]) if fields.get("quest") else None,
-            "text": text.strip()}
+            "npc": int(fields["npc"]) if fields.get("npc") else None, "text": text.strip()}
 
 
 def read_forever_list():
@@ -363,7 +488,16 @@ def questbox_id(wikitext):
     """The quest ID in an article's Questbox (its "| id =" field), or None. The
     box may hold nested templates and multi-line lists ({{level|...}},
     {{plainlist|...}}), so it's found by matching braces, not by a pattern."""
-    start = re.search(r"\{\{\s*Questbox\b", wikitext, re.I)
+    return _infobox_id(wikitext, "Questbox")
+
+
+def npcbox_id(wikitext):
+    """The NPC ID in an article's Npcbox (its "| id =" field), or None."""
+    return _infobox_id(wikitext, "Npcbox")
+
+
+def _infobox_id(wikitext, box_name):
+    start = re.search(r"\{\{\s*" + box_name + r"\b", wikitext, re.I)
     if not start:
         return None
     depth, i = 0, start.start()
@@ -393,6 +527,12 @@ def questbox_id(wikitext):
 def fetch_quest_ids(titles):
     """{asked title: quest ID} for the titles that are quest articles (a Questbox
     with an id). TextExtracts drops the infobox, so this reads the wikitext."""
+    return {t: ids["quest"] for t, ids in fetch_box_ids(titles).items() if ids["quest"]}
+
+
+def fetch_box_ids(titles):
+    """{asked title: {"quest": ID or None, "npc": ID or None}} from each article's
+    Questbox and Npcbox, for the titles that have either."""
     ids = {}
     for start in range(0, len(titles), BATCH):
         batch = titles[start:start + BATCH]
@@ -410,9 +550,10 @@ def fetch_quest_ids(titles):
             page = found.get(title)
             if not page or not page.get("revisions"):
                 continue
-            quest = questbox_id(page["revisions"][0]["slots"]["main"].get("content", ""))
-            if quest:
-                ids[asked] = quest
+            wikitext = page["revisions"][0]["slots"]["main"].get("content", "")
+            quest, npc = questbox_id(wikitext), npcbox_id(wikitext)
+            if quest or npc:
+                ids[asked] = {"quest": quest, "npc": npc}
     return ids
 
 
@@ -449,6 +590,28 @@ def chapter_problems(entries, quests):
     return problems
 
 
+def npc_problems(entries):
+    """(entry, what's wrong) for NPC entries whose NPC-article sources are all
+    about someone else (an article named after the NPC counts as theirs). Only
+    an Npcbox with its own id field says whose it is: a major figure's box has
+    none, their IDs being listed per expansion further down."""
+    problems = []
+    for e in entries:
+        if "ids" not in e:
+            continue
+        ids = {}
+        for title, _ in e["sources"]:
+            snap = read_snapshot(title)
+            if snap and snap["npc"]:
+                ids[title] = snap["npc"]
+        names = {n.lower() for n in [e["name"]] + e["aliases"]}
+        named = {re.sub(r"\s*\([^)]*\)$", "", t).lower() for t in ids} & names
+        if ids and not set(e["ids"]) & set(ids.values()) and not named:
+            articles = ", ".join(f"[{t}]({article_url(t)}) is NPC {n}" for t, n in ids.items())
+            problems.append((e, f"doesn't match its NPC article: {articles}"))
+    return problems
+
+
 def report(entries, forever_lists, new_forever=None, missing=(), quests=None):
     """Markdown: what needs a look, from the committed (or just fetched) snapshots."""
     out = []
@@ -463,8 +626,8 @@ def report(entries, forever_lists, new_forever=None, missing=(), quests=None):
     out.append("### Summaries to update")
     if stale:
         out.append("Their articles' text has changed since they were written. Update the summary in "
-                   "`tools/lore/zones.txt`, set the source's revision to the new one, and run "
-                   "`python3 tools/wiki_lore.py build`.")
+                   "`tools/lore/zones.txt` (zones) or `tools/lore/npcs.txt` (NPCs), set the source's revision "
+                   "to the new one, and run `python3 tools/wiki_lore.py build`.")
         out.append("")
         for e, title, old, new in stale:
             out.append(f"- **{e['name']}** ({e['id']}): [{title}]({article_url(title)}), "
@@ -477,15 +640,26 @@ def report(entries, forever_lists, new_forever=None, missing=(), quests=None):
     if problems:
         out.append("### Chapters to check")
         out.append("A chapter is shown once its `after` quest is done, so that quest must be the one its story "
-                   "comes from, and one LorePath knows. Fix the quest ID in `tools/lore/zones.txt` (or the source).")
+                   "comes from, and one LorePath knows. Fix the quest ID in `tools/lore/zones.txt` or "
+                   "`tools/lore/npcs.txt` (or the source).")
         out.append("")
         for e, c, why in problems:
             out.append(f"- **{e['name']}** ({e['id']}): the chapter after {c['after']} {c['name']} {why}")
         out.append("")
 
+    people = npc_problems(entries)
+    if people:
+        out.append("### NPCs to check")
+        out.append("An NPC entry's article should be about that NPC. Fix the NPC ID in `tools/lore/npcs.txt` "
+                   "(or the source).")
+        out.append("")
+        for e, why in people:
+            out.append(f"- **{e['name']}** ({e['id']}) {why}")
+        out.append("")
+
     if missing:
         out.append("### Sources that weren't found")
-        out.append("Renamed or deleted on the wiki? Fix the title in `tools/lore/zones.txt`.")
+        out.append("Renamed or deleted on the wiki? Fix the title in `tools/lore/zones.txt` or `tools/lore/npcs.txt`.")
         out.append("")
         out += [f"- {title}" for title in missing]
         out.append("")
@@ -510,13 +684,16 @@ def report(entries, forever_lists, new_forever=None, missing=(), quests=None):
         out.append("")
 
     pages = lore_pages()
-    with_text = {e["id"] for e in entries if e["text"]}
+    with_text = {e["id"] for e in entries if e["text"] and "ids" not in e}
     out.append(f"{len(pages & with_text)} of LorePath's {len(pages)} zone, dungeon and raid pages have a summary.")
+    npcs = [e for e in entries if "ids" in e and e["text"]]
+    if npcs:
+        out.append(f"{len(npcs)} NPCs have lore.")
     return "\n".join(out) + "\n", stale
 
 
 def fetch(report_file):
-    entries = read_zones()
+    entries = read_all()
     os.makedirs(SNAPSHOTS, exist_ok=True)
 
     old_lists = read_forever_list()
@@ -529,31 +706,7 @@ def fetch(report_file):
     forever = {t for titles in lists.values() for t in titles}
 
     titles = sorted({title for title, _, _, _ in all_sources(entries)})
-    # Forever quest articles a summary uses aren't in the watched categories.
-    forever |= {t for t in titles if "(Forever)" in t}
-    forever |= set(fetch_forever_members(titles))
-    # Chapters' sources: which are quest articles, and for which quest. A quest
-    # article is kept whole: its story is under its Objectives and Description.
-    chapter_titles = sorted({title for title, _, _, c in all_sources(entries) if c})
-    quest_of = fetch_quest_ids(chapter_titles)
-    pages = fetch_pages(titles, forever | set(quest_of))
-    changed = 0
-    for title in titles:
-        page = pages.get(title)
-        if not page:
-            continue
-        old = read_snapshot(title)
-        # Keep the snapshot (and its revision) unless the text itself changed,
-        # so edits elsewhere in a long article don't show up as changes.
-        quest = quest_of.get(title)
-        if old and old["text"] == page["text"].strip() and old["part"] == page["part"]:
-            if old["quest"] != quest:
-                with open(snapshot_path(title), "w", encoding="utf-8") as f:
-                    f.write(render_snapshot(title, old["revision"], old["part"], old["text"], quest))
-            continue
-        with open(snapshot_path(title), "w", encoding="utf-8") as f:
-            f.write(render_snapshot(title, page["revision"], page["part"], page["text"], quest))
-        changed += 1
+    pages, changed = snapshot_titles(titles, entries, forever)
     missing = [t for t in titles if t not in pages]
 
     text, stale = report(entries, lists, new_forever, missing)
@@ -564,6 +717,53 @@ def fetch(report_file):
             f.write(text)
     else:
         print(text)
+
+
+def snapshot_titles(titles, entries, forever=frozenset()):
+    """Fetch these titles and write their snapshots: ({title: page} found, how many
+    changed). Kept whole: Forever articles and quest articles (their story is under
+    Objectives and Description). Others keep their opening section: for an NPC
+    that's who they are, and a big figure's article runs through every expansion."""
+    forever = set(forever) | {t for t in titles if "(Forever)" in t}
+    forever |= set(fetch_forever_members(titles))
+    # Chapters' and NPCs' sources: which are quest or NPC articles, and whose.
+    boxed = sorted({title for title, _, e, c in all_sources(entries) if c or "ids" in e} & set(titles))
+    box_of = fetch_box_ids(boxed)
+    pages = fetch_pages(titles, forever | {t for t, ids in box_of.items() if ids["quest"]})
+    changed = 0
+    for title in titles:
+        page = pages.get(title)
+        if not page:
+            continue
+        old = read_snapshot(title)
+        ids = box_of.get(title, {})
+        quest, npc = ids.get("quest"), ids.get("npc")
+        # Keep the snapshot (and its revision) unless the text itself changed,
+        # so edits elsewhere in a long article don't show up as changes.
+        if old and old["text"] == page["text"].strip() and old["part"] == page["part"]:
+            if old["quest"] != quest or old["npc"] != npc:
+                with open(snapshot_path(title), "w", encoding="utf-8") as f:
+                    f.write(render_snapshot(title, old["revision"], old["part"], old["text"], quest, npc))
+            continue
+        with open(snapshot_path(title), "w", encoding="utf-8") as f:
+            f.write(render_snapshot(title, page["revision"], page["part"], page["text"], quest, npc))
+        changed += 1
+    return pages, changed
+
+
+def snapshot(titles):
+    """Fetch just these articles' snapshots, to write a new summary from: a full
+    fetch reads every source, which takes a while."""
+    os.makedirs(SNAPSHOTS, exist_ok=True)
+    pages, changed = snapshot_titles(sorted(set(titles)), read_all())
+    for title in sorted(set(titles)):
+        page = pages.get(title)
+        snap = read_snapshot(title)
+        if not page or not snap:
+            print(f"{title}: not found on the wiki")
+            continue
+        boxes = "".join(f", {k} {snap[k]}" for k in ("quest", "npc") if snap[k])
+        print(f"{title}: revision {snap['revision']} ({snap['part']}{boxes}) in {os.path.relpath(snapshot_path(title), ROOT)}")
 
 
 def fetch_forever_members(titles):
@@ -580,7 +780,7 @@ def fetch_forever_members(titles):
 
 
 def status():
-    text, _ = report(read_zones(), read_forever_list())
+    text, _ = report(read_all(), read_forever_list())
     print(text)
 
 
@@ -592,6 +792,8 @@ def main(argv):
         status()
     elif args[:1] == ["fetch"] and (len(args) == 1 or (len(args) == 3 and args[1] == "--report")):
         fetch(args[2] if len(args) == 3 else None)
+    elif args[:1] == ["snapshot"] and len(args) > 1:
+        snapshot(args[1:])
     else:
         print(__doc__)
         return 2

@@ -1,0 +1,6 @@
+title: Gadrin
+revision: 6948347
+part: intro
+url: https://warcraft.wiki.gg/wiki/Gadrin
+
+Master Gadrin is a an elderly jungle troll of the Darkspear tribe located in Sen'jin Village in Durotar. Bom'bay is his assistant.

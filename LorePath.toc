@@ -15,8 +15,10 @@ Data\QuestStarts.lua
 Data\QuestText.lua
 Data\CommunityText.lua
 Data\BreadcrumbNPCs.lua
+Data\NPCNames.lua
 Data\Attunements.lua
 Data\Lore.lua
+Data\NPCLore.lua
 Core.lua
 UI.lua
 Detail.lua

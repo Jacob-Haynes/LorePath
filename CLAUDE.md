@@ -39,3 +39,4 @@ All checked in game. The client is mainline-based, but don't assume retail behav
 - **Slash commands:** only `/lp`, `/lp config` and `/lp share`. Don't add commands; anything a player needs gets a button or a setting, and debugging aids stay out of the shipped addon.
 - **CurseForge page:** `media/curseforge-description.md` isn't uploaded automatically; when it changes, it's pasted into the project page by hand.
 - **English only:** LorePath supports English clients; data files carry English names.
+- **NPC lore** (`tools/lore/npcs.txt`) follows `zones.txt`'s writing rules. Check quest text and NPC facts on Wowhead's Forever database; write only from the cited wiki articles.

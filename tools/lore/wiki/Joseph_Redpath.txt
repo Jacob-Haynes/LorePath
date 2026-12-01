@@ -1,0 +1,6 @@
+title: Joseph Redpath
+revision: 6853332
+part: intro
+url: https://warcraft.wiki.gg/wiki/Joseph_Redpath
+
+Joseph Redpath is a human ghost found in Darrowshire in the Eastern Plaguelands.

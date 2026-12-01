@@ -1,0 +1,6 @@
+title: Magatha Grimtotem
+revision: 6988570
+part: intro
+url: https://warcraft.wiki.gg/wiki/Magatha_Grimtotem
+
+Magatha Grimtotem is the elder crone and matriarch of the once-mighty Grimtotem tribe. A powerful shaman and cunning leader, Magatha was the chief rival to High Chieftain Cairne Bloodhoof for the leadership of all tauren. When she found she could not remove Cairne politically, Magatha turned to treachery. After engineering Cairne's death and briefly taking control of Thunder Bluff, Magatha and her Grimtotem were defeated by an army raised by Cairne's son Baine, and Magatha was exiled (along with any who chose to remain with her) by the new High Chieftain.
