@@ -1,0 +1,6 @@
+title: Targorr the Dread
+revision: 6952011
+part: intro
+url: https://warcraft.wiki.gg/wiki/Targorr_the_Dread
+
+Targorr the Dread was an orc mini-boss located in the Stormwind Stockade prior to the Cataclysm. He dual wielded and combined with thrash (which grants two extra attacks) could do rather impressive damage quickly.

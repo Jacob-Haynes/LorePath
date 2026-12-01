@@ -1,0 +1,6 @@
+title: Theka the Martyr
+revision: 6992416
+part: intro
+url: https://warcraft.wiki.gg/wiki/Theka_the_Martyr
+
+Theka the Martyr is an elite undead sand troll mini-boss found in Zul'Farrak. A historical figure in Sandfury society who sacrificed himself for the benefit of his people, those who persecuted him were forever cursed into the form of scarabs. Yeh'kinya wants the tablet that Theka possesses.

@@ -1,0 +1,51 @@
+title: Essence of Seeping Slimes
+revision: 6989962
+part: whole
+quest: 97049
+url: https://warcraft.wiki.gg/wiki/Essence_of_Seeping_Slimes
+
+== Objectives ==
+Gather 8 Seeping Slime Essence in the Shaper's Terrace.
+
+Seeping Slime Essence (8)
+
+
+== Description ==
+If you're headed into Shaper's Terrace, I would ask a favor of you.
+There are reports of slimes that live in the pools by the colorless Achromatic Crystal. I believe their essence could be of use in my experiments, and would like you to bring me some samples for study.
+I will make it worth your while.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Slime-Resistant Shroud]
+ [Reinforced Muck Protectors]
+You will also receive:
+
+90
+17,650 XP
++100 reputation with Undercity
++50 reputation with Orgrimmar
+
+
+== Progress ==
+Hello, can I help you?
+Oh, yes, <name>. Have you collected the Seeping Slime Essence I asked about?
+
+
+== Completion ==
+Mmm, how interesting! It seems to have some kind of rejuvenating effect even on rotted skin. It appears to make the skin look less withered or aged. It obviously does not change the rotted nature but this is still quite noteworthy.
+I will need to inform my colleagues right away!
+Oh, yes. Here is your coin, now be on your way. I have experiments to run.
+<Chemist Fuely makes a dismissive motion with his hand as he turns back to his experiments.>
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

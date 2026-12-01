@@ -1,0 +1,57 @@
+title: A Taste of Flame (3)
+revision: 6848909
+part: whole
+quest: 4024
+url: https://warcraft.wiki.gg/wiki/A_Taste_of_Flame_%283%29
+
+== Objectives ==
+Travel to Blackrock Depths and slay Bael'Gar.
+You only know that the giant resides inside Blackrock Depths. Remember to use the Altered  [Black Dragonflight Molt] on Bael'Gar's remains to capture the Fiery Essence.
+Return the Encased Fiery Essence to Cyrus Therepentous.
+
+ [Encased Fiery Essence]
+ [Altered Black Dragonflight Molt] (provided)
+
+
+== Description ==
+I wish to taste the searing flames of the mountain of fire. To let the molten fires of Blackrock cascade across my being. That essence, that searing heat, it is what I crave.
+Bael'Gar resides in the Depths of Blackrock: A being of pure flame, born of the fires of Ragnaros. Slay Bael'Gar and from his smoldering remains bring for me a piece of his inner fire.
+Use the molt on his remains to safely extract the inner flame.
+Succeed and be rewarded.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Shaleskin Cape]
+ [Wyrmhide Spaulders]
+ [Valconian Sash]
+You will also receive:
+
+2 65
+6200 XP (or 37 50 at max level)
+
+
+== Progress ==
+Has the giant been felled?
+
+
+== Completion ==
+<Cyrus snatches the fiery essence from your hands.>
+YES!
+Take your prize and be gone. Leave my sight at once!
+
+
+== Progression ==
+ [54] A Taste of Flame or  [54] A Taste of Flame
+ [58D] A Taste of Flame
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

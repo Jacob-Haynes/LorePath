@@ -1,0 +1,6 @@
+title: Lord Incendius
+revision: 6962654
+part: intro
+url: https://warcraft.wiki.gg/wiki/Lord_Incendius
+
+Lord Incendius is a fire elemental who guards the Black Anvil in Shadowforge City in Blackrock Depths.

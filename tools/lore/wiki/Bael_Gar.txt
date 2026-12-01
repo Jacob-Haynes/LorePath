@@ -1,0 +1,6 @@
+title: Bael'Gar
+revision: 6964435
+part: intro
+url: https://warcraft.wiki.gg/wiki/Bael%27Gar
+
+Bael'Gar is a molten giant mini-boss found in Blackrock Depths at one end of the Dark Iron Highway. Tinkee Steamboil wants Bael'gar dead.

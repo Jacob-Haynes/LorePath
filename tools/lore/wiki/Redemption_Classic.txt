@@ -1,6 +1,7 @@
 title: Redemption (Classic)
 revision: 5639135
 part: whole
+quest: 5742
 url: https://warcraft.wiki.gg/wiki/Redemption_%28Classic%29
 
 == Objectives ==

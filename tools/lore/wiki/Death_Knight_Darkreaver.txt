@@ -1,0 +1,6 @@
+title: Death Knight Darkreaver
+revision: 6979449
+part: intro
+url: https://warcraft.wiki.gg/wiki/Death_Knight_Darkreaver
+
+Death Knight Darkreaver was a death knight that lorded over the Great Ossuary in Scholomance. He spawned after the accursed spirits summoned by the  [Divination Scryer] were defeated.

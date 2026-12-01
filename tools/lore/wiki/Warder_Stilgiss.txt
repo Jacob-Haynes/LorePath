@@ -1,0 +1,7 @@
+title: Warder Stilgiss
+revision: 6963353
+part: intro
+url: https://warcraft.wiki.gg/wiki/Warder_Stilgiss
+
+Warder Stilgiss is a rare mob Dark Iron dwarf mini-boss found in the Black Vault in Blackrock Depths, with his pet darkhound, Verek. He appears on the threshold of the coffer room. If he is not there, there will be three dwarf guards instead.
+Unlike most of the other demon dogs in Blackrock Depths, Verek is *not* particularly sensitive to stealthed characters. On stealth runs, this duo is easy to distract and sneak by. Once past, you can pull them into the coffer room and kill them. The dog is stunnable, Stilgiss is not. The icon is still rare, even though it isn't anymore.

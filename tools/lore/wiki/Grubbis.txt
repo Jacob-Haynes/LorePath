@@ -1,0 +1,6 @@
+title: Grubbis
+revision: 6952339
+part: intro
+url: https://warcraft.wiki.gg/wiki/Grubbis
+
+Grubbis is an elite trogg found in Gnomeregan. He is accompanied by his pet basilisk, Chomper. Grubbis and Chomper spawn near the end of Blastmaster Emi Shortfuse's event.

@@ -1,0 +1,6 @@
+title: Prince Tortheldrin
+revision: 6988466
+part: intro
+url: https://warcraft.wiki.gg/wiki/Prince_Tortheldrin
+
+Prince Tortheldrin (/tɔːrˈθɛldrɪn/ tor-THELL-drihn) is an elite night elf found in the Capital Gardens of Dire Maul. He is initially friendly, but turns hostile upon the death of Immol'thar.

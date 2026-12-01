@@ -1,0 +1,6 @@
+title: Tendris Warpwood
+revision: 6898164
+part: intro
+url: https://warcraft.wiki.gg/wiki/Tendris_Warpwood
+
+Tendris Warpwood is an elite corrupted ancient that resides in the Capital Gardens of Dire Maul. He is holding prisoner an Ancient Equine Spirit that can only be released with his death.

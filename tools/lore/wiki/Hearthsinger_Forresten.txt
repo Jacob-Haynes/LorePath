@@ -1,0 +1,6 @@
+title: Hearthsinger Forresten
+revision: 6724326
+part: intro
+url: https://warcraft.wiki.gg/wiki/Hearthsinger_Forresten
+
+Hearthsinger Forresten is an elite rare ghost located in Stratholme, in between the Main Gate and Service Entrance sides. He is the ghost of a traveling musician and is best known for dropping  [Piccolo of the Flaming Fire], a toy which causes nearby allies to dance.

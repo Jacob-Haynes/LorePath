@@ -1,0 +1,55 @@
+title: Mapping the Way Forward
+revision: 6989649
+part: whole
+quest: 95925
+url: https://warcraft.wiki.gg/wiki/Mapping_the_Way_Forward
+
+== Objectives ==
+Find Interesting Landmarks in Shaper's Terrace and fill out the explorer's map at each.
+
+Pillar of Assimilation
+The Achromatic Crystal
+The Western Gates
+The Regrowth Vestibule
+The Unearthed Stone Watcher
+Explorers' League Cartographer's Kit (provided)
+
+
+== Description ==
+<Class>, we've made the discovery of a lifetime! I can't believe it; the ruins in Un'Goro are open!
+We've already sent a team but they have encountered... trouble. If you're headed in there anyway would ya be able to finish this map?
+It sounds like there's an Achromatic Crystal in there and an unearthed watcher somewhere near a giant Western Gate that sounds interesting.
+The other landmarks that would be helpful are the Pillar of Assimilation, the Western Gate and the Regrowth Vestibule.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Crystal-Infused Cleaver]
+ [Beastslayer's Trident]
+ [Faintly Glowing Orb]
+You will also receive:
+
+17,650 XP
++100 reputation with Ironforge
++50 reputation with Stormwind
+
+
+== Progress ==
+Hello, <class>! Have you finished the map of Shaper's Terrace? It would greatly help the team when they try to go back in when it's safer.
+
+
+== Completion ==
+Ye did it! Oh, this is going to be incredible. I need to talk to the other explorers immediately!
+These drawings aren't half bad either! Ha!
+Maybe I should hire ye as a cartographer for our next expedition. What do you say?
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

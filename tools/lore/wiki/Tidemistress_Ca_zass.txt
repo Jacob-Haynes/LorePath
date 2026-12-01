@@ -1,0 +1,29 @@
+title: Tidemistress Ca'zass
+revision: 6991381
+part: whole
+url: https://warcraft.wiki.gg/wiki/Tidemistress_Ca%27zass
+
+Tidemistress Ca'zass is a naga boss found in the Alcaz Prison instance. She is accompanied by two Strashaz Enchantresses.
+
+
+== Abilities ==
+ Blizzard — The caster calls down a blizzard that lasts for 10 sec that inflicts 258 Frost damage every 3 sec to all enemies in the area and reduces their movement speed by 50%.
+ Frost Nova — Inflicts Frost damage to nearby enemies, immobilizing them for up to 8 sec.
+ Frostbolt Volley — Inflicts X to Y Frost damage to nearby enemies, reducing their movement speed by 50% for 8 sec.
+
+
+== Loot ==
+
+
+== Objective of ==
+Drops  [Ca'zass's Head] for  [53D] A Bit of Wet Work and  [53D] A Little Payback.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

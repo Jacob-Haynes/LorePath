@@ -1,0 +1,7 @@
+title: Urok Doomhowl
+revision: 6974584
+part: intro
+url: https://warcraft.wiki.gg/wiki/Urok_Doomhowl
+
+Urok Doomhowl is an ogre mini-boss summoned in Hordemar City in Lower Blackrock Spire.
+Urok cursed Warosh and stole his mojo.

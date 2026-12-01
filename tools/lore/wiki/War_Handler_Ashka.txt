@@ -1,0 +1,25 @@
+title: War Handler Ashka
+revision: 6989347
+part: whole
+url: https://warcraft.wiki.gg/wiki/War_Handler_Ashka
+
+War Handler Ashka is an orc boss found in the Krol'dok Stronghold instance. She is accompanied by her pets Snarlfang and Terrorhowl.
+
+
+== Abilities ==
+ Battle Shout — Increases the melee attack power of nearby party members by 4 for 2 min.
+ Command: Kill! — Commands Snarlfang and Terrorhowl to attack a random enemy for 10 sec.
+ Strike — Strikes at an enemy, inflicting weapon damage plus 8.
+
+
+== Loot ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,7 @@
+title: Alzzin the Wildshaper
+revision: 6988462
+part: intro
+url: https://warcraft.wiki.gg/wiki/Alzzin_the_Wildshaper
+
+Alzzin the Wildshaper is a satyr found in the Warpwood Quarter of Dire Maul. He is the final boss of the wing. Old Ironbark opens the door to access Alzzin.
+The  [Felvine Shard] is located behind him. It is not required to have the quest  [15-30D] Shards of the Felvine to pick up the shards.

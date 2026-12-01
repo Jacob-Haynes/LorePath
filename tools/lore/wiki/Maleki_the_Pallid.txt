@@ -1,0 +1,6 @@
+title: Maleki the Pallid
+revision: 6783425
+part: intro
+url: https://warcraft.wiki.gg/wiki/Maleki_the_Pallid
+
+Maleki the Pallid is a boss in the Stratholme Service Entrance wing.  Maleki is a mortal human adept at Frost and Shadow magic.

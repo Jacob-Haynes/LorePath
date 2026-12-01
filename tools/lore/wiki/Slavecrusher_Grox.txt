@@ -1,0 +1,25 @@
+title: Slavecrusher Grox
+revision: 6989340
+part: whole
+url: https://warcraft.wiki.gg/wiki/Slavecrusher_Grox
+
+Slavecrusher Grox is an ogre, and the first boss of the Krol'dok Stronghold instance.
+
+
+== Abilities ==
+ Bloodlust — Increases an ally's attack speed by 30% for 30 sec.
+ Force Compliance — Calls nearby Redridge Prisoners to assist the caster.
+ Knockdown — Inflicts 60 to 80 damage to an enemy, stunning it for 2 sec.
+
+
+== Loot ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

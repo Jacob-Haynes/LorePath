@@ -1289,6 +1289,15 @@ RenderZone = function()
             body:SetWidth(width - 16)
             body:SetText(ns.LinkPeople(lore.text, lore.people, ns.CanLink(canvas)))
             top = top + (body:GetStringHeight() or 0) + 8
+            -- A dungeon's or raid's bosses, in order, each a link to their page.
+            local bosses = ns.BossesLine(selectedZone, ns.CanLink(canvas))
+            if bosses then
+                local line = AcquireText(canvas, "GameFontHighlightSmall")
+                line:SetPoint("TOPLEFT", canvas, "TOPLEFT", PAD + 8, -top)
+                line:SetWidth(width - 16)
+                line:SetText(bosses)
+                top = top + (line:GetStringHeight() or 0) + 8
+            end
             if more then
                 -- Names no quest, so it gives nothing away.
                 local hint = AcquireText(canvas, "GameFontNormalSmall")

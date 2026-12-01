@@ -1,0 +1,7 @@
+title: Revelosh
+revision: 6375000
+part: intro
+url: https://warcraft.wiki.gg/wiki/Revelosh
+
+Revelosh is a trogg found in the Hall of the Keepers in Uldaman.
+He carries  [The Shaft of Tsol], half of the  [Staff of Prehistoria] needed to summon Ironaya. The other half, the  [Gni'kiv Medallion], is in Baelog's Chest.

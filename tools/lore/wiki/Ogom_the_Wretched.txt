@@ -1,0 +1,7 @@
+title: Ogom the Wretched
+revision: 6972715
+part: intro
+url: https://warcraft.wiki.gg/wiki/Ogom_the_Wretched
+
+Ogom the Wretched is an undead jungle troll mini-boss found in the Temple of Atal'Hakkar.
+Ogom assists Jammal'an the Prophet.

@@ -1,0 +1,6 @@
+title: The Unforgiven
+revision: 6668629
+part: intro
+url: https://warcraft.wiki.gg/wiki/The_Unforgiven
+
+The Unforgiven (known in life as Lylia) is an elite wraith located in Market Row in Stratholme.

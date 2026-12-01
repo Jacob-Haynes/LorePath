@@ -1,0 +1,50 @@
+title: Pusillin and the Elder Azj'Tordin
+revision: 6708257
+part: whole
+quest: 7441
+url: https://warcraft.wiki.gg/wiki/Pusillin_and_the_Elder_Azj%27Tordin
+
+== Objectives ==
+Travel to Dire Maul and locate the Imp, Pusillin. Convince Pusillin to give you Azj'Tordin's Book of Incantations through any means necessary.
+Return to Azj'Tordin at the Lariss Pavilion in Feralas should you recover the Book of Incantations.
+
+ [Book of Incantations]
+
+
+== Description ==
+I had let my guard down for only one moment, stranger. In my haste to escape the grip of the fallen Prince, I was robbed. A most foul demon, the imp Pusillin, pilfered my book of incantations and the key to the once great halls of Eldre'Thalas.
+I no longer hold interest in the key, as I have exchanged my immortality for freedom, but I desperately need my book of incantations.
+Find the imp, Pusillin, and recover my book.
+Search the Warpwood Quarter of Dire Maul for Pusillin.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Spry Boots]
+ [Sprinter's Sword]
+You will also receive: 1 75
+
+
+== Progress ==
+I regret nothing, stranger. The Queen has long since passed. The works of the Shen'Dralar have been marred by the madness of Prince Tortheldrin. I seek only freedom... Escape...
+
+
+== Completion ==
+You have found it! A curse upon that miserable imp. Alas, my material possessions are meager at best. You may choose from what I have to offer.
+
+
+== Notes ==
+Most players know Pusillin as the annoying Imp that has the  [Crescent Key]. Simply kill Pusillin to get the  [Book of Incantations].
+Completing this quest is one of the few ways to gain reputation with the Shen'dralar. The quest is not repeatable.
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.3.0 (2005-03-07): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

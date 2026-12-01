@@ -1,0 +1,7 @@
+title: Shadow Hunter Vosh'gajin
+revision: 6974234
+part: intro
+url: https://warcraft.wiki.gg/wiki/Shadow_Hunter_Vosh%27gajin
+
+Shadow Hunter Vosh'gajin is an elite forest troll shadow hunter mini-boss located in Tazz'Alor in Lower Blackrock Spire.
+She is a former lover of Kilram, a troll blacksmith in Everlook. She gave him a scar on his face, calling it a "love tap".

@@ -1,0 +1,47 @@
+title: Doctor Theolen Krastinov, the Butcher (Classic)
+revision: 6176477
+part: whole
+quest: 5382
+url: https://warcraft.wiki.gg/wiki/Doctor_Theolen_Krastinov%2C_the_Butcher_%28Classic%29
+
+== Objectives ==
+Find Doctor Theolen Krastinov inside the Scholomance. Destroy him, then burn the Remains of Eva Sarkhoff and the Remains of Lucien Sarkhoff. Return to Eva Sarkhoff when the task is complete.
+
+Doctor Theolen Krastinov slain
+Remains of Eva Sarkhoff Burned
+Remains of Lucien Sarkhoff Burned
+
+
+== Description ==
+Krastinov is responsible for the deaths of thousands. He must be punished, justice must be meted out.
+Find him and exact upon him the agony he has inflicted upon countless innocents. Once he is destroyed, burn our remains. Turn them to ashes, <name>.
+
+
+== Rewards ==
+You will receive:
+
+14,200 XP
+
+
+== Progress ==
+The Butcher must be stopped! 
+
+
+== Completion ==
+I can feel my spirit healing, <name>. You have done my husband and I a great service, but I am certain there is more to be done.
+
+
+== Progression ==
+ [60D] Doctor Theolen Krastinov, the Butcher
+ [60D] Krastinov's Bag of Horrors
+ [60D] Kirtonos the Herald
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

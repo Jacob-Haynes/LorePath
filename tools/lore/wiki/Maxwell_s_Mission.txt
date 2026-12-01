@@ -1,0 +1,59 @@
+title: Maxwell's Mission
+revision: 6989407
+part: whole
+quest: 5081
+url: https://warcraft.wiki.gg/wiki/Maxwell%27s_Mission
+
+== Objectives ==
+Travel to Blackrock Spire and destroy War Master Voone, Highlord Omokk, and Overlord Wyrmthalak. Return to Marshal Maxwell when the job is done.
+
+Highlord Omokk slain
+War Master Voone slain
+Overlord Wyrmthalak slain
+
+
+== Description ==
+This information fills in the gaps to our otherwise impeccable intelligence of Blackrock Spire.
+The attack must be decisive, <name>.
+First their war master, the troll Voone, must be destroyed. Without his battle plans, the Blackrock orcs will be thrown into chaos.
+You must then take out the ogre Highlord, Omokk. The cowardly ogres of Blackrock are powerless without his leadership.
+Lastly, the overlord of the citadel: Wyrmthalak. With Wyrmthalak dead, their central command unit is without a conduit.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Wyrmthalak's Shackles]
+ [Omokk's Girth Restrainer]
+ [Halycon's Muzzle]
+ [Vosh'gajin's Strand]
+ [Voone's Vice Grips]
+You will also receive:
+
+1 80
+8300 XP (or 49 50 at max level)
++150 or +500 reputation with Stormwind
+
+
+== Progress ==
+Status?
+
+
+== Completion ==
+Excellent work, <name>. At the very least, you have bought us more time - precious, precious time.
+
+
+== Progression ==
+ [59] Bijou's Belongings
+ [59] Message to Maxwell
+ [60D] Maxwell's Mission
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

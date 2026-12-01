@@ -1,0 +1,6 @@
+title: Ancient Stone Keeper
+revision: 6992372
+part: intro
+url: https://warcraft.wiki.gg/wiki/Ancient_Stone_Keeper
+
+The titans built the Stone keeper Ancient Stone Keeper to help protect Uldaman from would-be invaders and to oversee daily operations while Ironaya and Archaedas slumber. Another keeper yet corrupted is the Obsidian Sentinel in the Echomok Cavern.

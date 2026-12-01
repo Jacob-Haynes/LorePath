@@ -1,0 +1,7 @@
+title: Gilnid
+revision: 6952451
+part: intro
+url: https://warcraft.wiki.gg/wiki/Gilnid
+
+Gilnid <The Smelter> was a goblin found in the Deadmines. Gilnid was the head smelter for Edwin VanCleef.
+When Jerias Bloodvein invaded the Deadmines, he was killed by James Blackridge.

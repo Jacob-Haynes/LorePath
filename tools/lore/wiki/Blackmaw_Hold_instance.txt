@@ -1,0 +1,48 @@
+title: Blackmaw Hold (instance)
+revision: 6978985
+part: whole
+url: https://warcraft.wiki.gg/wiki/Blackmaw_Hold_%28instance%29
+
+Blackmaw Hold is a Forever-exclusive dungeon, intended for level 55-60 players located in Azshara. Quests are available starting at level 45, but the final boss is at level 57, so don't go in early.
+
+
+== Getting there ==
+
+
+== Quests ==
+Template:Blackmaw Hold quests
+
+
+== Encounters ==
+Bonesnout the Unbroken
+Elder Shaman Bloodmane
+Impaan the Imprisoner
+Unbound Spirit
+Varrox Bleakhoof
+Withermaw
+Moontouched Wanderer (rare)
+Tunnelweb Matriarch (rare)
+
+
+== Loot ==
+
+
+=== Boss drops ===
+
+
+=== Trash mob drops ===
+
+
+=== Quest rewards ===
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB
+
+Wago

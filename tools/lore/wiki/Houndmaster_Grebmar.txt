@@ -1,0 +1,8 @@
+title: Houndmaster Grebmar
+revision: 6959459
+part: intro
+url: https://warcraft.wiki.gg/wiki/Houndmaster_Grebmar
+
+Houndmaster Grebmar Fleabeard is an elite dwarf mini-boss in the Blackrock Depths.
+He resides under the arena with his pack of pet dogs. Because he is rather out of the way, most groups running the instance won't bother with him, though he drops a fairly good caster cloak, the  [Spritecaster Cape]. 
+He is soloable by most classes, but getting to him is difficult for any non-stealth classes.

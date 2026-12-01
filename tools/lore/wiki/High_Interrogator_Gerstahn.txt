@@ -1,0 +1,6 @@
+title: High Interrogator Gerstahn
+revision: 6959018
+part: intro
+url: https://warcraft.wiki.gg/wiki/High_Interrogator_Gerstahn
+
+High Interrogator Gerstahn is an elite human member of the Twilight's Hammer clan found in the center of the Detention Block in Blackrock Depths. She is the only person in the prison area that holds a  [Prison Cell Key] to all of the cells.

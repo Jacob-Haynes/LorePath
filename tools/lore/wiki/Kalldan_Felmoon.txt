@@ -1,0 +1,7 @@
+title: Kalldan Felmoon
+revision: 6568986
+part: intro
+url: https://warcraft.wiki.gg/wiki/Kalldan_Felmoon
+
+Kalldan Felmoon is a night elf leatherworking vendor located in a cave above the entrance to the Wailing Caverns in the Barrens.
+His whereabouts since the Cataclysm are unknown.

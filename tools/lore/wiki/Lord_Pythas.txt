@@ -1,0 +1,6 @@
+title: Lord Pythas
+revision: 6952322
+part: intro
+url: https://warcraft.wiki.gg/wiki/Lord_Pythas
+
+Lord Pythas (formerly known as Aryn) is an elite night elf found in the Wailing Caverns.

@@ -1,0 +1,6 @@
+title: Techbot
+revision: 6537380
+part: intro
+url: https://warcraft.wiki.gg/wiki/Techbot
+
+Techbot is a crowd pummeler near the Workshop Door in Gnomeregan in Dun Morogh. Originally created by Tinkmaster Overspark to store information, he later provided Technical Support of a wide and generally meaningless variety.

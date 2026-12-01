@@ -1,0 +1,51 @@
+title: The Dark Crystal
+revision: 6989959
+part: whole
+quest: 95926
+url: https://warcraft.wiki.gg/wiki/The_Dark_Crystal
+
+== Objectives ==
+Gather a colorless Drained Crystal Fragment near the Achromatic Crystal in the Shaper's Terrace.
+
+Drained Crystal Fragment (Forever)
+
+
+== Description ==
+You there! I have a job for someone of your... skills.
+I have gotten word from my sources of a crystal found in Shaper's Terrace that can seemingly drain the elements around it. Or perhaps it can drain life essence itself. It is unclear from this report.
+I must have a fragment of this crystal! Just think of the applications of such a powerful artifact.
+Go to Shaper's Terrace and bring me back a sample of this colorless Achromatic Crystal, and I will reward you for your efforts.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Crystal-Infused Cleaver]
+ [Beastslayer's Trident]
+ [Faintly Glowing Orb]
+You will also receive:
+
+17,650 XP
++100 reputation with Undercity
++50 reputation with Orgrimmar
+
+
+== Progress ==
+Hello, can I help you? Oh, yes, <name>.
+Apologies I had forgotten about your errand. Have you returned with the crystal fragment?
+
+
+== Completion ==
+Ah, excellent! This is a fine specimen.
+The Royal Apothecary Society thanks you for your... contributions to our knowledge.
+Dark Lady watch over you, <class>.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

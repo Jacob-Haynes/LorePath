@@ -1,0 +1,6 @@
+title: Darkmaster Gandling
+revision: 6897936
+part: intro
+url: https://warcraft.wiki.gg/wiki/Darkmaster_Gandling
+
+Darkmaster Gandling is a human necromancer of the Cult of the Damned. He serves as the final boss of Scholomance.

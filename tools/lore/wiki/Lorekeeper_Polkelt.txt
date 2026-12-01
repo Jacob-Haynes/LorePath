@@ -1,0 +1,6 @@
+title: Lorekeeper Polkelt
+revision: 6373601
+part: intro
+url: https://warcraft.wiki.gg/wiki/Lorekeeper_Polkelt
+
+Lorekeeper Polkelt is an elite zombie mini-boss found in the Hall of Secrets in Scholomance. Polkelt is one of the six mini-bosses that are required to call forth Darkmaster Gandling. Polkelt is notable among them in that he is the only one of the six that does not drop a  [Corruptor's Scourgestone]. As we can tell from his name, he was once the keeper of knowledge, knowledge that has sadly been lost, however, as he is now a shambling, unintelligent monster.

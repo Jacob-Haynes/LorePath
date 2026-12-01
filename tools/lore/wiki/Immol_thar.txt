@@ -1,0 +1,6 @@
+title: Immol'thar
+revision: 6367776
+part: intro
+url: https://warcraft.wiki.gg/wiki/Immol%27thar
+
+Immol'thar is an elite void terror found in the Capital Gardens of Dire Maul.  All five of the pylons in Dire Maul West must be cleared before Immol'thar can be fought.

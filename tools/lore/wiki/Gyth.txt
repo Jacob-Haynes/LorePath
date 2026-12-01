@@ -1,0 +1,6 @@
+title: Gyth
+revision: 6956927
+part: intro
+url: https://warcraft.wiki.gg/wiki/Gyth
+
+Gyth is a large chromatic drake who serves as Rend Blackhand's personal mount.

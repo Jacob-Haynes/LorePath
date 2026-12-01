@@ -1,0 +1,25 @@
+title: Highland Horror
+revision: 6921176
+part: whole
+url: https://warcraft.wiki.gg/wiki/Highland_Horror
+
+Highland Horrors are bog beasts, one of which is found at the Lost Dig Site in the Excavation Site: Wetlands instance, and one at around  in the Wetlands just outside the instance.
+
+
+== Abilities ==
+ Entangling Roots — Entangles nearby enemies in roots, inflicting 12 Nature damage every 3 sec and immobilizing them for up to 15 sec.
+ Wild Regeneration — Heals the caster for 23 to 37 damage every 2 sec. for 20 sec.
+
+
+== Objective of ==
+Drop Horrible Rootcore for  [31D] Horrors in the Highland.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

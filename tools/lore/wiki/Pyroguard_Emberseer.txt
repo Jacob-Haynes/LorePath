@@ -1,0 +1,6 @@
+title: Pyroguard Emberseer
+revision: 6593570
+part: intro
+url: https://warcraft.wiki.gg/wiki/Pyroguard_Emberseer
+
+Pyroguard Emberseer is a powerful fire elemental held captive by several Blackhand Incarcerators in Upper Blackrock Spire. However, when the warlocks were broken from their trance and destroyed, Emberseer would break free and attempt to destroy anything near him. Passage to the rest of the spire was only allowed when Emberseer was eliminated.

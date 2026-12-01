@@ -1,0 +1,6 @@
+title: Archaedas
+revision: 6946142
+part: intro
+url: https://warcraft.wiki.gg/wiki/Archaedas
+
+Archaedas is one of the titan keepers tasked by the Pantheon of Order to watch over Azeroth in their absence. He was imbued by the titan Khaz'goroth with mastery over the earth and forging. He notably created the subterranean chambers imprisoning the Old Gods, as well as the Chamber of Heart, and is a guardian of the Discs of Norgannon. Although believed dead for some time following an incursion by adventurers into Uldaman, according to a note from Spymaster Mathias Shaw, Archaedas may have been "merely disabled".

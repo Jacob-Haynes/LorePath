@@ -1,0 +1,28 @@
+title: Faldrim Anvilmar
+revision: 6952356
+part: whole
+url: https://warcraft.wiki.gg/wiki/Faldrim_Anvilmar
+
+Faldrim Anvilmar is the first boss in the Hall of Thanes instance, found at Anvilmar's Rest.
+
+
+== Abilities ==
+ Anvilmar's Curse — Anvilmar causes the target's skin to become like stone, reducing attack speed and casting speed by 20% but also making them immune to Poison and Bleed effects for 10 min.
+ Mind Blast — Inflicts Shadow damage to an enemy, but causes a high amount of threat.
+
+
+== Drops ==
+
+
+== Objective of ==
+ [15D] An Ancient Grudge
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

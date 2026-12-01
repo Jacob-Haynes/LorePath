@@ -1,0 +1,38 @@
+title: Blazeroar
+revision: 6991411
+part: whole
+url: https://warcraft.wiki.gg/wiki/Blazeroar
+
+Blazeroar is a black drake, and the final boss of the Alcaz Prison instance. She is initially found in her human form as Zarla Ober; at low health she will switch to her drake form.
+
+
+== Abilities ==
+ Enrage — Increases the caster's attack speed by 30% and the Physical damage it deals by X for 2 min.
+ Fear
+ Fireball — Inflicts Fire damage to an enemy.
+ Flame Breath — Inflicts X Fire damage to enemies in a cone in front of the caster.
+ Flamestrike — Calls down a pillar of flame, burning all enemies in a selected area and inflicting additional damage every 2 sec. for 8 sec.
+ Reveal Form — The caster reveals their true form!
+ Searing Scales — The caster radiates heat, causing players within 100 yds to suffer 107 Fire damage every 3 sec for 18 sec.
+ Thrash — Gives the caster 2 extra attacks.
+
+
+== Loot ==
+
+
+== Objective of ==
+ [53D] The Honor of the Kor'kron
+ [53D] The Secret Prison
+Drops  [Zarla's Journal] for  [53D] The Dragon's Journal.
+
+
+== Criteria of ==
+ [Master Spelunker]
+
+
+== Patch changes ==
+ Hotfix (2026-11-09): Will now drop loot. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==

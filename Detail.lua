@@ -607,7 +607,8 @@ function ns.ShowNPCTooltip(owner, npcID)
     if lore and lore.title then
         GameTooltip:AddLine(lore.title, 0.75, 0.75, 0.75)
     end
-    GameTooltip:AddLine(lore and "Click to read about them." or "Click to see their quests.", 0.5, 0.8, 1)
+    GameTooltip:AddLine(lore and "Click to read about them." or (ns.BossOf(npcID) and "Click to see where they're fought.")
+        or "Click to see their quests.", 0.5, 0.8, 1)
     GameTooltip:Show()
 end
 
@@ -1482,6 +1483,10 @@ local function RenderZoneStory(zone)
     if lore then
         local linkable = ns.CanLink(content)
         AddText(ns.LinkPeople(lore.text, lore.people, linkable), "GameFontHighlightSmall", STORY_TEXT, 10)
+        local bosses = ns.BossesLine(zone, linkable)
+        if bosses then
+            AddText(bosses, "GameFontHighlightSmall", nil, 6)
+        end
         AddLoreSources(lore.articles)
         for _, item in ipairs(ns.ZoneChapters(lore)) do
             AddText(ns.ChapterText(item.chapter, item.by, linkable), "GameFontHighlightSmall", LORE_TEXT, 12)
@@ -1562,6 +1567,11 @@ local function RenderNPC(npcID)
     else
         AddText("LorePath has no lore about them yet.", "GameFontDisableSmall", nil, 10)
     end
+    local foughtIn = ns.BossOf(npcID)
+    if foughtIn then
+        AddHeader("Fought in")
+        AddZoneLink(foughtIn)
+    end
     local quests = ns.NPCQuests(npcID)
     if #quests > 0 then
         AddHeader("Quests")
@@ -1569,7 +1579,13 @@ local function RenderNPC(npcID)
             AddQuestLink(qid)
         end
     end
-    local pages = ns.NPCAppearsIn(npcID)
+    -- Pages whose lore names them, besides the one they're fought in.
+    local pages = {}
+    for _, page in ipairs(ns.NPCAppearsIn(npcID)) do
+        if page ~= foughtIn then
+            pages[#pages + 1] = page
+        end
+    end
     if #pages > 0 then
         AddHeader("In the lore of")
         for _, page in ipairs(pages) do

@@ -1,0 +1,7 @@
+title: General Angerforge
+revision: 6922603
+part: intro
+url: https://warcraft.wiki.gg/wiki/General_Angerforge
+
+General Angerforge is a Dark Iron dwarf mini-boss located in the West Garrison within the instance Blackrock Depths. He is the venerable general of the Dark Iron armies. Before going into the gnomish workshop/golem factory, take a left down the stairs. Angerforge holds  [Marshal Windsor's Lost Information], one of two quest items needed for Marshal Windsor in the Alliance Onyxia chain quest.
+His forces are also wanted annihilated by the Horde's Warlord Goretooth for the mass murder of the 109th division of the Kargath Expeditionary Force.

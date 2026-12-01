@@ -1,0 +1,6 @@
+title: Baron Rivendare
+revision: 6962010
+part: intro
+url: https://warcraft.wiki.gg/wiki/Baron_Rivendare
+
+Baron Titus Rivendare  is a powerful death knight in the service of the Lich King. Originally ruling over the city of Stratholme for the Scourge, he replaced Alexandros Mograine as the leader of the Four Horsemen of Naxxramas during the events of the war against the Lich King.

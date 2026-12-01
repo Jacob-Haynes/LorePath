@@ -1,0 +1,53 @@
+title: Shaper's Terrace (instance)
+revision: 6987082
+part: whole
+url: https://warcraft.wiki.gg/wiki/Shaper%27s_Terrace_%28instance%29
+
+The Shaper's Terrace is a Forever-exclusive dungeon, intended for level 58-60 players located in Un'Goro Crater
+
+
+== Getting there ==
+The instance line is by the northern pylon at .
+
+
+== Quests ==
+Template:Shaper's Terrace quests
+
+
+== Encounters ==
+Required
+Cinder
+Snowtalon
+Bolt
+Vitrix
+Nanaya
+Optional
+Titanosaur
+Tor'Rel
+Venomridge
+Thunderhoof
+Direhorn Matriarch
+
+
+== Loot ==
+
+
+=== Boss drops ===
+
+
+=== Trash mob drops ===
+
+
+=== Quest rewards ===
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB
+
+Wago

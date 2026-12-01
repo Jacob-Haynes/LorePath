@@ -1,0 +1,34 @@
+title: Twilight Commander Zarmok
+revision: 6989750
+part: whole
+url: https://warcraft.wiki.gg/wiki/Twilight_Commander_Zarmok
+
+Twilight Commander Zarmok is an orc boss found in the Krol'dok Stronghold instance.
+
+
+== Abilities ==
+ Enrage — Physical damage dealt is increased by 1. Attack speed increased by 30%.
+ Rending Whirl — Inflicts 49 to 51 Physical damage to all players within 8 yds and an additional 13 Physical damage every 3 sec for 15 sec.
+ Strike — Strikes at an enemy, inflicting weapon damage plus 8.
+
+
+== Loot ==
+
+
+== Objective of ==
+Drops Cultist Ear for A Token of Vengeance.
+Drops Twilight Bangle for Twilight Mementos.
+
+
+== Notes ==
+He uses the Dragonmaw clan skin.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

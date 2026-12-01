@@ -1,0 +1,6 @@
+title: Shaper's Terrace
+revision: 6989636
+part: intro
+url: https://warcraft.wiki.gg/wiki/Shaper%27s_Terrace
+
+The Shaper's Terrace is the name of two titan-related areas found in Un'Goro Crater, referring to Khaz'goroth "The Shaper". One section, on the bluffs above and east of Marshal's Refuge, contains a Waygate connecting to Sholazar Basin. Another in the cliffs on the eastern wall of Un'Goro houses the titanic watcher Nablya, who continues Khaz'gorith's experiments on life in the crater.

@@ -1,0 +1,7 @@
+title: Cho'Rush the Observer
+revision: 6359314
+part: intro
+url: https://warcraft.wiki.gg/wiki/Cho%27Rush_the_Observer
+
+Cho'Rush the Observer is an ogre mage in the Gordok Commons of Dire Maul.
+The helper and healer of King Gordok in the last fight of Dire Maul North. He acts like Moira Bronzebeard in the last fight of the Blackrock Depths — when you kill the main boss, he will become friendly to you (and even apologize!)

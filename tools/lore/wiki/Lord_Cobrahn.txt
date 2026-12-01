@@ -1,0 +1,6 @@
+title: Lord Cobrahn
+revision: 6359570
+part: intro
+url: https://warcraft.wiki.gg/wiki/Lord_Cobrahn
+
+Lord Cobrahn (formerly known as Jarlaxla) is an elite night elf in the Wailing Caverns.

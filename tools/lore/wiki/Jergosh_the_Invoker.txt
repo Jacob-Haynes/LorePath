@@ -1,0 +1,6 @@
+title: Jergosh the Invoker
+revision: 6368544
+part: intro
+url: https://warcraft.wiki.gg/wiki/Jergosh_the_Invoker
+
+Jergosh the Invoker is an orc warlock.
