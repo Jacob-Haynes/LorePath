@@ -1,0 +1,38 @@
+title: Above and Beyond
+revision: 5609496
+part: whole
+quest: 5263
+url: https://warcraft.wiki.gg/wiki/Above_and_Beyond
+
+== Objectives ==
+Venture to Stratholme and destroy Baron Rivendare. Take his head and return to Duke Nicholas Zverenhoff.
+
+ [Head of Baron Rivendare]
+
+
+== Description ==
+You display a natural aptitude for destruction and you follow orders. It is rare to see the two coexist. I am beginning to think that you may make an excellent vehicle of divine justice.
+<Zverenhoff clasps his hands together in front of his face.>
+Kel'Thuzad's errand boy rules over Stratholme. Prove to me that you are a champion - my champion. Destroy Baron Rivendare and return to me with his head.
+
+
+== Progress ==
+The Baron has slain more people than you have most likely seen in your lifetime.
+
+
+== Completion ==
+It has been many years since I have ushered a champion into our ranks. You are the first to be granted audience with Lord Maxwell in years.
+
+
+== Progression ==
+ [60D] The Archivist
+ [60D] The Truth Comes Crashing Down
+ [60D] Above and Beyond
+ [60] Lord Maxwell Tyrosus
+ [60] The Argent Hold
+
+
+== External links ==
+
+Wowhead
+WoWDB

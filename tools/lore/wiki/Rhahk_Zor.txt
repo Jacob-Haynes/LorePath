@@ -1,0 +1,7 @@
+title: Rhahk'Zor
+revision: 6960367
+part: intro
+url: https://warcraft.wiki.gg/wiki/Rhahk%27Zor
+
+Rhahk'Zor was an ogre in the Deadmines. Rhahk'Zor was the foreman in charge of Edwin VanCleef's construction projects.
+When Jerias Bloodvein invaded the Deadmines, his pirates killed Rhahk'Zor.

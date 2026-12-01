@@ -1,0 +1,6 @@
+title: Dextren Ward
+revision: 6952002
+part: intro
+url: https://warcraft.wiki.gg/wiki/Dextren_Ward
+
+Dextren Ward was a level 26 elite human mini-boss in the Stormwind Stockade. He was particularly dangerous because he could cause fear, very deadly in a small cramped instance like The Stockade. It was recommended you cleared all mobs in nearby rooms before attempting him.

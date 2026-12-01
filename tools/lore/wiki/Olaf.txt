@@ -1,0 +1,6 @@
+title: Olaf
+revision: 6533083
+part: intro
+url: https://warcraft.wiki.gg/wiki/Olaf
+
+Olaf is one of the Lost Dwarves. He is unusually big for a dwarf and favors defense in combat, using his size and shield to act as the tank of the trio and keep his smaller brothers Baelog and Eric from harm. He is not particularly bright.

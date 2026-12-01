@@ -1,0 +1,6 @@
+title: Mordresh Fire Eye
+revision: 6965891
+part: intro
+url: https://warcraft.wiki.gg/wiki/Mordresh_Fire_Eye
+
+Mordresh Fire Eye is an elite skeleton found in Razorfen Downs. In life, he was an orc shaman.

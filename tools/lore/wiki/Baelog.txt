@@ -1,0 +1,6 @@
+title: Baelog
+revision: 6479134
+part: intro
+url: https://warcraft.wiki.gg/wiki/Baelog
+
+Baelog is one of the Lost Dwarves. He is the muscle of the trio, favoring combat with his sword and bow, and can send his brothers into a frenzy with his battlecries, but wears down quickly and can't take as much punishment as Eric and Olaf.

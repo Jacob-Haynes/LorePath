@@ -1,0 +1,28 @@
+title: Nar'gurk
+revision: 6989297
+part: whole
+url: https://warcraft.wiki.gg/wiki/Nar%27gurk
+
+Nar'gurk is an ogre boss found in the Krol'dok Stronghold instance. He is accompanied by a Shadowhide Curseweaver and two Twilight Warlocks.
+
+
+== Abilities ==
+ Convert — Nargurk[sic] binds the target's will to their own, controlling their actions for up to 20 sec or until the target's health is reduced to 50% of their maximum life.
+ Shadow Bolt Volley — Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.
+
+
+== Loot ==
+
+
+== Objective of ==
+Drops  [Tome of Twilight] for Tome of Twilight.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

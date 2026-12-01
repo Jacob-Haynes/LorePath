@@ -1,0 +1,6 @@
+title: War Master Voone
+revision: 6974330
+part: intro
+url: https://warcraft.wiki.gg/wiki/War_Master_Voone
+
+War Master Voone is a forest troll mini-boss found in Tazz'Alor in Lower Blackrock Spire.

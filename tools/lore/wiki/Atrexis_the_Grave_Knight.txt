@@ -1,0 +1,35 @@
+title: Atrexis the Grave Knight
+revision: 6974891
+part: whole
+url: https://warcraft.wiki.gg/wiki/Atrexis_the_Grave_Knight
+
+Atrexis the Grave Knight is the first boss in the City of Dalaran instance, found in the Underbelly.
+A talented necromancer, Atrexis is raising an undead army right under the Kirin Tor's nose. Melisara in Tarren Mill has asked Horde adventurers to slay him, as he spits in the face of everything the Forsaken stand for.
+
+
+== Abilities ==
+ Disarm — Disarms an enemy, forcing it to stop wielding its weapon for 6 sec.
+ Raise Dead — Summons two skeletons.
+ Strike — Strikes at an enemy, inflicting weapon damage plus 8.
+ Thrash — Gives the caster 2 extra attacks.
+ Unholy Frenzy — Increases an ally's attack speed by 75% for 20 sec, but also inflicts 2 Nature damage to that ally every 2 sec.
+
+
+== Drops ==
+
+
+== Objective of ==
+ [33D] The Grave Knight
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== References ==
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,34 @@
+title: Overlord Mugg
+revision: 6989311
+part: whole
+url: https://warcraft.wiki.gg/wiki/Overlord_Mugg
+
+Overlord Mugg is an ogre lord, and the last boss of the Krol'dok Stronghold instance. He is accompanied by two Krol'dok Centurions.
+
+
+== Abilities ==
+ Crushing Slam
+ Mugg's Fury — Successful melee attacks increase Mugg's attack speed by 0% until Mugg swaps to a new weapon.
+ Set of Maces — Mugg equips a set of two 1-handed maces, increasing his melee damage done by 20%.
+ Set of Mauls — Mugg equips a set of two 2-handed mauls, increasing his melee damage done by 50%.
+
+
+== Loot ==
+
+
+== Objective of ==
+Drops  [Eye of Mugg] for  [45D] Eye of Mugg.
+
+
+== Criteria of ==
+ [Experienced Spelunker]
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

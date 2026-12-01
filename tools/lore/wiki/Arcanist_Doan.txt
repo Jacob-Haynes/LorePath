@@ -1,0 +1,7 @@
+title: Arcanist Doan
+revision: 6963675
+part: intro
+url: https://warcraft.wiki.gg/wiki/Arcanist_Doan
+
+Arcanist Doan was a human mage located in the Athenaeum section of the Scarlet Monastery Library. Once a member of the Knights of the Silver Hand, he helped his comrades in the purification of the corrupted crystal that would later become the legendary Ashbringer. Following the Third War, he joined the Scarlet Crusade and was considered one of the most powerful mages of the Crusade. A few years later, he was eliminated by adventurers sent to weaken the defense of the Scarlet Monastery.
+A living version of Doan can still be seen in Old Hillsbrad Foothills.

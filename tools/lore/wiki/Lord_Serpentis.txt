@@ -1,0 +1,6 @@
+title: Lord Serpentis
+revision: 6376565
+part: intro
+url: https://warcraft.wiki.gg/wiki/Lord_Serpentis
+
+Lord Serpentis is a night elf located in the Wailing Caverns.

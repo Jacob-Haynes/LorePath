@@ -1,0 +1,7 @@
+title: Captain Kromcrush
+revision: 6580101
+part: intro
+url: https://warcraft.wiki.gg/wiki/Captain_Kromcrush
+
+Captain Kromcrush is an ogre mini-boss found in the Gordok Commons of Dire Maul. He holds the  [Gordok Shackle Key].
+He is captain of King Gordok's elite forces of ogres and commands the fearsome guards that roam the ruins. He can be tricked by a party member wearing the  [Gordok Ogre Suit] and talking to him; this will cause him to leave his post and allow the party to bypass him on their way to King Gordok.

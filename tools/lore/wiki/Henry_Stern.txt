@@ -1,0 +1,7 @@
+title: Henry Stern
+revision: 6901086
+part: intro
+url: https://warcraft.wiki.gg/wiki/Henry_Stern
+
+Henry Stern is a human found in the Murder Pens of Razorfen Downs. He is an alchemist and cooking trainer who teaches the recipes for Major Troll's Blood Potion and  [Goldthorn Tea].
+Apparently, having been rescued, he is no longer in the updated dungeon. He may have returned to Stormwind.

@@ -1,0 +1,6 @@
+title: Doctor Theolen Krastinov
+revision: 6721165
+part: intro
+url: https://warcraft.wiki.gg/wiki/Doctor_Theolen_Krastinov
+
+Doctor Theolen Krastinov is a rare elite human found in Butcher's Sanctum of Scholomance. He has a slight chance to spawn after killing Rattlegore.

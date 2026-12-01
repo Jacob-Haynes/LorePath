@@ -1,0 +1,46 @@
+title: Panic at the Digsite
+revision: 6989686
+part: whole
+quest: 95924
+url: https://warcraft.wiki.gg/wiki/Panic_at_the_Digsite
+
+== Objectives ==
+Slay 6 Ravasaur Matriarchs, 9 Ironhide Ravasaurs and Venomridge in Shaper's Terrace.
+
+Venomridge slain
+Ravasaur Matriarch slain (6)
+Ironhide Ravasaur slain (9)
+
+
+== Description ==
+Ye there! Aye, I'm talkin' ta ye! We've made the discovery of a lifetime down in Un'Goro! Can ye believe it?
+There's just one problem... our dig site's been overrun by voracious beasts of the killin' nature. Very unpleasant indeed.
+With yer help, we can reclaim our camp and git back ta workin'. Now, what do ye say? I'll make it worth yer while.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Diemetradon Scale Spaulders]
+ [Ravasaur Hide Footpads]
+You will also receive:
+
+90
+17,650 XP
++100 reputation with Ironforge
++50 reputation with Stormwind
+
+
+== Completion ==
+Thank you, <class>! You've made our digsite safe, but more importantly you've made it safe for us to collect the belongings of those we lost. I know their families will thank ye as well for this.
+Anyhow, I will send a team out immediately! I can't wait to hear what wonders they will discover there.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

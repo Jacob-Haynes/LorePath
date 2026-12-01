@@ -363,3 +363,1217 @@ source: Demar Brant @ 6980032
 source: Riverglades @ 6990004
 
 Demar Brant is a human knight and the leader of the Brotherhood of the Horse, which holds Farholde Keep in the Riverglades. The Brotherhood came to the Riverglades late in the Second War to fight the Horde forces there, and has been fighting to win back the land ever since, long after Stormwind gave it up for lost.
+
+== 14354 Pusillin
+source: Pusillin @ 6992375
+
+Pusillin is a thieving imp who skips about the entrance halls of Dire Maul's eastern wing, having stolen the Elder Azj'Tordin's book of incantations. Speak to him and he dances away; corner him often enough and he swells to a monstrous size and fights.
+
+after 7441 Pusillin and the Elder Azj'Tordin
+source: Pusillin and the Elder Azj'Tordin @ 6708257
+
+Azj'Tordin had traded his immortality for freedom from Prince Tortheldrin's madness, and in his flight let his guard down long enough for Pusillin to rob him of his book and the key to Eldre'Thalas's halls. The imp is dead, and the book is back with the elder at Lariss Pavilion, who cursed the miserable creature and cared nothing for the key.
+
+== 14327 Lethtendris
+source: Lethtendris @ 6984602
+
+Lethtendris is a blood elf warlock who has made her lair in Dire Maul's Warpwood Quarter, with her imp Pimgib at her side. The wing's warped energy drew her from afar to feed her unbearable craving for arcane magic, and from the sinews of sacrificed victims she has woven a web that siphons its corrupt power, enough, she hopes, to destroy all her enemies.
+
+== 11490 Zevrim Thornhoof
+source: Zevrim Thornhoof @ 6382124
+
+Zevrim Thornhoof is a satyr of the Warpwood Quarter of Dire Maul, who sacrifices victims on the altar beside him. He holds the ancient Old Ironbark helpless in his grasp, and with the energy of his sacrifices he has slowly whipped the water elemental Hydrospawn into a fury and bent it to his will.
+
+== 11491 Old Ironbark
+source: Old Ironbark @ 6580383
+
+Old Ironbark is an Ancient of War in Dire Maul's eastern wing, powerless while the satyr Zevrim Thornhoof lives. Freed, he helps those who seek the wing's depths by breaking down an ancient door.
+
+== 16097 Isalien
+source: Isalien @ 6696214
+
+Isalien was a priest of the Veiled Blade mercenary company. After its failed attempt to assassinate Lord Valthalak in Blackrock Spire, she left the company with her share of the loot, a piece of Valthalak's amulet, and went on pilgrimage to Dire Maul to learn of her elven heritage and find a use for it. Alzzin the Wildshaper's forces ambushed and killed her there, and her ghost haunts his hall; she can be called back with a brazier of beckoning.
+
+== 11492 Alzzin the Wildshaper
+source: Alzzin the Wildshaper @ 6988462
+
+Alzzin the Wildshaper is the satyr who rules the Warpwood Quarter of Dire Maul, sealed in its innermost hall behind a door only Old Ironbark can break. The Felvine grows behind him.
+
+after 5526 Shards of the Felvine
+source: Shards of the Felvine (Classic) @ 6859874
+
+Alzzin's corrupt dominion over the east of the city has ended: he has fallen, and the essence of the Felvine taken from beside him lies sealed in a reliquary in Nighthaven. Rabine Saturna counts it a great battle won, though the war against corruption is far from over.
+
+== 14325 Captain Kromcrush
+source: Captain Kromcrush @ 6580101
+
+Captain Kromcrush leads King Gordok's elite ogres and commands the fearsome guards who roam the Gordok Commons of Dire Maul. Someone wearing a convincing ogre disguise can talk him into leaving his post.
+
+== 14324 Cho'Rush the Observer
+source: Cho'Rush the Observer @ 6359314
+
+Cho'Rush the Observer is an ogre mage of the Gordok Commons, King Gordok's helper and healer. He fights at the king's side to the end, but once the king falls he turns friendly to the victor, and even apologises.
+
+== 11501 King Gordok
+title: King of the Gordunni
+source: King Gordok @ 6410505
+
+King Gordok is the name and title of whoever rules the Gordunni ogres in the Gordok Commons of Dire Maul. The crown passes to anyone who kills the king; the ogres respect the new ruler and shower them with gifts, though a king who leaves Dire Maul is soon replaced.
+
+== 11488 Illyanna Ravenoak
+source: Illyanna Ravenoak @ 6374463
+
+Illyanna Ravenoak is an undead night elf hunter of the Shen'dralar who stalks the Capital Gardens of Dire Maul with her loyal bear Ferra, each a fierce foe on their own.
+
+== 11489 Tendris Warpwood
+source: Tendris Warpwood @ 6898164
+
+Tendris Warpwood is a corrupted ancient in the Capital Gardens of Dire Maul. He holds an Ancient Equine Spirit prisoner, and only his death can set it free.
+
+== 11496 Immol'thar
+source: Immol'thar @ 6367776
+
+Immol'thar is a void terror imprisoned in the Capital Gardens of Dire Maul, sealed behind a force field powered by five pylons.
+
+after 7461 The Madness Within
+source: The Madness Within (Classic) @ 5586906
+
+The guardians of the five pylons were destroyed and the force field fell, and Immol'thar with it. With the demon gone, the power it fed to the Prince was gone too.
+
+== 16032 Falrin Treeshaper
+source: Falrin Treeshaper @ 6933908
+
+Falrin Treeshaper is a night elf enchanter who lives in the library of Dire Maul West. An old acquaintance of Anthion Harmon, he has a particular way of aggravating people, and since ogres killed his brother he would love to see every one of them wiped out.
+
+== 11486 Prince Tortheldrin
+alias: Tortheldrin
+source: Prince Tortheldrin @ 6988466
+
+Prince Tortheldrin is a night elf of the Capital Gardens of Dire Maul, who receives visitors in friendship.
+
+after 7461 The Madness Within
+source: The Madness Within (Classic) @ 5586906
+
+The Shen'dralar Ancient warned that the Prince is persuasive, and asked for his madness to end: the age of the immortals, it said, has long since passed. Weakened by Immol'thar's fall, the Prince was confronted in the Athenaeum and slain, and the spirits of the city are at rest.
+
+== 7895 Ambassador Bloodrage
+source: Ambassador Bloodrage @ 6900540
+
+Ambassador Bloodrage is an undead agent of the Scourge in Razorfen Downs, seldom seen.
+
+== 8696 Henry Stern
+source: Henry Stern @ 6901086
+
+Henry Stern is a human held in the Murder Pens of Razorfen Downs. An alchemist and a cook, he teaches those who find him the recipes for Major Troll's Blood Potion and Goldthorn Tea.
+
+== 7357 Mordresh Fire Eye
+source: Mordresh Fire Eye @ 6965891
+
+Mordresh Fire Eye is a skeleton who walks Razorfen Downs; in life he was an orc shaman.
+
+== 8567 Glutton
+source: Glutton @ 6992369
+
+Glutton is an abomination stitched together from the remains of Tartek the Enraged, who patrols the lower tier of the Spiral of Thorns in Razorfen Downs. The hungrier he gets, the harder he hits.
+
+== 7358 Amnennar the Coldbringer
+source: Amnennar the Coldbringer @ 6992368
+
+Amnennar the Coldbringer is a lich who sits atop the Spiral of Thorns in Razorfen Downs, a mountain of huge spiked vines crawling with his undead minions, around a brazier burning with cold flame.
+
+after 3341 Bring the End
+source: Bring the End @ 6230328
+
+The Coldbringer held the quilboar of the downs in his mind and answered to Ner'zhul alone. That bond is cut: the lich is dead, and his skull has gone to the Royal Apothecary Society as a warning to his kind.
+
+after 3636 Bring the Light
+source: Bring the Light @ 6230333
+
+The lich who ruled the quilboar for the Scourge has been destroyed in the Light's name, and the pact that made worse creatures of them has lost its master.
+
+== 1666 Kam Deepfury
+source: Kam Deepfury @ 6952012
+
+Kam Deepfury is a Dark Iron dwarf held captive in the Stormwind Stockade.
+
+after 378 The Fury Runs Deep
+source: The Fury Runs Deep @ 6956950
+
+Kam Deepfury helped plan the Dark Iron attack on the Thandol Span, in which Longbraid lost his brother, yet Stormwind kept him alive in the Stockade for political reasons. Motley Garmason would not let human bureaucracy stand in the way of dwarven justice: Deepfury is dead, his head is at Dun Modr, and Longbraid's brother is avenged.
+
+== 1663 Dextren Ward
+source: Dextren Ward @ 6952002
+
+Dextren Ward is a human prisoner of the Stormwind Stockade, made all the more dangerous in its cramped cells by his power to strike terror into those who face him.
+
+after 377 Crime and Punishment
+source: Crime and Punishment (Classic) @ 6956951
+
+Lord Ebonlocke's sentence on the grave robber has been carried out after all, by an assassin's hand rather than the headsman's. The families of Duskwood's dead have their closure, and the House of Nobles has had its message.
+
+== 1696 Targorr the Dread
+source: Targorr the Dread @ 6952011
+
+Targorr the Dread is an orc held in the Stormwind Stockade, who fights with a weapon in each hand and can cut a foe down with startling speed.
+
+after 386 What Comes Around...
+source: What Comes Around... @ 6956981
+
+Whatever trickery kept Gath'Ilzogg's executioner alive has come to nothing: Targorr has had his beheading, and now knows what it is to be on the receiving end of death's grip. He will be no noble's political pawn.
+
+== 1716 Bazil Thredd
+alias: Thredd
+source: Bazil Thredd @ 6992273
+
+Bazil Thredd was Edwin VanCleef's lieutenant and most trusted assistant, caught in the Stonemasons' riot that ended in Queen Tiffin's death and locked in the Stormwind Stockade. There he has taken charge of the Defias bandits among the prisoners. For years no one came to see him, until a few months before the riots a suspicious man named Maelik began visiting him regularly.
+
+after 391 The Stockade Riots
+source: The Stockade Riots @ 5587005
+
+The stranger Warden Thelwater let down for a talk with Thredd came back with his head. Without him, the warden hopes the rioters can be brought under control.
+
+== 11520 Taragaman the Hungerer
+source: Taragaman the Hungerer @ 6379708
+
+Taragaman the Hungerer is a felguard demon in Ragefire Chasm.
+
+after 5761 Slaying the Beast
+source: Slaying the Beast (quest) @ 5606170
+
+Neeru Fireblade named the felguard the Searing Blade's leader, so that his heart would satisfy Thrall that the demon-worshippers beneath the city had been dealt with. Taragaman has been cut down amid his elite cultists, and Neeru has taken charge of the heart himself.
+
+== 11518 Jergosh the Invoker
+source: Jergosh the Invoker @ 6368544
+
+Jergosh the Invoker is an orc warlock in Ragefire Chasm.
+
+after 5728 Hidden Enemies
+source: Hidden Enemies (3) @ 5606156
+
+Jergosh was one of the two true leaders of the Searing Blade, the ones Neeru Fireblade valued, so Thrall had him killed first, by an agent careful to stay one of Neeru's own. With its leaders gone, the caverns under Orgrimmar fell into disarray.
+
+== 11519 Bazzalan
+source: Bazzalan @ 6951990
+
+Bazzalan is a satyr in Ragefire Chasm.
+
+after 5728 Hidden Enemies
+source: Hidden Enemies (3) @ 5606156
+
+The satyr was one of the two true leaders of the Searing Blade, the ones Neeru Fireblade valued, so Thrall had him killed first, by an agent careful to stay one of Neeru's own. With its leaders gone, the caverns under Orgrimmar fell into disarray, and Neeru was more than agitated.
+
+== 9499 Plugger Spazzring
+source: Plugger Spazzring @ 6992522
+
+Plugger Spazzring is a leper gnome who owns the Grim Guzzler, the tavern of Blackrock Depths, and tends its bar himself, pouring ale for his Dark Iron customers and keeping the key to the bar door. His barmaid is Mistress Nagmara, a succubus who serves him gladly and says he has done very well for himself.
+
+== 9018 High Interrogator Gerstahn
+source: High Interrogator Gerstahn @ 6959018
+
+High Interrogator Gerstahn is a human of the Twilight's Hammer who keeps watch at the centre of the Detention Block, the Dark Irons' prison in Blackrock Depths. She alone carries the key that opens every cell.
+
+== 9025 Lord Roccor
+source: Lord Roccor @ 6971999
+
+Lord Roccor is a lava elemental who haunts the Halls of the Law in Blackrock Depths.
+
+== 9319 Houndmaster Grebmar
+alias: Grebmar Fleabeard
+source: Houndmaster Grebmar @ 6959459
+
+Houndmaster Grebmar Fleabeard is a dwarf who keeps his pack of dogs in the depths beneath the arena of Blackrock Depths, well out of the way of most who pass through the city.
+
+== 10096 High Justice Grimstone
+alias: Harrold Grimstone
+source: High Justice Grimstone @ 6656674
+
+High Justice Harrold Grimstone is the Dark Iron judge of the Ring of the Law in Blackrock Depths. When an outsider steps onto the circle at its centre, he appears to pronounce what is about to happen to them.
+
+== 9016 Bael'Gar
+source: Bael'Gar @ 6964435
+
+Bael'Gar is a molten giant who dwells at one end of the Dark Iron Highway in Blackrock Depths. The gnome Tinkee Steamboil wants him dead.
+
+after 4024 A Taste of Flame
+source: A Taste of Flame (3) @ 6848909
+
+Cyrus Therepentous of the black dragonflight craved the searing heat of the mountain of fire, and named Bael'Gar, a being of pure flame born of Ragnaros's fires, as its source. The giant has been slain, and an altered dragon's molt drew the inner fire out of his smouldering remains; Cyrus snatched it away with a cry of delight.
+
+== 9017 Lord Incendius
+alias: Incendius
+source: Lord Incendius @ 6962654
+
+Lord Incendius is a fire elemental who guards the Black Anvil in Shadowforge City, deep in Blackrock Depths.
+
+after 4263 Incendius!
+source: Incendius! @ 6970286
+
+Overmaster Pyron gasped out Incendius's name as he died, for Incendius had been raising him again and again from the ashes. Jalinda, who could send no one else, sent the same hero into the Depths to destroy this purported minion of Ragnaros. Incendius is dead, and when she heard that he too had spoken the Firelord's name, she sank deep into thought.
+
+after 3907 Disharmony of Fire
+source: Disharmony of Fire @ 6970244
+
+Incendius was only an emissary, sent by a master hidden deeper in the mountain. He has been slain at the Black Anvil, and the tablet carried from his body put a name to that master, a name that left Thunderheart weighing whether Kargath should stay and fight at all.
+
+== 9056 Fineous Darkvire
+source: Fineous Darkvire @ 6963535
+
+Fineous Darkvire is the Chief Architect of the Dark Iron dwarves in Shadowforge City. When the great architect Franclorn Forgewright died, his hammer, Ironfel, passed down to Darkvire.
+
+after 3802 Dark Iron Legacy
+source: Dark Iron Legacy (2) @ 6556551
+source: Dark Iron Legacy @ 6218238
+
+Franclorn's ghost thought Darkvire a man of despicable motive and little talent, and feared what a worthier successor might build with Ironfel. Darkvire has been killed in the Hall of Crafting, and the hammer now rests in the grip of Franclorn's monument; anyone who tries to take it again will shatter statue and hammer both.
+
+== 9024 Pyromancer Loregrain
+source: Pyromancer Loregrain @ 6962624
+
+Pyromancer Loregrain is a tauren shaman of the Twilight's Hammer in Blackrock Depths. Just past the arena, he kneels before the Monument of Franclorn Forgewright.
+
+== 9041 Warder Stilgiss
+source: Warder Stilgiss @ 6963353
+
+Warder Stilgiss is a Dark Iron dwarf who guards the Black Vault in Blackrock Depths, standing at the threshold of its coffer room with his darkhound, Verek.
+
+== 9042 Verek
+source: Verek @ 6992527
+
+Verek is a red darkhound, the companion of Warder Stilgiss in the Black Vault of Blackrock Depths, and a gift to him from Houndmaster Grebmar.
+
+== 9476 Watchman Doomgrip
+source: Watchman Doomgrip @ 6361718
+
+Watchman Doomgrip is a Dark Iron dwarf of the Black Vault in Blackrock Depths, who comes when every one of its lockers has been opened. Only when he falls does the vault's secret safe appear.
+
+== 9033 General Angerforge
+alias: Angerforge
+alias: Butcher of Blackrock
+source: General Angerforge @ 6922603
+
+General Angerforge is the venerable general of the Dark Iron armies, and holds the West Garrison in Blackrock Depths. The Horde's Warlord Goretooth wants his forces wiped out for the slaughter of the 109th division of the Kargath Expeditionary Force.
+
+after 4132 Operation: Death to Angerforge
+source: Operation: Death to Angerforge @ 6325846
+
+The last mission Warlord Goretooth gave was the hardest: to bring down the general himself. Angerforge has fallen in his own garrison, and the 109th division is avenged.
+
+== 8983 Golem Lord Argelmach
+alias: Argelmach
+source: Golem Lord Argelmach @ 6992520
+
+Golem Lord Argelmach is a Dark Iron dwarf who rules the Manufactory of Blackrock Depths from a private room, guarded by golems. At the first sign of a threat he calls every technician and golem in the Manufactory to his side.
+
+after 4063 The Rise of the Machines
+source: The Rise of the Machines (3) @ 6725227
+
+Lotwil Veriatus could not believe Argelmach lived: he had killed the dwarf himself ten years before, for twisting his life's work to wicked ends. The head brought back to him was not flesh at all, but a Dark Iron creation, a shadow of Argelmach and one more machine. Lotwil fears that another will soon rise to take its place.
+
+== 9537 Hurley Blackbreath
+source: Hurley Blackbreath @ 6966344
+
+Hurley Blackbreath is a Dark Iron dwarf hiding out in the Grim Guzzler, the tavern of Blackrock Depths, with a stolen ale recipe that both Ragnar Thunderbrew and Shadowmage Vivian Lagrave would like to have. Nothing is more precious to him than his kegs of brew.
+
+== 9543 Ribbly Screwspigot
+source: Ribbly Screwspigot @ 6376314
+
+Ribbly Screwspigot is a goblin hiding from bounty hunters in the Grim Guzzler, the tavern of Blackrock Depths.
+
+after 4136 Ribbly Screwspigot
+source: Ribbly Screwspigot (quest) @ 6693762
+
+Ribbly always took his family's money and wasted it on one scheme after another, and his last was bad enough for Baron Revilgaz of Booty Bay to put a price on his head. His sister Yuka was delighted that he was worth something at last. He would not come quietly, so it is his head she has, and she says he has never looked so peaceful.
+
+== 9156 Ambassador Flamelash
+alias: Flamelash
+source: Ambassador Flamelash @ 6992521
+
+Ambassador Flamelash is a Flamewaker, a servant of Sulfuron Harbinger, who keeps the Chamber of Enchantment in Blackrock Depths. He calls up burning spirits that feed his flames, and wields the sword Flame Wrath.
+
+== 9938 Magmus
+source: Magmus @ 6969989
+
+Magmus is a fiery molten giant who guards the Iron Hall of Blackrock Depths, barring the way to the Emperor's Seat. When he is forced to fight, the statues lining the hall spew fire.
+
+== 8929 Princess Moira Bronzebeard
+title: Princess of Ironforge
+alias: Princess Moira
+alias: Moira Bronzebeard
+alias: Moira
+source: Princess Moira Bronzebeard @ 6971994
+
+Princess Moira Bronzebeard is the only child of King Magni Bronzebeard of Ironforge. She grew apart from her father as she came of age, above all after her mother, Queen Eimear, died. Then she was ambushed and taken captive on the order of Emperor Dagran Thaurissan, and is now held in the Dark Iron capital.
+
+after 4363 The Princess's Surprise
+source: The Princess's Surprise @ 5586967
+
+Moira did not want to be rescued. She calls Thaurissan a great and honourable dwarf, blames her rescuers for ruining her life and that of the child she carries, and sent them home to tell her father that, like it or not, the heir to Ironforge will be a Dark Iron.
+
+after 4004 The Princess Saved?
+source: The Princess Saved? @ 6449903
+
+Moira named Thaurissan her husband, and swore that the child who will now be born without a father will rule Ironforge, and that the Horde will be hunted to the end of days for his death. The Horde's agents put it down to the lingering effect of his spell.
+
+== 9019 Emperor Dagran Thaurissan
+alias: Dagran Thaurissan
+alias: Emperor Thaurissan
+source: Emperor Dagran Thaurissan @ 6970113
+
+Emperor Dagran Thaurissan rules the Dark Iron clan from Shadowforge City. He has pledged his people to the service of Ragnaros the Firelord, whom his ancestor, Sorcerer-Thane Thaurissan, summoned into the world.
+
+after 4362 The Fate of the Kingdom
+source: The Fate of the Kingdom @ 5610680
+
+King Magni believed his old adversary had his daughter under a spell, and that only Thaurissan's death would break it. The emperor has been slain at the heart of his city, but Moira wept over his body and asked why.
+
+after 4003 The Royal Rescue
+source: The Royal Rescue @ 5586977
+
+Thrall meant to strike a blow that would shake the whole Dark Iron kingdom: Thaurissan's death, to free the princess he held under his control. The emperor is dead, but Moira, far from grateful, cried out at what had been done.
+
+== 644 Rhahk'Zor
+source: Rhahk'Zor @ 6960367
+
+Rhahk'Zor is an ogre in the Deadmines, the foreman in charge of Edwin VanCleef's construction projects.
+
+== 643 Sneed
+source: Sneed @ 6952318
+
+Sneed is a goblin, Edwin VanCleef's lumbermaster in the Deadmines, who pilots a shredder of his own.
+
+== 1763 Gilnid
+title: The Smelter
+source: Gilnid @ 6952451
+
+Gilnid is a goblin, the head smelter for Edwin VanCleef in the Deadmines.
+
+== 646 Mr. Smite
+source: Mr. Smite @ 6952316
+
+Mr. Smite is a tauren in the Deadmines, first mate to Captain Greenskin. He likes to toy with his victims, letting them believe they can win while he reaches for ever deadlier weapons.
+
+== 647 Captain Greenskin
+source: Captain Greenskin @ 6946260
+
+Captain Greenskin is a goblin captain in the pay of Edwin VanCleef, in the Deadmines. His first mate is Mr. Smite, and his cook is Cookie.
+
+== 639 Edwin VanCleef
+title: Leader of the Defias Brotherhood
+alias: VanCleef
+source: Edwin VanCleef @ 6992265
+
+Edwin VanCleef led the Stonemasons' Guild that rebuilt Stormwind City after the Horde sacked it in the First War. A quarrel with the House of Nobles turned him to crime, and he founded the Defias Brotherhood, now one of the gravest threats to the kingdom, swearing that all of Stormwind will pay for its crimes against the Stonemasons.
+
+after 166 The Defias Brotherhood
+source: The Defias Brotherhood (7) @ 6958216
+
+VanCleef met his end at the bottom of the Deadmines, and his head was carried back to Sentinel Hill. Gryan Stoutmantle had his killer hailed as a defender of the people, and with the Brotherhood's founder laid to rest, the People's Militia dares to hope that the Defias are finished.
+
+== 645 Cookie
+source: Cookie @ 6952314
+
+Cookie is a murloc in the Deadmines, in the service of Captain Greenskin and Edwin VanCleef.
+
+== 260042 Captain Dreadrise
+source: Captain Dreadrise @ 6986905
+
+Captain Dreadrise is an orc captain who holds the Altar of the Serpent in the Drowned City.
+
+== 258924 Var'Taka
+source: Var'Taka @ 6986900
+
+Var'Taka is a naga who holds the Deep Archives of the Drowned City, with two Brinescale priestesses at his side.
+
+== 260808 Highland Horror
+source: Highland Horror @ 6921176
+
+Highland Horrors are bog beasts of the Wetlands highland. One lurks at the Lost Dig Site inside the excavation, and another just outside it.
+
+== 10184 Onyxia
+title: Brood Mother of the Black Dragonflight
+source: Onyxia @ 6992271
+
+Onyxia is the broodmother of the black dragonflight on Azeroth, a daughter of Deathwing and his Prime Consort Sintharia, and the twin of Nefarian. A highly intelligent dragon who loves to meddle in mortal affairs from the shadows, she is small for a black dragon of her age but deadly in her own lair, with lightning-quick strikes and breath that can melt iron.
+
+== 9196 Highlord Omokk
+source: Highlord Omokk @ 6974206
+
+Highlord Omokk is an ogre who holds Mok'Doom in Lower Blackrock Spire, and to all appearances leads the Spirestone ogres there. Both Marshal Maxwell of the Alliance and Warlord Goretooth of the Horde want him dead.
+
+after 5081 Maxwell's Mission
+source: Maxwell's Mission @ 6989407
+
+Marshal Maxwell judged the cowardly ogres of Blackrock powerless without their Highlord, and made Omokk one of three targets for a decisive strike on the lower spire. The Highlord is dead, and Maxwell counts the time it bought as precious.
+
+after 4903 Warlord's Command
+source: Warlord's Command @ 6989411
+
+Omokk, the rotund menace of the Spire, was the first name on Warlord Goretooth's order of execution. He is dead, slain along with the spire's war master and its overlord.
+
+== 9236 Shadow Hunter Vosh'gajin
+source: Shadow Hunter Vosh'gajin @ 6974234
+
+Shadow Hunter Vosh'gajin is a forest troll shadow hunter of Tazz'Alor, in Lower Blackrock Spire. She was once the lover of Kilram, a troll blacksmith in Everlook, and left him a scar across his face that she called a love tap.
+
+after 5306 Snakestone of the Shadow Huntress
+source: Snakestone of the Shadow Huntress @ 6783562
+
+Kilram warned that behind Vosh'gajin's beauty was a deadly, deranged huntress, and when his time for vengeance came he sent a blacksmith after her. She is dead, and her snakestone, said to keep an axe razor sharp for a thousand years, has gone to Kilram in Everlook.
+
+== 9237 War Master Voone
+source: War Master Voone @ 6974330
+
+War Master Voone is a forest troll, the master of Tazz'Alor in Lower Blackrock Spire.
+
+after 5081 Maxwell's Mission
+source: Maxwell's Mission @ 6989407
+
+Marshal Maxwell meant to strike Voone first: without the troll's battle plans, he reasoned, the Blackrock orcs would be thrown into chaos. The war master is dead, along with the Highlord and the overlord of the lower spire.
+
+after 4903 Warlord's Command
+source: Warlord's Command @ 6989411
+
+Warlord Goretooth named Voone, the cruel and ruthless troll, among the spire's leaders he wanted destroyed. Voone is dead, and the Warlord's order is carried out.
+
+== 16080 Mor Grayhoof
+source: Mor Grayhoof @ 6974543
+
+Mor Grayhoof was a tauren druid with many close friends in the Cenarion Circle, and the first of the raiding company called the Veiled Blade to die. Fleeing Spectral Assassins, he fell into the lower part of Blackrock Spire and survived, only to be tortured by the Tazz'Alor trolls and their War Master Voone before the assassins finished him. His ghost now haunts Voone's room, where it can be called up with a Brazier of Beckoning.
+
+== 10584 Urok Doomhowl
+source: Urok Doomhowl @ 6974584
+source: Highlord Omokk @ 6974206
+
+Urok Doomhowl is an ogre of Hordemar City in Lower Blackrock Spire, the true leader of the Spirestone ogres, for whom Highlord Omokk is only a stand-in. He laid a curse on the ogre Warosh and stole his mojo.
+
+after 4867 Urok Doomhowl
+source: Urok Doomhowl (quest) @ 6974725
+
+Barely able to speak under Urok's curse, Warosh handed over a scroll and begged for his mojo back. He has it now, his powers are returning and his mind is free of the curse, and he grudgingly bids fortune to the fool who would try to climb to the top of the Spire.
+
+== 10220 Halycon
+source: Halycon @ 6974629
+source: Gizrul the Slavener @ 6975119
+
+Halycon is a giant red and black worg owned by the Bloodaxe Legion, and with her mate, Gizrul the Slavener, she breeds the orcs' attack worgs; rumour gives them a demonic or otherwise unnatural origin. She lives with her pups in Halycon's Nest deep within Lower Blackrock Spire, heavily guarded by orcs and worgs.
+
+== 10268 Gizrul the Slavener
+source: Gizrul the Slavener @ 6975119
+source: Halycon @ 6974629
+
+Gizrul the Slavener is a worg of Lower Blackrock Spire, the mate of Halycon, with whom he breeds the attack worgs of the Bloodaxe Legion. He comes to her lair when she dies.
+
+== 9568 Overlord Wyrmthalak
+source: Overlord Wyrmthalak @ 6975342
+
+Overlord Wyrmthalak is the overlord and taskmaster of the lesser city of the Blackrock citadel, who takes his orders from General Drakkisath.
+
+after 5081 Maxwell's Mission
+source: Maxwell's Mission @ 6989407
+
+Marshal Maxwell saw Wyrmthalak as the conduit between the lower citadel and its central command, and he was the last of Maxwell's three targets. The overlord is dead, and his command is cut off.
+
+after 4903 Warlord's Command
+source: Warlord's Command @ 6989411
+
+Warlord Goretooth wanted the taskmaster of the lesser city destroyed with the rest of the spire's leaders. Wyrmthalak is dead, and the documents gathered from the spire went back to Kargath.
+
+== 9816 Pyroguard Emberseer
+source: Pyroguard Emberseer @ 6593570
+
+Pyroguard Emberseer is a powerful fire elemental held captive in Upper Blackrock Spire by Blackhand Incarcerators, warlocks who keep him bound in a trance. Broken free, he tries to destroy everything near him, and he bars the way to the rest of the spire.
+
+== 10899 Goraluk Anvilcrack
+source: Goraluk Anvilcrack @ 6643193
+
+Goraluk Anvilcrack is a Blackrock orc blacksmith in Upper Blackrock Spire. He sold his soul to the satyr Lorax, then broke the deal and ran off with the Unforged Rune Covered Breastplate.
+
+after 5127 The Demon Forge
+source: The Demon Forge @ 6508262
+
+Lorax wanted what Goraluk had bartered away, and gave a pike steeped in fel energy to be driven through the smith's dying heart. Goraluk is dead, his soul siphoned into the pike, and the pike and the stolen breastplate have gone back to Lorax in Winterspring.
+
+== 10339 Gyth
+source: Gyth @ 6956927
+
+Gyth is a large chromatic drake, the personal mount of Rend Blackhand.
+
+== 10429 Warchief Rend Blackhand
+title: Warchief of the Dark Horde
+alias: Rend Blackhand
+source: Warchief Rend Blackhand @ 6982862
+
+Rend Blackhand, born Dal'rend, is the bloodthirsty son of Blackhand the Destroyer, once Warchief of the Horde, and the Warchief of the Dark Horde. Believing the title of Warchief of the Horde his by birth, he means to overthrow Thrall, and has joined the Dark Horde's orcs, forest trolls and ogres with Nefarian's black dragonflight; together they are making the chromatic dragonflight. He rides a chromatic drake named Gyth.
+
+after 4974 For The Horde!
+source: For The Horde! (quest) @ 6956925
+
+Rend made his grand claims under the protection of the black flight, so Thrall sent a champion through the Halls of Ascension to destroy the false Warchief. Rend is dead, and his head was presented to Thrall in his own chambers.
+
+== 10430 The Beast
+source: The Beast @ 6721786
+
+The Beast is a core hound, a minion of Ragnaros captured by Nefarian's forces, tortured for their amusement and retrained to guard the Furnace in Upper Blackrock Spire. One intruder, the gnome Pip Quickwit, was swallowed whole in the pits at the Molten Span, and his lava-proof suit has kept him alive in the Beast's belly ever since.
+
+== 10363 General Drakkisath
+title: General of Nefarian's armies
+source: General Drakkisath @ 6902998
+
+General Drakkisath is a black dragonspawn, the ruler of the dragonspawn armies of Nefarian, son of Deathwing. From his throne room behind the Halls of Ascension, at the top of Upper Blackrock Spire, he oversees their war to drive the Dark Iron dwarves out of the depths of Blackrock Mountain, and he carries the Blackblade of Shahram.
+
+== 6906 Baelog
+source: Baelog @ 6479134
+
+Baelog is one of the Lost Dwarves, brother to Eric and Olaf. He is the muscle of the trio, fighting with sword and bow and driving his brothers into a frenzy with his battle cries, though he tires quickly and can't take as much punishment as they can.
+
+== 6908 Olaf
+source: Olaf @ 6533083
+
+Olaf is one of the Lost Dwarves, unusually big for a dwarf and not particularly bright. He is the trio's defender, using his size and shield to keep his smaller brothers, Baelog and Eric, from harm.
+
+== 6912 Remains of a Paladin
+source: Remains of a Paladin @ 6580140
+
+These are the remains of a human paladin, lying near the beginning of Uldaman where the temple splits into four corridors. On a self-appointed quest to clear the evil taint from Uldaman, he died in the excavation site, wearing a necklace that the jeweller Talvash del Kissel made for him.
+
+== 6910 Revelosh
+source: Revelosh @ 6375000
+
+Revelosh is a trogg in the Hall of the Keepers in Uldaman. He carries the Shaft of Tsol, one half of the Staff of Prehistoria, which is needed to summon Ironaya; the other half, the Gni'kiv Medallion, lies in Baelog's chest.
+
+== 7023 Obsidian Sentinel
+source: Obsidian Sentinel @ 6992371
+
+The Obsidian Sentinel is a stone keeper built by the titans to protect Uldaman from invaders and oversee its daily work while Ironaya and Archaedas slumber. Aoren Sunglow and Kand Sandseeker suspect that one of the Old Gods has corrupted it, unlike the Ancient Stone Keeper in the Temple Hall.
+
+== 7206 Ancient Stone Keeper
+source: Ancient Stone Keeper @ 6992372
+
+The Ancient Stone Keeper is a stone keeper built by the titans to protect Uldaman from invaders and oversee its daily work while Ironaya and Archaedas slumber. Unlike the Obsidian Sentinel in the Echomok Cavern, it has not been corrupted.
+
+== 4854 Grimlok
+source: Grimlok @ 6366207
+
+Grimlok is a trogg of the Stone Vault in Uldaman, who keeps a pet basilisk.
+
+== 2748 Archaedas
+source: Archaedas @ 6946142
+
+Archaedas is one of the titan keepers set by the Pantheon of Order to watch over Azeroth in their absence, given mastery over earth and forging by the titan Khaz'goroth. He made the underground chambers that imprison the Old Gods, and the Chamber of Heart, and in Uldaman he guards the Discs of Norgannon.
+
+== 4422 Agathelos the Raging
+source: Agathelos the Raging @ 6952341
+
+Agathelos the Raging is a colossal armoured boar, about twice the size of a common thunder lizard and bigger still when enraged. The quilboar of Razorfen Kraul keep him penned in a short tunnel behind a guarded field. Since the quilboar's god and forefather is Agamaggan, a titanic boar, a beast like Agathelos holds great spiritual meaning for them.
+
+== 4421 Charlga Razorflank
+title: The Crone
+source: Charlga Razorflank @ 6374574
+
+Charlga Razorflank, the Crone, is the leader of the Razorfen tribe in Razorfen Kraul, and the figurehead of the Death's Head tribe, which Amnennar the Coldbringer truly controls.
+
+== 255997 Tidemistress Ca'zass
+source: Tidemistress Ca'zass @ 6991381
+
+Tidemistress Ca'zass is a naga sorceress of the Strashaz in Alcaz Prison, who fights with frost magic and keeps two Strashaz Enchantresses at her side.
+
+== 256236 The Questioner
+source: The Questioner @ 6991380
+source: The Man in the Iron Chains @ 6989316
+
+The Questioner is a human, a sadistic torturer among the keepers of Alcaz Prison, and he carries the keys to its prisoners' shackles.
+
+== 255702 Blazeroar
+source: Blazeroar @ 6991411
+
+Blazeroar is a black drake, the power waiting at the bottom of Alcaz Prison for those who fight their way through it.
+
+== 11082 Stratholme Courier
+source: Stratholme Courier @ 5610148
+
+The Stratholme Courier is a ghost haunting the streets by Ezra Grimm's shop, near Stratholme's Main Gate. One of Postmaster Malown's lackeys, the courier still carries the keys to the city's postboxes.
+
+== 10558 Hearthsinger Forresten
+source: Hearthsinger Forresten @ 6724326
+
+Hearthsinger Forresten is the ghost of a travelling musician, who wanders Stratholme's burning streets between the Main Gate and the Service Entrance.
+
+== 10516 The Unforgiven
+source: The Unforgiven @ 6668629
+
+The Unforgiven is a wraith haunting Market Row in Stratholme, known in life as Lylia.
+
+== 11032 Malor the Zealous
+source: Malor the Zealous @ 6992498
+
+Malor the Zealous is a crazed member of the Scarlet Crusade, deep in the Scarlet Bastion in Stratholme. He guards a strongbox that holds the Medallion of Faith.
+
+after 5122 The Medallion of Faith
+source: The Medallion of Faith @ 6311703
+
+Malor is dead and his strongbox opened. The Medallion of Faith is in the hands of Aurius, a paladin who needed its strength to leave his chapel without becoming a death knight, and to take his revenge on Baron Rivendare.
+
+== 11120 Crimson Hammersmith
+source: Crimson Hammersmith @ 6992516
+
+The Crimson Hammersmith is a human in Stratholme who keeps out of sight until someone lays hands on a set of Blacksmithing Plans, then comes to kill them. The plans turn up in the Hoard before Cannon Master Willey, or on a bench in the alcoves where Archivist Galford keeps watch.
+
+== 10997 Cannon Master Willey
+source: Cannon Master Willey @ 6385868
+
+Cannon Master Willey is a ranking member of the Scarlet Crusade, who holds the Armory of the Scarlet Bastion in Stratholme.
+
+== 10811 Archivist Galford
+source: Archivist Galford @ 6364923
+source: The Archivist @ 5896720
+
+Archivist Galford of the Scarlet Crusade watches over the Crusade's most valued documents, in an archive at the end of the Scarlet Bastion's last corridor in Stratholme.
+
+after 5251 The Archivist
+source: The Archivist @ 5896720
+
+Duke Nicholas Zverenhoff, who calls the Crusade's zealots blasphemers one and all, wanted Galford destroyed and his records burned. Galford has fallen and the archive has gone up in flames, taking years of the Crusade's intelligence with it, a blow the Duke expects it to feel for weeks to come.
+
+== 10437 Nerub'enkan
+source: Nerub'enkan @ 6404157
+
+Nerub'enkan is a crypt fiend in the Gauntlet of Stratholme's Service Entrance. She protects one of the three ziggurats that bar the way into the Slaughter House, where Baron Rivendare waits.
+
+== 11121 Black Guard Swordsmith
+source: Black Guard Swordsmith @ 6992517
+
+The Black Guard Swordsmith is an armoured skeleton of the Black Guard, on the Scourge's side of Stratholme. He keeps out of sight until someone takes the Blacksmithing Plans lying by the stairs of the first ziggurat, where Baroness Anastari waits at the top, and then rises to kill them.
+
+== 10436 Baroness Anastari
+source: Baroness Anastari @ 6992519
+
+Baroness Anastari was a baroness in life, until the Scourge brutally murdered her. Now a banshee under the Lich King's control, she guards one of Stratholme's ziggurats. Her greatest power is to dominate whoever she touches, putting her own spirit in place of their soul, so that for a time the banshee walks as a corporeal undead.
+
+== 10438 Maleki the Pallid
+source: Maleki the Pallid @ 6783425
+
+Maleki the Pallid is a living human among the undead of Stratholme's Service Entrance, adept at frost and shadow magic.
+
+== 10435 Magistrate Barthilas
+source: Magistrate Barthilas @ 6567069
+
+Magistrate Barthilas was once the apprentice of the Lord Paladin Tirion Fordring. When Tirion was exiled from the Order of the Silver Hand for defending the orc Eitrigg, Barthilas took his place at the head of Hearthglen for a time, then became magistrate of Stratholme until the Third War, and was killed with its people when Arthas Menethil purged the city. Raised as a wight, he now guards the Scourge's side of Stratholme in the Lich King's name.
+
+== 10439 Ramstein the Gorger
+source: Ramstein the Gorger @ 6925568
+
+Ramstein the Gorger is an abomination of the Scourge in the burning city of Stratholme. Like all abominations he is far from clever, but he is fearless, tenacious and tireless, and can press an attack for hours. He has killed thousands, among them the ranger lord Nathanos Marris, who, risen now as Nathanos Blightcaller of the Forsaken, wants him dead.
+
+after 6163 Ramstein
+source: Ramstein (quest) @ 6874361
+
+Ramstein the Gorger is dead, and his head has gone to Nathanos at Marris Stead, where the abomination once struck him down. Nathanos spat, and wondered whether the beast had begged for mercy, or could even know what mercy was.
+
+== 10440 Baron Rivendare
+alias: Titus Rivendare
+source: Baron Rivendare @ 6962010
+
+Baron Titus Rivendare is a powerful death knight in the service of the Lich King, who rules over the city of Stratholme for the Scourge.
+
+after 5263 Above and Beyond
+source: Above and Beyond @ 5609496
+
+Duke Nicholas Zverenhoff of the Argent Dawn called the Baron Kel'Thuzad's errand boy, a killer of more people than most will see in a lifetime, and asked for his head as proof of a true champion. Rivendare is destroyed and his head delivered, and the one who brought it is the first in years the Duke has led before Lord Maxwell.
+
+after 8945 Dead Man's Plea
+source: Dead Man's Plea @ 6544156
+
+Ysida Harmon of the Argent Dawn was held prisoner by the Baron, and her husband Anthion, who had begged her not to join the Dawn's crusade, had tried and failed to free her himself. She has been rescued from Rivendare's clutches; thanking her rescuer, she began to speak of Anthion, and could not go on.
+
+== 5783 Kalldan Felmoon
+source: Kalldan Felmoon @ 6568986
+
+Kalldan Felmoon is a night elf leatherworker who sells his wares in a cave above the entrance to the Wailing Caverns, in the Barrens.
+
+== 3671 Lady Anacondra
+alias: Anacondra
+source: Lady Anacondra @ 6952321
+
+Lady Anacondra, once known as Scarletleaf, is one of the Fanglords who lead the Druids of the Fang in the Wailing Caverns.
+
+after 914 Leaders of the Fang
+source: Leaders of the Fang @ 6956859
+
+Lady Anacondra has fallen, and her dream gem has been carried to Nara Wildmane in Thunder Bluff, whose nightmares were haunted by the faces of the Fang's leaders.
+
+== 3670 Lord Pythas
+alias: Pythas
+source: Lord Pythas @ 6952322
+source: Leaders of the Fang @ 6956859
+
+Lord Pythas, once known as Aryn, is a night elf and one of the four leaders of the Druids of the Fang in the Wailing Caverns, who keeps one of their dream gems.
+
+after 914 Leaders of the Fang
+source: Leaders of the Fang @ 6956859
+
+Lord Pythas is dead, and his dream gem has gone with the others to Nara Wildmane in Thunder Bluff.
+
+== 3669 Lord Cobrahn
+alias: Cobrahn
+source: Lord Cobrahn @ 6359570
+source: Leaders of the Fang @ 6956859
+
+Lord Cobrahn, once known as Jarlaxla, is a night elf and one of the four leaders of the Druids of the Fang in the Wailing Caverns, who keeps one of their dream gems.
+
+after 914 Leaders of the Fang
+source: Leaders of the Fang @ 6956859
+
+Lord Cobrahn is dead, and his dream gem has been taken to Nara Wildmane in Thunder Bluff, who hopes the Barrens may know peace again.
+
+== 3673 Lord Serpentis
+alias: Serpentis
+source: Lord Serpentis @ 6376565
+source: Leaders of the Fang @ 6956859
+
+Lord Serpentis is a night elf and one of the four leaders of the Druids of the Fang in the Wailing Caverns, who keeps one of their dream gems.
+
+after 914 Leaders of the Fang
+source: Leaders of the Fang @ 6956859
+
+Lord Serpentis has fallen, and his dream gem is with Nara Wildmane in Thunder Bluff, whose dreams his face no longer haunts.
+
+== 258966 Slavecrusher Grox
+source: Slavecrusher Grox @ 6989340
+
+Slavecrusher Grox is an ogre of Krol'dok Stronghold, the first to stand in the way of those who come in, and he forces the stronghold's prisoners from Redridge to fight at his side.
+
+== 258972 Twilight Commander Zarmok
+source: Twilight Commander Zarmok @ 6989750
+
+Twilight Commander Zarmok is an orc who commands the Twilight's Hammer in Krol'dok Stronghold.
+
+== 259281 War Handler Ashka
+source: War Handler Ashka @ 6989347
+
+War Handler Ashka is an orc of Krol'dok Stronghold who fights alongside her beasts, Snarlfang and Terrorhowl, and sets them on her foes at a word.
+
+== 258964 Nar'gurk
+source: Nar'gurk @ 6989297
+
+Nar'gurk is an ogre of Krol'dok Stronghold who wields dark magic, attended by a Shadowhide Curseweaver and two Twilight Warlocks. He can bind an enemy's will to his own.
+
+== 258968 Overlord Mugg
+alias: Mugg
+source: Overlord Mugg @ 6989311
+source: Krol'dok Stronghold @ 6989420
+
+Overlord Mugg is the ogre lord who leads Krol'dok Stronghold's ogres for the Twilight's Hammer, guarded by two Krol'dok Centurions. He fights with a pair of maces or a pair of great mauls, and switches between them.
+
+after 94982 Eye of Mugg
+source: Eye of Mugg (Alliance) @ 6971580
+
+Commander Brant wanted a deathly blow dealt to the Twilight's Hammer's leader in the hidden caves. Mugg is dead, and his eye was handed to Brant, who found it gruesome, but was sure the Brotherhood's allies would be pleased.
+
+after 94968 Eye of Mugg
+source: Eye of Mugg (Horde) @ 6971579
+
+Krom'rosh wanted the Twilight's Hammer's forces slaughtered and their leader dead. Mugg has fallen, and Krom'rosh took his eye with a cry of "Lok'tar!"
+
+== 3974 Houndmaster Loksey
+source: Houndmaster Loksey @ 6455372
+
+Houndmaster Loksey is a human of the Scarlet Crusade and the houndmaster of the Scarlet Monastery.
+
+after 1048 Into The Scarlet Monastery
+source: Into The Scarlet Monastery (Classic) @ 6971443
+
+Varimathras wanted the monastery's top brass dead along with High Inquisitor Whitemane, Loksey and his mutts among them. The houndmaster has been slaughtered, and the Forsaken have noted the loyalty of the one who did it.
+
+after 1053 In the Name of the Light
+source: In the Name of the Light @ 6969349
+
+Raleigh the Devout of Southshore, who once served the Crusade with pride, judged that its corruption would not end until its highest officers were gone. Loksey has fallen with them, and Raleigh, who takes no joy in any death, believes many innocent lives have been spared.
+
+== 6487 Arcanist Doan
+source: Arcanist Doan @ 6963675
+
+Arcanist Doan is a human mage of the Scarlet Crusade, one of its most powerful, who keeps the Athenaeum of the Scarlet Monastery Library. Once a member of the Knights of the Silver Hand, he helped his comrades purify the corrupted crystal that would become the Ashbringer, and joined the Crusade after the Third War.
+
+== 14861 Blood Steward of Kirtonos
+source: Blood Steward of Kirtonos @ 6356392
+
+The Blood Steward of Kirtonos is a succubus deep in Scholomance's Reliquary. She keeps a store of the blood of innocents, the offering that summons Kirtonos the Herald.
+
+== 10506 Kirtonos the Herald
+alias: Kirtonos
+source: Kirtonos the Herald @ 6381161
+
+Kirtonos the Herald is an undead who can take the form of a gargoyle-like vampire. Long ago he became the master of Scholomance's Doctor Theolen Krastinov, and many of the atrocities of Krastinov's rule were his, for he fed on the blood of innocent victims and demanded ever more of it. With most of Caer Darrow's people dead, that blood is hard to come by, and he rarely visits the school now; only the ghosts remain, plotting his end.
+
+after 5384 Kirtonos the Herald
+source: Kirtonos the Herald (Classic) @ 6176778
+
+Eva Sarkhoff knew the Herald could not resist the purest blood, the kind once used to appease Krastinov's master. Poured on the brazier at the school's porch, it drew him down to feast, and the seasoned fighter met the wrath of a thousand innocent deaths instead.
+
+== 14516 Death Knight Darkreaver
+alias: Darkreaver
+source: Death Knight Darkreaver @ 6979449
+
+Death Knight Darkreaver lords over the Great Ossuary in Scholomance. He shows himself only once the accursed spirits that serve him are defeated.
+
+after 7668 The Darkreaver Menace
+source: The Darkreaver Menace @ 6979456
+
+Sagorne Creststrider in Orgrimmar warned that Darkreaver meant to twist the spirit realm to his own bidding. The divination scryer called up his spirit minions in the Ossuary's basement, and when they fell, the death knight came forth and was slain; his head went to Sagorne, who hopes his demise will restore the fragile fetters that anchor the spirit realm.
+
+== 10433 Marduk Blackpool
+alias: Marduk the Black
+source: Marduk Blackpool @ 6992554
+
+Marduk Blackpool, known as Marduk the Black, is an infamous death knight of the Scourge. At the Battle of Darrowshire in the Third War he sealed the humans' defeat by corrupting the spirit of Joseph Redpath. Some time after, he retreated to Scholomance, where he serves as a tutor.
+
+== 10432 Vectus
+source: Vectus @ 6992552
+
+Vectus is a skeletal mage and one of Scholomance's chief teachers of necromancy. He developed the school's plagued dragons, paying Tinkee Steamboil in the Burning Steppes to deliver dragon eggs from Blackrock Spire.
+
+after 4771 Dawn's Gambit
+source: Dawn's Gambit (quest) @ 6296871
+
+The Argent Dawn sent Vectus a gift in the very container that once carried his dragon eggs: Betina Bigglezink's device, meant to react with the undead of the viewing room and destroy them. The gambit mostly roused his students, but Vectus himself was cut down all the same, and Betina declared the Argent Dawn in her champion's debt.
+
+== 10508 Ras Frostwhisper
+title: Overseer of Scholomance
+source: Ras Frostwhisper @ 6992549
+
+Ras Frostwhisper is a lich of the Scourge, a lieutenant and favoured pupil of Kel'Thuzad. He oversees everything that happens in Scholomance, and watches over and teaches all who rise to the rank of Dark Master.
+
+after 5466 The Lich, Ras Frostwhisper
+source: The Lich, Ras Frostwhisper (Classic) @ 6739599
+
+Magistrate Marduke charged the bearer of the soulbound keepsake to confront the lich in his lair and be unrelenting. The ritual wrung cries of disbelief from Ras as it made him mortal again, and the man was struck down there, his human head carried back to Caer Darrow with the burden of ten thousand restless souls.
+
+== 16118 Kormok
+source: Kormok @ 6978589
+
+Kormok was a two-headed ogre, one head cheerful and a little foolish, the other sly and calculating, with an almost dead look in its eyes. Once a mere mage, and not so bad a member of the Veiled Blade mercenaries, he discovered necromancy and came to delight in summoning the souls of the banished dead of Purgation Isle. He left the company to enrol at Scholomance, where Lord Valthalak's minions assassinated him; his spirit can still be called up in the school.
+
+== 10505 Instructor Malicia
+source: Instructor Malicia @ 6370539
+
+Instructor Malicia is a high elf who teaches at Scholomance, the Scourge's school of necromancy.
+
+== 11261 Doctor Theolen Krastinov
+alias: Krastinov
+source: Doctor Theolen Krastinov @ 6721165
+source: Kirtonos the Herald @ 6381161
+
+Doctor Theolen Krastinov is a human who works in the Butcher's Sanctum of Scholomance. During his rule over the school he committed many atrocities for his master, Kirtonos the Herald, and had to supply the vampire with ever more of his victims' blood.
+
+after 5382 Doctor Theolen Krastinov, the Butcher
+source: Doctor Theolen Krastinov, the Butcher (Classic) @ 6176477
+
+Eva Sarkhoff and her husband Lucien were among the countless innocents who died in agony at the Butcher's hands, and she wanted that agony paid back. Krastinov is destroyed, and with the couple's remains burned to ashes, Eva feels her spirit begin to heal.
+
+== 10901 Lorekeeper Polkelt
+source: Lorekeeper Polkelt @ 6373601
+
+Lorekeeper Polkelt is a zombie in Scholomance's Hall of Secrets, one of the six whose deaths call forth Darkmaster Gandling. He was once a keeper of knowledge, but that knowledge is lost, and he is now a shambling, mindless monster.
+
+== 1853 Darkmaster Gandling
+alias: Gandling
+source: Darkmaster Gandling @ 6897936
+
+Darkmaster Gandling is a human necromancer of the Cult of the Damned, and the headmaster of Scholomance.
+
+== 247126 Atrexis the Grave Knight
+alias: Atrexis
+source: Atrexis the Grave Knight @ 6974891
+
+Atrexis the Grave Knight is a necromancer of real talent, hidden in the Underbelly beneath the City of Dalaran. There he raises an army of undead right under the Kirin Tor's noses, and the Forsaken of Tarren Mill count him a traitor to their kind.
+
+after 96986 The Grave Knight
+source: The Grave Knight @ 6989335
+
+To Melisara, Atrexis was a beast unworthy to walk among the dead, and she wanted him to lie beneath them instead. He has been slain in the city's underbelly.
+
+== 246020 Shade of the Archmage
+source: Shade of the Archmage @ 6985869
+
+The Shade of the Archmage lurks in the Purple Parlor at the top of the Violet Citadel, in the City of Dalaran.
+
+after 92458 Heart of Disruption
+source: Heart of Disruption (Alliance) @ 6989286
+
+The crash that threw Dalaran's ley lines into chaos came from the parlours atop the Violet Citadel, and there the Shade of the Archmage was overcome and the arcane mote taken from it. Archmage Modera did not care to hear what her helpers had seen up there; all that mattered was containing the mote and ending the madness.
+
+after 96984 Heart of Disruption
+source: Heart of Disruption (Horde) @ 6989287
+
+At the top of the Violet Citadel, where the trouble began, the Shade of the Archmage was overcome and the arcane mote taken from it. Magus Wordeen Voidglare was delighted: a shade of the archmage was utterly embarrassing for the Kirin Tor, and being let into their inner chambers might prove an opportunity.
+
+== 4831 Lady Sarevess
+source: Lady Sarevess @ 6921166
+
+Lady Sarevess is a naga in the Pool of Ask'ar of Blackfathom Deeps, a very twisted spellcaster who dabbles in the realm of magic.
+
+== 6243 Gelihast
+source: Gelihast @ 6952331
+
+Gelihast is a murloc of the Pool of Ask'ar in Blackfathom Deeps, a quick and deadly fighter with a sword in each hand, who keeps to a large chamber full of Blindlight murlocs. Beyond him stands an altar that grants the Blessing of Blackfathom.
+
+== 12902 Lorgus Jett
+alias: Lorgus
+source: Lorgus Jett @ 6952465
+
+Lorgus Jett is a human of the Twilight's Hammer, who roams the Moonshrine Ruins of Blackfathom Deeps.
+
+after 6565 Allegiance to the Old Gods
+source: Allegiance to the Old Gods (2) @ 6853552
+
+Je'neu Sancrea was too weak to stop Lorgus herself: a cultist who worshipped the Old Gods, creatures of chaos and destruction long ago defeated, and who did not understand the spirits of nature. He was hunted down in the Deeps' long hallways and killed, and Je'neu can rest easy for now, though she wonders what other plans the Twilight's Hammer has in motion.
+
+== 4832 Twilight Lord Kelris
+title: Leader of the Twilight's Hammer in Blackfathom Deeps
+alias: Kelris
+alias: Lord Kelris
+source: Twilight Lord Kelris @ 6952337
+source: Aku'mai @ 6296016
+
+Twilight Lord Kelris is an orc of the Twilight's Hammer in the Moonshrine Sanctum of Blackfathom Deeps. When his cultists found the hydra Aku'mai, he was convinced it heralded the Old Gods' return to Azeroth and was his own ticket to immortality, and he has overseen its growth himself, even feeding his own followers to its wild hunger.
+
+after 1200 Blackfathom Villainy
+source: Blackfathom Villainy (Alliance) @ 6956897
+
+For a long time, wherever evil showed itself in these parts, Kelris had a hand in it, and then he vanished. Dawnwatcher Selgorm saw it all come together when his head arrived in Darnassus: by ending his reign, his slayer has spared many innocent lives, and earned the salute of the Argent Dawn.
+
+after 6561 Blackfathom Villainy
+source: Blackfathom Villainy (Horde) @ 6956899
+
+Kelris worshipped the Old Gods and sought to bring the world back to a time of chaos, feeding others to their servant for his own gain. His head was carried to Thunder Bluff, where Bashana Runetotem praised the Earthmother that his reign is ended and many innocent lives spared.
+
+== 4829 Aku'mai
+alias: Aku'Mai
+source: Aku'mai @ 6296016
+
+Aku'mai is a gargantuan three-headed hydra, an ancient evil gifted with the power of the Void and a favoured pet of the Old Gods. It has been a scourge of the Zoram Strand for ages, and has made its lair in Blackfathom Deeps, once a glorious temple of Elune. It carries a small measure of its masters' power, enough to want to devour the world, and the Twilight's Hammer has gathered around it to bask in the Old Gods' presence, sacrificing innocents to the beast for its masters' favour.
+
+== 6231 Techbot
+source: Techbot @ 6537380
+
+Techbot is a crowd pummeler near the Workshop Door in Gnomeregan. Tinkmaster Overspark built it to store information, and it later offered Technical Support of a wide and generally meaningless variety.
+
+after 2922 Save Techbot's Brain!
+source: Save Techbot's Brain! @ 6327238
+
+Techbot has been stopped in its frenzy, and its memory core pried out and carried back to Ironforge. Overspark took it gladly and set straight to work, comforting his poor machine that they would get it fixed, as soon as he could find the plug for his hydro-jack swivel spanner.
+
+== 7361 Grubbis
+source: Grubbis @ 6952339
+
+Grubbis is a trogg of Gnomeregan who goes about with his pet basilisk, Chomper. The pair turn up as Blastmaster Emi Shortfuse's work nears its end.
+
+== 6235 Electrocutioner 6000
+source: Electrocutioner 6000 @ 6437623
+
+The Electrocutioner 6000 is a spider tank on the upper platform of Gnomeregan's Launch Bay. It is driven by Lieutenant Tom "Sizzlepants" Crankle, one of the insane leper gnomes who still follow Mekgineer Thermaplugg, and it carries the key to the workshop's back door.
+
+== 7800 Mekgineer Thermaplugg
+alias: Thermaplugg
+alias: Sicco Thermaplugg
+alias: Mekgineer Sicco Thermaplugg
+source: Mekgineer Thermaplugg @ 6713381
+
+Mekgineer Sicco Thermaplugg was an ambitious gnomish engineer, the chief advisor and best friend of High Tinker Gelbin Mekkatorque. The radiation that flooded Gnomeregan turned him into a leper gnome and drove him completely mad. He has declared himself king of the gnomes and rules the leper gnomes in the ruined city, obsessed with either ruling the gnomish race or destroying it.
+
+after 2929 The Grand Betrayal
+source: The Grand Betrayal @ 6853383
+source: Mekgineer Thermaplugg @ 6713381
+
+In secret, Thermaplugg had envied his friend and wanted the high tinker's seat. When the troggs invaded he urged Mekkatorque to flood the city with radioactive gas, meaning to let many gnomes die too and blame the High Tinker, but the radiation proved deadlier than he had reckoned. Now the betrayer is dead, and Mekkatorque likes to think the last thing through his head as he fell was his killer's foot.
+
+== 5711 Ogom the Wretched
+source: Ogom the Wretched @ 6972715
+
+Ogom the Wretched is an undead jungle troll in the Temple of Atal'Hakkar, who serves at the side of Jammal'an the Prophet.
+
+== 5710 Jammal'an the Prophet
+title: Spiritual leader of the Atal'ai
+alias: Jammal'an
+source: Jammal'an the Prophet @ 6992518
+
+Jammal'an the Prophet is the spiritual leader of the Atal'ai trolls, in the Temple of Atal'Hakkar. He believes that summoning the blood god Hakkar the Soulflayer will bring the Atal'ai immortality. Ogom the Wretched fights beside him, and he stands between intruders and the Shade of Eranikus.
+
+after 1446 Jammal'an the Prophet
+source: Jammal'an the Prophet (Classic) @ 6973516
+
+The exile cast out for doubting the prophecy has his revenge: Jammal'an has fallen in his temple, and his head was carried to the Hinterlands. But the exile mourns more than he rejoices, for he sees the Atal'ai already damned by their prophet's faith in false visions.
+
+== 5709 Shade of Eranikus
+source: Shade of Eranikus @ 6973530
+
+The Shade of Eranikus is the ghostly shade of a green dragon, lingering in the depths of the Temple of Atal'Hakkar beyond Jammal'an the Prophet.
+
+== 7272 Theka the Martyr
+source: Theka the Martyr @ 6992416
+
+Theka the Martyr is an undead sand troll of Zul'Farrak, a figure from Sandfury history who gave his life for the good of his people. Those who persecuted him were cursed to take the form of scarabs for ever.
+
+after 2936 The Spider God
+source: The Spider God @ 5608082
+
+Theka was beaten in the tomb he guards, so that the tablet buried there could be read. Carved on it was the true name of the spider god the Witherbark trolls worship, which went back to Master Gadrin so that he could write a spell to summon her.
+
+== 7795 Hydromancer Velratha
+alias: Velratha
+source: Hydromancer Velratha @ 6992382
+
+Hydromancer Velratha is a sand troll of Zul'Farrak and a prominent member of the Sandfury's priestly order. She may command the zealots and acolytes who fill the city, or preside over the secret rites surrounding Gahz'rilla.
+
+after 3527 The Prophecy of Mosh'aru
+source: The Prophecy of Mosh'aru @ 6713277
+
+Velratha held the second of the two tablets bearing the prophecy of Mosh'aru, near the sacred pool of Gahz'rilla. It was taken from her and brought, with the first from Theka's shrine, to Yeh'kinya, who will fuse them together to study their hidden secrets.
+
+== 7273 Gahz'rilla
+source: Gahz'rilla @ 6992385
+
+Gahz'rilla is a great hydra that the Sandfury trolls of Zul'Farrak can summon.
+
+after 2770 Gahz'rilla
+source: Gahz'rilla (quest) @ 6240179
+
+Gahz'rilla was called up out of its sacred pool and slain. One of its scales, crackling with the energy Wizzle Brassbolts craved, has gone to the Shimmering Flats for the gnome to harness for his rocket car.
+
+== 7796 Nekrum Gutchewer
+source: Nekrum Gutchewer @ 6992380
+
+Nekrum Gutchewer is a sand troll of Zul'Farrak who leads, with Shadowpriest Sezz'ziz, the hundred trolls that assault the city's pyramid. His medallion is rumoured to grant an unnaturally long life, for a price.
+
+after 2991 Nekrum's Medallion
+source: Nekrum's Medallion (quest) @ 5613130
+
+Nekrum Gutchewer has been slain and his medallion taken from him. It now belongs to Thadius Grimshade, the mystic who wanted it, and he is eager to uncover the powers hidden within it.
+
+== 7275 Shadowpriest Sezz'ziz
+source: Shadowpriest Sezz'ziz @ 6529390
+
+Shadowpriest Sezz'ziz is a sand troll of Zul'Farrak who leads, with Nekrum Gutchewer, the hundred trolls that assault the city's pyramid. He seems to be an important religious figure among the Sandfury.
+
+== 7607 Weegli Blastfuse
+source: Weegli Blastfuse @ 6356187
+
+Weegli Blastfuse is a goblin in Zul'Farrak who fights alongside adventurers in the battle at the pyramid. Afterwards he can use his barrel of explosives to blow open the gate that leads to Chief Ukorz Sandscalp, and then he runs from the city.
+
+== 7604 Sergeant Bly
+source: Sergeant Bly @ 6992381
+
+Sergeant Bly is a human who is in Zul'Farrak with his party, and fights alongside adventurers in the battle at the pyramid.
+
+== 7797 Ruuzlu
+title: Right hand of Chief Ukorz
+source: Ruuzlu @ 6992383
+
+Ruuzlu is a sand troll of Zul'Farrak, the comrade, friend and right hand of Chief Ukorz Sandscalp. He planned to retake Tanaris for the Sandfury empire with scarabs, sul'lithuz basilisks and troll zombies.
+
+== 7267 Chief Ukorz Sandscalp
+title: Chief of the Sandfury
+source: Chief Ukorz Sandscalp @ 6529393
+
+Chief Ukorz Sandscalp is the chief of the Sandfury tribe and ruler of their city, Zul'Farrak. His trusty comrade and right hand, Ruuzlu, stands with him.
+
+== 3887 Baron Silverlaine
+source: Baron Silverlaine @ 6427643
+
+Baron Silverlaine was the lord of Shadowfang Keep. He and his family were killed by the worgen that Archmage Arugal summoned to fight the Scourge, once the beasts turned on those they were meant to help, and his ghost now haunts the keep's dining hall.
+
+== 4275 Archmage Arugal
+alias: Arugal
+source: Archmage Arugal @ 6969834
+
+Archmage Arugal is a mage of Dalaran, notorious for unleashing the worgen upon the world once more. He now lives within the ruins of Shadowfang Keep.
+
+after 1014 Arugal Must Die
+source: Arugal Must Die @ 6851918
+
+The Forsaken could not make Silverpine a stronghold for the Dark Lady while Arugal lived, so Dalar Dawnweaver sent a champion into his keep to give him the death he deserved and bring back his head. The vile wizard is dead, and Dawnweaver has set about eradicating what is left of his magic.
+
+== 13282 Noxxion
+source: Noxxion @ 6372636
+
+Noxxion is a water elemental in Maraudon, created by Lord Vyletongue as a living symbol of the caverns' corruption.
+
+after 7044 Legends of Maraudon
+source: Legends of Maraudon @ 6219314
+
+Noxxion dwelt beyond the orange crystals, guarding the Celebrian Rod, one of the two parts of Celebras's scepter that it and its maker had stolen. It has been destroyed, and the rod recovered.
+
+== 12236 Lord Vyletongue
+title: Head of the Putridus satyrs
+alias: Vyletongue
+source: Lord Vyletongue @ 6992370
+
+Lord Vyletongue is the head of the Putridus clan of satyrs. He has corrupted parts of Maraudon, stunting the growth of many of its plants, and created the elementals Noxxion and Razorlash.
+
+after 7044 Legends of Maraudon
+source: Legends of Maraudon @ 6219314
+
+From his lair beyond the purple crystals, Vyletongue spread his evil through the caves and poisoned the minds of all within, and he held the Celebrian Diamond, stolen from Celebras's scepter. The satyr is dead, and the diamond was taken from him.
+
+== 12225 Celebras the Cursed
+title: Keeper of the Grove
+alias: Celebras
+source: Celebras the Cursed @ 6536300
+
+Celebras is a son of Remulos and, like his father, a Keeper of the Grove; the dryad Cavindra calls him her brother. When his uncle Zaetar was killed by his centaur offspring, Zaetar's mate Theradras held his spirit prisoner, and Celebras and his dryad sisters entered Maraudon to free it. The corruption that has spread through the caverns overcame them, and Celebras the Cursed now wanders blindly inside.
+
+after 7044 Legends of Maraudon
+source: Legends of Maraudon @ 6219314
+
+Cursed as he was, the only way to speak with Celebras was to kill him. His spirit remained, as Celebras the Redeemed, woken from a nightmare that seemed it would never end. With both parts of his scepter back, he has hope that Maraudon may one day be rid of Vyletongue's corruption.
+
+== 13596 Rotgrip
+source: Rotgrip @ 6375443
+
+Rotgrip is a giant crocolisk that lives in the waters below Zaetar's Grave in Maraudon, a great white crocolisk out of myth lurking in the depths.
+
+== 12201 Princess Theradras
+alias: Theradras
+source: Princess Theradras @ 6219535
+
+Princess Theradras is an enormous earth elemental, the only daughter of Therazane the Stonemother. She mated with Zaetar, son of Cenarius, and became the mother of the centaur of Kalimdor. She is aligned with the Old Gods, and Zaetar's kin hold her to be a creature of evil and chaos.
+
+after 7065 Corruption of Earth and Seed
+source: Corruption of Earth and Seed (Alliance) @ 6853279
+
+The Cenarion Circle sought those strong enough to slay Theradras, so that Zaetar's remains could be recovered and taken to Stonetalon. Theradras is dead. Keeper Marandis is troubled that Zaetar's remains did not come back with the news, but will not question the will of Cenarius's first-born, and hopes the centaur's thirst for blood will now break.
+
+after 7064 Corruption of Earth and Seed
+source: Corruption of Earth and Seed (Horde) @ 6853276
+
+The Cenarion Circle sought those strong enough to slay Theradras, so that Zaetar's remains could be recovered and taken to Stonetalon. Theradras is dead, the hardest of the tasks done, and Selendra will ask Keeper Marandis for his wisdom on what is to become of Zaetar's remains.
+
+== 250657 Rath'mael
+source: Rath'mael @ 6952370
+
+Rath'mael is found at the Lordaeron Graveyard, the far end of the ruins above the Undercity.
+
+after 92422 The Wrath of Rath'mael
+source: The Wrath of Rath'mael @ 6965741
+
+Rath'mael was a necromancer, a skeletal lieutenant of the Scourge risen to power among them, whose conjured fog hid their movements on the streets and in the graveyard. He has been slain, and the Forsaken hope the Scourge's ranks stay thin until another of his kind takes his place.
+
+== 261306 Faldrim Anvilmar
+source: Faldrim Anvilmar @ 6952356
+
+Faldrim Anvilmar is found at Anvilmar's Rest in the Hall of Thanes beneath Ironforge. His curse turns a foe's skin to something like stone.
+
+after 96395 An Ancient Grudge
+source: An Ancient Grudge @ 6989992
+
+Faldrim's spirit could not rest, held by an ancient grudge, until he was fought down in his own resting place. His ghostly attendant, which had rasped its plea for help, rests at last too.
+
+== 261319 Durgen Dirgehammer
+source: Durgen Dirgehammer @ 6952362
+
+Durgen Dirgehammer is found at the Reliquary of Kings, the last of the Hall of Thanes' chambers beneath Ironforge, with two stone golems at his side.
+
+after 96393 Old Ironforge Incursion
+source: Old Ironforge Incursion @ 6912205
+
+Durgen Dirgehammer was the commander of the Dark Irons who broke into the hall from below, his name read off a Dark Iron map by Earthseer Farsen. He fell in the lower vaults, and his head went to King Magni Bronzebeard, relieved to hear that a Dark Iron commander right beneath his feet had been dispatched.

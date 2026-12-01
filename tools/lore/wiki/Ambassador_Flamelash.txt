@@ -1,0 +1,7 @@
+title: Ambassador Flamelash
+revision: 6992521
+part: intro
+url: https://warcraft.wiki.gg/wiki/Ambassador_Flamelash
+
+Ambassador Flamelash is a mini-boss found in the Chamber of Enchantment in Blackrock Depths. He is the servant of Sulfuron Harbinger. He is the first of the Flamewakers that adventurers are likely to encounter. His weapon is the  [Flame Wrath], which he can drop.
+The encounter is quite easy for a balanced group. However, if care is not taken to somehow destroy the Burning Spirits that he summons, they will heal him.

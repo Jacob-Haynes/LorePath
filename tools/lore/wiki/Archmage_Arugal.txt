@@ -1,0 +1,6 @@
+title: Archmage Arugal
+revision: 6969834
+part: intro
+url: https://warcraft.wiki.gg/wiki/Archmage_Arugal
+
+Archmage Arugal is a former mage of Dalaran who lived within the ruins of Shadowfang Keep and was later raised from the dead in the service of the Scourge. He is most notorious for having unleashed the worgen once more unto the world by freeing them from the Emerald Dream.

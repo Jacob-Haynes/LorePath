@@ -882,6 +882,33 @@ char["race"], char["class"], char["faction"], char["level"] = saved_char
 ns.RefreshPlayer()
 ns.ClearNPCIndex()
 ns.ClearChapterIndex()
+
+# Bosses (from ATT's encounters, in its order): listed under an instance's lore, each a link to their page.
+deadmines = ns.InstanceBosses(291)
+check(639 in list(deadmines.values()) and list(deadmines.values())[0] == 644,
+      "the Deadmines lists its bosses in ATT's order, Rhahk'Zor first and Edwin VanCleef among them")
+check(len(list(ns.InstanceBosses(-2994).values())) == 5 and 255391 in list(ns.InstanceBosses(-2994).values()),
+      "a WoW Forever dungeon lists its encounters' bosses")
+check(list(ns.InstanceBosses(-361).values()) != list(ns.InstanceBosses(-362).values())
+      and len(list(ns.InstanceBosses(-361).values())) > 0 and len(list(ns.InstanceBosses(435).values())) == 0,
+      "Scarlet Monastery's wings list their own bosses")
+check(ns.BossOf(639) == 291 and ns.BossOf(197) is None, "a boss knows where they're fought")
+check(ns.NPCName(639) == "Edwin VanCleef", "and has a name even before the client has seen them")
+plain = ns.BossesLine(291, False)
+check(plain.startswith("Bosses: Rhahk'Zor, ") and "Edwin VanCleef" in plain and "|H" not in plain,
+      "the Bosses line names them in order, plain where links can't show")
+check("|Hlorepath:npc:639|hEdwin VanCleef|h" in ns.BossesLine(291, True), "and as links where they can")
+check(ns.BossesLine(1429, True) is None, "a zone with no bosses has no Bosses line")
+g.LorePathDB["collapsed"] = lua.table()
+ns.OpenZone(291)
+check(any(t.startswith("Bosses: ") and "|Hlorepath:npc:639|h" in t for t in canvas_texts()),
+      "the Deadmines' About section has its Bosses line")
+frame["canvas"]["__scripts"]["OnHyperlinkClick"](frame["canvas"], "lorepath:npc:639")
+check(ns.detailNPC == 639 and panel_has("Fought in"),
+      "clicking a boss opens their page, which says where they're fought")
+fought = [f for f in harness["all"].values() if f["zone"] == 291 and f.IsShown(f) and in_detail(f)]
+check(len(fought) == 1, "with a link to it")
+ns.HideDetail()
 ns.Refresh()
 back_row = [r for r in zone_rows() if r["zoneID"] is not None and ns.GetMapName(r["zoneID"]) == zone_before_lore][0]
 back_row["__scripts"]["OnClick"](back_row)

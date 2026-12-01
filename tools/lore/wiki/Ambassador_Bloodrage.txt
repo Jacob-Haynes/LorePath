@@ -1,0 +1,6 @@
+title: Ambassador Bloodrage
+revision: 6900540
+part: intro
+url: https://warcraft.wiki.gg/wiki/Ambassador_Bloodrage
+
+Ambassador Bloodrage is an undead rare mob Scourge agent found in Razorfen Downs within the Barrens. He was on a 10.5-16 hour respawn timer.

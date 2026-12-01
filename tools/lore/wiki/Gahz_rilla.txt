@@ -1,0 +1,6 @@
+title: Gahz'rilla
+revision: 6992385
+part: intro
+url: https://warcraft.wiki.gg/wiki/Gahz%27rilla
+
+Gahz'rilla is an elite hydra boss summoned in Zul'Farrak.

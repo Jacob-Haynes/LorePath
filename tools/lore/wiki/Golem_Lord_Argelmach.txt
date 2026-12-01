@@ -1,0 +1,7 @@
+title: Golem Lord Argelmach
+revision: 6992520
+part: intro
+url: https://warcraft.wiki.gg/wiki/Golem_Lord_Argelmach
+
+Golem Lord Argelmach is a Dark Iron dwarf mini-boss found in Blackrock Depths.
+Argelmach stands in a private room of the Manufactory, guarded by two elite golems. If threatened, Argelmach will draw all living Manufactory technicians and golems to eliminate adventurers.  Before taking him down, adventurers would probably find it advantageous to kill all mobs in the Manufactory first to lessen the difficulty of the fight.

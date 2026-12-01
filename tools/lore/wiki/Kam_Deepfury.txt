@@ -1,0 +1,6 @@
+title: Kam Deepfury
+revision: 6952012
+part: intro
+url: https://warcraft.wiki.gg/wiki/Kam_Deepfury
+
+Kam Deepfury was a level 25 elite Dark Iron dwarf mini-boss held captive in the Stormwind Stockade prior to the Cataclysm.

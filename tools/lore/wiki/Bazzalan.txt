@@ -1,0 +1,6 @@
+title: Bazzalan
+revision: 6951990
+part: intro
+url: https://warcraft.wiki.gg/wiki/Bazzalan
+
+Bazzalan is a satyr found in Ragefire Chasm.

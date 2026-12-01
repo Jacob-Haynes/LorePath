@@ -1060,6 +1060,56 @@ function ns.LinkedNPC(link)
     return tonumber(string.match(link or "", "^lorepath:npc:(%d+)$"))
 end
 
+-- A name as a link to its NPC's page (where the frame can show links).
+function ns.NPCLinkText(npcID, name, linkable)
+    if not linkable then
+        return name
+    end
+    return LINK_COLOR .. "|Hlorepath:npc:" .. npcID .. "|h" .. name .. "|h|r"
+end
+
+-- An instance page's bosses (NPC IDs, in ATT's encounter order), or an empty list.
+function ns.InstanceBosses(page)
+    local info = page and ns.InstanceInfo and ns.InstanceInfo[page]
+    return info and info.bs or {}
+end
+
+-- The instance page a boss is fought on, or nil. Built the first time it's needed.
+local bossIndex
+
+function ns.BossOf(npcID)
+    if not bossIndex then
+        bossIndex = {}
+        for page, info in pairs(ns.InstanceInfo or {}) do
+            for _, boss in ipairs(info.bs or {}) do
+                bossIndex[boss] = page
+            end
+        end
+    end
+    for _, id in ipairs(ns.NPCIDs(npcID)) do
+        if bossIndex[id] then
+            return bossIndex[id]
+        end
+    end
+    return nil
+end
+
+-- "Bosses: A, B, C" for an instance page: each boss LorePath can name, as a
+-- link to their page where the frame can show links. nil for a page without.
+function ns.BossesLine(page, linkable)
+    local names = {}
+    for _, boss in ipairs(ns.InstanceBosses(page)) do
+        local name = ns.NPCName(boss)
+        if name then
+            names[#names + 1] = ns.NPCLinkText(boss, name, linkable)
+        end
+    end
+    if #names == 0 then
+        return nil
+    end
+    return "Bosses: " .. table.concat(names, ", ")
+end
+
 -- Whether a lore chapter is shown, and the name of the other character who
 -- unlocked it if it wasn't this one. Shown once this character, or any of your
 -- characters, has finished its quest; with Show spoilers, always.

@@ -3568,3 +3568,46 @@ source: Arathi Basin @ 6962910
 Arathi Basin is a mountain-rimmed valley in the Arathi Highlands, with some of the richest land in the Eastern Kingdoms: mines, farmland, timber and grazing. Its stables, blacksmith, mine, lumber mill and farm are prizes worth fighting for.
 
 The League of Arathor, the remnant of the fallen kingdom of Stromgarde, would claim the basin for its allies in Stormwind. Against them stand the Defilers, Forsaken who want its resources to secure the Undercity and to cut the humans off from their dwarven allies to the south.
+
+== -2974 Blackmaw Hold
+source: Blackmaw Hold (instance) @ 6978985
+source: Blackmaw Hold @ 6984596
+
+Blackmaw Hold is a large village of the Blackmaw furbolgs in the northern mountains of Azshara, and the tribe's capital since before the War of the Ancients, more than ten thousand years ago. Its camps are linked by crude fencing, around a bone pit used by the tribe's shamans and a giant guardian totem, and the hold itself is entered through a great bear's head. The Blackmaw are aggressive towards outsiders.
+
+== -3001 Shaper's Terrace
+source: Shaper's Terrace (instance) @ 6987082
+source: Shaper's Terrace @ 6989636
+source: Mapping the Way Forward @ 6989649
+
+The Shaper's Terrace is a titan site in Un'Goro Crater, named for Khaz'goroth the Shaper, and its way in lies by the crater's northern pylon. Its ruins have lately opened, and the explorers who found them call it the discovery of a lifetime, but the first team they sent inside ran into trouble.
+
+after 95925 Mapping the Way Forward
+source: Mapping the Way Forward @ 6989649
+
+The explorers wanted the terrace mapped, so that their team could go back in when it was safer: the Pillar of Assimilation, the Regrowth Vestibule, the Western Gates, an unearthed stone watcher and a colourless Achromatic Crystal. The map is finished, and its maker was all but offered a place as cartographer on the next expedition.
+
+after 95924 Panic at the Digsite
+source: Panic at the Digsite @ 6989686
+
+The explorers' dig site in the terrace was overrun by ravasaurs. With Venomridge and the worst of the pack slain, they can reclaim their camp and get back to work.
+
+after 95790 Digestible Research
+source: Digestible Research @ 6989667
+
+One of the Explorers' League's expeditioners never came back from the terrace, and the field journal left behind was chewed to shreds, likely by raptors. Its pages, gathered up again, have gone to Curator Thorius's museum, where he has set them in a corner to air out for a while.
+
+after 95926 The Dark Crystal
+source: The Dark Crystal @ 6989959
+
+The Royal Apothecary Society heard of a crystal in the terrace that seems to drain the elements around it, or perhaps life essence itself, and wanted a piece of it for its own uses. A fragment of the colourless Achromatic Crystal is now in the Society's hands.
+
+after 95928 Crystalline Elements
+source: Crystalline Elements @ 6989961
+
+Mayena Earthseeker had heard of large, potent crystals in the terrace that hold the very elements within them, and of "elemental raptors" seen there. She now has a crystal of each colour, and hopes to learn how the crystals and the terrace's creatures have shaped one another.
+
+after 97049 Essence of Seeping Slimes
+source: Essence of Seeping Slimes @ 6989962
+
+Slimes live in the pools by the Achromatic Crystal, and Chemist Fuely wanted their essence for his experiments. It seems to rejuvenate even rotted skin, making it look less withered, though it cannot undo the rot, and he hurried to tell his colleagues.

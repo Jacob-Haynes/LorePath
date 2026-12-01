@@ -1,0 +1,51 @@
+title: Crystalline Elements
+revision: 6989961
+part: whole
+quest: 95928
+url: https://warcraft.wiki.gg/wiki/Crystalline_Elements
+
+== Objectives ==
+Bring Mayena Earthseeker a Moist Crystal, a Charged Crystal, a Noxious Crystal and a Fiery Crystal from Shaper's Terrace.
+
+Fiery Crystal
+Charged Crystal (Forever)
+Noxious Crystal
+Moist Crystal
+
+
+== Description ==
+Ah, it is good you have come here, <class>.
+I have been studying crystals of late and word has reached me about a peculiar set of crystals said to be from Un'Goro Crater. I have samples of the most basic ones, but I have heard tell of larger more potent crystals seen in a place called Shaper's Terrace.
+I do not know much of this place aside from it containing these crystals that supposedly have the very elements within them. If you find yourself there, please bring me a sample of each color.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Crystalline Pauldrons]
+ [Potent Treads]
+You will also receive:
+
+17,650 XP
++50 reputation with Orgrimmar
++100 reputation with Earthen Ring
+
+
+== Progress ==
+Have you brought the crystals? I have read reports from one of our fellows that traveled that way. He reports seeing 'elemental raptors'.
+In all my years I have yet to see such a thing, but I feel the crystals and creatures must have some relation.
+
+
+== Completion ==
+Fascinating. I will begin my studies on these right away.
+Hopefully in time we can understand how the elements and the creatures of this, 'Shaper's Terrace', have influenced one another.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

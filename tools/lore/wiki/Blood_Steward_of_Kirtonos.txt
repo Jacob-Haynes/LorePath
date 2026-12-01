@@ -1,0 +1,7 @@
+title: Blood Steward of Kirtonos
+revision: 6356392
+part: intro
+url: https://warcraft.wiki.gg/wiki/Blood_Steward_of_Kirtonos
+
+The Blood Steward of Kirtonos is a succubus found in the Reliquary in the Classic version of Scholomance.
+She was added in a patch as an additional source of  [Blood of Innocents]. But to get to her, you need to clear nearly the entire Reliquary. It was optional to kill her as Jandice Barov and Doctor Theolen Krastinov also drop the Blood.

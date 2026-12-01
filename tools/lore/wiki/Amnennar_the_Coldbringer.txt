@@ -1,0 +1,6 @@
+title: Amnennar the Coldbringer
+revision: 6992368
+part: intro
+url: https://warcraft.wiki.gg/wiki/Amnennar_the_Coldbringer
+
+Amnennar the Coldbringer is an elite lich boss found in Razorfen Downs, sitting atop the Spiral of Thorns, a mountain of massive spiked vines infested with his undead minions around a brazier burning with cold flames.

@@ -1,0 +1,8 @@
+title: The Beast
+revision: 6721786
+part: intro
+url: https://warcraft.wiki.gg/wiki/The_Beast
+
+The Beast is a core hound boss found at the Furnace in Upper Blackrock Spire. This minion of Ragnaros was captured by Nefarian's forces, tortured for their amusement, and then retrained to guard the spire from intruders.
+One such intruder, Pip Quickwit, was swallowed whole by the Beast in the pits at the Molten Span. With the protection of his lava-proof suit, the gnome remained in the belly of the Beast for some time (varying from "months" to "the better part of a month"), and he can be freed by skinning the Beast.
+Pip was rescued by some adventurers.

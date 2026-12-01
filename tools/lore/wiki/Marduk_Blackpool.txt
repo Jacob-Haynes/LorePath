@@ -1,0 +1,6 @@
+title: Marduk Blackpool
+revision: 6992554
+part: intro
+url: https://warcraft.wiki.gg/wiki/Marduk_Blackpool
+
+Marduk Blackpool, also known as Marduk the Black, was an infamous death knight of the Scourge. He was perhaps most notable for his involvement in the Battle of Darrowshire during the Third War, where he sealed the humans' defeat by corrupting the spirit of Joseph Redpath. Some time thereafter, Marduk retreated to Scholomance, where he served as a tutor until he was finally slain by a group of adventurers.

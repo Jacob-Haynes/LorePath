@@ -1,0 +1,8 @@
+title: Mor Grayhoof
+revision: 6974543
+part: intro
+url: https://warcraft.wiki.gg/wiki/Mor_Grayhoof
+
+Mor Grayhoof is a tauren ghost druid mini-boss summoned as part of the Dungeon Set 2 questline.
+Mor Grayhoof had many close friends amongst the Cenarion Circle. He was the first of the raiding company, Veiled Blade, to die. The tauren druid fell down into the lower part of Blackrock Spire while fleeing from the Spectral Assassins. Later, it turned out that Mor survived the fall, but afterwards was tortured by the Tazz'Alaor trolls and their War Master Voone. The job was completed by the Spectral Assassins, who killed him on the spot. He now haunts Voone's room.
+Although the questline was removed in Cataclysm, players who have  [Brazier of Invocation] can still summon him.

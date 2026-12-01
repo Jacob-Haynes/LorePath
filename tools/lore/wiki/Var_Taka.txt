@@ -1,0 +1,28 @@
+title: Var'Taka
+revision: 6986900
+part: whole
+url: https://warcraft.wiki.gg/wiki/Var%27Taka
+
+Var'Taka is a naga boss found at the Deep Archives in the Drowned City instance. Two Brinescale Priestesses are found alongside him.
+
+
+== Abilities ==
+ Cleave — Inflicts weapon damage plus 10 to an enemy and its nearest allies, affecting up to 3 targets.
+ Harpoon — Var'taka[sic] throws his harpoon at a random player, inflicting 40 Physical damage and pulling them to his location.
+
+
+== Loot ==
+
+
+== Objective of ==
+The Only Good Brinescale...
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,50 @@
+title: Digestible Research
+revision: 6989667
+part: whole
+quest: 95790
+url: https://warcraft.wiki.gg/wiki/Digestible_Research
+
+== Objectives ==
+Collect 15 Partially Digested Journal Pages from the Shaper's Terrace.
+
+Partially Digested Journal Page (15)
+
+
+== Description ==
+<This journal seems to have been torn to shreds. From what little you can make out, it looks as if this was a field journal of one of the unfortunate Explorers' League adventurers.
+Chew marks on the outside of the journal suggest it was likely raptors.
+Perhaps its pages can be found and reassembled.>
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Lost Researcher's Hood]
+ [Expeditionary Legplates]
+You will also receive:
+
+17,650 XP
++100 reputation with Ironforge
++100 reputation with Stormwind
+
+
+== Progress ==
+'Ello there! Welcome to the museum. What can I do fer ya?
+
+
+== Completion ==
+Is that... a field journal! Oh, we thought it was lost when one of our expeditioners, er - didn't come back ya see.
+Blergh, what is that smell though? Don't tell me it's that journal. What did you do to it?
+<Curator Thorius listens to your explanation and wrinkles his nose, but still holds out his hands.>
+Well knowledge is knowledge I suppose. No matter where it comes from. I think I'll stick it in a corner to let it air out for a while, though.
+Thank you, <class>.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

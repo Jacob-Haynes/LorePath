@@ -648,6 +648,48 @@ def outside_coord(coords, inside):
     return best
 
 
+# ATT headers whose NPCs aren't bosses: quest givers and objectives, rares,
+# treasures and zone drops.
+NOT_BOSSES = {-45, -46, -56, -63}
+
+
+def instance_bosses(node, lua_type, skip_wings):
+    """An instance's (or a wing's) bosses, as NPC IDs in ATT's order. WoW Forever's
+    own instances list them as encounters (e(<id>, {npcID=...})); the classic
+    ones as NPCs (n(<npcID>, ...)) straight under the instance or its wing. A
+    wing's bosses are its own: with skip_wings, wings (headers with a level) are
+    left to their pages."""
+    found = []
+
+    def removed(n):
+        rwp, awp = number(n["rwp"]), number(n["awp"])
+        return n["u"] is not None or (rwp and rwp <= FOREVER_BUILD) or (awp and awp > FOREVER_BUILD)
+
+    def visit(n):
+        kids = n["g"]
+        if kids is None or lua_type(kids) != "table":
+            return
+        for _, child in kids.items():
+            if lua_type(child) != "table" or removed(child):
+                continue
+            kind = child["__kind"]
+            if kind == "Encounter" and number(child["npcID"]):
+                npc = int(number(child["npcID"]))
+            elif kind == "NPC":
+                npc = int(child["__id"])
+            elif kind == "CustomHeader" and int(child["__id"]) not in NOT_BOSSES:
+                if not (skip_wings and number(child["lvl"]) is not None):
+                    visit(child)
+                continue
+            else:
+                continue
+            if npc not in found:
+                found.append(npc)
+
+    visit(node)
+    return found
+
+
 def extract_instances(att_root, lua, lua_type, add_quest, quests):
     """Adds every instance quest to `quests` (with the same filters as zone quests,
     via add_quest). Quests already found in Zones.lua keep their zone page.
@@ -731,6 +773,12 @@ def extract_instances(att_root, lua, lua_type, add_quest, quests):
                     if collect(wing, wing_page, inside) > 0:
                         pages[wing_page] = page_kind
                         info[wing_page] = dict(entry, wg=header_names.get(wing_page, f"Wing {-wing_page}"))
+                        wing_bosses = instance_bosses(wing, lua_type, False)
+                        if wing_bosses:
+                            info[wing_page]["bs"] = wing_bosses
+            bosses = instance_bosses(node, lua_type, True)
+            if bosses:
+                entry["bs"] = bosses
         else:
             page = node_id  # a negative header ID
             entry = {"n": HEADER_NAMES.get(node_id, f"Header {node_id}")}
@@ -767,11 +815,13 @@ def append_instance_tables(path, pages, info):
     lines += [f'[{k}]="{pages[k]}",' for k in sorted(pages)]
     lines.append("}")
     lines.append("-- ej Encounter Journal instance ID, ar area ID (for the name), n English name, ic icon file ID,")
-    lines.append("-- wg wing name (a wing's page is named \"<instance> - <wing>\").")
+    lines.append("-- wg wing name (a wing's page is named \"<instance> - <wing>\"), bs its bosses (NPC IDs, in ATT's order).")
     lines.append("ns.InstanceInfo = {")
     for k in sorted(info):
         e = info[k]
         body = ",".join(f'{f}="{e[f]}"' if f in ("n", "wg") else f"{f}={e[f]}" for f in ("ej", "ar", "n", "ic", "wg") if f in e)
+        if e.get("bs"):
+            body += ",bs={" + ",".join(str(b) for b in e["bs"]) + "}"
         lines.append(f"[{k}]={{{body}}},")
     lines.append("}")
     with open(path, "a", encoding="utf-8") as f:

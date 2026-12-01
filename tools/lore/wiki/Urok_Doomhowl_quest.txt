@@ -1,0 +1,43 @@
+title: Urok Doomhowl (quest)
+revision: 6974725
+part: whole
+quest: 4867
+url: https://warcraft.wiki.gg/wiki/Urok_Doomhowl_%28quest%29
+
+== Objectives ==
+Read Warosh's Scroll. Bring Warosh's Mojo to Warosh. 
+
+ [Warosh's Mojo]
+ [Warosh's Scroll] (provided)
+
+
+== Description ==
+Argh! So hard to speak!
+Take this note! Get me my mojo!
+
+
+== Rewards ==
+You will receive:
+
+9950 XP
+ [Prismcharm]
+
+
+== Progress ==
+Ah!  Do you have my mojo?
+
+
+== Completion ==
+Aha!  I can already feel my powers returning to me.  And my mind is no longer wracked by Urok's curse.
+Thank you, <name>!  Humility is below me, but I must acknowledge your aid.
+And I bid you fortune in your journeys through Blackrock Spire.  You are a fool to think you could make your way to the top, but your bravery is without question.
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

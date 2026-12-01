@@ -1,0 +1,6 @@
+title: Twilight Lord Kelris
+revision: 6952337
+part: intro
+url: https://warcraft.wiki.gg/wiki/Twilight_Lord_Kelris
+
+Twilight Lord Kelris is an orc boss found in the Moonshrine Sanctum of Blackfathom Deeps.

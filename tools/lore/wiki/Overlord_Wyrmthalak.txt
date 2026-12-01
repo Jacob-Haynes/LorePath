@@ -1,0 +1,6 @@
+title: Overlord Wyrmthalak
+revision: 6975342
+part: intro
+url: https://warcraft.wiki.gg/wiki/Overlord_Wyrmthalak
+
+Overlord Wyrmthalak is the overlord and taskmaster of the lesser city of the Blackrock citadel. He receives his commands from General Drakkisath.

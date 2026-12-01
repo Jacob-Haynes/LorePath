@@ -1,0 +1,57 @@
+title: Incendius!
+revision: 6970286
+part: whole
+quest: 4263
+url: https://warcraft.wiki.gg/wiki/Incendius%21
+
+== Objectives ==
+Find Lord Incendius in Blackrock Depths and destroy him! 
+
+Lord Incendius slain
+
+
+== Description ==
+Are you sure Pyron said 'Incendius' when he died?
+<Jalinda swallows hard.>
+Lord Incendius is purported to be a minion of Ragnaros! Oh dear, oh dear... whatever will we do?
+Do you think you can handle another mission? I don't have anybody else to send, <name>!
+We will never get a team in if Incendius continues to raise Pyron from the ashes.
+You'll have to find and destroy Lord Incendius!
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Crypt Demon Bracers]
+ [Sunborne Cape]
+ [Nightfall Gloves]
+ [Stalwart Clutch]
+You will also receive:
+
+85
+5800 XP (or 34 50 at max level)
++100 or +500 reputation with Gnomeregan Exiles
+
+
+== Progress ==
+Is the fiend dead??
+
+
+== Completion ==
+Oh dear! Are you sure Incendius said 'Ragnaros?'
+<Jalinda hands you something and pats you on the wrist as she fades deep into thought.>
+
+
+== Progression ==
+ [52D] Overmaster Pyron
+ [56D] Incendius!
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

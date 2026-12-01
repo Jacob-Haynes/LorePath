@@ -1,0 +1,7 @@
+title: Ribbly Screwspigot
+revision: 6376314
+part: intro
+url: https://warcraft.wiki.gg/wiki/Ribbly_Screwspigot
+
+Ribbly Screwspigot is a goblin who hides from bounty hunters in the Grim Guzzler bar in Blackrock Depths.
+He also appears in the Timewalking version of Blackrock Depths, where after intimidating him he runs out of the Guzzler to Shadowforge City and can be attacked.

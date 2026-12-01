@@ -1,0 +1,9 @@
+title: Sergeant Bly
+revision: 6992381
+part: intro
+url: https://warcraft.wiki.gg/wiki/Sergeant_Bly
+
+Sergeant Bly is a human found in Zul'Farrak along with his party. Bly is friendly and assists during the Pyramid battle, but becomes hostile when questioned about the Divino-matic Rod.
+
+ This section is unique to the World of Warcraft Classic: Season of Discovery.
+Bly and his party were eventually hired by Harrison Jones for an expedition into the Karazhan Crypts. Bly died there, however, becoming a Crypt Dweller in the process.

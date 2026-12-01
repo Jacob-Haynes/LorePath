@@ -1,0 +1,7 @@
+title: Cannon Master Willey
+revision: 6385868
+part: intro
+url: https://warcraft.wiki.gg/wiki/Cannon_Master_Willey
+
+Cannon Master Willey is an elite human mini-boss found in the Armory of the Scarlet Bastion in Stratholme. He is a ranking member of the Scarlet Crusade.
+By the time of the Cataclysm, Willey and the other Scarlet Crusade members were slain by Balnazzar and raised into undeath as the Risen. In undeath, he took the name Willey Hopebreaker.

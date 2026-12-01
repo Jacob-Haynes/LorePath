@@ -1,0 +1,29 @@
+title: The Questioner
+revision: 6991380
+part: whole
+url: https://warcraft.wiki.gg/wiki/The_Questioner
+
+The Questioner is a human boss found in the Alcaz Prison instance.
+
+
+== Abilities ==
+ Drain Life — Drains X health from an enemy over 5 sec., transferring it to the caster.
+ Rend — Inflicts Physical damage to an enemy every 3 sec. for 15 sec.
+
+
+== Loot ==
+
+
+== Objective of ==
+Drops  [Ornate Shackle Key] for  [53D] The Man in the Iron Chains.
+Drops  [Blood Red Bandana] for  [53D] Blood Red Bandanas.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

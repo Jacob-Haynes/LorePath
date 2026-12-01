@@ -1,0 +1,6 @@
+title: Shadowpriest Sezz'ziz
+revision: 6529390
+part: intro
+url: https://warcraft.wiki.gg/wiki/Shadowpriest_Sezz%27ziz
+
+Shadowpriest Sezz'ziz is an elite sand troll found in Zul'Farrak. He co-leads the 100 troll assault on the pyramid with Nekrum Gutchewer. He is probably an important religious icon to the Sandfury.

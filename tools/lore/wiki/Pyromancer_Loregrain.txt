@@ -1,0 +1,7 @@
+title: Pyromancer Loregrain
+revision: 6962624
+part: intro
+url: https://warcraft.wiki.gg/wiki/Pyromancer_Loregrain
+
+Pyromancer Loregrain is a tauren mini-boss found just past the Arena and to the right in Blackrock Depths. He kneels in front of the Monument of Franclorn Forgewright, where you place  [Ironfel] to complete the quest for the BRD key. Loregrain is a shaman and a member of the Twilight's Hammer.
+Prior to patch 1.10, Loregrain was a rare mob, however, they still haven't changed the icon back to elite.

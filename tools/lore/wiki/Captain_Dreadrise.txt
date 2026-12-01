@@ -1,0 +1,31 @@
+title: Captain Dreadrise
+revision: 6986905
+part: whole
+url: https://warcraft.wiki.gg/wiki/Captain_Dreadrise
+
+Captain Dreadrise is an orc boss found at the Altar of the Serpent in the Drowned City.
+
+
+== Abilities ==
+ Embrine — Conjures a bubble of water around a random nearby target, stunning them and causing them to drown over time.
+ Waterbolt Volley — Inflicts Frost damage to nearby enemies.
+
+
+== Objective of ==
+The Saltseer Captain
+
+
+== Loot ==
+
+
+== Patch changes ==
+ Hotfix (2026-11-16): 
+No longer immune to stun effects.
+The Abyssal Bubble can no longer block, dodge or parry. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

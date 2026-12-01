@@ -1,0 +1,7 @@
+title: Shade of Eranikus
+revision: 6973530
+part: intro
+url: https://warcraft.wiki.gg/wiki/Shade_of_Eranikus
+
+Shade of Eranikus is an elite ghostly dragon boss found in the Temple of Atal'Hakkar. In order to fight Eranikus, you must first defeat Jammal'an the Prophet.
+According to Archmage Khadgar's book written after the reawakening of the Dragon Isles, the shade created by Eranikus remains within the sunken Temple of Atal'Hakkar to this day and is best avoided by those unprepared to face the might of a green dragon.

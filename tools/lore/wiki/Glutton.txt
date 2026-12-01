@@ -1,0 +1,7 @@
+title: Glutton
+revision: 6992369
+part: intro
+url: https://warcraft.wiki.gg/wiki/Glutton
+
+Glutton is an elite abomination mini-boss found in Razorfen Downs, created from the remains of Tartek the Enraged. He is a powerful melee fighter and repeatedly enrages with the emote "Glutton is getting hungry!" during the fight, attacking even harder.
+Glutton patrols the lower tier of Spiral of Thorns, and can be pulled without any adds if you wait for him to wander to an opportune place.

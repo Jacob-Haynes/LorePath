@@ -1,0 +1,7 @@
+title: Highlord Omokk
+revision: 6974206
+part: intro
+url: https://warcraft.wiki.gg/wiki/Highlord_Omokk
+
+Highlord Omokk is an ogre mini-boss found in Mok'Doom within Lower Blackrock Spire. Though he appears to be the leader of the Spirestone clan, he is actually a proxy for the true leader, Urok Doomhowl.
+Marshal Maxwell and Warlord Goretooth both want Omokk killed.
