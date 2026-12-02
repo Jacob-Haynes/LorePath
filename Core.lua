@@ -1105,7 +1105,7 @@ end
 
 -- The NPC ID in a "lorepath:npc:<id>" link, or nil.
 function ns.LinkedNPC(link)
-    return tonumber(string.match(link or "", "^lorepath:npc:(%d+)$"))
+    return tonumber(string.match(link or "", "^lorepath:npc:(%-?%d+)$"))
 end
 
 -- A name as a link to its NPC's page (where the frame can show links).

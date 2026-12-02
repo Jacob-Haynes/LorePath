@@ -858,7 +858,8 @@ check(linked.count("|Hlorepath:npc:197|h") == 1 and linked.startswith("|cff8cc4f
       "only the first mention of a person is a link")
 check(ns.LinkPeople("Marshal McBride sent word.", people, False) == "Marshal McBride sent word.",
       "where the client can't show links, the text is plain")
-check(ns.LinkedNPC("lorepath:npc:197") == 197 and ns.LinkedNPC("item:5") is None, "a link names its NPC")
+check(ns.LinkedNPC("lorepath:npc:197") == 197 and ns.LinkedNPC("lorepath:npc:-3") == -3 and ns.LinkedNPC("item:5") is None,
+      "a link names its NPC, a figure's negative ID too")
 nested = ns.LinkPeople("Warchief Thrall and Thrall.", lua.table_from([lua.table_from([MCBRIDE, "Warchief Thrall"]), lua.table_from([MCBRIDE, "Thrall"])]), True)
 check("|hWarchief Thrall|h|r" in nested and nested.count("|H") == 2,
       "a name inside a link already made isn't linked again")
@@ -913,6 +914,32 @@ char["race"], char["class"], char["faction"], char["level"] = saved_char
 ns.RefreshPlayer()
 ns.ClearNPCIndex()
 ns.ClearChapterIndex()
+
+# The shipped NPC lore: figures of history have pages, links reach them both
+# ways, and every person a text names has a page to open.
+check(ns.GetNPCLore(-3) and ns.NPCName(-3) == "Gul'dan" and ns.GetNPCLore(-3)["title"],
+      "a figure of history (Gul'dan, -3) has lore, a name and a title")
+check(-4 in list(ns.NPCConnections(4949).values()) and 4949 in list(ns.NPCConnections(-4).values()),
+      "Thrall and his father Durotan are connected both ways")
+thrall_text = ns.LinkPeople(ns.GetNPCLore(4949)["text"], ns.GetNPCLore(4949)["people"], True)
+check("|Hlorepath:npc:-4|hDurotan|h" in thrall_text, "Thrall's lore links to Durotan's page")
+unlinked = []
+for npc_id, lore in ns.NPCLore.items():
+    for part in [lore] + list((lore["chapters"] or lua.table()).values()):
+        for person in (part["people"] or lua.table()).values():
+            if not ns.GetNPCLore(person[1]):
+                unlinked.append((npc_id, person[1]))
+check(not unlinked, f"every person named in NPC lore has a page ({unlinked[:5]})")
+ns.HideDetail()
+ns.Toggle(True)
+ns.ShowNPC(-3)
+check(ns.detailNPC == -3 and panel_has("Gul'dan") and not panel_has("LorePath has no lore") and panel_has("Connected to"),
+      "a figure's page shows their lore and who they're connected to")
+figure_links = [b for b in npc_links() if b["npcID"] == -8]
+check(figure_links, "including Ner'zhul, his old master")
+figure_links[0]["__scripts"]["OnClick"](figure_links[0])
+check(ns.detailNPC == -8 and panel_has("Ner'zhul"), "clicking a connection opens their page")
+ns.HideDetail()
 
 # Bosses (from ATT's encounters, in its order): listed under an instance's lore, each a link to their page.
 deadmines = ns.InstanceBosses(291)

@@ -2084,6 +2084,8 @@ source: Itharius @ 6884727
 
 The Shade of Eranikus lingers in the depths of the Temple of Atal'Hakkar beyond Jammal'an the Prophet. Eranikus was a green dragon, the consort of Ysera and the mightiest of her flight after the Aspect herself, and the brother of Itharius. Ysera charged him with guarding the temple ruins to keep Hakkar from emerging, but soon after he entered, its dark forces corrupted him and his retinue. He was among the first dragons to fall to the Emerald Nightmare, and went mad. He is now a shade, torn between the Emerald Dream and the waking world, though he can still spit corrosive acid or cast his foes into a deep sleep.
 
+# Quest 3373's article has no quest ID in its Questbox; checked on Wowhead (Forever)
+# instead: same objective, rewarding the Chained Essence of Eranikus.
 after 3373 The Essence of Eranikus
 source: The Essence of Eranikus @ 5970911
 
