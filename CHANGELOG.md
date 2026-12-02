@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Mount Hyjal:** WoW Forever's new zone now has its own lore: the sacred mountain, the second Well of Eternity and Nordrassil, and the battle against Archimonde. Every zone, dungeon and raid page now has a summary.
+- **More names are links:** a name followed by "'s" (Thrall's, Queen Azshara's) is now a link in the lore too.
+
 ## 1.6.0-beta1
 
 Who's who grows up: fuller stories for every character and boss, the figures of history they talk about, and who's connected to whom.

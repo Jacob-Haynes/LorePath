@@ -256,13 +256,13 @@ def find_people(text, npcs, skip=()):
     """[(NPC ID, the words matched)] for each NPC entry the text mentions, by its
     name or an alias as whole words, in order of first mention. A longer name
     wins where two overlap ("Warchief Thrall" over "Thrall"), and an entry in
-    `skip` (an NPC's own text) isn't matched."""
+    `skip` (an NPC's own text) isn't matched. A possessive counts ("Thrall's")."""
     found = []
     for e in npcs:
         if e["id"] in skip or not e["text"]:
             continue
         for name in [e["name"]] + e["aliases"]:
-            for m in re.finditer(r"(?<![\w'])" + re.escape(name) + r"(?![\w'])", text):
+            for m in re.finditer(r"(?<![\w'])" + re.escape(name) + r"(?=$|[^\w']|'s\b)", text):
                 found.append((m.start(), m.end(), e["id"], m.group(0)))
     found.sort(key=lambda f: (f[0], -(f[1] - f[0])))
     taken, people, seen = [], [], set()

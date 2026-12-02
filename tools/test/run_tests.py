@@ -1142,7 +1142,8 @@ for bad, why in [("== 1 A\nsource: X @ 1\n\nT.\n== 1 B\nsource: Y @ 1\n\nT.\n", 
         refused = True
     check(refused, "npcs.txt refuses " + why)
 check(wiki_lore.find_people("Warchief Thrall met Bolvar. Thrall again; Thralls aren't him, nor Bolvarr.", npc_parsed)
-      == [(4949, "Warchief Thrall"), (1748, "Bolvar")],
+      == [(4949, "Warchief Thrall"), (1748, "Bolvar")]
+      and wiki_lore.find_people("Bolvar's word, not Thrall'd.", npc_parsed) == [(1748, "Bolvar")],
       "people in lore text: whole words, a longer name over a shorter one, each once, in order of first mention")
 npc_lua = wiki_lore.render_npc_lua(npc_parsed)
 check('[4949]={name="Thrall",title="Warchief of the Horde",ids={4949,99001},articles={"Thrall"},text="The warchief."' in npc_lua

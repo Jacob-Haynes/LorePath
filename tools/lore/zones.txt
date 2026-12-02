@@ -2630,6 +2630,18 @@ source: The Ruins of Kel'Theril (Classic) @ 6307976
 
 The Highborne of Kel'Theril once stole a sacred artifact, the Crystal of Zin-Malor, hoping to siphon its power, but it shattered in a great explosion, driving its pieces under the ice of the lake and cursing them to haunt the place forever. With its fragments dug from the ice and the crystal recovered, one remorseful spirit found peace and begged that it be returned. Its temple lies in ruin, so it went to Arch Druid Fandral Staghelm in Darnassus, who will keep it safe from those who would abuse its power, and may the spirits that guarded it rest at last.
 
+== 2482 Mount Hyjal
+source: Mount Hyjal (Forever) @ 6912075
+source: Well of Eternity (Hyjal) @ 6981752
+source: Barrow Deeps (instance) @ 6903506
+source: Hyjal Summit (instance) @ 6928232
+
+Mount Hyjal is the great forested peak of northern Kalimdor, the first sacred refuge of the Wild Gods. The night elves have always held it holy: even Queen Azshara's empire left it untouched, outwardly from reverence, though she secretly feared the gods who dwelt there. When the first Well of Eternity was destroyed in the War of the Ancients and the world was sundered, the mountain endured, and the night elves who had fled to its summit came down to build their society again, this time without arcane magic.
+
+At the summit lies the second Well of Eternity, which Illidan Stormrage made from vials of the first. Over it the night elves planted the World Tree Nordrassil, blessed by the dragon Aspects Alexstrasza, Nozdormu and Ysera, to keep the Well's power from abuse and from growing too great; its roots healed the land and granted the night elves their immortality. Illidan himself was imprisoned in the barrow dens beneath the mountain.
+
+In the Third War, Archimonde marched on the summit to take the Well, despoiling the forest as he went, and orcs, humans and night elves made their last stand together on the mountain. The wisps of Hyjal swarmed Nordrassil and destroyed him, but the blast wounded the World Tree and ended the night elves' immortality, and they moved their capital to Teldrassil. Since then Malfurion Stormrage has sealed Hyjal away behind a wall of dense growth while Nordrassil slowly heals. Now the way up through Darkwhisper Gorge leads into a land still recovering, and two great raids, the Barrow Deeps and Hyjal Summit, lie on the mountain.
+
 == 2548 Riverglades
 source: Riverglades @ 6990004
 source: Brotherhood of the Horse @ 6978592

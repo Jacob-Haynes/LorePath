@@ -1,0 +1,6 @@
+title: Well of Eternity (Hyjal)
+revision: 6981752
+part: intro
+url: https://warcraft.wiki.gg/wiki/Well_of_Eternity_%28Hyjal%29
+
+The Well of Eternity (or simply the Well) is an immensely powerful pool of arcane magic resting beneath the World Tree Nordrassil, located at the summit of Mount Hyjal. Succeeding the first Well of Eternity of Ancient Kalimdor, which was destroyed at the end of the War of the Ancients, the second fount of power was created by Illidan Stormrage with three of the Vials of Eternity. The Well glows with an intense blue radiance and remains pure due to the deep roots of Nordrassil. The World Tree was designed by Dragonqueen Alexstrasza to keep others from abusing the magic of the new Well, and also to prevent its power from growing too great over time. The Well's waters are carried by Nordrassil's roots to Har'kuai in Harandar, deep beneath the earth.
