@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.6.0-beta1
+
+Who's who grows up: fuller stories for every character and boss, the figures of history they talk about, and who's connected to whom.
 
 - **More to who's who:** every character and boss has a fuller story, from more of their Warcraft Wiki article: their past, who they serve or fight, and what they're doing now, with more chapters to unlock.
 - **Figures of history:** people you never meet but hear about all the time, such as Arthas, Gul'dan and Anduin Lothar, now have pages too, so the lore that names them links to them.
