@@ -1,0 +1,9 @@
+title: Roogug
+revision: 6375382
+part: story
+url: https://warcraft.wiki.gg/wiki/Roogug
+
+Roogug is a quilboar in Razorfen Kraul.
+
+== Adventure Guide ==
+Quilboar society regards the reading of stones and crystals as the highest form of shamanism. Roogug served the Quilboar people for many years, quietly honing his divinative arts. He now serves the Quilboar as the overseer of all geomancers and has amassed a powerful array of crystals with which to dispose of weaker foes. It is only a matter of time before these mystics overrun the Southern Barrens.

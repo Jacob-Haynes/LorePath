@@ -1,0 +1,15 @@
+title: Verdan the Everliving
+revision: 6385481
+part: story
+url: https://warcraft.wiki.gg/wiki/Verdan_the_Everliving
+
+Verdan the Everliving is a bog beast found in the Wailing Caverns.
+
+ This section concerns content related to Legion.
+The body of the bog beast is seen during the Wailing Critters scenario.
+
+== Background ==
+Formed long ago from the lush foliage of the Wailing Caverns, the massive elemental Verdan the Everliving was once the Caverns' guardian. Corrupted by Naralex's nightmare, the once gentle giant is now an enormous abomination that will crush any living creature that ventures too close to his lair.
+
+=== Adventure Guide ===
+Little is known about this creature prior to Naralex's arrival at the Wailing Caverns. Thought to be the caves' original guardian, Verdan the Everliving could not escape the corruption that befell its home. Verdan is allied with the insane druids and maintains its vigil against those who trespass into its domain.

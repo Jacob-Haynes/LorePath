@@ -1,0 +1,10 @@
+title: Guard Mol'dar
+revision: 6580099
+part: story
+url: https://warcraft.wiki.gg/wiki/Guard_Mol%27dar
+
+Guard Mol'dar is an ogre mini-boss found in the Gordok Commons of Dire Maul. He drops the  [Gordok Inner Door Key], allowing access deeper into the dungeon.
+If you gain the  [King of the Gordok] buff from completing the Tribute Run, he will become friendly and offer the buff  [Mol'dar's Moxie]: "Overall Stamina increased by 15%." for 2 hours. The buff does not function above level 30.
+
+== Adventure Guide ==
+Mol'dar is a zealously loyal guard from the Gordok ogres. He is convinced King Gordok gifted him with a pair of enchanted gauntlets that have enabled him to become his people's arm wrestling champion for six years running. In truth, King Gordok threw the powerful armor away; Mol'dar simply found it first.

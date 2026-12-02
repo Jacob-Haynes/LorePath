@@ -1,0 +1,7 @@
+title: Scarshield Warlock
+revision: 6509540
+part: story
+url: https://warcraft.wiki.gg/wiki/Scarshield_Warlock
+
+Scarshield Warlocks are members of the Blackrock clan's Scarshield Legion who can be found in Lower Blackrock Spire. They dropped the  [Grimoire of Inferno], which used to teach warlocks how to summon infernals, but this spell and its sources were replaced in patch 4.0.1.
+They can summon Burning Imps.

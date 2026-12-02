@@ -1,0 +1,16 @@
+title: Mana Wraith (Forever)
+revision: 6932702
+part: whole
+url: https://warcraft.wiki.gg/wiki/Mana_Wraith_%28Forever%29
+
+Mana Wraiths are arcane elementals found in the City of Dalaran instance.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

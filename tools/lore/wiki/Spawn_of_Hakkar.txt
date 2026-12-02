@@ -1,0 +1,6 @@
+title: Spawn of Hakkar
+revision: 6974539
+part: story
+url: https://warcraft.wiki.gg/wiki/Spawn_of_Hakkar
+
+Spawn of Hakkar are wind serpents found in the Temple of Atal'Hakkar.

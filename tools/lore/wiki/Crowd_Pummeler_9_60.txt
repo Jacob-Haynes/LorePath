@@ -1,0 +1,9 @@
+title: Crowd Pummeler 9-60
+revision: 6952338
+part: story
+url: https://warcraft.wiki.gg/wiki/Crowd_Pummeler_9-60
+
+Crowd Pummeler 9-60 is an elite gnomish mech mini-boss found in the south side of the upper level of the Engineering Labs in Gnomeregan.
+
+== Adventure Guide ==
+In Gnomeregan's heyday, inventors would compete for status by pitting their creations against one another. The mekgineer Oglethorpe Obnoticus built an unbeatable robot, and this earned his respect in the high tinker's court. Sicco Thermaplugg stole Obnoticus's blueprints and then made a giant version of the machine. He set his forgery loose, and the horrific results drove the ruling council to banish the innocent Obnoticus. The Crowd Pummeler 9-60 is still one of Thermaplugg's favorite (stolen) inventions.

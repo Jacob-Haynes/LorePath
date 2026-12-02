@@ -1,0 +1,9 @@
+title: Mother Smolderweb
+revision: 6974573
+part: story
+url: https://warcraft.wiki.gg/wiki/Mother_Smolderweb
+
+Mother Smolderweb is a crystal spider mini-boss found in Lower Blackrock Spire. She is notable for having been a quest objective, and currently as the guaranteed source of the Smolderweb Hatchling companion.
+
+== Adventure Guide ==
+Centuries ago, the Dark Iron dwarves dug into the lair of Mother Smolderweb, releasing the massive arachnid into the spire's halls. Her brood has continued to swell in number since that time, so much so that even Blackhand's forces fear traveling through Smolderweb's domain.

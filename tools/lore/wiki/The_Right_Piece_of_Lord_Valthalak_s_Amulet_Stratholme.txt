@@ -1,0 +1,102 @@
+title: The Right Piece of Lord Valthalak's Amulet (Stratholme)
+revision: 6984711
+part: whole
+quest: 8991
+url: https://warcraft.wiki.gg/wiki/The_Right_Piece_of_Lord_Valthalak%27s_Amulet_%28Stratholme%29
+
+== Objectives ==
+Use the Brazier of Beckoning to summon forth Jarien and Sothos and slay them. Return to Bodley inside Blackrock Mountain with the recombined  [Lord Valthalak's Amulet] and the Brazier of Beckoning.
+
+Jarien slain
+Sothos slain
+ [Lord Valthalak's Amulet]
+ [Brazier of Beckoning] (provided)
+
+
+== Description ==
+The siblings, Jarien and Sothos, decided to join the Scarlet Crusade upon the disbanding of our mercenary company. They took the right piece of Lord Valthalak's Amulet with them. Good riddance, I say, but we need that piece back.
+From what we could gather, they were actually slain by Grand Crusader Dathrohan himself for failing the initiation rites inside his chamber in the Scarlet Bastion.
+In any case, we... meaning you, are still going to need to retrieve that piece of the amulet.
+
+
+== Rewards ==
+You will receive:
+
+11900 XP (or 72 at max level)
+
+
+== Progress ==
+Does this mean then, <class>, that you've already put the souls of those two fools to rest and recombined the pieces of Lord Valthalak's Amulet?
+
+
+== Completion ==
+I suppose it's for the best that the souls of those two have finally been put to rest, even if I didn't like them while they were alive. In any case, we have what we were after, and now the amulet is reassembled! But we still have the hardest test ahead of us.
+In order for the brazier to be attuned to calling forth Lord Valthalak, there are a few more items that need to be gathered and brought back to me here.
+
+
+== Notes ==
+This is the seventh step in the quest chain to upgrade your Dungeon Set 1 Helm and Chestpiece into Dungeon Set 2.
+You will need to fight your way to the chamber of Saidan Dathrohan/Balnazzar in Scarlet/Live Stratholme and use the brazier. That will summon Jarien and Sothos.
+Jarien hits very hard and uses a nasty  [Cleave] attack as well as  [Sinister Strike].
+Sothos is a caster with a shield. She uses an instant cast Shadowbolt Volley which does 700-800 damage, AoE fears and a shield charge which will knock people back and send them flying.
+Due to the Shadowbolt Volley, shadow resistance is very helpful in this fight.
+One possible strategy is to have one tank pull Jarien away from the rest of the group and keep him occupied. Everyone else concentrate on taking Sothos down as quickly as possible due to her nasty Shadowbolt Volley. Once she is gone, everyone finish off Jarien. If you don't have to get within melee range of him, stay back due to his Cleave.
+
+
+== Progression ==
+ [60D] An Earnest Proposition
+ [60] A Supernatural Device
+ [60] The Ectoplasmic Distiller
+ [60] Hunting for Ectoplasm
+ [60] A Portable Power Source
+ [60] A Shifty Merchant
+ [60] Return to Deliana /  [60] Return to Mokvar
+ [60D] Just Compensation
+ [60] In Search of Anthion
+ [60D] Dead Man's Plea
+ [60] Proof of Life
+ [60] Anthion's Strange Request
+ [60D] Anthion's Old Friend
+ [60D] Falrin's Vendetta
+ [60D] The Instigator's Enchantment
+ [60D] The Challenge
+ [60D] Anthion's Parting Words
+ [60] Bodley's Unfortunate Fate
+ [60R] Three Kings of Flame
+
+ [60] Components of Importance
+ [60] Components of Importance
+ [60G] Components of Importance
+ [60G] Components of Importance
+
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60G] I See Alcaz Island In Your Future...
+
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60R] Final Preparations
+ [60R] Mea Culpa, Lord Valthalak
+ [60] Return to Bodley
+ [60] Back to the Beginning
+ [60D] Saving the Best for Last
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.10.0 (2006-03-28): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

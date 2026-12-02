@@ -1,0 +1,9 @@
+title: Ghamoo-ra
+revision: 6952332
+part: story
+url: https://warcraft.wiki.gg/wiki/Ghamoo-ra
+
+Ghamoo-ra is an elite turtle mini-boss found in the Pool of Ask'ar of Blackfathom Deeps.
+
+== Adventure Guide ==
+When the Twilight's Hammer cult arrived, its followers roused and imprisoned one of the last peaceful creatures living in Elune's temple. The cult delighted in tormenting the giant turtle for years, flaying its mind and body until it succumbed to madness. Naming the beast Ghamoo-Ra, the cultists trained it to attack outsiders and defend the Old Gods' shrine.

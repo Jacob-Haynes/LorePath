@@ -1,0 +1,9 @@
+title: Galgann Firehammer
+revision: 6363990
+part: story
+url: https://warcraft.wiki.gg/wiki/Galgann_Firehammer
+
+Galgann Firehammer is an elite Dark Iron dwarf mini-boss found in Dig Three in Uldaman.
+
+== Adventure Guide ==
+Reacting to the discovery of Uldaman by Bronzebeard dwarves, the Dark Iron clan mounted an invasion of the vault to stop their ancestral foes from accessing the powerful artifacts within. Galgann Firehammer, a senator from Shadowforge City, was sent to oversee the continued excavation of Uldaman so that the emperor may harness the artifacts' destructive potential against the Dark Irons' enemies.

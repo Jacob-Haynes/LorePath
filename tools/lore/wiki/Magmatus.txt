@@ -1,0 +1,24 @@
+title: Magmatus
+revision: 6952359
+part: whole
+url: https://warcraft.wiki.gg/wiki/Magmatus
+
+Magmatus is the second boss in the Hall of Thanes instance, found at the Dark Iron Ingress. It is accompanied by a Dark Iron Summoner.
+
+
+== Abilities ==
+ Combust — Magmatus ignites the target, inflicting 69 Fire damage and additional Fire damage every 2 sec for 12 sec.
+ Fire Nova — Inflicts Fire damage to nearby enemies.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

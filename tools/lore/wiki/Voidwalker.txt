@@ -1,0 +1,9 @@
+title: Voidwalker
+revision: 6912375
+part: story
+url: https://warcraft.wiki.gg/wiki/Voidwalker
+
+Voidwalkers (or void walkers) are a type of void creature. Large shapeless things in hues of blue and purple, they hover ominously. Touching them has been compared to the burning feeling of frostbite, and their grips are strong enough to crush bone into powder. Despite being fleshless, they do have souls. Servitude under a spellcaster does not free them of their endless hunger; it only "free" them from the freedom of indulging their desire to consume everyone, as the magical shackles from their masters prevent them from harming anyone without permission.
+Enigmatic and emanating pure demonic fury, a voidwalker is sometimes the last thing someone encounters before crossing over into death.
+Although they aren't demons, they are sometimes referred to as such and classified for gameplay reasons.
+The first voidwalker summoned into Azeroth was summoned by Egalin.

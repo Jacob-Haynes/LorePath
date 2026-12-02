@@ -1,0 +1,28 @@
+title: The Baron
+revision: 6966434
+part: whole
+url: https://warcraft.wiki.gg/wiki/The_Baron
+
+The Baron is a boss in the Ruins of Lordaeron instance, found at the King's Alley.
+
+
+== Abilities ==
+ Knockout — Inflicts normal damage plus X to an enemy, knocking it back and stunning it for 6 sec.
+ Trample — Inflicts normal damage plus 8 to nearby enemies.
+
+
+== Drops ==
+
+
+== Objective of ==
+Drops  [Head of the Baron] for  [21D] Abominable Creatures.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

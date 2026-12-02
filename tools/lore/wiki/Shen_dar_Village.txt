@@ -1,0 +1,49 @@
+title: Shen'dar Village
+revision: 6972778
+part: whole
+url: https://warcraft.wiki.gg/wiki/Shen%27dar_Village
+
+Shen'dar Village  is the first quest hub of Zephras Isle after leaving the starting area of Thendal Village, located in west-central Zephras.
+
+
+== Notable inhabitants ==
+Goods and services
+Coriella Calmbreeze <Innkeeper>
+Belandiel Farflight <Trade Supplies>
+Tephri Thriceforged <Weapon Merchant>
+Veena Vericloud <General Goods>
+Class trainers
+Naeluna Swiftmend  Druid
+Elayaa Easewind  Hunter
+Miriaan Mistblade  Rogue
+Shenaan Spellwind  Mage
+Aarnor Galestrike  Shaman
+Corsan Earthrazer  Warrior
+Profession trainers
+Messana Crestwind  <Miner>
+Fenn Fairweather  <Fisherman>
+Halassa Fernbreeze  <Herbalist>
+Taleen Shimmerthread  <Tailoring>
+Zerril Softbreeze  <Cook>
+Indari Sunseam  <Leatherworker>
+Nyassa Swiftdraught  <Alchemist>
+Naleeia Tattermind  <Medic>
+Mendalass Tattermend  <Skinner>
+Aedi Thriceforged  <Blacksmith>
+Nasalanna Windsinger  <Enchanter>
+Quest givers
+Illaya Amberwind <Elder Windshaper>
+Constable Aonda <Peacekeeper>
+Danarii Bellowveil <Advisor>
+Sania Silverstream <Ak'Aketh Missionary>
+Rathril Sunlance <Elder of the High Order>
+Teeri Wellwind
+Bounty Available: Vulgara the Insatiable!
+Other named
+Captured Bandit
+Cereza Galeforce
+Talisara Valewind
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.

@@ -1,5 +1,5 @@
 title: City of Dalaran
-revision: 6987065
+revision: 6996544
 part: whole
 url: https://warcraft.wiki.gg/wiki/City_of_Dalaran
 
@@ -54,6 +54,7 @@ Shade of the Archmage
 
 
 == Patch changes ==
+ Hotfix (2026-12-01): The lever to open the Sewer Grate entering the city should no longer become inactive and unable to use for long periods of time. 
  Patch 1.60.1 (2026-11-04): Added.   
 
 

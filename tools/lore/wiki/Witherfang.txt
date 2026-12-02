@@ -1,0 +1,27 @@
+title: Witherfang
+revision: 6952365
+part: whole
+url: https://warcraft.wiki.gg/wiki/Witherfang
+
+Witherfang is the first boss in the Ruins of Lordaeron instance. It is accompanied by a Spider and two Broodlings.
+
+
+== Abilities ==
+ Leech Poison — Drains 15 health from an enemy every 5 sec. over 40 sec., transferring it to the caster.
+
+
+== Drops ==
+
+
+== Objective of ==
+Drops Highly Toxic Strain for  [22D] The New Plague.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

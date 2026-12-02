@@ -1,0 +1,9 @@
+title: Overlord Ramtusk
+revision: 6952343
+part: story
+url: https://warcraft.wiki.gg/wiki/Overlord_Ramtusk
+
+Overlord Ramtusk is a quilboar mini-boss found in Razorfen Kraul.
+
+== Adventure Guide ==
+The commander of the Death's Head military forces, Overlord Ramtusk is a massive aging quilboar whose thick hide bears the scars of many battles with centaur, harpies, orcs, and even tauren. Rather than being slowed by his advanced years, Ramtusk directs his troops with the swift and confident authority of a battle-forged veteran. Striking him down would surely deal a crippling blow to the Death's Head.

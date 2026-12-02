@@ -1,0 +1,25 @@
+title: Bossman Toof
+revision: 6989268
+part: whole
+url: https://warcraft.wiki.gg/wiki/Bossman_Toof
+
+Bossman Toof is an ogre boss found in the Krol'dok Stronghold instance.
+
+
+== Abilities ==
+ Demoralizing Shout — Reduces the melee attack power of nearby enemies by 20 for 30 sec.
+ Mortal Strike — Inflicts 200% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by 50% for 5 sec.
+ Thunderclap — Inflicts 35 to 39 Nature damage to nearby enemies, increasing the time between their attacks by 33% and slowing their movement by 40% for 10 sec.
+
+
+== Loot ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

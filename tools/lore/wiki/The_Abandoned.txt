@@ -1,0 +1,25 @@
+title: The Abandoned
+revision: 6952368
+part: whole
+url: https://warcraft.wiki.gg/wiki/The_Abandoned
+
+The Abandoned is a boss in the Ruins of Lordaeron instance, which is spawned by a statue after entering Market Street from Lordamere Overlook and clearing three waves of trash.
+
+
+== Abilities ==
+ Chilled — Movement slowed by 30% and time between attacks increased by 25%.
+ Frost Nova — Inflicts Frost damage to nearby enemies, immobilizing them for up to 8 sec.
+ Life Drain — Drains 206 health, transferring it to the caster.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

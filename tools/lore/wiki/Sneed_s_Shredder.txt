@@ -1,0 +1,6 @@
+title: Sneed's Shredder
+revision: 6952466
+part: story
+url: https://warcraft.wiki.gg/wiki/Sneed%27s_Shredder
+
+Sneed's Shredder is an elite shredder found in the Deadmines.

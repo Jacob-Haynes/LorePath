@@ -1,0 +1,9 @@
+title: Razorclaw the Butcher
+revision: 6374542
+part: story
+url: https://warcraft.wiki.gg/wiki/Razorclaw_the_Butcher
+
+Razorclaw the Butcher, having already been killed in the past, has a chance to be summoned as a ghost worgen by Baron Silverlaine when his health is brought to ~25%.
+
+== Background ==
+Prior to being killed, Razorclaw inhabited the former kitchen of Shadowfang Keep. He slaughtered many innocent humans in Shadowfang Keep when brought in by his master Arugal, hence his nickname.

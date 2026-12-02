@@ -1,0 +1,17 @@
+title: Snowtalon
+revision: 6971394
+part: whole
+url: https://warcraft.wiki.gg/wiki/Snowtalon
+
+Snowtalon is a raptor found in the Shaper's Terrace.
+
+
+== Patch changes ==
+ Hotfix (2026-11-09): Now correctly drops loot and higher-level skinning materials. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

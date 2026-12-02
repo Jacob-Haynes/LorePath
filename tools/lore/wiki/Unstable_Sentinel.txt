@@ -1,0 +1,25 @@
+title: Unstable Sentinel
+revision: 6952380
+part: whole
+url: https://warcraft.wiki.gg/wiki/Unstable_Sentinel
+
+The Unstable Sentinel is a boss in the City of Dalaran instance, found at the Magus Commerce Exchange.
+
+
+== Abilities ==
+ Arcing Smash — Lashes out in a vicious arc, inflicting normal damage plus 5 to enemies in a cone in front of the caster.
+ Malfunction — A malfunction has occurred. Every 2s[sic] arcane energy is released dealing damage to players in a nearby area.
+ Arcane Explosion — Sends out a blast wave of magic, inflicting 15 Arcane damage to nearby enemies.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

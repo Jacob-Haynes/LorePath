@@ -782,14 +782,19 @@ def snapshot_titles(titles, entries, forever=frozenset()):
     forever = set(forever) | {t for t in titles if "(Forever)" in t}
     forever |= set(fetch_forever_members(titles))
     # Chapters' and NPCs' sources: which are quest or NPC articles, and whose.
-    boxed = sorted({title for title, _, e, c in all_sources(entries) if c or "ids" in e} & set(titles))
+    cited = {title for title, _, _, _ in all_sources(entries)}
+    # A title nothing cites yet (fetched with `snapshot` to write a new NPC entry
+    # from) is checked too: a quest article is kept whole, the rest keep their story.
+    new = set(titles) - cited
+    boxed = sorted(({title for title, _, e, c in all_sources(entries) if c or "ids" in e} | new) & set(titles))
     box_of = fetch_box_ids(boxed)
     quests = {t for t, ids in box_of.items() if ids["quest"]}
     # NPC entries' articles keep their story, except an article a zone also cites
     # (kept as its opening for the zone) that isn't about the NPC themselves.
     zone_cited = {title for title, _, e, _ in all_sources(entries) if "ids" not in e}
     story = {title for title, _, e, c in all_sources(entries) if not c and "ids" in e
-             and (title not in zone_cited or title in {e["name"]} | set(e["aliases"]))} - quests
+             and (title not in zone_cited or title in {e["name"]} | set(e["aliases"]))}
+    story = (story | new) - quests
     pages = fetch_pages(titles, forever | quests, story)
     changed = 0
     for title in titles:

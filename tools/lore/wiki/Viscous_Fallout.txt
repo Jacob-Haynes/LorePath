@@ -1,0 +1,10 @@
+title: Viscous Fallout
+revision: 6382136
+part: story
+url: https://warcraft.wiki.gg/wiki/Viscous_Fallout
+
+Viscous Fallout is an elite water elemental mini-boss found in Gnomeregan. 
+After his defeat, the  [Hydrocane] have been recovered and returned to a safe place in Tinker Town, in Ironforge.
+
+== Adventure Guide ==
+The formerly robust and elegantly complex waterways of Gnomeregan are now an irradiated mess filled with toxic slime. A lone water elemental who had dwelt in the gnomes' aquifer became trapped in the contamination, and the pollution corrupted its pure form. It currently wanders the halls of Gnomeregan in anger and agony, a liquid embodiment of the vile poison of Thermaplugg's betrayal.

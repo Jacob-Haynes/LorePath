@@ -1,6 +1,7 @@
 title: Power Overwhelming (Forever)
 revision: 6989339
 part: whole
+quest: 92489
 url: https://warcraft.wiki.gg/wiki/Power_Overwhelming_%28Forever%29
 
 == Objectives ==

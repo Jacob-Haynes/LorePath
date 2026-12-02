@@ -1,5 +1,5 @@
 title: Three Kings of Flame
-revision: 5932344
+revision: 6996674
 part: whole
 quest: 8961
 url: https://warcraft.wiki.gg/wiki/Three_Kings_of_Flame
@@ -21,7 +21,7 @@ There are three nobles of fire, Lord Incendius in Blackrock Depths, Pyroguard Em
 == Rewards ==
 You will receive:
 
-9550 XP (or a 57 compensation at level 80)
+9550 XP (or 57 at max level)
 
 
 == Progress ==
@@ -39,6 +39,7 @@ This is the second step in the quest chain to upgrade your Dungeon Set 1 Helm an
 Lord Incendius and Pyroguard Emberseer spawn in Blackrock Depths and Upper Blackrock Spire respectively.
 The Duke of Cynders will be more difficult to find. You will need to be wearing a set of Twilight Trappings, have a  [Twilight Cultist Medallion of Station], and then touch a wind stone. You will have a 1 in 4 chance of getting the Duke of Cynders. The Duke is a level 62 elite.
 An alternative way of summoning the Duke is to combine a  [Scroll: Create Signet of Beckoning], 1  [Dark Rune], and 5  [Firebloom] to create a  [Signet of Beckoning: Fire]. Use this item at a wind stone to specifically summon the Duke of Cynders. In order to use the scroll, you will need to turn in Encrypted Twilight Texts to Hermit Ortell who will send you something in the mail. The item he sends could be the scroll.
+In Forever, the quest requires killing Executor Asharell in the Burning Steppes instead of the Duke of Cynders.
 
 
 == Progression ==
