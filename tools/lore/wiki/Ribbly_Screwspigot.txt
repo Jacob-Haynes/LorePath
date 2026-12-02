@@ -1,7 +1,14 @@
 title: Ribbly Screwspigot
 revision: 6376314
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Ribbly_Screwspigot
 
 Ribbly Screwspigot is a goblin who hides from bounty hunters in the Grim Guzzler bar in Blackrock Depths.
 He also appears in the Timewalking version of Blackrock Depths, where after intimidating him he runs out of the Guzzler to Shadowforge City and can be attacked.
+
+== Background ==
+My brother Ribbly has always been a drain to his family, taking our money and wasting it on one scheme after another. Well, his last scheme must have been his worst, because Baron Revilgaz of Booty Bay just put a price on poor Ribbly's head. I can't tell you how happy this makes the Screwspigots! Our little Ribbly's finally worth something! But now he's hiding out, deep in Blackrock Depths. Please, find him and bring him to me! Or, if he won't come, then that's ok... just bring me his head. - Yuka Screwspigot
+
+=== Adventure Guide ===
+ The subject of this section was removed from World of Warcraft in patch 7.0.3.
+Screwspigot has a bad habit of borrowing money and squandering it on get-rich-quick schemes. His latest failure--Ribbly's Chewable Gunpowder--earned him a place on the hit list of Booty Bay's kingpin, Baron Revilgaz. Screwspigot has since fled to the Grim Guzzler, hoping to elude bounty hunters, friends, and family looking to cash in on the baron's bounty.

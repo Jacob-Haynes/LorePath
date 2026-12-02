@@ -1,6 +1,38 @@
 title: Warchief Rend Blackhand
 revision: 6982862
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Warchief_Rend_Blackhand
 
 Dal'rend Blackhand, (or Dal'Rend) commonly known as Rend, was the bloodthirsty son of the former Warchief of the Horde, Blackhand the Destroyer, as well as the former Warchief of the Dark Horde. He believed that he was the rightful Warchief of the Horde due to lineage, and sought to overthrow Thrall. To this end, he allied the forces of the Dark Horde with Nefarian. The two used their combined resources to create the chromatic dragonflight, which they hoped to unleash upon the world. His mount was a massive chromatic drake named Gyth. Commanding legions of orcs, forest trolls, and ogres, along with backing from the black dragonflight, Rend was considered to be a great threat to Thrall's leadership of the Horde. He was eventually slain by champions of the Horde amidst the war for Blackrock Mountain.
+
+== Biography ==
+
+=== Rise of the Horde ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+6 years before the First War, the warlock Gul'dan sought to convince Chieftain Blackhand to take up the mantle of Warchief of the Horde. To help convince the chieftain, Gul'dan taught some of the Blackrock clan's shaman in the ways of fel magic and how to rapidly grow adolescent orcs to adulthood by imbuing them with fel power. Blackhand was astounded by the results and ordered the shaman to transform his young sons Dal'rend and Maim into "proper soldiers". After coming of age Dal'rend served as a member of the Horde, participating in the savage war against the draenei.
+After the siege of Telmor, Durotan of the Frostwolf clan was offered the city as a reward for leading the raid on it. When Durotan turned it down, Blackhand and his family were more than happy to take Telmor as their own, even going so far as wearing the clothes and sleeping in the beds of the draenei they had killed. This ended when the whole of the Orcish Horde was moved to Hellfire Citadel to better carry out the orders of Blackhand. After this, Dal'rend alongside Maim accompanied Blackhand into Blade's Edge, where an alliance of ogres and orcs was made. Eventually, both sons drank the blood of Mannoroth.
+
+=== First War ===
+ This section concerns content related to Warcraft II: Tides of Darkness or its expansion Beyond the Dark Portal.
+Dal'rend and Maim ultimately became leaders of the Black Tooth Grin clan, an offshoot of the Blackrock, and accompanied their father through the Dark Portal. After Warchief Blackhand was killed by Orgrim Doomhammer, Dal'rend and Maim continued ruling over the Black Tooth Grin.
+
+=== Tides of Darkness ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+During the Second War, Dal'rend served as lieutenant to the new Warchief Orgrim Doomhammer. He and his brother Maim often questioned Doomhammer's orders, as Orgrim killed Blackhand the Destroyer and took his place as Warchief, but they never disobeyed any of his orders. However, Orgrim allowed the insubordination both because he knew any explanations he gave would filter back to the rest of the Horde and because the two brothers were leaders of the powerful Black Tooth Grin clan. Later Dal'rend and his brother were amongst the army who attacked Quel'Thalas.
+During the siege of the Capital City of Lordaeron, Dal'rend was ordered by Doomhammer to have his clan break off and chase after the traitorous Gul'dan, who had taken to the sea in search of the Eye of Sargeras. He and his army battled against Cho'gall's Twilight's Hammer, but once they learned that Gul'dan had perished within the Tomb of Sargeras they retrieved his skull from one of the warlock's followers before sailing back east and returning to Doomhammer.
+When dragon riders dispatched by Nekros Skullcrusher found the Black Tooth Grin's vessels and delivered word of the Horde's retreat to Blackrock Spire, Dal'rend and Maim ordered the Black Tooth Grin to alter course and sail to Stormwind. That region was still under Horde control, and from there they could reach Blackrock Spire by land. However, near the island of Crestfall, the Horde fleet was attacked by Admiral Proudmoore's Alliance navy, which was accompanied by Wildhammer gryphon riders. Dal'rend and Maim's ship and a few other vessels survived intact, but most of the Horde fleet was sunk by Proudmoore's superior forces and the dragon riders scattered in all directions.
+Dal'rend and Maim later personally fought Turalyon at the Dark Portal, only to flee when it became evident that the paladin had the upper hand.
+While most of the rest of the Horde was defeated by the Alliance at the end of the Second War, Dal'rend and Maim evaded capture and took control of Blackrock Mountain along with other Horde survivors, with Dal'rend declaring himself Warchief of the weakened Blackrock clan. Dal'rend and Maim despised Orgrim for having killed their father and blamed him for the Horde's defeat, and the brothers now planned to reforge the Horde as they saw fit. They gradually reached out to other large groups of survivors, trying to rally them under their new banner. While the Bleeding Hollow clan ignored them, the Dragonmaw clan pledged their support and offered to give some of their enslaved red dragons to Dal'rend and Maim's forces if they were ever needed.
+
+=== Beyond the Dark Portal ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+About two years later, the Dark Portal reopened and emissaries from Ner'zhul, led by Teron Gorefiend, were immediately sent to Dal'rend and Maim asking them to rejoin the Horde of Draenor, and to ask to borrow the red dragons held captive by the allied Dragonmaw clan. Dal'rend only laughed and refused. Not only did he call Ner'zhul a coward for staying safe in Draenor while he fought the Alliance with Orgrim Doomhammer, but that Ner'zhul would fail in time. Unable to enter an agreement, Teron left the warchief to his bidding, with Dal'rend gleefully awaiting Ner'zhul's fall so that he could gather up the remnants of the Draenic orcs into his own army.
+Not long after, Nefarian, sent by Deathwing, came to Blackrock Spire. The black dragonflight had sided with the Horde of Draenor, and Nefarian quickly took command of the Blackhand brothers and the forces under their control.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+In Year 25 ADP, after the defeat of Ragnaros in the Molten Core, Moira Thaurissan turned her attention to the Dark Horde that occupied the Upper Blackrock Spire. She knew that the black dragonflight had entered an alliance with the orcs and conducted experiments to create draconic monstrosities. Her spies made sure that word of that reached Durotar, where the Horde was infuriated. Horde champions sent by Thrall traveled to Blackrock Spire and defeated both Warchief Dal'rend Blackhand and his master, Nefarian in Blackwing Lair, taking the head of the dragon with them to Orgrimmar. The rest of his followers scattered.
+The following part was made incorrect and non-canon by the release of World of Warcraft: Chronicle Volume 3 that confirmed the canon death of Dal'rend.
+Following the invasion of Outland, it was mentioned that the Blackrock orcs under Dal'rend Blackhand were wreaking havoc beyond Grim Batol.
+After the Cataclysm, Dal'rend was targeted by Acride who sent adventurers to kill him.

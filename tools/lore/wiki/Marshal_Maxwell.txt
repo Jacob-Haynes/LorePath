@@ -1,0 +1,7 @@
+title: Marshal Maxwell
+revision: 6895489
+part: story
+url: https://warcraft.wiki.gg/wiki/Marshal_Maxwell
+
+Marshal Maxwell is a human quest giver located deep within Blackrock Depths between the Summoners' Tomb and The Lyceum.
+Marshal Maxwell was formerly located at Morgan's Vigil in the Burning Steppes.

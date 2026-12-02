@@ -1,0 +1,47 @@
+title: Sweet Serenity
+revision: 5887521
+part: whole
+quest: 5305
+url: https://warcraft.wiki.gg/wiki/Sweet_Serenity
+
+Sweet Serenity is a quest only granted to Blacksmiths who have 250 or greater skill.
+
+
+== Objectives ==
+Travel to Stratholme and kill the Crimson Hammersmith. Recover the  [Crimson Hammersmith's Apron] and return to Lilith.
+
+ [Crimson Hammersmith's Apron]
+
+
+== Description ==
+Within the confines of the Scarlet Bastion lies sweet Serenity. The Crimson Hammersmith guards the recipe with his life. Defeat him and bring me his apron. For that, I shall train you to become a hammersmith.
+Understand this: Once you have chosen the path of the hammersmith, the paths of the swordsmith and axesmith will no longer be available.
+
+
+== Rewards ==
+
+8550 XP
+
+
+== Progress ==
+His apron! Where is it?
+
+
+== Completion ==
+May you bash in many a brain, <name>!
+
+
+== Notes ==
+The Blacksmithing Plans needed have been seen to drop in the Scarlet Bastion (live side of Stratholme).  There have been insufficient reports to indicate whether there is more than one location where they can be found.
+When it was possible for raid groups to enter Stratholme, this quest could not be completed if you enter the instance as part of a raid group, even if you dropped out before the Hammersmith.
+Prior to The Burning Crusade, this quest was a prerequisite for learning Hammersmithing.
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

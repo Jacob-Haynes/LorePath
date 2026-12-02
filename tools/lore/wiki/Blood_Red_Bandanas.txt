@@ -1,0 +1,73 @@
+title: Blood Red Bandanas
+revision: 6987250
+part: whole
+quest: 96334
+url: https://warcraft.wiki.gg/wiki/Blood_Red_Bandanas
+
+== Objectives ==
+Enter Alcaz Prison and collect 8 Blood Red Bandanas from the human guards there.
+
+ [Blood Red Bandana] (8)
+
+
+== Description ==
+Most of the humans we fought wore blood red bandanas. I seem to recall hearing of a criminal organization operating in the Eastern Kingdoms known as 'The Defias Brotherhood' who are known for their red masks. Why they are active here in Kalimdor I don't know, but kill any that cross your path and bring their masks to Eitrigg in Orgrimmar.
+He'll be able to determine if these are in fact Defias masks.
+
+
+== Rewards ==
+You will be able to choose one of these rewards: 
+
+ [Bloodsplattered Bandana]
+ [Makeshift Belt]
+You will also receive:
+
+9,700 XP
++75 reputation with Orgrimmar
+
+
+== Progress ==
+What is this, <class>?
+
+
+== Completion ==
+I thank you for bringing me these bandanas. There is no doubt in my mind that they are Defias Brotherhood masks. We had our suspicions that they were the ones operating the prison on Alcaz, but this confirms it.
+I will inform Thrall of this.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Hotfix (2026-11-16): The drop rate of Blood Red Bandanas has been increased. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

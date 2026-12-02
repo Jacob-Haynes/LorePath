@@ -1,6 +1,6 @@
 title: Taragaman the Hungerer
 revision: 6379708
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Taragaman_the_Hungerer
 
 Taragaman the Hungerer is a felguard once found in Ragefire Chasm.

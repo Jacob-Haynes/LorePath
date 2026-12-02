@@ -1,6 +1,9 @@
 title: Lady Sarevess
 revision: 6921166
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lady_Sarevess
 
 Lady Sarevess is a naga found in the Pool of Ask'ar of Blackfathom Deeps. Sarevess is a very twisted spellcaster who dabbles in the realm of magic. When she failed to provide sufficient magical protections, though, Domina sacrificed her to the Old Gods, and her body can still be found on an Altar of Blood. Her successor has retained some of the spellcaster's items.
+
+== Adventure Guide ==
+The Twilight's Hammer granted Lady Sarevess her own private cove within Blackfathom Deeps, continuously sending her fresh sacrifices. The cultists hope that her rituals and research will result in magical protection that will allow them to worship the terrifying hydra at the deeps' core without fear of becoming his next meal.

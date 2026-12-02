@@ -1,6 +1,6 @@
 title: Instructor Malicia
 revision: 6370539
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Instructor_Malicia
 
 Instructor Malicia is a high elf located at Malicia's Outpost in the Western Plaguelands. Formerly an instructor in Scholomance, she has begun field-training cultists near the Weeping Cave.

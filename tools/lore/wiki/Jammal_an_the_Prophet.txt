@@ -1,8 +1,11 @@
 title: Jammal'an the Prophet
 revision: 6992518
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Jammal%27an_the_Prophet
 
 Jammal'an the Prophet is a jungle troll boss found in the Temple of Atal'Hakkar. He is accompanied by Ogom the Wretched, and must be defeated before fighting the Shade of Eranikus.
 Jammal'an is the spiritual leader of the great Atal'ai tribe and of the Hakkari of Zul'Gurub and Swamp of Sorrows. He believes the summoning of the blood god Hakkar the Soulflayer will bring the Atal'ai to immortality.
 Both the Atal'ai Exile and Itharius have asked for his head.
+
+== Adventure Guide ==
+Jammal'an is the current leader of the Atal'ai, the extremist sect of priests who fanatically worship Hakkar. While in deep meditation, Jammal'an received instructions on how to resurrect Hakkar by using the blood of his draconic foes, the green dragonflight. Jammal'an and his undead bodyguard Ogom the Wretched stand ready to oppose any who would prevent Hakkar's return, though the prophet's actions may unleash upon Azeroth an even more terrible force: the Emerald Nightmare.

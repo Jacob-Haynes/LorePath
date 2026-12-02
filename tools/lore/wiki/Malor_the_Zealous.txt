@@ -1,7 +1,11 @@
 title: Malor the Zealous
 revision: 6992498
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Malor_the_Zealous
 
 Malor the Zealous is an elite human found in the Scarlet Bastion in Stratholme.
 He is described as a crazed member of the Scarlet Crusade and guards Malor's Strongbox containing the  [Medallion of Faith].
+
+== Background ==
+ This section concerns content related to Cataclysm.
+When Balnazzar slew the members of the Scarlet Crusade within Stratholme and raised them as the Risen, Malor was ultimately transformed as well, becoming known as Commander Malor.

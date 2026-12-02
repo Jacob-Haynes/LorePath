@@ -1,7 +1,10 @@
 title: Sneed
 revision: 6952318
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Sneed
 
 Sneed is an elite goblin found in the Mast Room in the Deadmines. Sneed was Edwin VanCleef's lumbermaster and pilots Sneed's Shredder.
 When Jerias Bloodvein invaded the Deadmines, Sneed was killed by Bloodvein's crew.
+
+== Adventure Guide ==
+Sneed was hired as a lumbermaster for his ruthless efficiency. His goal is simple: construct a juggernaut as cheaply as possible. By using the shredder he built himself to lead production, he achieves terrifyingly fast results.

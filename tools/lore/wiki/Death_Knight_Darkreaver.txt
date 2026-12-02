@@ -1,6 +1,11 @@
 title: Death Knight Darkreaver
 revision: 6979449
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Death_Knight_Darkreaver
 
 Death Knight Darkreaver was a death knight that lorded over the Great Ossuary in Scholomance. He spawned after the accursed spirits summoned by the  [Divination Scryer] were defeated.
+
+== Biography ==
+Once a celebrated paladin, the man who would come to be known as Darkreaver was seduced by the call of the Lich King, and became an insidious death knight. His corruption spread to his steed, who was transformed into an undead horse. Darkreaver was sent to the Scholomance. In the dungeon below the Great Ossuary, he attempted to bend the spirit realm to his whim, summoning and corrupting spirits to do his bidding.
+Sagorne Creststrider, a powerful shaman of Orgrimmar, discovered this deviation in the sacred spirit realm. He was searching for a courageous shaman to venture into Scholomance and face Darkreaver.
+Meanwhile, Lord Grayson Shadowbreaker, a paladin in Stormwind City, wished to redeem Darkreaver's Fallen Charger, and put it to use with a truly devoted paladin. He, like Creststrider, was looking for a volunteer to battle Darkreaver.

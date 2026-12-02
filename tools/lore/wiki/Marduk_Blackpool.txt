@@ -1,6 +1,13 @@
 title: Marduk Blackpool
 revision: 6992554
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Marduk_Blackpool
 
 Marduk Blackpool, also known as Marduk the Black, was an infamous death knight of the Scourge. He was perhaps most notable for his involvement in the Battle of Darrowshire during the Third War, where he sealed the humans' defeat by corrupting the spirit of Joseph Redpath. Some time thereafter, Marduk retreated to Scholomance, where he served as a tutor until he was finally slain by a group of adventurers.
+
+== Biography ==
+Marduk Blackpool was a brutal warlord of the Scourge. Amongst his many campaigns against the humans of Lordaeron during the Third War, he cut a swath through their forces at the Battle of Darrowshire, causing great death and suffering with his foul, rune-laden sword. He corrupted the spirit of Joseph Redpath, transforming him into Redpath the Corrupted. With the aid of Redpath's twisted spirit, the Scourge forces overran the town and killed all of its inhabitants.
+Marduk survived the war and although the death knight continued serving the Scourge, his sword was lost in a battle near Corin's Crossing. A dwarf captain shattered the sword on his enchanted shield, forcing Marduk to flee the field and winning the day for the Alliance. Marduk's sword sank into the earth and corrupted it, eating a gorge into the land now known as the Infectis Scar.
+Some time thereafter, Marduk became a tutor in Scholomance. He was a partner of Vectus, who researched corrupted dragon eggs in the hopes of creating a plagued dragonflight for their use. He was eventually killed by adventurers.
+Even though he was removed from Scholomance with Mists of Pandaria, a vision of Marduk can still be seen during  [15-30] The Battle of Darrowshire in the Eastern Plaguelands.
+In Dragonflight, a recreation of the Classic Scholomance (which included Marduk) was added called the Legacy of Scholomance.

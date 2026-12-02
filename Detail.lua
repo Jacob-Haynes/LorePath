@@ -1539,8 +1539,9 @@ function ns.ToggleStory(storyline)
 end
 
 -- An NPC's page in the panel (issue #5): who they are, their chapters you or
--- your characters have unlocked (all with Show spoilers), their quests, and
--- the pages whose lore names them. Every quest giver has one, lore or not.
+-- your characters have unlocked (all with Show spoilers), the people connected
+-- to them (ns.NPCConnections), their quests, and the pages whose lore names
+-- them. Every quest giver has one, lore or not.
 local function RenderNPC(npcID)
     Reset()
     panel.titleText:SetText("Who's who")
@@ -1571,6 +1572,13 @@ local function RenderNPC(npcID)
     if foughtIn then
         AddHeader("Fought in")
         AddZoneLink(foughtIn)
+    end
+    local people = ns.NPCConnections(npcID)
+    if #people > 0 then
+        AddHeader("Connected to")
+        for _, id in ipairs(people) do
+            AddNPCLink(id, nil, 10)
+        end
     end
     local quests = ns.NPCQuests(npcID)
     if #quests > 0 then

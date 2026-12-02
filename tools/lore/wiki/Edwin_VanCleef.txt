@@ -1,7 +1,22 @@
 title: Edwin VanCleef
-revision: 6992265
-part: intro
+revision: 6996141
+part: story
 url: https://warcraft.wiki.gg/wiki/Edwin_VanCleef
 
 "The House of Nobles - no, the entire kingdom of Stormwind will pay for their crimes against the Stonemasons."
 Edwin VanCleef was the leader of the Stonemasons Guild that rebuilt Stormwind City after it was sacked by the Horde in the First War. A disagreement with the House of Nobles led VanCleef to found the criminal organization known as the Defias Brotherhood. VanCleef was considered one of the greatest threats to the kingdom of Stormwind until he was killed by Alliance forces.
+
+== History ==
+
+=== The reconstruction of Stormwind ===
+
+Mathias Shaw was a childhood friend of Edwin, and personally trained him as a rogue, hoping that one day he might consider a career alongside him. Edwin also knew Baros Alexston, who saw him as a peerless fighter, an idealist, and a romantic.
+Edwin VanCleef was the elected Guildmaster of the Stonemasons. He was originally one of the architects that worked on the rebuilding of Stormwind City after its destruction at the end of the Second War. He also led the construction of Nethergarde Keep, which was commissioned to keep watch over the Dark Portal. After the city's reconstruction was finished, the House of Nobles refused to adequately pay and offered only meager compensation, while the Stonemasons continued to demand extravagant sums. Both sides were under the influence of Katrana Prestor. SI:7 notes that the nobles of Stormwind ran up a huge debt by expanding the kingdom's military presence through Elwynn and into Stranglethorn. The massive debt crippled the kingdom's economy and stripped Edwin VanCleef and his Stonemasons of their promised rewards. Edwin spoke out, demanding restitution for their works. In response, the Stormwind House of Nobles ordered the Stonemasons' Guild disbanded, which angered VanCleef.
+VanCleef and the Stonemasons set to rioting in the streets of Stormwind. The Stonemasons riot was dangerous and chaotic and in the confusion, King Varian Wrynn's young queen, Tiffin, was brutally murdered. Varian vowed to punish those responsible and dealt with the rioters more severely. The Stonemasons, fleeing the city, hid in the rural areas of Westfall to escape prosecution. Knowing Varian's anger would never fade, many were forced to remain in hiding. Edwin VanCleef fled Stormwind with the Stonemasons, united them, used his training in the arts of stealth and subterfuge to form the Defias Brotherhood.
+During the riots, VanCleef's lieutenant and most trusted assistant, Bazil Thredd, was captured and placed in the Stormwind Stockade.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+After he led the remnants of the Stonemasons out of Stormwind, he took advantage of the relatively unprotected state of Westfall, and used his considerable manpower to run many of the farmers off, and take over the handful of gold mines. Taking advantage of the resources at his disposal, VanCleef hatched a plan of retribution against the government of Stormwind.
+From aboard the ship located deep within the Deadmines, VanCleef awaited the moment at which he would strike at his hated foe. Before this could take place, however, adventurers of the Alliance, having previously learned of the headquarters of the Defias Brotherhood, entered the Deadmines and assaulted VanCleef's ship. After a battle, they managed to defeat VanCleef. The adventurers took an unsent letter addressed to Baros Alexston on his body and severed his head for Gryan Stoutmantle, who said that this event marked the end of the Defias Brotherhood. Yet they were left with the disconcerting worry that not all matters with the Brotherhood were yet resolved, subsequent events would prove that despite VanCleef's death, the plans of the Defias Brotherhood were underway. Conspirators with in the House of Nobles were plotting against the king and were disposed of by SI:7 agents. VanCleef's death and his machinations were later informed to King Varian Wrynn who thanked the adventurers in their part in foiling the kingpin's schemes. Many with in the Alliance thought that the Defias was broken. Later on, Jaina Proudmoore discovered that the Defias had been active in Dustwallow Marsh and had played a part in King Varian's kidnapping.

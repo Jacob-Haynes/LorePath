@@ -1,6 +1,6 @@
 title: Falrin Treeshaper
 revision: 6933908
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Falrin_Treeshaper
 
 Falrin Treeshaper is a night elf enchanter who resided in the library in Dire Maul West.

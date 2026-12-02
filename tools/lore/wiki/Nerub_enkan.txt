@@ -1,6 +1,9 @@
 title: Nerub'enkan
 revision: 6404157
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Nerub%27enkan
 
 Nerub'enkan is a crypt fiend mini-boss found in the Gauntlet in Stratholme Service Entrance. She protects one of the three ziggurats that guard the entrance to the Slaughter House, where Baron Rivendare can be found.
+
+== Adventure Guide ==
+Nerub'enkan was a fearsome warrior during the War of the Spider. Ultimately, she succumbed to her wounds and was raised into undeath as an obedient minion of the Scourge. Now the nerubian guards a ziggurat in Stratholme as fiercely as she defended her home in life.

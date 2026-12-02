@@ -1,6 +1,14 @@
 title: Gahz'rilla
 revision: 6992385
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Gahz%27rilla
 
 Gahz'rilla is an elite hydra boss summoned in Zul'Farrak.
+
+== History ==
+
+Long ago, when trolls used to occupy the land of Tanaris, they built up Zul'Farrak, the sand troll city in Tanaris, with a sacred pool. From that pool, the trolls summoned the huge hydra Gahz'rilla, so fierce that even her scales crackle with energy. The trolls worshiped her as a deity, but the summoning of Gahz'rilla is a well-kept secret of the trolls. Gahz'rilla is said to be a demigod.
+Large amounts of ornaments have been modeled after the beast Gahz'rilla. These ornaments are called "Gahz'ridian", after the hydra demigod. Within Zul'Farrak, the legendary hydra is a common motif in architecture and ornamentation.
+
+== Adventure Guide ==
+Legend has it that Gahz'rilla was an adored pet of the Old Gods, or even a demigod in her own right. Whatever the truth is, the Sandfury trolls have worshiped this monstrous hydra for thousands of years. Ever wary of the beast's icy wrath, the trolls will only rouse Gahz'rilla when they have plentiful sacrifices to sate the ravenous creature's appetite.

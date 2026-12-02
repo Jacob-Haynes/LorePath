@@ -1,7 +1,14 @@
 title: Ramstein the Gorger
 revision: 6925568
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Ramstein_the_Gorger
 
 Ramstein the Gorger is an elite abomination living in the burning city of Stratholme under the command of the Scourge.
 Like all abominations he is not particularly intelligent, and relying on his sense of tactics is an exceptionally poor idea. He is fearless, tenacious, and resilient, capable of pressing his advantage in combat for hours without growing weary or weak. He is responsible for the death of thousands, including ranger lord Nathanos Marris. Marris, now undead and working for the Forsaken under the name Nathanos Blightcaller, wants Ramstein killed.
+
+== History ==
+Ramstein was present at Stratholme when Garek Bandarion and Ilastar Songbreeze entered the city to hunt down Baron Rivendare.
+After Sylvanas freed Nathanos, he hunted Ramstein across the Plaguelands for months. The abomination eventually fled to the safety of Stratholme.
+
+== Adventure Guide ==
+Ramstein is one of the Scourge's most infamous abominations, a horror stitched together from numerous corpses and empowered by a ceaseless hunger. This monster committed unspeakable atrocities on countless innocent souls when Scourge forces overran Stratholme.

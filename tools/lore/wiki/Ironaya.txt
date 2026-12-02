@@ -1,0 +1,20 @@
+title: Ironaya
+revision: 6992374
+part: story
+url: https://warcraft.wiki.gg/wiki/Ironaya
+
+Ironaya is an elite mini-boss found in the Map Chamber in Uldaman. Ironaya tries to guard the secrets of Uldaman from curious adventurers. She becomes available after activating a Keystone.
+
+== Background ==
+
+=== Loken's rebellion ===
+When Loken was corrupted by Yogg-Saron and had already indisposed most of the other Keepers, Archaedas and Tyr fled with their friend Ironaya, as well as mechagnomes, earthen, and vrykul of the Storm Peaks. When the Winterskorn War broke out as a result of Loken's actions, Ironaya and Archaedas constructed defenses to protect the earthen from the Winterskorn clan. Ironaya also crafted a stone disk from her own flesh that would be forged into the shield  [Truthguard] by Archaedas.
+After the Winterskorn War, Ironaya accompanied Tyr to the Dragon Isles when he gave the Dragon Aspects the  [Silver Scale] as part of his contingency plan in case Loken killed him. Ironaya and her allies would later steal the Discs of Norgannon from Ulduar and flee south.
+Loken sent two C'Thraxxi after the group, and Tyr held them off, giving his life in the process. The vrykul stayed behind to honor him. After burying Tyr, Ironaya and the others traveled south to Uldaman and hid the Discs of Norgannon there. The earthen, fearing the Curse of Flesh, asked to be put into hibernation until the day would come that a cure could be found. The mechagnomes, even knowing they were also cursed, volunteered to stay awake and keep watch over the earthen. Ironaya and Archaedas also entered hibernation within Uldaman's vaults.
+
+=== World of Warcraft ===
+Thousands of years later, Ironaya awakened when intruders delved into Uldaman and fought them off. She was defeated.
+Following the Fourth War, Mathias Shaw reported that he knows of a rumor about Uldaman's Chamber of Khaz'mul which is opened by the  [Staff of Prehistoria] in the Map Chamber. According to a story, adventurers that would get the staff and enter the chamber would fight off Ironaya. Mathias, however, hasn't seen anyone carrying the staff.
+
+== Adventure Guide ==
+The titans did not construct the Uldaman complex directly but utilized various servants to create its megalithic halls. The Pantheon entrusted the watcher Ironaya with overseeing the construction and maintenance of Uldaman, but as time passed, the once awe-inspiring vault fell to ruin. Within the map chamber, Ironaya has spent millennia in a form of stasis, analyzing the original master plan drawn up by Khaz'goroth and attempting to find a way to restore the complex to its original functionality.

@@ -1,6 +1,7 @@
 title: Important Heirlooms
 revision: 6974479
 part: whole
+quest: 96403
 url: https://warcraft.wiki.gg/wiki/Important_Heirlooms
 
 == Objectives ==

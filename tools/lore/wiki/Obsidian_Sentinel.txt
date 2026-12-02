@@ -1,6 +1,9 @@
 title: Obsidian Sentinel
 revision: 6992371
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Obsidian_Sentinel
 
 Obsidian Sentinel is a stone keeper built by titans to help protect Uldaman from would-be invaders and to oversee daily operations while Ironaya and Archaedas slumber. Aoren Sunglow and Kand Sandseeker suspect that one of the Old Gods corrupted this keeper. Another keeper not yet corrupted is the Ancient Stone Keeper in the Temple Hall.
+
+== Adventure Guide ==
+The Obsidian Sentinel was responsible for guarding Uldaman's secrets until it was affected by corruption by an unknown force. Originally crafted from the same stone as the halls of Uldaman itself, this keeper has had the majority of its body replaced with dark glass capable of reflecting spells. Whatever was responsible for the Obsidian Sentinel's transformation must be incredibly potent, for it is not easy to alter the enchanted stone of a titan construct.

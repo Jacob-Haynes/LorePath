@@ -1,0 +1,6 @@
+title: Black Guard
+revision: 6965955
+part: story
+url: https://warcraft.wiki.gg/wiki/Black_Guard
+
+The Black Guard is an organization of elite skeletal units serving Baron Rivendare in Stratholme. They stole the plans of the sword Corruption, which are now guarded by the Black Guard Swordsmith.

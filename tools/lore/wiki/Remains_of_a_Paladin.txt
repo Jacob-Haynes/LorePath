@@ -1,6 +1,6 @@
 title: Remains of a Paladin
 revision: 6580140
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Remains_of_a_Paladin
 
 Remains of a Paladin is a dead human paladin who serves as a quest giver in Uldaman. The paladin's remains are located close to the beginning of the instance on the northern side where the temple is split into four corridors (the paths with right angles) — it is in the latter half of this section.

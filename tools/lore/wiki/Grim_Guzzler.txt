@@ -1,0 +1,25 @@
+title: Grim Guzzler
+revision: 6728114
+part: story
+url: https://warcraft.wiki.gg/wiki/Grim_Guzzler
+
+The Grim Guzzler is located deep inside Blackrock Depths. It is part of Shadowforge City, and lies just beyond the Manufactory and before the Chamber of Enchantment. 
+The tavern is a large two-level area filled with mostly inebriated patrons. These patrons should remain neutral to adventurers unless they are aggravated.
+According Mathias Shaw, the Grim Guzzler and his Brewfest alone are worth a detour in the depths of the world.
+There are also several named NPCs in the Grim Guzzler:
+
+ Plugger Spazzring is the owner and barkeep who sells a few interesting items, including rare recipes.
+ Mistress Nagmara is Plugger's succubus barmaid who secretly loves Private Rocknot.
+ Phalanx (golem) <Phalanx> the golem broods in a corner. He acts as a bouncer if the crowd gets too rowdy. There seems to be another golem bouncer named Panzer, which doesn't appear in-game.
+ Ribbly Screwspigot has been known to frequent this place.
+ Hurley Blackbreath might also be found if his illicit Thunderbrew Lager kegs are disturbed.
+ Lokhtos Darkbargainer of the Thorium Brotherhood offers turn-in quests to increase reputation, as well as the sale of special high-level patterns earned from that reputation.
+ Private Rocknot is a raging drunk who might just be the key to passing into the next area of Blackrock Depths.
+NPCs added after patch 2.4.3:
+
+ Griz Gutshank is a S4 arena vendor.
+Roadies  Ognip Blastbolt and  Mizli Crankwheel are working for  Roitau and  Michael Schweitzer and they will tell you that L90ETC will come and play every night at 8:00 PM server time.
+L90ETC spawns every night at 8 and play their song Power of the Horde.
+A  Dark Iron Brewer is available near Plugger Spazzring. Speak to him to access his new concoction:  [Dire Brew].
+ Coren Direbrew is a Dark Iron dwarf present only during Brewfest holiday.
+From patch 2.4.3 to patch 3.3.3, the  Brewfest Spy was a dwarf present only during Brewfest holiday.

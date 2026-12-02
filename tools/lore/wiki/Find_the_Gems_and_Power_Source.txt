@@ -1,0 +1,57 @@
+title: Find the Gems and Power Source
+revision: 6258224
+part: whole
+quest: 2339
+url: https://warcraft.wiki.gg/wiki/Find_the_Gems_and_Power_Source
+
+== Objectives ==
+Recover all three gems and a power source for the necklace from Uldaman, and then bring them to Jarkal Mossmeld in Kargath. Jarkal believes a power source might be found on the strongest construct present in Uldaman.
+From the journal, you know...* The ruby has been stashed in a barricaded Shadowforge area.* The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.* The sapphire has been claimed by Grimlok, the trogg leader.
+
+ [Shattered Necklace Ruby]
+ [Shattered Necklace Sapphire]
+ [Shattered Necklace Topaz]
+ [Shattered Necklace Power Source]
+ [Bloodstained Journal] (provided)
+
+
+== Description ==
+Here is the journal, translated for you to read on your own. The crux of it says dwarves hid the ruby, the troggs hid the topaz, and a trogg named Grimlok has the sapphire.
+Look - you're going to need a power source to make the necklace work again. Dran Droffers doesn't know this. To find one, here's what I'd do: go as deep as you can in Uldaman and kill whatever construct there is the strongest. No doubt whatever that is would have it.
+When you have everything collected, come back here!
+
+
+== Rewards ==
+You will receive:
+
+3750 XP (or 22 80 at max level)
+
+
+== Progress ==
+You've got another trip into the depths of Uldaman in store for yourself if you don't have the gems and a power source capable of channeling magical power back into the necklace.
+You'll be getting the gems back to deliver to the goons in Orgrimmar; I will be keeping the power source, since it will be the thing that will make the necklace work in the first place...
+
+
+== Completion ==
+Very well done, <class>.  Now the fruits of our redirection will pay themselves out handsomely.  I'm finished with the necklace itself, and I am confident I can duplicate the construction process consistently.
+But first, I will use a specially prepared incantation to quickly analyze those gems before you take them and the necklace back to Orgrimmar.  This will take just a brief moment to do.
+
+
+== Progression ==
+ [41] Necklace Recovery
+ [41D] Necklace Recovery, Take 2
+ [42D] Translating the Journal
+ [42] Translating the Journal
+ [44D] Find the Gems and Power Source
+ [44D] Deliver the Gems
+ [44D] Necklace Recovery, Take 3
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

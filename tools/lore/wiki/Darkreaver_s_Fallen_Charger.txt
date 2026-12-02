@@ -1,0 +1,6 @@
+title: Darkreaver's Fallen Charger
+revision: 5633406
+part: intro
+url: https://warcraft.wiki.gg/wiki/Darkreaver%27s_Fallen_Charger
+
+Darkreaver's Fallen Charger could be found in Scholomance. The hollowed soul of this mount served as the steed for Death Knight Darkreaver. It was a sad and hopeless horse, but it could eventually be redeemed by an adventurous paladin holding the  [Charger's Redeemed Soul] and a special  [Blessed Arcanite Barding], which bound the beast as the own charger of the paladin.

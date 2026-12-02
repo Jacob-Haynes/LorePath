@@ -1,6 +1,6 @@
 title: Goraluk Anvilcrack
 revision: 6643193
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Goraluk_Anvilcrack
 
 Goraluk Anvilcrack is a Blackrock orc blacksmith found in Upper Blackrock Spire. He sold his soul to the satyr Lorax but broke the deal and ran away with the  [Unforged Rune Covered Breastplate].

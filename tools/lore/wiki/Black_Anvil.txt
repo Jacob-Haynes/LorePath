@@ -1,0 +1,14 @@
+title: Black Anvil
+revision: 5343321
+part: story
+url: https://warcraft.wiki.gg/wiki/Black_Anvil
+
+The Black Anvil is a large anvil in the center of Shadowforge City in Blackrock Depths. Guarded by Lord Incendius, this anvil is required to craft all Dark Iron items.
+It is made up of only the purest Dark iron, smelted and refined with secrets only revealed to the Dark Iron clan's most trusted miners and blacksmiths. The clan considers the anvil to be sacred, and Dark Iron dwarves may sometimes say "May the Black Anvil bless ye."
+
+== History ==
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+The anvil used to be gaurd by Lord Incendius who was sent there by Baron Geddon.

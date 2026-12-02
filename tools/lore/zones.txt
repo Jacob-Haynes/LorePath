@@ -1398,7 +1398,7 @@ after 5544 Carrion Grubbage
 source: Carrion Grubbage @ 5612184
 source: Demon Dogs @ 5612181
 source: Blood Tinged Skies @ 5612183
-source: Tirion Fordring @ 6966318
+source: Tirion Fordring @ 6991753
 
 An old man named Tirion Fordring lives alone in a cottage on the shore of the Thondroril River with his horse, Mirador. He welcomes travellers of any race, but asks them to earn their keep: thinning the plaguehounds and the plaguebats that strike from the sky, and bringing him the meat of carrion worms, the only beasts the plague has not touched, to see him through the winter. He has a warm meal and conversation for those who help, and blesses them in the name of the Light.
 

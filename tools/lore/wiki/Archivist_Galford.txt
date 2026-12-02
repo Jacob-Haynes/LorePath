@@ -1,6 +1,6 @@
 title: Archivist Galford
 revision: 6364923
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Archivist_Galford
 
 Archivist Galford is an elite human found in the in the last corridor of the Scarlet Bastion in Stratholme.

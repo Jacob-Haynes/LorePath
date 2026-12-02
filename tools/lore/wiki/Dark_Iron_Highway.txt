@@ -1,0 +1,9 @@
+title: Dark Iron Highway
+revision: 6342862
+part: story
+url: https://warcraft.wiki.gg/wiki/Dark_Iron_Highway
+
+The Dark Iron Highway is located inside Blackrock Depths. This long, curved stretch of wide pavement, a stunning feat of dwarven engineering, is located directly north of the entrance and is guarded by patrols of Anvilrage soldiers, Bloodhounds, and the occasional Blazing Fireguard. Access to the highway from the entrance is provided by gates that no longer require keys to open.
+A pair of doors is located at the northeastern end of the road, with the East and West Garrisons overlooking the approach to those doors. The eastern door of this pair is slightly ajar when players first enter the instance. That position allows the players to pass through the doors and access Shadowforge City and specifically the Black Anvil and Lord Incendius via the road. However, the open door position prevents travel across the road via passages built inside the doors. To travel from the East Garrison to the West Garrison, the players must first close the eastern door by activating the Shadowforge Lock mechanism located in the East Garrison. Closing the door brings the passages inside the doors into alignment. There is no known way to reopen either door once the mechanism is activated.
+
+At the highway's opposite, western end stands another, sealed door that cannot be opened and is guarded by the molten giant Bael'Gar. According to legend, only Ragnaros himself and the highest-ranking members of the Dark Iron clan know what lies beyond the gate. Not even the queen-regent Moira Thaurissan was told what lies beyond. Tinkee Steamboil, noting the gate's similarity to the one that protects Shadowforge City on the other end, speculates that "there could be an entire other half of the city we never knew about! Or nothing! Who knows! Though, it's probably something..." The door remains closed to this day, even after Bael'Gar's defeat.

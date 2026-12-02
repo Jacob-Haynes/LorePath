@@ -1,6 +1,6 @@
 title: Gracina Spiritmight
 revision: 6822957
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Gracina_Spiritmight
 
 Gracina Spiritmight is a night elf priest located in the Temple of the Moon in Darnassus.

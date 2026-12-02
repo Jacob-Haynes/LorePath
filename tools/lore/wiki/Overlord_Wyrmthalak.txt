@@ -1,6 +1,9 @@
 title: Overlord Wyrmthalak
 revision: 6975342
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Overlord_Wyrmthalak
 
 Overlord Wyrmthalak is the overlord and taskmaster of the lesser city of the Blackrock citadel. He receives his commands from General Drakkisath.
+
+== Adventure Guide ==
+The black dragonspawn Wyrmthalak oversees the lower spire's forces as they prepare for their assault against the dwarves. He has no love for the false Horde or its brutish members, and he will sacrifice any number of Blackhand's minions to protect his master, Nefarian.

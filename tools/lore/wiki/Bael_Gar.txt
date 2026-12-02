@@ -1,6 +1,12 @@
 title: Bael'Gar
 revision: 6964435
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Bael%27Gar
 
 Bael'Gar is a molten giant mini-boss found in Blackrock Depths at one end of the Dark Iron Highway. Tinkee Steamboil wants Bael'gar dead.
+
+== Background ==
+Bael'Gar resides in the Depths of Blackrock: A being of pure flame, born of the fires of Ragnaros. - Cyrus Therepentous
+
+=== Adventure Guide ===
+The monstrous molten giant Bael'Gar lumbers across the Dark Iron Highway, a stunning feat of dwarven engineering carved into Blackrock Depths. Ragnaros pulled the giant from the heart of the Firelands to guard a massive sealed door at one end of the highway. According to legend, only the Firelord and the Dark Iron clan's highest-ranking members know what lies beyond the mysterious gate.

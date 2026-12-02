@@ -1,6 +1,14 @@
 title: Houndmaster Loksey
 revision: 6455372
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Houndmaster_Loksey
 
 Houndmaster Loksey is a soul located in the Grove of Terror in Revendreth. In life, he was a human and a member of the Scarlet Crusade; he served as the houndmaster at the Scarlet Monastery.
+
+== Biography ==
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+Houndmaster Loksey was one of the four leaders of the Scarlet Monastery, and the captain in charge of training the hounds that the Scarlet Crusade used to track down their enemies. Loksey commanded the loyalty of fearsome dogs that could tear their victims apart limb by limb within minutes.
+He was the brother of Huntsman Leopold, a Scarlet emissary sent to Light's Hope Chapel as part of the Scarlet Crusade's reluctant alliance with the Argent Dawn. Leopold was of the opinion that Loksey couldn't even take care of his own hounds, let alone represent the Crusade—which was why Leopold was sent instead of Loksey.

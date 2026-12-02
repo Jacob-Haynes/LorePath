@@ -1,7 +1,10 @@
 title: Illyanna Ravenoak
 revision: 6374463
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Illyanna_Ravenoak
 
 Illyanna Ravenoak is an undead night elf hunter of the Shen'dralar in the Capital Gardens of Dire Maul.  
 She is accompanied by her loyal companion, her pet bear Ferra. Either of them are a fierce opponent on their own.
+
+== Adventure Guide ==
+Illyanna Ravenoak, along with her faithful companion Ferra, was once Prince Tortheldrin's most valued hunter, until she refused to carry out her leader's order to execute her friends. As punishment, he killed Illyanna and her bear, but he used his demonic power to bind their spirits to their bodies, condemning them to remain in Dire Maul as undead protectors.

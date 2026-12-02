@@ -1,7 +1,10 @@
 title: Urok Doomhowl
 revision: 6974584
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Urok_Doomhowl
 
 Urok Doomhowl is an ogre mini-boss summoned in Hordemar City in Lower Blackrock Spire.
 Urok cursed Warosh and stole his mojo.
+
+== Adventure Guide ==
+Doomhowl is the true leader of the spire's ogres. This sinister figure has charmed his trusted aid, Highlord Omokk, with insidious magic to control Doomhowl's minions in his stead. He has gone to great lengths to keep up this charade, ruthlessly killing any ogres who challenge the highlord's rule.

@@ -1,9 +1,12 @@
 title: Captain Greenskin
 revision: 6946260
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Captain_Greenskin
 
 Captain Greenskin is an elite goblin in the Deadmines. Captain Greenskin was a captain in the employ of Edwin VanCleef. His first mate was Mr. Smite, and the cook aboard his ship was Cookie.
 
  This section concerns content related to Cataclysm.
 In a vision of the past accessed through Thoralius'  [Incense Burner], it is revealed Greenskin was killed when a group of Alliance adventurers attacked the Deadmines, and his body can be seen on the boat.
+
+== Adventure Guide ==
+Captain of the juggernaut-in-progress, Greenskin hails from Booty Bay where he formerly led a fleet of pirate vessels.

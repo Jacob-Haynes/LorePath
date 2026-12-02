@@ -1,6 +1,6 @@
 title: Old Ironbark
 revision: 6580383
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Old_Ironbark
 
 Old Ironbark is an Ancient of War in the east wing of Dire Maul. He aids adventurers seeking access to the deeper portions of the wing by breaking down an ancient door.

@@ -1,0 +1,59 @@
+title: Lethtendris's Web (Alliance)
+revision: 6984447
+part: whole
+quest: 7488
+url: https://warcraft.wiki.gg/wiki/Lethtendris%27s_Web_%28Alliance%29
+
+== Objectives ==
+Bring Lethtendris' Web to Latronicus Moonspear at the Feathermoon Stronghold in Feralas.
+
+ [Lethtendris' Web]
+
+
+== Description ==
+The mage Lethtendris, a vicious blood elf whose brutality is matched only by her twisted addiction to magic, has fled into Dire Maul. She has created a device, a web to ensnare the magical energies of that place and we fear that, if left unchecked, she will cause irreparable damage to our world!
+Stop her, <name>. Find her and retrieve her web. She is likely near the satyrs in Warpwood Quarter of Dire Maul. Bring the web to me so that its power may be released safely back into the wilds...
+
+
+== Rewards ==
+You will receive:
+
+1 70
+7550 XP (or 45 at max level)
++150 or +500 reputation with Alliance
+ [Lorespinner]
+ This section concerns content related to Forever.
+You will be able to choose one of these rewards:
+
+ [Lorespinner]
+ [Satyrhide Armbands]
+ [Warpwood Bracers]
+
+
+== Progress ==
+Do you have the web, <name>?  Its concentrated magical energy must be dissipated!
+
+
+== Completion ==
+You retrieved the web!  Well done, <name>!  Lethtendris, like many elves of her ilk, are blind to the dangers the abuse of magic can cause to our world.  They believe they are masters of magic; they do not realize that they are slaves to their own addiction.  Her death saddens me, but it was necessary.
+Thank you, <name>.  I will have the energies within the web released safely over a wide area, and then I'll destroy it to prevent future magical exploits.
+
+
+== Progression ==
+ [57D] Feathermoon Stronghold
+ [57D] Lethtendris's Web
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.3.0 (2005-03-07): Added.   
+
+
+== See also ==
+ [60D] Elven Legends
+
+
+== External links ==
+
+Wowhead
+WoWDB

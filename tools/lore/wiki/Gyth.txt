@@ -1,6 +1,9 @@
 title: Gyth
 revision: 6956927
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Gyth
 
 Gyth is a large chromatic drake who serves as Rend Blackhand's personal mount.
+
+== Background ==
+Rend Blackhand and Nefarian test their newly created chromatic dragonflight against any group of heroes entering Blackrock Spire, sending wave after wave of the creatures through a gated area. As a raid begins to wear down, Vaelastrasz the Red appears before them, casting a massive healing spell on the entire group before teleporting off again. As still more Dragonkin attack, Vael appears once again, encouraging the heroes to continue the fight and healing their group with his powerful magic.

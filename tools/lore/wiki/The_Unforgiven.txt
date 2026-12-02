@@ -1,6 +1,12 @@
 title: The Unforgiven
 revision: 6668629
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/The_Unforgiven
 
 The Unforgiven (known in life as Lylia) is an elite wraith located in Market Row in Stratholme.
+
+== History ==
+She was a former champion (presumably of the Light) who committed heinous acts against innocents in Stratholme in the name of gaining unholy power.
+
+=== Adventure Guide ===
+Lylia was a blade of righteousness among her people. After Arthas commanded his forces to purge the city, her sanity was ripped apart from seeing countless innocents die by her hand. She fell on her sword to escape the madness around her, and she now exists as a spectral being forever denied absolution for her heinous acts.

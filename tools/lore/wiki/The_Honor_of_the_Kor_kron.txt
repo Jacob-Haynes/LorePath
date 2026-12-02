@@ -1,0 +1,70 @@
+title: The Honor of the Kor'kron
+revision: 6989319
+part: whole
+quest: 95454
+url: https://warcraft.wiki.gg/wiki/The_Honor_of_the_Kor%27kron
+
+== Objectives ==
+Look for King Varian Wrynn in Alcaz Prison.
+
+Find Varian Wrynn
+Read the note on the ground
+
+
+== Description ==
+My good axe arm is broken and most of my elites are dead. The honor of the Kor'kron rests with you now.
+We were sent here to extract a prisoner, but not just any prisoner... We are here for the King of Stormwind, Varian Wrynn. We intercepted information that he was being held here and our Warchief commanded us to bring him back to Orgrimmar alive. The presence of black dragons... complicates things.
+I need you to press on and find Wrynn. I will wait for you here while you search for him.
+
+
+== Rewards ==
+You will receive:
+
+1 39 19
+12,100 XP
++100 reputation with Orgrimmar
+
+
+== Progress ==
+<Despite the sweetness of the perfume coming from the note, there's an artificial wrongness to it as well. It is not pleasant.>
+
+
+== Completion ==
+<It seems that there's a greater force pulling the strings than the lesser dragon you just slew. It's time to go and inform Commander Folkar of what you've learned.>
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,6 +1,6 @@
 title: Blood Steward of Kirtonos
 revision: 6356392
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Blood_Steward_of_Kirtonos
 
 The Blood Steward of Kirtonos is a succubus found in the Reliquary in the Classic version of Scholomance.

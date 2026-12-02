@@ -1,9 +1,19 @@
 title: Emperor Dagran Thaurissan
 revision: 6970113
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Emperor_Dagran_Thaurissan
 
 "Now prepare to meet your doom at the hands of Ragnaros' most powerful servant."
 
 Emperor Dagran Thaurissan was the Emperor of the Dark Iron clan, along with his wife, Moira Thaurissan, the estranged daughter of King Magni Bronzebeard. He is notorious for pledging the Dark Iron clan in service to the elemental lord Ragnaros, who his ancestor, Sorcerer-Thane Thaurissan, successfully summoned to the mortal plane. His allegiance to the Firelord led to his eventual downfall when he was killed by forces of the Alliance sent by Magni.
 He was succeeded by Moira, who rules until their son, Dagran Thaurissan II, is of age to take over the leadership of not only the Dark Irons, but of Ironforge itself.
+
+== Background ==
+Emperor Dagran Thaurissan was a direct descendant of Sorcerer-Thane Thaurissan and Modgud. Under the control of Ragnaros, Dagran Thaurissan had the heart of Blackrock Mountain torn out and erected Blackrock Spire. The Emperor ruled his people not from the city founded by (and named for) his ancestor, but rather from the depths of Blackrock Mountain near the entrance to Ragnaros's domain, the Molten Core. He ruled the Dark Iron clan, which swarmed not only the depths of Blackrock Mountain but also in the Searing Gorge to the north and the Burning Steppes to the south, with a combination of charisma, sorcery, and iron will. Even as the leader of his clan, he was, like all Dark Iron dwarves, a servant of Ragnaros. However, while Thaurissan delighted in the power that Ragnaros had bestowed upon him he bristled at his servitude to the Firelord. When Ragnaros ordered Thaurissan to prepare the Dark Irons for a new war, the emperor was overjoyed. He had long dreamed of conquering the other dwarf clans, not only to rule over them but also to wield their combined power to break free of the Firelord's control.
+The Emperor kidnapped King Magni Bronzebeard's daughter, Princess Moira Bronzebeard, intending to use her as a hostage of last resort once the war began. He believed that Magni would never consider assaulting Blackrock Mountain if it meant putting Moira in harm's way. Thaurissan found himself falling in love with Moira; she had a sharp wit and strong will and was not intimidated in the slightest by her predicament. The two dwarves began to speak at length about their hopes for the future, and Thaurissan confided in Moira that he wanted to free his people from enslavement and was willing to do anything to achieve that. Moira, too, soon fell in love with him because he treated her with respect due her position, and even kindness and affection. She became pregnant with his child, who is half Bronzebeard dwarf and half Dark Iron dwarf, and the heir to both thrones of Shadowforge and Ironforge. During this time, he began to rule alongside Princess Moira.
+Dagran wielded the legendary hammer  [Ironfoe], but not by legitimate means. The hammer's hereditary owner, Reginald Windsor was captured and imprisoned by the Dark Irons, his weapon claimed by Dagran.
+He also sent his emissaries and agents to the gnomish capital of Gnomeregan, apparently in an effort to back the self-proclaimed ruler of Gnomeregan, Sicco Thermaplugg.
+King Magni sent a team to kill Emperor Thaurissan and retrieve the previously thought to be ensorcelled Moira back to Ironforge. Despite Dagran's desire to free his people from servitude, when confronted with the Alliance adventurers, he proclaimed himself a servant of Ragnaros. Upon his death, Moira refused to come home and announced that she was pregnant, and that the death of her husband had left a terrible, fiery rage within her heart.
+
+=== Adventure Guide ===
+Emperor Dagran Thaurissan rules alongside Princess Moira of the rival Bronzebeard clan. Debate rages over whether the emperor ensorcelled his bride or she willingly joined him. Whatever the truth, Thaurissan's continued presence bodes ill for the future of his clan. So long as he lives, the Dark Irons will remain pawns of Ragnaros, and a dire threat to kingdoms throughout Azeroth.

@@ -1,6 +1,13 @@
 title: Elling Trias
 revision: 6908379
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Elling_Trias
 
 Elling Trias is the owner of the shop Trias' Cheese, which is located in the Trade District within Stormwind City. He runs the shop with Elaine and Ben Trias, his wife and son.
+
+== History ==
+Giving the impression of being a mere cheesemaker, Elling Trias is a man with more to him than it appears at first glance. He has an extensive web of contacts, stretching from SI:7 to agents as far off as Hearthglen. Tyrion is his old friend. He also has some kind of a history with Jorgen, is one of Bishop DeLavey's contacts, had history in Stormwind with Mikhail, knew Watcher Backus of Darkshire and Commander Samaul of the Theramore Guard. Once, he met with Mathias Shaw in the cellar beneath his shop to discuss the status of Mathias' informants in the Undermine and how to protect them. Elling maintained a cynical stance, but Mathias explained that the informants weren't criminals and that it would be best to hide SI:7 dealings in the area, to which Elling agreed.
+Four years after the Third War, he worked with the Alliance adventurer to uncover Defias Brotherhood activity in kidnapping a "diplomat" at Theramore Isle.
+During the third invasion of the Burning Legion, he could be found in the Hall of Shadows. When Stormwind City was under a lockdown, due to the infiltration of the Veiled Hand, he assisted the Uncrowned's Shadow in his shop and gave them smoke bombs to create a diversion.
+He later appeared in Deliverance Point on the Broken Shore.
+When Wrathion and the Obsidian Warders entered Stormwind City, Elling was sent by Mathias Shaw to watch the dracthyr discreetly. He could later be found across the city in various disguises: Auction Goer, Cathedral Priest, Apprentice Mage, Bank Patron, and Embassy Guard.
