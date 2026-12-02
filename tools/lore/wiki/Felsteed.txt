@@ -1,0 +1,6 @@
+title: Felsteed
+revision: 6716958
+part: story
+url: https://warcraft.wiki.gg/wiki/Felsteed
+
+Felsteeds (or fel steeds and nightmares) are a type of demonic horse that are part of the forces of the Burning Legion.

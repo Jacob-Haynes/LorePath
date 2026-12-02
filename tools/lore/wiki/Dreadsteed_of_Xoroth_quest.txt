@@ -1,0 +1,78 @@
+title: Dreadsteed of Xoroth (quest)
+revision: 6930724
+part: whole
+quest: 7631
+url: https://warcraft.wiki.gg/wiki/Dreadsteed_of_Xoroth_%28quest%29
+
+== Objectives ==
+Read Mor'zul's Instructions. Summon a Xorothian Dreadsteed, defeat it, then bind its spirit to you.
+
+ [Mor'zul's Instructions] (provided)
+
+
+== Description ==
+All the preparations are made. Now, you must perform the ritual to create a Circle of Greater Summoning, then use the parchment infused with Xorothian stardust... to open a portal to Xoroth.
+I have written the instructions for the ritual onto a scroll. Study it closely, for you must perform each step exactly if you wish to succeed.
+Fortune to you, <name>. And may the souls of your enemies swiftly find their way into your shard pouch.
+
+
+== Rewards ==
+You will learn:
+
+ [Dreadsteed]
+Journeyman Riding
+Grants the Feat of Strength Achievement -  [Dreadsteed of Xoroth]
+You will also receive:
+
+14,300 XP
+
+
+== Completion ==
+The Xorothian Dreadsteed's spirit is beaten.  Although rage pulses through its ghostly flanks, you know that the beast's soul is yours...
+It whispers dark magic into your mind and instills within you the knowledge to summon a dreadsteed.
+
+
+== Notes ==
+J'eevee is released from his jar.
+J'eevee yells: Ah, freedom! Although brief, so sweet it is...
+J'eevee says: Well, duty calls, yes? First, the bell... to give you vigor!
+J'eevee says: Next, I'll place the wheel... to protect you from harm.
+J'eevee says: <Name>, my duties are complete and I shall now take my leave. Luck to you my fellow, and remember to keep the Bell, Wheel and Candle working!
+Fiery portals appear around the Prison of Immol'thar, and waves of Xorothian Imps spawn from them. Periodically, Dread Guards also spawn from them.
+Once the ritual finishes, all the demons are pulled back to Xoroth.
+Xorothian Imp is pulled back to Xoroth!
+Dread Guard is pulled back to Xoroth!
+The Xorothian Dreadsteed spawns. During the fight, Lord Hel'nurath appears as well.
+Lord Hel'nurath yells: Who dares steal my precious mount? You will pay for your insolence, mortal!
+
+
+== Progression ==
+  [58] Mor'zul Bloodbringer
+  [58] Rage of Blood
+  [58] Wildeyes
+Complete all of:
+Xorothian Stardust
+  [58] Lord Banehollow
+  [58] Ulathek the Traitor
+  [60] Xorothian Stardust
+Black Lodestone
+  [60] Bell of Dethmoora,   [60] Wheel of the Black March,   [60] Doomsday Candle
+  [60] Arcanite
+  [60D] Imp Delivery
+  [60D] Dreadsteed of Xoroth
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.6.0 (2005-07-12): Imps during the Warlock Mount Ritual in Dire Maul will no longer get stuck at their spawn-in portals.   
+ Patch 1.4.0 (2005-04-19): Added.   
+
+
+== See also ==
+Dreadsteed of Xoroth, TCG card
+
+
+== External links ==
+
+Wowhead
+WoWDB

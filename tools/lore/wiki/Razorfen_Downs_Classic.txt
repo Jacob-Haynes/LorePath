@@ -1,14 +1,6 @@
 title: Razorfen Downs (Classic)
 revision: 6537465
-part: story
+part: intro
 url: https://warcraft.wiki.gg/wiki/Razorfen_Downs_%28Classic%29
 
 Razorfen Downs are the ancestral burial grounds of the quilboar, nestled amid huge brambles in the Barrens, on the east side of the far southern edge. The Scourge have taken over much of the downs, and infest the burial grounds with the reawakened dead. It is also known as RFD, not to be confused with RFK or BFD.
-
-== Description ==
-From the World Dungeons page on the official World of Warcraft Community Site:
-
-Crafted  from the same mighty vines as Razorfen Kraul, Razorfen Downs is the traditional capital city of the quilboar race. The sprawling, thorn-ridden labyrinth houses a veritable army of loyal quilboar as well as their high priests - the Death's Head tribe. Recently, however, a looming shadow has fallen over the crude den. Agents of the undead Scourge - led by the lich, Amnennar the Coldbringer - have taken control over the quilboar race and turned the maze of thorns into a bastion of undead might. Now the quilboar fight a desperate battle to reclaim their beloved city before Amnennar spreads his control across the Barrens.
-
-=== Adventure Guide ===
-Legends state that where the demigod Agamaggan fell, his blood gave rise to great masses of thorny vines. Many quilboar have taken up residence in the largest cluster of giant thorns, the Razorfen, which they revere as Agamaggan's resting place. Recently, scouts have reported seeing undead milling about the region, engendering fears that the dreaded Scourge may be moving to conquer Kalimdor.

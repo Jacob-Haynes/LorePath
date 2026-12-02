@@ -1,0 +1,25 @@
+title: Saltspine
+revision: 6952372
+part: whole
+url: https://warcraft.wiki.gg/wiki/Saltspine
+
+Saltspine is the first boss in the Excavation Site: Wetlands instance, found patrolling the Lost Marsh.
+
+
+== Abilities ==
+ Dust Storm — Kicks up dust, inflicting 35 Physical damage to enemies within 10 yds and reducing hit chance with attacks by 25%.
+ Fatal Bite — Drains X health from an enemy, healing the caster for up to twice that amount.
+ Tendon Rip — Reduces an enemy's movement speed by 71% for 8 sec.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

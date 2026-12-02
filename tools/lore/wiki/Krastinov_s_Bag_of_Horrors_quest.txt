@@ -1,0 +1,51 @@
+title: Krastinov's Bag of Horrors (quest)
+revision: 6703155
+part: whole
+quest: 5515
+url: https://warcraft.wiki.gg/wiki/Krastinov%27s_Bag_of_Horrors_%28quest%29
+
+Krastinov's Bag of Horrors is part of the Ghosts of Caer Darrow quest chain, leading to the  [Spectral Essence], an item that allows contact with the spirits in Caer Darrow.
+
+
+== Objectives ==
+Locate Jandice Barov in the Scholomance and destroy her. From her corpse recover Krastinov's Bag of Horrors. Return the bag to Eva Sarkhoff.
+
+ [Krastinov's Bag of Horrors]
+
+
+== Description ==
+A great weight has been lifted from our hearts, <name>, but your task is not yet complete. Krastinov's master, Kirtonos, still lives.
+Before you may face Kirtonos, however, you must first secure a method in which to summon him.
+It is said that Jandice Barov stewards the blood of innocents from Krastinov to Kirtonos.
+Find her in the sunken catacombs of Scholomance and strike her down. Bring back any clues that you may find.
+
+
+== Rewards ==
+You will receive:
+
+6600 XP
+
+
+== Progress ==
+<Eva fades in and out of focus.>
+
+
+== Completion ==
+The bag of horrors!
+
+
+== Progression ==
+ [60D] Doctor Theolen Krastinov, the Butcher
+ [60D] Krastinov's Bag of Horrors
+ [60D] Kirtonos the Herald
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.10.0 (2006-03-28): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,10 @@
+title: Phalanx (golem)
+revision: 6992524
+part: story
+url: https://warcraft.wiki.gg/wiki/Phalanx_%28golem%29
+
+Phalanx is an elite golem guarding the Grim Guzzler in Blackrock Depths.
+During peaceful bar times, Phalanx is friendly. If Private Rocknot drinks too many Dark Iron Ale Mugs and decides to make a ruckus, Phalanx will quickly turn into a hostile enemy.
+
+== Adventure Guide ==
+Until recently, drunken brawls raged within the Grim Guzzler on an almost daily basis.  Barkeep Plugger Spazzring has reduced the frequency of these scuffles with Phalanx, a mighty golem bouncer programmed to maintain order in the tavern and eliminate raucous patrons with extreme force.

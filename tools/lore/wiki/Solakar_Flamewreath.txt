@@ -1,0 +1,9 @@
+title: Solakar Flamewreath
+revision: 6932095
+part: story
+url: https://warcraft.wiki.gg/wiki/Solakar_Flamewreath
+
+Solakar Flamewreath is spawned at the end of the "Father Flame" event in the Upper Blackrock Spire Rookery.  The "Father Flame" event can be trouble for the unprepared and many groups choose to skip it. The event that spawns him begins by looting Father Flame, the crystal in the left side of the Rookery surrounded by eggs and elite dragonkin.
+
+== Adventure Guide ==
+Gaining favor within the black dragonflight is a mixed blessing. Solakar Flamewreath is entrusted with the care of Nefarian's dragonspawn, but he has been warned he will pay a terrible price for any whelp that dies under his supervision--or simply fails to live up to expectations.

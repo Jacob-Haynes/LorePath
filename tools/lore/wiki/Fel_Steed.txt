@@ -1,0 +1,6 @@
+title: Fel Steed
+revision: 6363592
+part: story
+url: https://warcraft.wiki.gg/wiki/Fel_Steed
+
+Fel Steeds can be found in the courtyard of Shadowfang Keep.

@@ -1,0 +1,6 @@
+title: Arugal's Voidwalker
+revision: 6355042
+part: story
+url: https://warcraft.wiki.gg/wiki/Arugal%27s_Voidwalker
+
+Arugal's Voidwalkers are voidwalkers who spawn after killing Fenrus the Devourer in Shadowfang Keep.

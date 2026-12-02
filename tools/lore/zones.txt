@@ -389,12 +389,16 @@ The Bulwark holds the line between Tirisfal and the Plaguelands, and it can only
 == 2521 Zephras Isle
 source: Zephras Isle @ 6979867
 source: Skyborne @ 6986649
+source: Thendal Village @ 6979902
+source: Shen'dar Village @ 6972778
 
 Zephras Isle is a flying island in Skywall, the Elemental Plane of Air, and the home of the Skyborne. The air elementals who once lived there beside them vanished years ago, and since then the magic holding the island up has been fading.
 
 The Skyborne's other islands, Anvilas and Siroccas, have fallen silent and are collapsing, and their refugees are fleeing to Zephras. But Zephras is starting to fall apart too.
 
 The Skyborne, who call themselves the shen'dorei, descend from Highborne who left Eldre'Thalas thousands of years ago, and lived beside the wind spirits ever since. An elected Council of Elders governs them, led on Zephras by High Elder Talaanis Shadowsong. Two orders guide their people: the Windshapers, shaman who honour the elements, and the High Order, heirs of the Highborne magisters, who seek the arcane lore of their forebears.
+
+Young Skyborne set out from Thendal Village, in the island's northwestern corner, home of Aetheen of the Gales, an elder of Zephras Isle, and of the Rangers of Thendal Grove. To the south, in west-central Zephras, lies Shen'dar Village, where Elder Illaya Amberwind of the Windshapers and Elder Rathiril Sunlance of the High Order both hold court, and Constable Aonda keeps the peace.
 
 after 92465 Agitators
 source: Agitators @ 6889220
@@ -2317,7 +2321,7 @@ source: WANTED: Andre Firebeard @ 6705185
 The Southsea pirates hold a walled town on the coast south of Steamwheedle Port, and the vilest of them, Andre Firebeard, was wanted for crimes against Steamwheedle and Gadgetzan. The posted decree authorised lethal force, and allowed that his head might stand in for him at his hearing. Security Chief Bilgewhizzle has the head, so Andre will make his trial after all; the small print on the bounty contract, he assures everyone, is harmless.
 
 after 3520 Screecher Spirits
-source: Screecher Spirits @ 5724334
+source: Screecher Spirits @ 6995833
 
 Yeh'kinya, an old troll at Steamwheedle Port, sought the spirits of the vale screechers of Feralas, cousins of an old, old god. With their essence gathered, he told of a prophecy among the trolls: that the dead god Hakkar the Soulflayer will one day return. Some believe his coming will bring glory to trollkind, others the end of all things. Yeh'kinya does not believe the myth, but he knows Hakkar's essence holds great power, and that it must be kept from those who would abuse it.
 
@@ -2647,12 +2651,18 @@ source: Riverglades @ 6990004
 source: Brotherhood of the Horse @ 6978592
 source: A Wartorn Land and The Brotherhood @ 6928568
 source: Powderfuse Port @ 6928595
+source: Siege of Farholde @ 6984246
+source: Ashwood's Fall @ 6928421
+source: Windstead @ 6990150
+source: Bolder'ok @ 6928203
 
-The Riverglades are green, contested river country in southeastern Khaz Modan, east of the Badlands and the Burning Steppes. They were once Stormwind's, until the First War: the Horde sacked the prosperous town of Sunnyglade, and its survivors founded Windstead by a hidden lake and, with the knights who rescued them, Meadowsbrook and the island fortress of Farholde. Stormwind judged the land lost and turned to defending its heartland.
+The Riverglades are green, contested river country in southeastern Khaz Modan, east of the Badlands and the Burning Steppes. They were once Stormwind's, until the First War: the Horde sacked the prosperous town of Sunnyglade, sparing one mage tower to learn how human magic worked, and carried its survivors off as slaves. A few families escaped to found Windstead by a lake hidden in the mountains, and the knights who rescued the captives, cut off from home, founded Meadowsbrook with them and then the island fortress of Farholde. Stormwind judged the land lost and turned to defending its heartland.
 
-Late in the Second War, Twilight's Hammer ogres and Stormreaver orcs fleeing the Tomb of Sargeras came east and joined an ogre mound already here. The Brotherhood of the Horse came after them and has held Farholde ever since, and under Knight Commander Demar Brant it still fights to win back its homeland, with little patience for the "cowards" behind Stormwind's walls. Sunnyglade lies in ruins, held by the Twilight's Hammer around its last mage tower, and pirates squat in Windstead.
+Late in the Second War, Twilight's Hammer ogres and Stormreaver orcs fleeing the Tomb of Sargeras came east and joined an ogre mound already here. The Brotherhood of the Horse rode after them, was driven back, and made its foothold at Farholde and Meadowsbrook. Years of skirmishes ended in the Siege of Farholde. Windstead's people, warned too late, fled south, and those who took the road with Rosalind Ashwood were slaughtered at a northern watchtower, by all signs the ruin with its wrecked wagons now called Ashwood's Fall. The Horde overran Sunnyglade's small garrison, then penned Farholde in, its ships sabotaged and its rations running thin, until the agent Fern Crimsonleaf slew the Horde's leaders in the night and Sir Howard Armstrong led a charge out of the gates at dawn. The leaderless Horde was routed back to Krol'dok Stronghold, but nearly every rider in the charge died, and Fern was never seen again.
 
-The Horde has its own camp at Rog'mar, and the Bolder'ok ogres have broken with the Hammer to side with it. On the eastern coast, the goblin Melbin Powderfuse claims to have built Powderfuse Port from a vacant lot, and his ships sail to Tanaris.
+Under Knight Commander Demar Brant, the Brotherhood still holds Farholde and fights to win back its homeland, with little patience for the "cowards" behind Stormwind's walls. Sunnyglade lies in ruins, its mage tower still standing, held by the Twilight's Hammer, who are searching the caves beneath it for something. Eastsea pirates have plundered Windstead and burned it to the ground.
+
+The Horde has its own camp at Rog'mar, and the Bolder'ok ogres, northwest of Windstead, have broken with the Hammer to side with it. On the eastern coast, the goblin Melbin Powderfuse claims to have built Powderfuse Port from a vacant lot, and his ships sail to Tanaris.
 
 after 94617 Coyote Huntin'
 source: Coyote Huntin' @ 6979169
@@ -2793,7 +2803,7 @@ source: Relic Guardian @ 6952375
 The Horde, too, carried a shard of the Relic Guardian out of the ruins, and the elders of Thunder Bluff sent it to Muln Earthfury of the Earthen Ring. He heard the voice of the world in it: the light inside is a memory of the past, held by a titan machine that had waited lifetimes to be understood. The Earthen Ring will keep it safe and study it until it can share its truths.
 
 == -2959 City of Dalaran
-source: City of Dalaran @ 6987065
+source: City of Dalaran @ 6996544
 source: Power Overwhelming (Forever) @ 6989339
 source: Key to the City (Forever) @ 6911656
 
@@ -2892,7 +2902,7 @@ source: Return to Bodley @ 6682708
 source: Mea Culpa, Lord Valthalak @ 6682699
 source: Bodley @ 6348332
 source: Lord Valthalak @ 6508373
-source: Three Kings of Flame @ 5932344
+source: Three Kings of Flame @ 6996674
 
 The ghost of Bodley in Blackrock Mountain told the rest. His company, the Veiled Blade, was hired by a Booty Bay smuggler to steal the spellbook of Lord Valthalak, the drakonid warlock who was general of Blackrock Spire before Drakkisath. They killed him, but the company fought over his amulet until it broke in three, and his spirit's spectral assassins have hunted them one by one ever since. With the pieces gathered, Valthalak was summoned in his old chamber and slain again, and his amulet returned. Scornful but satisfied, he has called off his assassins, for now.
 
@@ -3582,7 +3592,7 @@ Arathi Basin is a mountain-rimmed valley in the Arathi Highlands, with some of t
 The League of Arathor, the remnant of the fallen kingdom of Stromgarde, would claim the basin for its allies in Stormwind. Against them stand the Defilers, Forsaken who want its resources to secure the Undercity and to cut the humans off from their dwarven allies to the south.
 
 == -2974 Blackmaw Hold
-source: Blackmaw Hold (instance) @ 6978985
+source: Blackmaw Hold (instance) @ 6996543
 source: Blackmaw Hold @ 6984596
 
 Blackmaw Hold is a large village of the Blackmaw furbolgs in the northern mountains of Azshara, and the tribe's capital since before the War of the Ancients, more than ten thousand years ago. Its camps are linked by crude fencing, around a bone pit used by the tribe's shamans and a giant guardian totem, and the hold itself is entered through a great bear's head. The Blackmaw are aggressive towards outsiders.

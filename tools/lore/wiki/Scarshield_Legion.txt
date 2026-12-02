@@ -1,0 +1,10 @@
+title: Scarshield Legion
+revision: 6509432
+part: story
+url: https://warcraft.wiki.gg/wiki/Scarshield_Legion
+
+The Scarshield Legion is a division of Rend Blackhand's Blackrock orcs that reside primarily in the lower levels of Blackrock Spire, where they breed and train attack worgs. They are the gatekeepers to the inner sanctum of Lower Blackrock Spire.
+
+== History ==
+The defining characteristic of this organization of orcs is their use of worgs in battle, evident by their swarming numbers within the halls of Hordemar. 
+Unlike the normal raiders, however, the Scarshield Legion has been seen fighting alongside the worgs, as opposed to on the backs of them. The reasons for this are unknown, but it is likely due to the close quarters of the Legion's current residence, making most of the members' destinations within the City reachable by foot. Given the need, however, it is likely that the Scarshield's worgs double as mounts.

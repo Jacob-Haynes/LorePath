@@ -1,0 +1,49 @@
+title: Barov Family Fortune (Horde)
+revision: 6939940
+part: whole
+quest: 5341
+url: https://warcraft.wiki.gg/wiki/Barov_Family_Fortune_%28Horde%29
+
+== Objectives ==
+Venture to the Scholomance and recover the Barov family fortune. Four deeds make up this fortune: The Deed to Caer Darrow; The Deed to Brill; The Deed to Tarren Mill; and The Deed to Southshore. Return to Alexi Barov when you have completed this task.
+
+ [The Deed to Brill]
+ [The Deed to Caer Darrow]
+ [The Deed to Southshore]
+ [The Deed to Tarren Mill]
+
+
+== Description ==
+Within the Scholomance lays the Barov family fortune. I, Alexi Barov, am one of the last two remaining heirs of the house Barov. My brother, Weldon, is the other.
+Weldon, the miserable coward, fled during the war and thus retained his worthless existence as a human.
+He now searches for the deeds so that he may claim the fortune for his own. Recover the deeds before my brother does and I shall make you wealthy beyond your wildest dreams!
+
+
+== Rewards ==
+You will receive:
+
+1 80
+6600 XP
+
+
+== Progress ==
+Bow your head in my presence, <race>. I am a noble, after all, and you are a copperless peasant.
+
+
+== Completion ==
+Excellent work, <race>. Now to secure my inheritance...
+
+
+== Progression ==
+ [60D] Barov Family Fortune
+ [60P] The Last Barov
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

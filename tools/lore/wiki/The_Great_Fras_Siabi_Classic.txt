@@ -1,0 +1,46 @@
+title: The Great Fras Siabi (Classic)
+revision: 6177024
+part: whole
+quest: 5214
+url: https://warcraft.wiki.gg/wiki/The_Great_Fras_Siabi_%28Classic%29
+
+== Objectives ==
+Find Ezra Grimm's smoke shop in Stratholme and recover a box of Grimm's Premium Tobacco. Return to Smokey LaRue when the job is done.
+
+ [Grimm's Premium Tobacco]
+
+
+== Description ==
+Terrible thing... what happened to Ezra. You see, the town was sacked and Ezra didn't want to leave his precious goods behind. The last thing I remember him saying was, 'I'll burn every last leaf before they get their damned, dirty hands on them!'
+I may love a good stogie but I'm no fool. I left Ezra and his delightful store that day. I assume he went down in flames but if there's a chance that even one box of his famous tobacco is still intact...
+What do you say, <name>? Find a box for ol' Smokey? 
+
+
+== Rewards ==
+You will receive: (or 87 if completed at level 90)
+
+ [Smokey's Lighter]
+14,300 XP
+
+
+== Progress ==
+I can't take it, <name>! You gotta help me! I'm dying! 
+
+
+== Completion ==
+Oh sweet, sweet stogie, how I have missed you... 
+
+
+== Notes ==
+At the first fork in the instance, take a left. Take another left at the second fork, and look above to see the sign for Ezra Grimm's Tobacco. Clear the alleyway of monsters, then rest up. When you attempt to loot his box, Ezra Grimm will appear and attack the party. Defeat Ezra and loot the quest item from his corpse.
+
+
+== Patch changes ==
+ Hotfix (2021-07-27): Renamed from The Great Fras Siabi. 
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

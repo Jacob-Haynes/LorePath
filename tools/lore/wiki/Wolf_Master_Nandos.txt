@@ -1,0 +1,9 @@
+title: Wolf Master Nandos
+revision: 6371996
+part: story
+url: https://warcraft.wiki.gg/wiki/Wolf_Master_Nandos
+
+Wolf Master Nandos, having already been killed in the past, is now summoned as a ghost worgen by Baron Silverlaine when his health is brought to ~50%.
+
+== Background ==
+Prior to being killed, he was the worgen master of the lesser worgs, and had his own pack which would fight heroes before they'd engage him. He was the last henchman of Arugal to obstruct the path.

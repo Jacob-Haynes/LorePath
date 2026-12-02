@@ -1,0 +1,29 @@
+title: Arcanic Enigma
+revision: 6952379
+part: whole
+url: https://warcraft.wiki.gg/wiki/Arcanic_Enigma
+
+The Arcanic Enigma is a boss in the City of Dalaran instance.
+
+
+== Abilities ==
+ Manamorph — Transforms an enemy into an animal, forcing it to wander around for up to 8 sec. While wandering, the polymorph cannot attack or cast spells.
+ Silence — Silences nearby enemies, preventing them from casting spells for 10 sec.
+ Summon Manaling — Summons Arcane Manalings.
+
+
+== Drops ==
+
+
+== Objective of ==
+ [33D] Power Overwhelming
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

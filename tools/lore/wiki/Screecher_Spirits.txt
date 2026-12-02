@@ -1,5 +1,5 @@
 title: Screecher Spirits
-revision: 5724334
+revision: 6995833
 part: whole
 quest: 3520
 url: https://warcraft.wiki.gg/wiki/Screecher_Spirits
@@ -8,7 +8,7 @@ url: https://warcraft.wiki.gg/wiki/Screecher_Spirits
 Capture the spirits of 3 screechers in Feralas, then return to Yeh'kinya in Steamwheedle Port.
 
 Screecher Spirits Collected (3)
- [Yeh'kinya's Bramble] (Provided)
+ [Yeh'kinya's Bramble] (provided)
 
 
 == Description ==

@@ -1,0 +1,25 @@
+title: Lyn the Ignored
+revision: 6952383
+part: whole
+url: https://warcraft.wiki.gg/wiki/Lyn_the_Ignored
+
+Lyn the Ignored is a secret boss in the City of Dalaran instance, summoned at a summoning circle inside a room with planks over water at the east side of the Underbelly using Tome of Dalaran.
+
+
+== Abilities ==
+ Curse of Thorns — Curses an enemy for 3 min, giving it 50% chance to take 19 to 41 damage on attack.
+ Raise Dead — Summons two skeletons.
+ Shadow Bolt Volley — Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

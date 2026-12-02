@@ -1,0 +1,33 @@
+title: Deathless Marrow
+revision: 6986951
+part: whole
+url: https://warcraft.wiki.gg/wiki/Deathless_Marrow
+
+The Deathless Marrow is a boss found at the Eternal Amphitheater in the Drowned City instance. During the encounter, Deathless Guardians, Deathless Sorcerers, and Deathless Watchers will continuously spawn.
+
+
+== Abilities ==
+ Bloodbolt — Inflicts Physical damage to an enemy.
+ Poisoned Blood — Increases damage taken from all sources by 20%. Debuff on the boss, this stacks whenever an add is killed.
+
+
+== Objective of ==
+Drops Ancient Gurubashi Idol for Ancient Gurubashi Idol (quest) and Ancient Gurubashi Secrets.
+
+
+== Loot ==
+
+
+== Patch changes ==
+ Hotfix (2026-11-09): 
+Lowered the health of the creatures in the encounter by 25%.
+Lowered the damage of the Deathless Sorcerer's Fireball by 25%.
+Lowered the damage of the Deathless Watcher's Charge by 50%.
+Reduced the cast frequency of the Deathless Guardian's Shield Slam ability by about 50%. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

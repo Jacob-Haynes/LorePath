@@ -1,0 +1,66 @@
+title: Abominable Creatures
+revision: 6989308
+part: whole
+quest: 95250
+url: https://warcraft.wiki.gg/wiki/Abominable_Creatures
+
+Abominable Creatures is an Alliance-only quest in Forever, started inside the Ruins of Lordaeron dungeon above the Undercity by Captain Truman.
+
+
+== Objectives ==
+Collect the Head of the Baron in the Ruins of Lordaeron and bring it back to Captain Truman.
+
+ [Head of the Baron]
+
+
+== Description ==
+What do you want, <race>? Can't you see there is a war to be won?
+My master has already charged into the fray and has ordered me to maintain my post. It has been quite some time, however.
+I doubt you'll survive ten minutes in combat, but if it keeps your simple mind busy, why don't you seek out the Grand Marshal. He is the tallest, most statuesque hero you've ever laid eyes on. You'll know him when you see him.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Monstrous Cleaver]
+ [Grave Shroud]
+ [Slain Baron's Signet]
+You will also receive:
+
+3,900 XP
+
+
+== Progress ==
+You're still alive? Hmmph. Well, what is it? Have you found my lord yet?
+
+
+== Completion ==
+<Truman looks at the head of his former lord in horror and disgust.>
+Is this... some kind of joke? Why would you bring me this monstrosity's head?
+Get out of my sight! I should have known better than to trust a filthy lesser breed like you. The true sons of Lordaeron will reclaim our home. And when we do we'll finally be free to purge it of beasts like you!
+
+
+== Notes ==
+The  [Head of the Baron] drops from The Baron in the King's Alley.
+
+
+== Progression ==
+ [21D] Abominable Creatures
+ [22D] A Frightened Request
+ [22D] Bloodied Insignia
+ [22D] Crest of Lordaeron
+ [22D] Light's Justice
+ [22D] Remember That I Love You →  [22] Remember That I Love You
+ [12] A Recipe For Death →  [15] A Recipe For Death →  [18] A Recipe For Death →  [22D] The New Plague
+ [11] Rear Guard Patrol →  [13E] Rear Guard Patrol →  [22D] The Wrath of Rath'mael
+ [21D] Unending Torment →  [21] Unending Torment →  [21] Unending Torment →  [21] Unending Torment →  [21] Unending Torment
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

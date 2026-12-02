@@ -1,0 +1,9 @@
+title: Odo the Blindwatcher
+revision: 6749992
+part: story
+url: https://warcraft.wiki.gg/wiki/Odo_the_Blindwatcher
+
+Odo the Blindwatcher, having already been killed in the past, is now summoned as a ghost worgen by Baron Silverlaine during his encounter.
+
+== Background ==
+Prior to being killed, he lived in the dilapidated wooden structure hanging precariously off the side of the keep with two pet bats, a Blood Seeker and a Vile Bat. Although he lost his eyesight long ago (hence his nickname), he had adapted to using his other senses, much like his pets.

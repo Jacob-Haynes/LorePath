@@ -1,0 +1,24 @@
+title: Bjork
+revision: 6952369
+part: whole
+url: https://warcraft.wiki.gg/wiki/Bjork
+
+Bjork is a boss in the Ruins of Lordaeron instance.
+
+
+== Abilities ==
+ Anti-Magic Shield — Creates an anti-magic shell around you granting magic immunity for 3 sec.
+ Mighty Blow — Inflicts normal damage plus 25 to an enemy, knocking it back.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

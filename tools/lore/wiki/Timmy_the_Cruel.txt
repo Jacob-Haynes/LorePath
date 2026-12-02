@@ -1,0 +1,12 @@
+title: Timmy the Cruel
+revision: 6381606
+part: story
+url: https://warcraft.wiki.gg/wiki/Timmy_the_Cruel
+
+Timmy the Cruel is an elite ghoul boss found in Stratholme.
+
+== Background ==
+In  [15-30D] Retribution, it is said that he is a former champion (presumably of the Light) who committed heinous acts against innocents in Stratholme in the name of gaining unholy power. His name used to be Timmison.
+
+=== Adventure Guide ===
+Timmison was infamous for his savagery on the field of battle. Some speculate his sadism stemmed from the ceaseless bullying he endured as a child. Now reborn as a Scourge monstrosity, his mind shattered, he is tormented by those memories, causing him to answer to the name he once loathed: Timmy.

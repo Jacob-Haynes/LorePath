@@ -1,0 +1,6 @@
+title: Plaguemaw the Rotting
+revision: 6992367
+part: story
+url: https://warcraft.wiki.gg/wiki/Plaguemaw_the_Rotting
+
+Plaguemaw the Rotting was an undead quilboar summoned on the end of the escort of Belnistrasz in Razorfen Downs.

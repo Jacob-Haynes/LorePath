@@ -1,0 +1,24 @@
+title: Mana Devourer (Forever)
+revision: 6952381
+part: whole
+url: https://warcraft.wiki.gg/wiki/Mana_Devourer_%28Forever%29
+
+The Mana Devourer is a boss in the City of Dalaran instance, near the Violet Hold.
+
+
+== Abilities ==
+ Debilitate — Hits an enemy with a bolt of draining arcane power that siphons up to 200 mana.
+ Drain Vitality — Drains the vitality of the target, causing 24 to 26 Arcane damage and an additional 33 to 37 Arcane damage over 10 sec.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

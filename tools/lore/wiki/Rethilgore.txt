@@ -1,0 +1,9 @@
+title: Rethilgore
+revision: 6749989
+part: story
+url: https://warcraft.wiki.gg/wiki/Rethilgore
+
+Rethilgore, having already been killed in the past, has a chance to be summoned as a ghost worgen by Baron Silverlaine in Shadowfang Keep when his health is brought to ~25%.
+
+== Background ==
+Prior to being killed, he was one of the most vicious worgen, entrusted by Archmage Arugal to guard the prisoners who have been caught breaking into Shadowfang Keep. These included Deathstalker Adamant, Sorcerer Ashcrombe and Landen Stilwell.

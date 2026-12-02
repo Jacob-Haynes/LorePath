@@ -1,0 +1,10 @@
+title: Quartermaster Zigris
+revision: 6992555
+part: story
+url: https://warcraft.wiki.gg/wiki/Quartermaster_Zigris
+
+Quartermaster Zigris is an elite orc mini-boss found in Lower Blackrock Spire. He can be found up the ramp, in the opposite direction of the hall that leads to Halycon.
+He always drops 5 Major Healing Potions and 5 Major Mana Potions, he sometimes has the plans for  [Annihilator], and in his room there is occasionally a chest. Other than sometimes only having the potions and a few coins, he has one notable drop: the Worg Pup companion, which is a guaranteed drop. So while optional, he can be worth the time.
+
+== Adventure Guide ==
+After the First War, the orc hunter Zigris became infamous for tracking down Stormwind refugees and slaughtering them like game. He loathes Blackrock Spire's claustrophobic halls, but he is certain a day will come when he'll hunt in the open air again.

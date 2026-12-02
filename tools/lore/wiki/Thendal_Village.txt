@@ -1,0 +1,45 @@
+title: Thendal Village
+revision: 6979902
+part: whole
+url: https://warcraft.wiki.gg/wiki/Thendal_Village
+
+Thendal Village  is the starting location for Skyborne characters, located in the northwestern corner of Zephras Isle. Characters on accounts that have purchased at least the Skyborne Heroic Pack start the Zephras Isle storyline here with  [1] Coming of Age.
+
+
+== Inhabitants ==
+Goods and services
+Jolee Brightmeadows <Cloth & Leather Armor>
+Fevrath Skyhammer <Armorer & Shieldcrafter>
+Uualia Suncrest <General Goods>
+Destin Thriceforged <Weapon Merchant>
+Class trainers
+Xyton Silverwind  Druid
+Tai'ree Farsight  Hunter
+Ryff <Tai'ree Farsight's Companion>
+Dorii Brightwhisper  Mage
+Akeri Duskblade  Rogue
+Windshaper Boro  Shaman
+Blademaster Ren  Warrior
+Quest givers
+Aetheen of the Gales <Elder of Zephras Isle>
+Ventaari Brightwish <Windshapers>
+Dalia the Collector
+Ailee Farheart <Rangers of Thendal Grove>
+Elatrell Featherlight <Rangers of Thendal Grove>
+Falorne Fallwind <High Order>
+Halaan Hawk-Eye <Rangers of Thendal Grove>
+Myriaal Mistwake <Rangers of Thendal Grove>
+Rorian the Dayseeker
+Valreaa Valewind <Rangers of Thendal Grove>
+Other named
+Haal
+Meeri
+
+
+== Notable objects ==
+ [Ancient Heirloom]  (top floor)
+On the Shal'nan  (top floor)
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.

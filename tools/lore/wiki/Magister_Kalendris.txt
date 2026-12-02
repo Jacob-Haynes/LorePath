@@ -1,0 +1,9 @@
+title: Magister Kalendris
+revision: 6368761
+part: story
+url: https://warcraft.wiki.gg/wiki/Magister_Kalendris
+
+Magister Kalendris is an elite night elf ghost mini-boss found in the Capital Gardens of Dire Maul.
+
+== Adventure Guide ==
+When Prince Tortheldrin demanded the slaughter of the majority of his subjects, his most loyal lieutenants were tasked with executing his will. Magister Kalendris murdered many unsuspecting Shen'dralar without hesitation, but one of the doomed elves mortally wounded him during a destructive battle. Despite his demise, Kalendris's spirit still roams Dire Maul as a defender of Tortheldrin's rule.

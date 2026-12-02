@@ -1,0 +1,24 @@
+title: Arcane Anomaly (Forever)
+revision: 6952378
+part: whole
+url: https://warcraft.wiki.gg/wiki/Arcane_Anomaly_%28Forever%29
+
+The Arcane Anomaly is a boss in the City of Dalaran instance.
+
+
+== Abilities ==
+ Arcane Bolt — Hurls a magical bolt at an enemy, inflicting Arcane damage.
+ Focal Blast — Channels energy forward dealing damage to any targets caught within the blast.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB
