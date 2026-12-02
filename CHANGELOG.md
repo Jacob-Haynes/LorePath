@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.6.0-beta2
+
+Every boss and every place has its lore: the rest of the dungeon and raid bosses, Mount Hyjal, and more of WoW Forever's own stories.
+
 - **Every boss in the Bosses lists:** 99 more bosses have lore, among them Jandice and Alexei Barov, Commander Springvale, Mutanus the Devourer and Mother Smolderweb. So do the bosses of WoW Forever's own dungeons, which until now were left out of their Bosses line because LorePath didn't know their names.
 - **The Riverglades and Zephras Isle:** their summaries now tell the Siege of Farholde and the fall of Windstead, and name Zephras Isle's villages.
 - **Mount Hyjal:** WoW Forever's new zone now has its own lore: the sacred mountain, the second Well of Eternity and Nordrassil, and the battle against Archimonde. Every zone, dungeon and raid page now has a summary.
