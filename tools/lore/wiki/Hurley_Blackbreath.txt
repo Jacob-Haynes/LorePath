@@ -1,8 +1,11 @@
 title: Hurley Blackbreath
 revision: 6966344
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Hurley_Blackbreath
 
 Hurley Blackbreath is an elite Dark Iron dwarf hiding in the Grim Guzzler bar inside of Blackrock Depths. Both Ragnar Thunderbrew and Shadowmage Vivian Lagrave would like the ale recipe that Hurley stole.
 In order to get his attention so that you get the recipe, you have to destroy the thing most precious to him (well, and maybe to you too)--the large kegs of brew. When you first enter the bar through the steps, take a left and you'll find an empty room with some kegs you can destroy. You'll destroy three of these and Blackbreath will come running in with some cronies who are also in a very bad mood now.
 In the Timewalking version of Blackrock Depths, he instead scowls and knocks down a Grim Patron who breaks a keg.
+
+== Adventure Guide ==
+To say Blackbreath is a regular at the Grim Guzzler would be something of an understatement. In over a decade, the mischievous drunkard has left the tavern only once to steal a top-secret recipe for Thunderbrew Lager. Blackbreath has occasionally sobered up enough to make the concoction himself, and he claims it grants unimaginable strength and courage.

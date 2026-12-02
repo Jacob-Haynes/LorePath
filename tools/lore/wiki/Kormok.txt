@@ -1,6 +1,6 @@
 title: Kormok
 revision: 6978589
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Kormok
 
 Kormok is an ogre necromancer boss found in Scholomance. One of his heads was always cheerful if not a little foolish, while the other was sly, calculating and had an almost dead look to its eyes. While initially a mere mage and not being that bad as a member of the Veiled Blade, he became exposed to the necromantic side of magic and ended up delighting in summoning forth the souls of the banished dead of Purgation Isle. After quitting his mercenary company he enrolled at the Scholomance but ended up assassinated by Lord Valthalak's minions.

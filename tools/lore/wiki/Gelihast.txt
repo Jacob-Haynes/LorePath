@@ -1,9 +1,13 @@
 title: Gelihast
 revision: 6952331
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Gelihast
 
 Gelihast is a murloc mini-boss in the Pool of Ask'ar of Blackfathom Deeps. He goes down quite quickly but he can interrupt and kill casters very quickly, dealing high damage as he is wielding 2 swords and has an incredible attack speed. Killing him allows access to an altar, when used it gives the beneficial debuff  [Blessing of Blackfathom]. Warriors can kill him in a few seconds with  [Retaliation] and a 2-handed weapon.  Gelihast is in a large room filled with Blindlight Murlocs, and it is not uncommon for a fleeing Murloc to pull him into the fight causing a wipe.
 
  This section concerns content related to Warlords of Draenor.
 He is killed by Subjugator Kor'ul, who then takes control of his murlocs. Like Lady Sarevess, his body is still found on an Altar of Blood.
+
+== Adventure Guide ==
+ The subject of this section was removed from World of Warcraft in patch 6.0.2 but may be present in Mists of Pandaria Classic.
+The Old Gods called, and Gelihast answered, forcing his way into Blackfathom Deeps and slaughtering nearly a dozen surprised Twilight's Hammer cultists with his twin swords. Impressed by his ferocity and brutality, the cult allowed him to stay, and he built his own shrine to offer sacrifices and receive blessings from the ominous presence in the temple ruins.

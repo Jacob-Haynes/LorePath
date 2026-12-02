@@ -1,6 +1,9 @@
 title: Kam Deepfury
 revision: 6952012
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Kam_Deepfury
 
 Kam Deepfury was a level 25 elite Dark Iron dwarf mini-boss held captive in the Stormwind Stockade prior to the Cataclysm.
+
+== Background ==
+Kam Deepfury, according to Alliance intelligence in Dun Modr, has been determined as the organizer of the explosion that destroyed one of the bridges in the Thandol Span, as well as the death of one of Longbraid the Grim's kin. Motley Garmason wants his head as retribution for the deed. Unlike most other prisoners in the Stockade, he is not a member of the Defias Brotherhood.

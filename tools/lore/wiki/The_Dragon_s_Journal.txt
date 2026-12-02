@@ -1,0 +1,74 @@
+title: The Dragon's Journal
+revision: 6987244
+part: whole
+quest: 96772
+url: https://warcraft.wiki.gg/wiki/The_Dragon%27s_Journal
+
+The Dragon's Journal is a one-off quest for Alliance players from Dalaran sending them to the Alcaz Prison dungeon in Forever.
+
+
+== Objectives ==
+Recover Zarla's Journal from the depths of Alcaz Prison.
+
+ [Zarla's Journal]
+
+
+== Description ==
+Timear and I have been scrying the area on Kalimdor known as Alcaz Island and we've all but confirmed the presence of a powerful magic user there. The mage in question was able to dispel our probes, but before she did, I was able to glean an image of a tome of some sort. I believe it was a journal, written in ancient draconic script.
+I don't know what is in that book, but I'd like to study it. We want you to travel to the hidden prison beneath Alcaz Island and recover that book for us.
+
+
+== Rewards ==
+You will receive:
+
+1 67 52
+14,400 XP
++300 reputation with Kirin Tor
++150 reputation with Stormwind
+
+
+== Progress ==
+Did you recover the journal?
+
+
+== Completion ==
+So the mage we detected was actually a black dragon in disguise? I can't say I'm terribly surprised. Dragons are ever crafty. 
+The fact that you are standing here before me now suggests that you were forced to dispatch the dragon, yes? You'll get no complaints from me. You recovered the journal and there's one fewer villain in the world. That's a good day's work as far as I am concerned.
+Thank you, <name>.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

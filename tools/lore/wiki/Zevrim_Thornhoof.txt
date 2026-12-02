@@ -1,7 +1,10 @@
 title: Zevrim Thornhoof
 revision: 6382124
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Zevrim_Thornhoof
 
 Zevrim Thornhoof is a satyr located in the Warpwood Quarter of Dire Maul.
 He sacrifices people on the altar next to him. He has Old Ironbark in his grasp, and Ironbark can't do a thing while Zevrim is still alive. When players kill Thornhoof, Ironbark is able to open the door to Alzzin the Wildshaper. Over the years he used his victims' energies (gained from his sacrificial rituals) to whip the water elemental, Hydrospawn, into unbridled fury, little by little bending its will to his command.
+
+== Adventure Guide ==
+Desperate to show his worth to the Burning Legion, Zevrim Thornhoof told his masters he could enslave the formidable ancients who still roamed Dire Maul. When his own power proved insufficient, Thornhoof turned to other living creatures for additional energy, butchering them atop his sacrificial altar and harvesting their essence in their final, agonizing moments.

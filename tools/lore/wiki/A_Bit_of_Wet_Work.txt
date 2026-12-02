@@ -1,0 +1,76 @@
+title: A Bit of Wet Work
+revision: 6987241
+part: whole
+quest: 96381
+url: https://warcraft.wiki.gg/wiki/A_Bit_of_Wet_Work
+
+== Objectives ==
+Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary.
+
+Strashaz Soldier slain (15)
+Strashaz Enchantress slain (8)
+ [Ca'zass's Head]
+
+
+== Description ==
+Was spyin' on the shore of Alcaz with my trusty lookin' glass whilst you were off eavesdroppin' on Lady Proudmoore. I think the island may be under attack. I saw naga--lots of them, chargin' onto shore. 
+The enemy of my enemy is certainly not my friend when it comes to naga, so let's do the world a favor and take some of them out. I also spied what looks to be the leader--a spellcaster type barkin' orders. Take her out as well, if you can.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Theramore Defender's Gauntlets]
+ [Marshdweller's Pants]
+ [Naga Scale Spaulders]
+You will also receive:
+
+80
+11,550 XP
++100 reputation with Stormwind
++100 reputation with Ironforge
+
+
+== Progress ==
+How goes the 'wet work'?
+
+
+== Completion ==
+I know, I know, these slimy sea snakes smell worse on the inside than they do on the outside. Just rest easy knowing that the world is a tiny bit better with a few fewer naga slinkin' about.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

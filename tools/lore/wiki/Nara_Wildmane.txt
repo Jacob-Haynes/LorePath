@@ -1,6 +1,6 @@
 title: Nara Wildmane
 revision: 6644304
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Nara_Wildmane
 
 Nara Wildmane is tauren druid located in the Hall of Elders on the Elder Rise in Thunder Bluff.

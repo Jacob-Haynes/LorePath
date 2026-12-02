@@ -1,7 +1,10 @@
 title: Rotgrip
 revision: 6375443
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Rotgrip
 
 Deep in the depths of Maraudon lurks a great white crocolisk of myth. – Year of Fear calendar
 Rotgrip is a giant crocolisk boss that lives in the waters below Zaetar's Grave in Maraudon. Usually this mini-boss is done after Princess Theradras by jumping off the bridge that leads to her island.
+
+== Adventure Guide ==
+Rumor has it that Rotgrip has dwelled in Maraudon's subterranean waters for millennia. The famed dwarven hunter Hemet Nesingwary once proclaimed that the beast could not be found, and a number of amateur trackers accepted the challenge of seeking out the legendary creature. None of them ever returned.

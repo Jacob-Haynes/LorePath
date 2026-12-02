@@ -1,0 +1,7 @@
+title: Flamewaker
+revision: 6960951
+part: story
+url: https://warcraft.wiki.gg/wiki/Flamewaker
+
+Flamewakers (sometimes called salamanders or fire salamanders) are an elemental race of ruthless serpentine creatures that serve the Firelord. They dwell mostly in the Firelands and the Molten Core. Ferocious and terrifying, flamewakers are among the most feared elemental guardians in the Firelands.
+Few of their fiery harbingers remain following Ragnaros' defeat in the Firelands. They field into the Emerald Dream under Smolderon when he aligned with Fyrakk, defending areas seized by the firelord.

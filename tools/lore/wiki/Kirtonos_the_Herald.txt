@@ -1,6 +1,6 @@
 title: Kirtonos the Herald
 revision: 6381161
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Kirtonos_the_Herald
 
 Kirtonos the Herald is an undead who can transform into a vampire with gargoyle appearance.

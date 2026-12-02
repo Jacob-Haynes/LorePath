@@ -876,6 +876,37 @@ check(lore_zone in list(ns.NPCAppearsIn(MCBRIDE).values()) and panel_has("In the
       "their page lists the pages whose lore names them")
 zone_link = [f for f in harness["all"].values() if f["zone"] == lore_zone and f.IsShown(f) and in_detail(f)]
 check(len(zone_link) == 1, "with a link to each")
+# Connections: who their lore names, and whose lore names them, both ways; a
+# figure never met in game (a negative ID) has a page too.
+FIGURE = -1
+ns.NPCLore = lua.table_from({
+    MCBRIDE: lua.table_from({"name": "Marshal McBride", "articles": lua.table_from(["Marshal McBride"]),
+                             "text": "He served under Anduin Lothar.",
+                             "people": lua.table_from([lua.table_from([FIGURE, "Anduin Lothar"])]),
+                             "chapters": lua.table_from([lua.table_from({
+                                 "after": 15, "articles": lua.table_from(["Investigate Echo Ridge"]),
+                                 "text": "Brother Paxton was proud.", "people": lua.table_from([lua.table_from([925, "Brother Paxton"])])})])}),
+    FIGURE: lua.table_from({"name": "Anduin Lothar", "title": "Regent Lord of Stormwind", "articles": lua.table_from(["Anduin Lothar"]),
+                            "text": "The Lion of Azeroth."}),
+    925: lua.table_from({"name": "Brother Paxton", "articles": lua.table_from(["Brother Paxton"]), "text": "A priest."}),
+    823: lua.table_from({"name": "Deputy Willem", "articles": lua.table_from(["Deputy Willem"]),
+                         "text": "Marshal McBride's deputy.", "people": lua.table_from([lua.table_from([MCBRIDE, "Marshal McBride"])])}),
+})
+ns.ClearNPCIndex()
+check(list(ns.NPCConnections(MCBRIDE).values()) == [FIGURE, 823],
+      "an NPC is connected to the people their lore names and those whose lore names them, by name, not a locked chapter's")
+check(list(ns.NPCConnections(FIGURE).values()) == [MCBRIDE] and not list(ns.NPCConnections(925).values()),
+      "and it works both ways, but a locked chapter's mention doesn't count")
+ns.SetSetting("showSpoilers", True)
+check(925 in list(ns.NPCConnections(MCBRIDE).values()), "a chapter shown counts")
+ns.SetSetting("showSpoilers", False)
+ns.ShowNPC(MCBRIDE)
+connected = [b for b in npc_links() if b["npcID"] in (FIGURE, 823)]
+check(panel_has("Connected to") and len(connected) == 2, "their page links to each person connected to them")
+connected[0]["__scripts"]["OnClick"](connected[0])
+check(ns.detailNPC == FIGURE and panel_has("Anduin Lothar") and panel_has("The Lion of Azeroth.")
+      and not panel_has("LorePath has no lore") and ns.NPCName(FIGURE) == "Anduin Lothar",
+      "a figure with no NPC in game has a page, named from their lore")
 ns.HideDetail()
 ns.NPCLore, ns.ZoneLore[lore_zone] = saved_npc_lore, saved_zone_lore
 char["race"], char["class"], char["faction"], char["level"] = saved_char
@@ -1060,8 +1091,10 @@ check(all(rev for e in npc_entries if e["text"] for _, rev in e["sources"])
       and all(wiki_lore.read_snapshot(t) for e in npc_entries for t, _ in e["sources"]),
       "every NPC summary names its articles' revisions, and each has a snapshot")
 givers = {int(g) for g in re.findall(r"qg=(\d+)", open(os.path.join(ROOT, "Data", "Quests.lua")).read())}
-check(all(ns.NPCNames[i] == e["name"] for e in npc_entries for i in e["ids"] if i < 200000),
+check(all(ns.NPCNames[i] == e["name"] for e in npc_entries for i in e["ids"] if 0 < i < 200000),
       "every vanilla NPC with lore has the name pfQuest gives that ID (so the ID is right); WoW Forever's own aren't in pfQuest")
+check(all(len(e["ids"]) == 1 for e in npc_entries if e["id"] < 0),
+      "a figure never met in game (a negative ID) has just that ID")
 check(not wiki_lore.unknown_chapters(npc_entries, known_quests) and not wiki_lore.chapter_problems(npc_entries, known_quests),
       "every NPC chapter's quest is in Data/Quests.lua, and its quest article is its own")
 check(not wiki_lore.npc_problems(npc_entries), "every NPC entry's article is about them")
@@ -1090,6 +1123,14 @@ check('[4949]={name="Thrall",title="Warchief of the Horde",ids={4949,99001},arti
       "Data/NPCLore.lua keeps each NPC's name, title, IDs, articles and the people their text mentions")
 check(',people={{4949,"Warchief Thrall"}}' in wiki_lore.render_lua(wiki_lore.parse_zones("== 7 Somewhere\nsource: Z @ 1\n\nWarchief Thrall came.\n"), npc_parsed),
       "Data/Lore.lua records the NPCs a zone's text mentions, for links in game")
+story = wiki_lore.story_part("Intro.\n\n== Biography ==\n\n=== Early ===\nYoung.\n\n=== World of Warcraft ===\nNow.\n\n"
+                             "=== The Burning Crusade ===\nLater.\n\n=== Afterwards ===\nEven later.\n\n== Gallery ==\nPictures.\n\n"
+                             "== Personality ==\nKind.\n\n== Quotes ==\n\n== Background ==\n=== Wrath of the Lich King ===\nNo.")
+check(story.startswith("Intro.") and "Young." in story and "Now." in story and "Kind." in story
+      and not any(t in story for t in ("Later.", "Even later.", "Pictures.", "No.", "Quotes", "== Background")),
+      "an NPC snapshot keeps the opening and the story sections up to the first later expansion, without empty headings")
+check(wiki_lore.parse_npcs("== -3 Anduin Lothar\nsource: Anduin Lothar @ 1\n\nThe Lion.\n")[0]["ids"] == [-3],
+      "npcs.txt takes a negative ID for a figure never met in game")
 check(wiki_lore.npcbox_id("{{Npcbox\n| name = X\n| id = 4949\n| image = {{a| id = 5}}\n}}") == 4949
       and wiki_lore.npcbox_id("{{Npcbox\n| name = Thrall\n}}") is None and wiki_lore.npcbox_id("{{Questbox| id = 7}}") is None,
       "an NPC article's ID is read from its own Npcbox field (a major figure's box has none)")

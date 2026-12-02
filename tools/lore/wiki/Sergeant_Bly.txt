@@ -1,6 +1,6 @@
 title: Sergeant Bly
 revision: 6992381
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Sergeant_Bly
 
 Sergeant Bly is a human found in Zul'Farrak along with his party. Bly is friendly and assists during the Pyramid battle, but becomes hostile when questioned about the Divino-matic Rod.

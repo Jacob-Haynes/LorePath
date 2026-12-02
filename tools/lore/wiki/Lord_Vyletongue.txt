@@ -1,6 +1,9 @@
 title: Lord Vyletongue
 revision: 6992370
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lord_Vyletongue
 
 Lord Vyletongue is head of the Putridus clan of satyrs.  He has corrupted parts of Maraudon, stunting the growth of many of the plants inside.  He also created the elemental Noxxion and Razorlash.
+
+== Adventure Guide ==
+The satyr lord Vyletongue journeyed into Maraudon's depths after hearing of its corruption. Theradras was wary of the conniving demon at first, but Vyletongue proved his worth by creating an array of wretched minions, such as Noxxion and Razorlash, for the princess.

@@ -1,6 +1,13 @@
 title: Ras Frostwhisper
 revision: 6992549
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Ras_Frostwhisper
 
 Ras Frostwhisper was an elite lich of the Scourge and overseer of everything that happened in Scholomance. He watched over and taught all those who rose to the position of 'Dark Master'. He was a lieutenant and favored pupil of Kel'Thuzad.
+
+== Background ==
+Ras Frostwhisper was once a human mage from Stromgarde. He was a hedge mage, a rogue wizard who never received his formal training from Dalaran. He was among the first to join the Cult of the Damned and quickly advanced through its ranks.
+After the fall of Capital City to the Scourge, Ras led a group of the cultists out of Andorhal to attack the Lordaeron bases outside the city. He fought against Garek Bandarion and Ilastar Songbreeze. When the Knights of the Silver Hand arrived, the Lordaeron soldiers entered the city, defeated the cultists, and captured the guard towers. Garek and Ilastar then faced off with Ras again. When he was defeated and cornered by the Silver Hand, Ras promised to return with power and teleported away, heading to Stratholme.
+He turned himself over to the Lich King in return for immortality. Upon the ground in Stratholme, within the Slaughter House, Ras Frostwhisper took a dagger to his own neck and cut from one side to the other—all the time with a smile upon his face. His corpse fell onto Menethil's Gift, and it is there that the Lich King raised him as a lich, granting him immortality while Leonid Barthalomew looked on. Moments after the ritual, Garek and Ilastar attacked him once again and defeated him. However, he knew he was not so easily killed and scowled that he would meet them again.
+He spent his time overseeing the operations in the necromancy school of Scholomance. Magistrate Marduke has a plan to rob the lich of his powers, return him to his mortal form, and slay him once and for all. He had an ogre servant Kormok. 
+After the Cataclysm, a new quest from Alexi Barov to kill him once more was added. During the liberation of Stratholme, Eligor Dawnbringer commented that Ras still haunts Scholomance, though he should already be killed at this point. The fact that he doesn't appear in the updated instance indicates that he is killed. Eligor's text would then be considered an error.

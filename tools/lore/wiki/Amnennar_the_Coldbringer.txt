@@ -1,6 +1,16 @@
 title: Amnennar the Coldbringer
 revision: 6992368
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Amnennar_the_Coldbringer
 
 Amnennar the Coldbringer is an elite lich boss found in Razorfen Downs, sitting atop the Spiral of Thorns, a mountain of massive spiked vines infested with his undead minions around a brazier burning with cold flames.
+
+== History ==
+He is the leader of Death's Head tribe, a group of undead quilboars allied with the Scourge. Apparently, his is also its creator; he is credited in the book Compendium of Fallen Heroes for making the abomination Tartek the Enraged which single-handedly slew more than 1,200 quilboar before falling. The corpses were quickly raised by Amnennar, creating the first major Scourge-outpost on Kalimdor. He now rules the Death's Head's every move through the power of his massive consciousness.
+Notably, earlier statements suggested that the Death's Head was formed when the quilboar in Razorfen Downs willingly allied themselves with the Scourge. This contradicts the explanation found in Compendium of Fallen Heroes. See the Death's Head tribe-article for details.
+In order to put an end to this threat, heroes of both factions were sent by Archbishop Benedictus and Andrew Brownell to destroy the lich.
+Though he was defeated many times, Amnennar will return as his phylactery was not destroyed. One such time could be when Reigol Valdread stopped him from getting a foothold when he attacked Death Speaker Blackthorn who wanted to raise him.
+During the war in Draenor, Blackthorn worked on a way to revive the lich from his phylactery. Koristrasza entered the downs once again as her previous attempt was not fully completed. Now, with the aid of the adventurers she aided them personally and Blackthorn was killed. However, with his death, Amnennar rose once again. After the lich was slain once more, Koristrasza took his phylactery to the red dragonflight in order to find a way for its destruction.
+
+== Adventure Guide ==
+The lich Amnennar and his forces participated in the Scourge's assault on Mount Hyjal during the Third War. Afterward, the Lich King instructed his servant to remain in Kalimdor and expand the Scourge's influence, and so Amnennar began plans to create a base from which to strike at Orgrimmar and Theramore. To that end, Amnennar has set his sights on recruiting the recently displaced and desperate quilboar people, promising them power over death so they can repel invaders in their lands.

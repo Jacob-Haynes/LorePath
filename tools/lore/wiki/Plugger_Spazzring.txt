@@ -1,8 +1,11 @@
 title: Plugger Spazzring
 revision: 6992522
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Plugger_Spazzring
 
 Plugger Spazzring is a leper gnome barkeeper and owner of the Grim Guzzler tavern in Blackrock Depths. He supplies his Dark Iron dwarf patrons with mugs of ale, and holds the key to the bar door. While killing him may give access to the key, a rogue could simply pickpocket the key and sneak off.
 Mistress Nagmara is his succubus minion, who happily works in the tavern as his barmaid. According to her, Plugger has done very well for himself and makes a lot of money.
 He can be still seen in the area after the Dark Iron clan formally pledged themselves to King Anduin.
+
+== Adventure Guide ==
+They say that at the Grim Guzzler everyone knows your name. This sense of camaraderie is due to the hard work of Spazzring, a leper gnome who sought a new life in Blackrock Depths after the fall of Gnomeregan. Despite his history of dabbling with evil as a warlock, he takes pride in his job as the tavern's barkeep, making sure that his patrons' mugs never run dry.

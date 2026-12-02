@@ -1,0 +1,6 @@
+title: Halls of the Law
+revision: 3046902
+part: story
+url: https://warcraft.wiki.gg/wiki/Halls_of_the_Law
+
+The Halls of the Law is located inside Blackrock Depths, and is accessible from the Detention Block. They are the tunnel system that surrounds the Ring of the Law, and clearing them out is a necessity if you want to do Marshal Windsor's escort quest,  [58D] Jail Break!.

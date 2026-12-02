@@ -1,7 +1,10 @@
 title: Gizrul the Slavener
 revision: 6975119
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Gizrul_the_Slavener
 
 Gizrul the Slavener is an elite worg mini-boss found in Halycon's Lair in Lower Blackrock Spire.
 He is automatically summoned upon the death of his mate, Halycon.
+
+== Adventure Guide ==
+Very few of the Dark Horde have seen the reclusive and unpredictable Gizrul. The beast emerges from his shadowy den only when his mate, Halycon, calls to him. The two monstrous creatures have produced some of the largest--and most ferocious--worgs ever bred in orcish history.

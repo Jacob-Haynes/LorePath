@@ -1,6 +1,6 @@
 title: Verek
 revision: 6992527
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Verek
 
 Verek is a red darkhound found in the Black Vault in Blackrock Depths, and is Warder Stilgiss' companion, gifted to him by Houndmaster Grebmar.

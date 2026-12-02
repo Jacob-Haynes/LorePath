@@ -1,7 +1,23 @@
 title: Arcanist Doan
 revision: 6963675
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Arcanist_Doan
 
 Arcanist Doan was a human mage located in the Athenaeum section of the Scarlet Monastery Library. Once a member of the Knights of the Silver Hand, he helped his comrades in the purification of the corrupted crystal that would later become the legendary Ashbringer. Following the Third War, he joined the Scarlet Crusade and was considered one of the most powerful mages of the Crusade. A few years later, he was eliminated by adventurers sent to weaken the defense of the Scarlet Monastery.
 A living version of Doan can still be seen in Old Hillsbrad Foothills.
+
+== Background ==
+
+=== The Ashbringer ===
+ This section concerns content related to the Warcraft manga or comics.
+
+At the time of the Third War, Doan was a member of the Knights of the Silver Hand. He was summoned with his comrades of the Order to the meeting of Highlord Mograine at the inn of Southshore, among them were present Isillien, Fairbanks, and Abbendis. He was initially skeptical of Alexandros' idea to ​​use the dark crystal he found from an orc warlock during the Second War, but quickly changed his mind when he saw it consume the holy light used by Isillien to destroy it. He then asked his "brothers" to participate in an experiment, and together, they succeeded in purifying what would later become the heart of the Ashbringer.
+After Lord Commander Saidan Dathrohan informed them of the Culling of Stratholme and Prince Arthas' suspension of the Silver Hand, the mage followed his comrades to explore all available options to wipe out the Scourge. He was later present in Hearthglen, where during a meeting on Lordaeron's situation he proposed to focus their efforts to contain the plague.
+Following the death of Alexandros Mograine, he joined the ranks of the Scarlet Crusade, and attended the ceremony of induction of Renault Mograine as a paladin into the ranks of the Crusade.
+When the Scourge attacked Hearthglen, Doan was present on the ramparts of the fortified town. When Isillien ordered him to fight, he asked him to be patient and explained that he needed to conserve energy for the right moment. Once ready, the mage unleashed a powerful blizzard which decimated the waves of undead.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+Four years after the Third War, Doan acted as the keeper of the Scarlet Monastery's library; a guardian of the arcane that the Scarlet Crusade was rumored to distrust. Yet he was indeed a trusted official of the Crusade, keeping a vital key that granted access to Scarlet operations across the Plaguelands. Arcanist Doan believed that arcane magic was the only way to rid Lordaeron of the Scourge.
+After his death at the Monastery, Doan was raised as part of the Reborn Council during the defense of the Scarlet Enclave.

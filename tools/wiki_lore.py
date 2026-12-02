@@ -52,7 +52,10 @@ and its header can also have a "title: <title>" line ("Warchief of the Horde")
 and "alias: <name>" lines, for other names the lore calls them by ("Bolvar").
 The name and aliases are how zone and NPC text is matched to them. When an
 entry's source is the NPC's own article, fetch and status check that the
-article's NPC ID is one of the entry's.
+article's NPC ID is one of the entry's. A figure players never meet (Gul'dan,
+Anduin Lothar) has a negative ID of its own, so the people who talk about them
+can link to them. An NPC entry's articles keep more than their opening: their
+story sections up to the end of vanilla (part: story), to write from.
 """
 
 import json
@@ -452,11 +455,58 @@ def fetch_category(category):
         params.update(data["continue"])
 
 
-def fetch_pages(titles, whole):
+# An NPC article's story sections (its intro is always kept), and the headings
+# that start what came after vanilla: a biography runs in order, so the rest of
+# a section from one of those on is left out.
+STORY_SECTIONS = {"history", "biography", "background", "lore", "personality", "appearance",
+                  "description", "adventure guide", "dungeon journal"}
+LATER = re.compile(r"Burning Crusade|Wrath of the Lich King|Cataclysm|Shattering|Mists of Pandaria|"
+                   r"Warlords of Draenor|Legion|Battle for Azeroth|Shadowlands|Dragonflight|War Within|"
+                   r"Midnight|Classic", re.I)
+STORY_LIMIT = 40000
+HEADING = re.compile(r"^(=+) (.*?) =+$")
+
+
+def story_part(text):
+    """An NPC article's opening and its story up to the end of vanilla: the
+    sections in STORY_SECTIONS, each up to its first subsection about a later
+    expansion. A big figure's whole article runs through every expansion."""
+    blocks, keep, later = [], True, False  # blocks: [heading level or 0, lines]
+    for line in text.splitlines():
+        heading = HEADING.match(line)
+        if heading:
+            level, name = len(heading.group(1)), heading.group(2).strip()
+            if level == 2:
+                keep, later = name.lower() in STORY_SECTIONS, False
+            elif LATER.search(name):
+                later = True
+            if keep and not later:
+                blocks.append([level, [line]])
+            continue
+        if keep and not later:
+            if not blocks:
+                blocks.append([0, []])
+            blocks[-1][1].append(line)
+    # Leave out headings with nothing under them, their own text or a subsection's.
+    out = []
+    for i, (level, lines) in enumerate(blocks):
+        has_text = any(l.strip() for l in lines[1 if level else 0:])
+        has_sub = i + 1 < len(blocks) and blocks[i + 1][0] > level
+        if not level or has_text or has_sub:
+            out.append("\n".join(lines).strip())
+    text = "\n\n".join(t for t in out if t)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    if len(text) > STORY_LIMIT:
+        text = text[:text.rfind("\n\n", 0, STORY_LIMIT)]
+    return text
+
+
+def fetch_pages(titles, whole, story=frozenset()):
     """{asked title: {title, revision, part, text}} for the titles that exist. An
     article in `whole` (WoW Forever's own, which are short, and quest articles,
     whose story is past their first heading) is kept whole, and so is one with no
-    opening section; for the rest, the opening section."""
+    opening section; one in `story` (an NPC's) keeps its Classic-era story
+    (story_part); for the rest, the opening section."""
     pages = {}
     for start in range(0, len(titles), BATCH):
         batch = titles[start:start + BATCH]
@@ -476,11 +526,16 @@ def fetch_pages(titles, whole):
                 pages[asked] = {"title": title, "revision": page["revisions"][0]["revid"],
                                 "part": "intro", "text": page.get("extract", "")}
     for asked, page in pages.items():
-        if page["title"] in whole or asked in whole or not page["text"].strip():
+        is_whole = page["title"] in whole or asked in whole or not page["text"].strip()
+        is_story = not is_whole and (page["title"] in story or asked in story)
+        if is_whole or is_story:
             # TextExtracts gives a whole article only one at a time.
             data = api_get({"action": "query", "prop": "extracts", "explaintext": 1, "titles": page["title"]})
-            page["text"] = data["query"]["pages"][0].get("extract", "")
-            page["part"] = "whole"
+            text = data["query"]["pages"][0].get("extract", "")
+            if is_story:
+                page["text"], page["part"] = story_part(text) or page["text"], "story"
+            else:
+                page["text"], page["part"] = text, "whole"
     return pages
 
 
@@ -722,14 +777,20 @@ def fetch(report_file):
 def snapshot_titles(titles, entries, forever=frozenset()):
     """Fetch these titles and write their snapshots: ({title: page} found, how many
     changed). Kept whole: Forever articles and quest articles (their story is under
-    Objectives and Description). Others keep their opening section: for an NPC
-    that's who they are, and a big figure's article runs through every expansion."""
+    Objectives and Description). An NPC's article keeps its story up to the end of
+    vanilla (story_part); others keep their opening section."""
     forever = set(forever) | {t for t in titles if "(Forever)" in t}
     forever |= set(fetch_forever_members(titles))
     # Chapters' and NPCs' sources: which are quest or NPC articles, and whose.
     boxed = sorted({title for title, _, e, c in all_sources(entries) if c or "ids" in e} & set(titles))
     box_of = fetch_box_ids(boxed)
-    pages = fetch_pages(titles, forever | {t for t, ids in box_of.items() if ids["quest"]})
+    quests = {t for t, ids in box_of.items() if ids["quest"]}
+    # NPC entries' articles keep their story, except an article a zone also cites
+    # (kept as its opening for the zone) that isn't about the NPC themselves.
+    zone_cited = {title for title, _, e, _ in all_sources(entries) if "ids" not in e}
+    story = {title for title, _, e, c in all_sources(entries) if not c and "ids" in e
+             and (title not in zone_cited or title in {e["name"]} | set(e["aliases"]))} - quests
+    pages = fetch_pages(titles, forever | quests, story)
     changed = 0
     for title in titles:
         page = pages.get(title)

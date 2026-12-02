@@ -1,0 +1,9 @@
+title: Hydrospawn
+revision: 6367555
+part: story
+url: https://warcraft.wiki.gg/wiki/Hydrospawn
+
+Hydrospawn is an elite water elemental mini-boss in the Shrine of Eldretharr within the Warpwood Quarter of Dire Maul.
+
+== Adventure Guide ==
+When the satyr Zevrim Thornhoof sought to control the elementals in Dire Maul, he focused on Hydrospawn, who calmly resided in the pool beneath his altar. As he performed his profane sacrificial rituals, the elemental grew agitated and restless, striking out at Thornhoof's demonic minions. As the years passed, Thornhoof used his victims' energies to whip Hydrospawn into unbridled fury, little by little binding its will to the satyr's commands.

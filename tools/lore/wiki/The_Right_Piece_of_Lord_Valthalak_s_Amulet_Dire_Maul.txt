@@ -1,0 +1,98 @@
+title: The Right Piece of Lord Valthalak's Amulet (Dire Maul)
+revision: 6984707
+part: whole
+quest: 8990
+url: https://warcraft.wiki.gg/wiki/The_Right_Piece_of_Lord_Valthalak%27s_Amulet_%28Dire_Maul%29
+
+== Objectives ==
+Use the Brazier of Beckoning to summon forth the spirit of Isalien and slay her. Return to Bodley inside Blackrock Mountain with the recombined  [Lord Valthalak's Amulet] and the Brazier of Beckoning.
+
+Isalien slain
+ [Lord Valthalak's Amulet]
+ [Brazier of Beckoning] (provided)
+
+
+== Description ==
+It became known to us in later days, as we were doing what we could ourselves to survive, that Isalien, a night elf priestess of our company, had gone to the night elvic ancestral city, now known as Dire Maul. From what we gathered, she went there both for personal reasons and also to unlock the secrets of the piece of the amulet that she had in her possession.
+She didn't quite make it, though. Word got back to us that she was ambushed at the Shrine of Eldretharr by Alzzin the Wildshaper and his forces.
+
+
+== Rewards ==
+You will receive:
+
+11900 XP (or 72 at max level)
+
+
+== Progress ==
+Surely you haven't already dealt with the salvation of Isalien's spirit and the retrieval of the right piece of Lord Valthalak's Amulet, <name>? Be sure to recombine the pieces of the amulet before handing it to me.
+
+
+== Completion ==
+Thank you, <name>, for putting Isalien's spirit to rest. Now, perhaps, she will find peace with her goddess. And, we have the reassembled amulet, as well! But we still have the hardest test ahead of us.
+In order for the brazier to be attuned to calling forth Lord Valthalak, there are a few more items that need to be gathered and brought back to me here.
+
+
+== Notes ==
+This is the seventh step in the quest chain to upgrade your Dungeon Set 1 Helm and Chestpiece into Dungeon Set 2.
+You will need to fight your way to the chamber of Alzzin the Wildshaper in Dire Maul East and use the brazier. That will summon Isalien.
+Isalien is a hunter/druid spirit. She can root, use an AoE Forstbolt, Moonfire, and Heal. About 10 seconds into the fight, she will summon a hippogryph. When she summons it, all but the main tank need to concentrate on it.
+Her heal can restore 50% of her health so its important to interrupt her heals. Another alternative is to drain her mana. She has a large supply of mana so it will take a while but once she is drained, she will be much easier.
+
+
+== Progression ==
+ [60D] An Earnest Proposition
+ [60] A Supernatural Device
+ [60] The Ectoplasmic Distiller
+ [60] Hunting for Ectoplasm
+ [60] A Portable Power Source
+ [60] A Shifty Merchant
+ [60] Return to Deliana /  [60] Return to Mokvar
+ [60D] Just Compensation
+ [60] In Search of Anthion
+ [60D] Dead Man's Plea
+ [60] Proof of Life
+ [60] Anthion's Strange Request
+ [60D] Anthion's Old Friend
+ [60D] Falrin's Vendetta
+ [60D] The Instigator's Enchantment
+ [60D] The Challenge
+ [60D] Anthion's Parting Words
+ [60] Bodley's Unfortunate Fate
+ [60R] Three Kings of Flame
+
+ [60] Components of Importance
+ [60] Components of Importance
+ [60G] Components of Importance
+ [60G] Components of Importance
+
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60G] I See Alcaz Island In Your Future...
+
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60R] Final Preparations
+ [60R] Mea Culpa, Lord Valthalak
+ [60] Return to Bodley
+ [60] Back to the Beginning
+ [60D] Saving the Best for Last
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.10.0 (2006-03-28): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

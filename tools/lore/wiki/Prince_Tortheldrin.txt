@@ -1,6 +1,20 @@
 title: Prince Tortheldrin
 revision: 6988466
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Prince_Tortheldrin
 
 Prince Tortheldrin (/tɔːrˈθɛldrɪn/ tor-THELL-drihn) is an elite night elf found in the Capital Gardens of Dire Maul. He is initially friendly, but turns hostile upon the death of Immol'thar.
+
+== Adventure Guide ==
+After the Well of Eternity's destruction, Prince Tortheldrin maintained control over the surviving Shen'dralar by imprisoning a demon in the ruins of Eldre'Thalas and letting his subjects siphon its strength. The exposure to demonic power twisted Tortheldrin's mind, and when the creature faltered, the prince ordered the deaths of many of his vassals so only he and his most fanatical followers would be left to enjoy the corrupt energy.
+
+== Background ==
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+Prince Tortheldrin was a loyal servant to Queen Azshara, a Shen'dralar and the leader of the ancient night elven city Eldre'Thalas known today as Dire Maul.
+After the destruction of the Well of Eternity many Highborne slipped into lethargy. So it came to pass that Prince Tortheldrin ordered the building of pylons. These pylons should create a force field that could imprison the mighty demon Immol'thar. To feed their hunger for magic, the Shen'dralar learned quickly the skill of siphoning the demonic energies of Immol'thar. The energies were used to grant immortality to these Highborne elves. This happened around the time of the exile of Highborne led by Dath'Remar Sunstrider, 7,300 years BDP.
+1,200 years before the opening of the Dark Portal, the powers that imprisoned Immol'thar and controlled the pylons began to wane. So Prince Tortheldrin decided to kill some Highborne to maintain his source of unlimited power. At some point, he also killed Illyanna Ravenoak, her pet bear Ferra, and the elf Telmius Dreamseeker. He used his demonic power to bind Illyanna's spirit to her body.
+The only way of killing the prince is to destroy the guardians surrounding the pylons to lower the force field. Only when this is done, and Immol'thar destroyed afterward, will the Prince's power be greatly reduced.
+In Year 25, the Horde raided Dire Maul and banished its source of corruption, Immol'thar, back into the Twisting Nether. The prince personally rallied his followers and attacked the Horde, only to be killed by them. The ruined city became his tomb.
+Two years later, Mordent Evenshade became the new leader of the House of Shen'dralar, who have rejoined the night elves in Darnassus and started to train them as mages.

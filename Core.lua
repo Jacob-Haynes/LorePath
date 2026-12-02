@@ -936,7 +936,8 @@ function ns.NPCName(npcID)
     if not npcID then
         return nil
     end
-    if C_TooltipInfo and C_TooltipInfo.GetHyperlink then
+    -- A figure who's never met in game has a negative ID: no NPC to look up.
+    if npcID > 0 and C_TooltipInfo and C_TooltipInfo.GetHyperlink then
         local ok, data = pcall(C_TooltipInfo.GetHyperlink, ("unit:Creature-0-0-0-0-%d-0000000000"):format(npcID))
         local line = ok and data and data.lines and data.lines[1]
         local text = line and line.leftText
@@ -1008,6 +1009,53 @@ function ns.NPCAppearsIn(npcID)
     end
     table.sort(pages, function(a, b) return (ns.GetMapName(a) or "") < (ns.GetMapName(b) or "") end)
     return pages
+end
+
+-- The people connected to an NPC: those their lore names, and those whose lore
+-- names them, from premises and the chapters shown so far (so a locked chapter
+-- doesn't give its people away). Each once, by NPC ID, sorted by name.
+function ns.NPCConnections(npcID)
+    local own = ns.GetNPCLore(npcID)
+    local ids = {}
+    for _, id in ipairs(ns.NPCIDs(npcID)) do
+        ids[id] = true
+    end
+    local function shownPeople(lore)
+        local lists = { lore.people }
+        for _, item in ipairs(ns.ZoneChapters(lore)) do
+            lists[#lists + 1] = item.chapter.people
+        end
+        return lists
+    end
+    local found, list = {}, {}
+    local function add(id)
+        local lore = ns.GetNPCLore(id)
+        local key = lore and lore.ids and lore.ids[1] or id
+        if lore and lore ~= own and not found[key] then
+            found[key] = true
+            list[#list + 1] = key
+        end
+    end
+    if own then
+        for _, people in ipairs(shownPeople(own)) do
+            for _, person in ipairs(people or {}) do
+                add(person[1])
+            end
+        end
+    end
+    for id, lore in pairs(ns.NPCLore or {}) do
+        if lore ~= own then
+            for _, people in ipairs(shownPeople(lore)) do
+                for _, person in ipairs(people or {}) do
+                    if ids[person[1]] then
+                        add(id)
+                    end
+                end
+            end
+        end
+    end
+    table.sort(list, function(a, b) return (ns.NPCName(a) or "") < (ns.NPCName(b) or "") end)
+    return list
 end
 
 -- Links in lore text (issue #5): the first mention of each person with lore, as

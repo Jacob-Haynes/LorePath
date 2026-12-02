@@ -1,6 +1,18 @@
 title: Archmage Arugal
-revision: 6969834
-part: intro
+revision: 6996145
+part: story
 url: https://warcraft.wiki.gg/wiki/Archmage_Arugal
 
 Archmage Arugal is a former mage of Dalaran who lived within the ruins of Shadowfang Keep and was later raised from the dead in the service of the Scourge. He is most notorious for having unleashed the worgen once more unto the world by freeing them from the Emerald Dream.
+
+== Background ==
+
+=== The Third War ===
+Originally a respected patriot of Gilneas and a royal archmage, Arugal eventually became a member of the Kirin Tor of Dalaran. He used to stay at Valgan's Field in northern Silverpine Forest. Dalar Dawnweaver—a Kirin Tor mage later raised as a Forsaken—considers Arugal to have been a charlatan whose knowledge of spellcasting was so transparent that he was unworthy to even clean chamber pots in Dalaran. Indeed, Arugal used enchanted items to reinforce his weak magic.
+After the Scourge destroyed Dalaran and most of its populace, Arugal returned to his homeland of Gilneas. When the Scourge reached the Greymane Wall protecting Gilneas' northern border, Arugal was called by King Genn Greymane to help him find a way to protect his kingdom. Arugal told him about the worgen, a mysterious race he had learned about, which could be summoned to help them. He warned Genn about the worgen's strength and ferocity, but the king decided to enlist their help. Using Ur's research, Arugal summoned worgen to attack the undead that attempted to pass the wall. Though they were successful in killing the Scourge, they later turned their rage against the Gilnean soldiers, turning some of them into worgen. This started spreading the worgen curse all through Gilneas.
+Some worgen later sieged the keep of the noble Baron Silverlaine above the small hamlet of Pyrewood Village, causing the keep to quickly fall into shadow and ruin. Driven mad with guilt, Arugal adopted the worgen as his children and retreated to the keep he named Shadowfang Keep. He resided there serving the worgen leader Alpha Prime, protected by his massive pet Fenrus and haunted by the vengeful ghost of Baron Silverlaine.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+Eventually, Arugal started his own worgen cult by spreading the worgen curse to places like the Deep Elem Mine and Pyrewood and using his magic to keep the worgen under his control. Soon, he had worgen packs such as the Shadowfang pack and the Moonrage pack to do his bidding.
+The Kirin Tor sent Sorcerer Ashcrombe to Shadowfang Keep to check Arugal's progress against the undead, ignorant to the fact that the archmage had now been driven mad. His activities eventually drew the ire of the Forsaken and he was later assassinated by Horde adventurers.

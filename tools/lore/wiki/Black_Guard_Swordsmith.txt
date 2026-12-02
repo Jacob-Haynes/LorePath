@@ -1,6 +1,6 @@
 title: Black Guard Swordsmith
 revision: 6992517
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Black_Guard_Swordsmith
 
 The Black Guard Swordsmith is an armored skeleton in the "Scourge" side of Stratholme. He does not appear normally in the instance but will appear when a player tries to pick up a parchment called Blacksmithing Plans. The Swordsmith will appear and will try to kill the players.

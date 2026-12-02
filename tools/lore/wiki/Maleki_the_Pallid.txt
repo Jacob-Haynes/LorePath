@@ -1,6 +1,9 @@
 title: Maleki the Pallid
 revision: 6783425
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Maleki_the_Pallid
 
 Maleki the Pallid is a boss in the Stratholme Service Entrance wing.  Maleki is a mortal human adept at Frost and Shadow magic.
+
+== Adventure Guide ==
+Maleki was among the first to join the Cult of the Damned, showing tremendous aptitude in harnessing the chill of the grave. Driven by an insatiable desire for power, the mage fervently hones his skills in dark magic to prepare for when he will be remade as a lich.

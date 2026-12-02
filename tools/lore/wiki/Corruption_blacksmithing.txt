@@ -1,0 +1,50 @@
+title: Corruption (blacksmithing)
+revision: 5887445
+part: whole
+quest: 5307
+url: https://warcraft.wiki.gg/wiki/Corruption_%28blacksmithing%29
+
+This quest was only offered to blacksmiths who are at least level 50, and have a Blacksmithing skill level of 250.
+
+
+== Objectives ==
+Find the Black Guard Swordsmith in Stratholme and destroy him. Recover the  [Insignia of the Black Guard] and return to Seril Scourgebane.
+
+ [Insignia of the Black Guard]
+
+
+== Description ==
+If I am short with you, it is for a reason. The plans for the creation of the great blade, Corruption, have been stolen by the Black Guard: Elite skeletal units of Baron Rivendare.
+Yes, Baron Rivendare of Stratholme.
+The Black Guard swordsmith now guards those plans with his... undeath.
+Slay him and return proof of this deed and I shall train you in the ways of the swordsmith.
+
+
+== Rewards ==
+You will receive:
+
+8550 XP
+ [Plans: Blazing Rapier]
+
+
+== Progress ==
+Have you forgotten what it is that you were tasked with, <name>?
+
+
+== Completion ==
+It should be obvious that a sword is always the best choice.
+
+
+== Notes ==
+Within Stratholme, near the Baroness (at the second ziggurat) Blacksmithing Plans for  [Plans: Corruption] are found on the ground. Opening the plans spawns the Black Guard Swordsmith.
+Prior to The Burning Crusade, this quest was part of the requirements to becoming a Swordsmith.
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

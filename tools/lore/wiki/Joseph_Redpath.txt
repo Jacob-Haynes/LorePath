@@ -1,6 +1,14 @@
 title: Joseph Redpath
 revision: 6853332
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Joseph_Redpath
 
 Joseph Redpath is a human ghost found in Darrowshire in the Eastern Plaguelands.
+
+== Background ==
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+Joseph Redpath was killed during the battle of Darrowshire. His spirit was corrupted by Marduk Blackpool and took new shape, and this creature spread great evil in Lordaeron. At Gahrron's Withering, east of Andorhal, the corrupted Redpath was finally defeated by Alliance forces.
+His shield still rests near the barn of the plagued farmstead, and Scourge minions are still drawn to the memory of its evil.

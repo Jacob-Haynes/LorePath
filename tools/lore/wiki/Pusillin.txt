@@ -1,6 +1,6 @@
 title: Pusillin
 revision: 6992375
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Pusillin
 
 Pusillin is an imp mini-boss residing in Dire Maul East. Pusillin stole Azj'Tordin's book of incantations.

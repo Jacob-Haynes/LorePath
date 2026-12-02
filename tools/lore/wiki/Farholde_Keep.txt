@@ -1,0 +1,77 @@
+title: Farholde Keep
+revision: 6989614
+part: whole
+url: https://warcraft.wiki.gg/wiki/Farholde_Keep
+
+Farholde Keep is a fortified human settlement in the Riverglades associated with the Brotherhood of the Horse. Founded by knights and rescued survivors of Sunnyglade, Farholde later became a foothold for a Brotherhood detachment and withstood a Orcish Horde siege under Demar Brant's command.
+
+
+== History ==
+
+
+=== First War ===
+During the First War, the Horde attacked Sunnyglade, destroyed most of the settlement, and enslaved its surviving inhabitants. A handful of families escaped northeast and established Windstead beside a secluded lake. A detachment of knights successfully rescued the captives, but found its return route blocked by the Horde. Unable to return home, the knights and rescued townspeople established Meadowsbrook. They subsequently fortified a coastal island, taking advantage of its natural defenses, and founded Farholde.
+
+
+=== Second War ===
+During the Second War, a group of Twilight's Hammer ogres and Stormreaver orcs fled east after escaping the Tomb of Sargeras. A detachment of the Brotherhood of the Horse pursued them, but the Horde force was reinforced by ogres already established in the region. The Brotherhood withdrew south and encountered Farholde and Meadowsbrook. The settlements reinforced the detachment and provided it with a foothold. Rumors circulated that Cho'gall had arrived following Gul'dan's fall, but the Horde largely kept to itself for a time. Farholde expanded during the following years, remaining vigilant despite the relative quiet and occasional skirmishes.
+As the Twilight's Hammer became more active, Farholde warned Windstead that it would be unable to protect the village during a major battle. The inhabitants initially dismissed the warning. Following another nearby skirmish, Rosalind Ashwood rode to Windstead herself and persuaded families to evacuate. Some departed along the coast, while others loaded wagons and followed Rosalind toward Farholde's northernmost watchtower.
+The Horde attacked the convoy at the watchtower, leaving no survivors, then advanced on the Brotherhood's position in Sunnyglade's ruins. Roderick the Unbroken held a bridge while a scout carried news of the attack to Farholde. After the Horde withdrew, scouts led by Demar Brant and Sir Howard Armstrong found Roderick alive but missing an arm. Expecting a further assault, Demar ordered ditches and additional fortifications constructed and instructed the inhabitants to shelter behind Farholde's walls.
+
+
+=== Siege of Farholde ===
+
+A larger Horde army advanced on Farholde. The Brotherhood fought a series of tactical retreats through layered defensive positions before withdrawing behind the gate. The portcullis was lowered and the siege began. While the defenders concentrated on the gate, another Horde force attacked from the water. The assault was repelled, but the attackers sabotaged the seaworthy vessels moored at Farholde. With escape and communication by sea cut off, the defenders' prospects worsened. Refugee families strained the keep's rations, while recent losses damaged morale.
+The Horde leadership sought to starve out the defenders. Sir Howard proposed a counterattack, gradually gaining support as the siege continued. Under Demar's command, Howard prepared to lead a charge with his second, Lady Isolde Brightlance, and stable master Brienne Stormhart. The mage Alden Amberhall accompanied them. Roderick, determined to take part, strapped a shield where his missing arm had been and joined the front line.
+During the night preceding the attack, Fern Crimsonleaf infiltrated the Horde leadership's camp and assassinated its occupants. At dawn, Howard and his retinue charged from the keep, overwhelming the surprised front line. The Horde's soldiers awaited orders that never came, and the rest of the Brotherhood joined the attack. Although the Horde rallied, its forces were eventually routed and fled toward their stronghold in Krol'dok, ending the siege. The victory came at a heavy cost. Howard, Isolde, Brienne, and Roderick died; Alden was the only survivor identified by the book among those who led the initial charge. Fern's whereabouts remained unknown, and her memorial records her as presumed dead.
+
+
+== NPCs ==
+  Demar Brant <Knight Commander>
+  Ashe Amberhall
+  Bertrand Ironbrow <Foreman>
+  Interrogator Ravenwing
+  Farholde Laborers
+  Farholde Scouts
+  Sister Rowland
+  Cady Lloydriel
+  Aedamas
+  Luna
+  Steed
+Services
+  Gretchen Mayberry <Gryphon Master> (flight master)
+  Penny Pinderton <Fruit Vendor> (fruit vendor)
+  Cassandra Wheeler <Food & Drink> (food and drink vendor)
+  Wheatley <Stable Master> (stable master)
+Guards
+
+
+== Memorials ==
+Farholde contains memorials commemorating members of the Brotherhood and their sacrifices. The inscriptions provide ranks, accounts of their actions, and tributes from surviving comrades and relatives.
+
+Brienne Stormhart - stable master for the 1st Division; died of wounds sustained in the charge.
+Sir Howard Armstrong - paladin and commander of the 2nd Division; led the charge and fought to his last breath.
+Roderick the Unbroken - captain of the 2nd Division; survived the battle at Sunnyglade and died in the counterattack.
+Rosalind Ashwood - lead scout for the 2nd Division; died attempting to rescue families before the siege.
+Alden Amberhall - magical advisor to the 1st Division; survived the siege but was later killed by a black dragon on an expedition west. His daughter Ashe Amberhall survived that expedition and supplied his memorial's tribute.
+Fern Crimsonleaf - lead intelligence agent for the 2nd Division; disappeared after assassinating the Horde leadership and is presumed dead.
+Lady Isolde Brightlance - Howard's second-in-command and the 2nd Division's guidon-bearer; died upright with her banner held high, according to Demar's tribute.
+The Knights of the Brotherhood memorial collectively honors those who gave their lives for the freedom of the survivors.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== See also ==
+A Wartorn Land and The Brotherhood
+
+
+== References ==
+
+
+== External links ==
+
+WoWDB
+
+Wago

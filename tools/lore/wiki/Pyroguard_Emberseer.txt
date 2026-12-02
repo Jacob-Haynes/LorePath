@@ -1,6 +1,9 @@
 title: Pyroguard Emberseer
 revision: 6593570
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Pyroguard_Emberseer
 
 Pyroguard Emberseer is a powerful fire elemental held captive by several Blackhand Incarcerators in Upper Blackrock Spire. However, when the warlocks were broken from their trance and destroyed, Emberseer would break free and attempt to destroy anything near him. Passage to the rest of the spire was only allowed when Emberseer was eliminated.
+
+== Adventure Guide ==
+Long ago, Pyroguard Emberseer, a loyal minion of the mighty Ragnaros the Firelord, incinerated dozens of Blackrock orcs during a climactic battle at the Burning Steppes. Ultimately Emberseer was defeated and imprisoned within Blackrock Mountain, where his potent energy is now siphoned for use in accelerating the incubation of Nefarian's black dragon eggs.

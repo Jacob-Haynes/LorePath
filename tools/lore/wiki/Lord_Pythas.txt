@@ -1,6 +1,12 @@
 title: Lord Pythas
 revision: 6952322
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lord_Pythas
 
 Lord Pythas (formerly known as Aryn) is an elite night elf found in the Wailing Caverns.
+
+== Background ==
+A seasoned warrior and once one of Naralex's personal guard, the corrupted Lord Pythas now uses his skills in battle to aid the Druids of the Fang.
+
+=== Adventure Guide ===
+A childhood friend of Naralex, the warrior Aryn was a quick study in druidism. Despite his training, the acolyte was defenseless against the corruption that would strip away his sanity. Aryn has taken on the name Pythas, combining his impressive melee prowess with his druidic arsenal to vanquish intruders.

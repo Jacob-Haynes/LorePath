@@ -1,0 +1,8 @@
+title: Warlord Goretooth
+revision: 6958197
+part: story
+url: https://warcraft.wiki.gg/wiki/Warlord_Goretooth
+
+Warlord Lunk Goretooth is an orc quest giver located in Blackrock Depths.
+Before the Cataclysm, he could be found in Kargath in Badlands.
+While in the Badlands he would sometimes dispatch the Kargath Expeditionary Force led by Thal'trak Proudtusk, then turn to Hierophant Theodora Mulvadania and Shadowmage Vivian Lagrave at the bonfire, flirting with them. He would then return to his post on the watch tower.

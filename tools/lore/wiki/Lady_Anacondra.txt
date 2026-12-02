@@ -1,6 +1,9 @@
 title: Lady Anacondra
 revision: 6952321
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lady_Anacondra
 
 Lady Anacondra (formerly known as Scarletleaf) is one of the Fanglords of the Druids of the Fang and the first boss of the Wailing Caverns.
+
+== Adventure Guide ==
+Scarletleaf was the first to volunteer for Naralex's self-appointed mission to the Barrens. After her master's nightmare shattered her mind, the young acolyte cast aside her name, now envisioning a sinister reptilian future for Azeroth.

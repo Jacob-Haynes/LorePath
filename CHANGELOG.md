@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- **More to who's who:** every character and boss has a fuller story, from more of their Warcraft Wiki article: their past, who they serve or fight, and what they're doing now, with more chapters to unlock.
+- **Figures of history:** people you never meet but hear about all the time, such as Arthas, Gul'dan and Anduin Lothar, now have pages too, so the lore that names them links to them.
+- **Connected to:** each character's page lists the people connected to them: those their story names, and those whose stories name them. A locked chapter doesn't give its people away.
+
 ## 1.6.0-alpha1
 
 An early look at who's who: lore for the people and bosses of WoW Forever. Not yet checked in game, so links in the lore may show as plain text.

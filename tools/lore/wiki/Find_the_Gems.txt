@@ -1,0 +1,66 @@
+title: Find the Gems
+revision: 6839645
+part: whole
+quest: 2201
+url: https://warcraft.wiki.gg/wiki/Find_the_Gems
+
+== Objectives ==
+Find the ruby, sapphire, and topaz that are scattered throughout Uldaman. Once acquired, contact Talvash del Kissel remotely by using the Phial of Scrying he previously gave you.
+From the journal, you know...
+
+The ruby has been stashed in a barricaded Shadowforge area.
+The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.
+The sapphire has been claimed by Grimlok, the trogg leader.
+ [Shattered Necklace Ruby]
+ [Shattered Necklace Sapphire]
+ [Shattered Necklace Topaz]
+ [Bloodstained Journal] (provided)
+
+
+== Description ==
+The paladin's journal has provided perhaps the only clues that Uldaman will yield as to the location of the necklace's gems. If the paladin's scribing remains accurate, then the Shadowforge dwarves and the troggs that vie for control of the dig site will need to be dealt with.
+Armed with this knowledge, the search for the gems begins in earnest. When all the gems have been acquired, Talvash in Ironforge should be notified via the Phial of Scrying as per his instructions.
+
+
+== Rewards ==
+You will receive:
+
+3600 XP (or 21 60 at max level)
+
+
+== Progress ==
+Talvash's image comes into focus from the waters of the scrying bowl.
+"Wow, you're still alive!  Did you manage to find the gems? Are you truly the savior of my reputation I have hoped for?  Please tell me you didn't waste a charge on the phial just to chat; those things are NOT cheap, and I'm already in dire financial straits."
+
+
+== Completion ==
+Yep, those indeed are the three gems.  Good job!  Unfortunately, your work isn't quite over just yet.
+No, I'm not trying to pull a fast one here, silly <class>.  This is about making magic jewelry - Talvash del Kissel quality-level jewelry!  You need a strong power source to give it some oomph.  Well, that necklace has no more oomph to give.
+
+
+== Notes ==
+From the journal, player learns:
+
+The ruby has been stashed in a barricaded Shadowforge area.
+The topaz has been hidden in an urn in one of the Trogg areas, near some Alliance dwarves.
+The sapphire has been claimed by Grimlok, the trogg leader.
+
+
+== Progression ==
+ [41] The Shattered Necklace
+ [41] Lore for a Price
+ [42D] Back to Uldaman
+ [42] Replacement Phial
+ [43] Find the Gems
+ [44D] Restoring the Necklace
+ [44D] Restoring the Necklace
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

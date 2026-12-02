@@ -1,6 +1,9 @@
 title: Targorr the Dread
 revision: 6952011
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Targorr_the_Dread
 
 Targorr the Dread was an orc mini-boss located in the Stormwind Stockade prior to the Cataclysm. He dual wielded and combined with thrash (which grants two extra attacks) could do rather impressive damage quickly.
+
+== Background ==
+Targorr the Dread served the Blackrock orcs under Gath'Ilzogg as supreme executioner. His methods were ruthless, even by orcish standards. Men who fought bravely to defend Stormwind were tortured on his whim. Targorr was captured and sent to the Stockade, however due to the corrupt and inefficient legal system he was not executed as his actions so richly deserved. During the uprising in the Stockade, the ruthless orc fell in line with the Defias rioters. Guard Berton of Lakeshire wants Targorr's head.

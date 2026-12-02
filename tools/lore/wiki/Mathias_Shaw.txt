@@ -1,7 +1,25 @@
 title: Mathias Shaw
 revision: 6952762
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Mathias_Shaw
 
 Master Mathias Shaw (/məˈθaɪəs ʃɔː/ mə-THY-əs SHAW) is the leader of Stormwind's intelligence service, SI:7, and master of spies. He calls himself the master of all assassins, and is also a member or presumably the leader of the Stormwind Assassin's Guild. His second in command was the late goblin Renzik.
 As the master of SI:7 with a long career as spymaster, Shaw is a master of stealth and infiltration tactics, and specializes in gathering information and performing covert missions to ensure the Alliance's continued survival. His abilities as a rogue are matched only by his unwavering loyalty to Stormwind and the House of Wrynn. He fought in the third invasion of the Burning Legion after being rescued from the dreadlord Detheroc. In Battle for Azeroth, he serves as a major character in the Alliance's War Campaign.
+
+== Biography ==
+
+=== The Tipping Point ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+At some point, Mathias Shaw had goblin informants within the Undermine. After he and his agents, following a tip from his informants, ambushed and robbed a Krackslagger caravan that was secretly delivering a Venture Company shipment of explosives, Trade Prince Gloxscorn called for a meeting of his inner circle and learned from the driver, Vivi Vendklaxxon, that humans were involved. Though uncertain whether it was pirates, a business rival, or the Alliance, Mozzy was quick to realize that he had a leak, and called upon Renzik to root out the snitch.
+When they were in danger of being exposed, Mathias went to the basement beneath the Trias' Cheese shop and met with Elling Trias to discuss the next steps of the informants' protection and liberation. While Elling maintained a cynical stance, Mathias explained that the informants weren't criminals and that it would be best to hide SI:7 dealings in the area, to which Elling agreed. When Renzik eventually found clues and went to confront Beezle and Seersa Gnarflux in their residence, Shaw had arrived to defend the couple, firing poison darts that Renzik dodged.
+As the couple fled, Shaw and Renzik became locked in combat, with Shaw questioning how Renzik could stand working under Gloxcorn. However, Renzik defended himself by noting that down in the Undermine everyone looked out for themselves and that the trade princes brought order from the previous chaos. As the two continued clashing with one another, Shaw implored Renzik to see how the goblins could do better. While Renzik emerged victorious after having accidentally knocked Shaw out with his own poison, Shaw's words affected him. Renzik quickly caught up with the Gnarflux's and prepared to kill them, but opted instead to let them flee after learning that they had turned informant in exchange for medicine to save their young sick daughter.
+Following this, he returned to the house and greeted the bound Shaw as he awoke. Though still intending to deliver him to Mozzy, Renzik admitted that Shaw was the first he knew to challenge how society in the Undermine worked. Having reached an understanding, Renzik let Shaw depart, while the human gave Renzik a coin, informing him that if he ever made his way to Stormwind, he should show the coin to the master of cheese.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+Mathias Shaw was a childhood friend of Edwin VanCleef, and personally trained him as a rogue, hoping that one day he might consider a career alongside him.
+From his base of operations in the barracks of Old Town, as the head of the SI:7, he coordinated reconnaissance efforts for many agents regarding matters as far apart as the Defias Brotherhood and the undead Scourge. In order to help Alliance heroes hunt down the Defias who sought to destroy Stormwind City from within, he directed SI:7 reconnaissance operations on Defias activities, and later sent Agent Kearnen to Westfall to spy on Klaven's Tower.
+At some point, Mathias received some disturbing reports of unusual Forsaken activity in the Eastern Plaguelands and sent five agents to investigate. Only one of those agents returned, babbling incoherently about "Nathanos" and the word "Blightcaller." He died in his sleep just days after his return, and Shaw sent Alliance adventurers to investigate their disappearance. The only thing SI:7 had to go on was that Nathanos Marris may have been slain by this "Blightcaller," but the truth was far less pleasant. After investigating the grounds around the Marris Stead, adventurers reported to the Spymaster the ugly reality - Nathanos was the Blightcaller, now a champion of the Banshee Queen.
+When the black dragon Onyxia infiltrated the kingdom's court as Lady Katrana Prestor, she caused chaos and political unrest across the kingdom, using the Dragon's Eye on Shaw and the kingdom leadership to manipulate their thoughts. During this time, it never occurred to him to question a single thing she said, regardless of his normally cynical nature.
+Mathias owed Baros Alexston a favor but it is unknown what for.

@@ -1,0 +1,6 @@
+title: Ferra
+revision: 6363871
+part: story
+url: https://warcraft.wiki.gg/wiki/Ferra
+
+Ferra is a brown plagued bear, faithful pet of Illyanna Ravenoak, in Dire Maul West.

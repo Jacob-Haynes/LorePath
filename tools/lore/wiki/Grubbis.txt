@@ -1,6 +1,9 @@
 title: Grubbis
 revision: 6952339
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Grubbis
 
 Grubbis is an elite trogg found in Gnomeregan. He is accompanied by his pet basilisk, Chomper. Grubbis and Chomper spawn near the end of Blastmaster Emi Shortfuse's event.
+
+== Adventure Guide ==
+The radioactive gas that flooded the city was meant to anger the troggs and kill the gnomes, and Thermaplugg's plan was brutally effective. One trogg, however, reacted oddly to the substance: Grubbis grew. And grew. It was a side effect that Sicco had not anticipated, but he's never been one to waste valuable (and dangerous) resources. This giant trogg now patrols the tunnels of Gnomeregan. His loyal basilisk pet, Chomper, helps Grubbis sniff out gas leaks, tasty fungi, and even tastier intruders.

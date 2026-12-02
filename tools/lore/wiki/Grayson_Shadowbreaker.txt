@@ -1,7 +1,25 @@
 title: Grayson Shadowbreaker
 revision: 6939629
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Grayson_Shadowbreaker
 
 Lord Grayson Shadowbreaker is a human and one of Stormwind and the Alliance's foremost paladins. He is tall and muscular, and once lost his right eye in battle.
 As one of the lords of the Order of the Silver Hand, he is in charge of training young paladins, helping them to get their holy charger. During the third invasion of the Burning Legion, he pledged his allegiance to the new Highlord, joining the order's war council. As a mission specialist, he was in charge of the overall coordination of the Silver Hand's activities in their headquarters and on the battlefields against the Burning Legion.
+
+== History ==
+
+=== Early life ===
+
+At some point after the Scourging of Lordaeron in 20 ADP, Grayson was visited by his sister, Jubeka, who had died and come back as a Forsaken. Despite Jubeka's wish to have her family back in her life, Grayson saw her only as a monster, and after an argument, Jubeka fled.
+When Arator Windrunner traveled to Stormwind to become a paladin of the Silver Hand, Grayson took him in as his squire.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+In Year 25 ADP, Grayson met new promising paladins at the Cathedral of Light, sending them to assist Commander Ashlam Valorfist against the Scourge in the Western Plaguelands.
+More experienced paladins were later redirected to the paladin master, who guided them through many trials to test if they were worthy of their chargers. At first, he tasked them to get High Priest Rohan's Exorcism Censer, in exchange for a large amount of gold to support their cause and the poorest dwarves in Ironforge, then to exorcise the evil spirits that tormented Terrordale in the Eastern Plaguelands. Once they succeeded, Grayson explained that a charger is nothing without proper barding, and that it must be created from the best possible materials while being sufficiently in harmony with the spirit realm. He thus sent them to Grimand Elmore, who made him his first barding when he went for his own charger, so that they could bring him the materials to create their Arcanite Barding.
+For the next step, the master paladin sent them to Dire Maul in Feralas, in order to eliminate the corrupt treant Tendris Warpwood and save the Ancient Equine Spirit, to then feed him with Manna-Enriched Horse Feed, created and provided by Merideth Carlson at Southshore, and get its special blessing on the barding. For the last step, he ordered the paladin adventurer to obtain two diamonds and assembled them with the censer to create a Divination Scryer. Then he sent them in the depths of the Great Ossuary of Scholomance to fight the Death Knight Darkreaver, saving its charger from the torment of its servitude by holding the Charger's Redeemed Soul and the Blessed Arcanite Barding, which bound it as the charger of the paladin.
+
+=== Invasion of Outland ===
+
+During the invasion of Outland in 26 ADP, Grayson and Arator ventured through the Dark Portal and fought the fel orcs in Hellfire Peninsula.

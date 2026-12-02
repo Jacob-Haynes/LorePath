@@ -1,7 +1,10 @@
 title: Magmus
 revision: 6969989
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Magmus
 
 Magmus is an elite fiery molten giant mini-boss found in the Iron Hall in Blackrock Depths.
 Magmus protects the Emperor's Seat from penetration by any interested adventurers. When forced into battle, Magmus triggers statues in the Iron Hall to spew fire. The fire can be avoided by standing between statues while taking down Magmus.
+
+== Adventure Guide ==
+Ambassador Flamelash charged the molten giant Magmus with guarding Emperor Dagran Thaurissan's throne room, but not even this act put the Dark Iron ruler's concerns to rest. Ever fearful of assassins, the emperor also granted Magmus control over a series of fire-breathing statues outside his royal chambers.

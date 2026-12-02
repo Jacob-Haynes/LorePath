@@ -1,6 +1,13 @@
 title: Baelog
 revision: 6479134
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Baelog
 
 Baelog is one of the Lost Dwarves. He is the muscle of the trio, favoring combat with his sword and bow, and can send his brothers into a frenzy with his battlecries, but wears down quickly and can't take as much punishment as Eric and Olaf.
+
+== Biography ==
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+Baelog is friends with Prospector Stormpike of Explorers' League. Under Baelog's lead, the Lost Dwarves took on a contract from the League to clear a path for a group of researchers in Uldaman, but instead they ended up getting hopelessly lost inside the complex just before the troggs awoke and overran the dig site. The brothers became trapped behind enemy lines at Dig Two, where they spent a lot of time killing and dismembering Stonevault troggs. Baelog was convinced of the existence of the secret Chamber of Khaz'mul, and while trapped, he discovered how to unlock the chamber by using the Staff of Prehistoria (created from the Gni'kiv Medallion and the Shaft of Tsol) in Uldaman's Map Chamber.
+Olaf made a bet with Baelog that his beard would grow to his knees before they saw another non-trogg. To Baelog's relief, Alliance adventurers sent by Prospector Stormpike found the trio before Baelog was forced to pay up. Since the brothers were stuck at Dig Two, Baelog informed the adventurers about how to open the Chamber of Khaz'mul in their stead and told them to report back to Stormpike. When Horde adventurers entered Uldaman, Baelog and his brothers fought them to keep the secrets of the vault and the Explorers' League from falling into Horde hands.

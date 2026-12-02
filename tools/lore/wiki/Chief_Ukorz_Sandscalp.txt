@@ -1,8 +1,17 @@
 title: Chief Ukorz Sandscalp
 revision: 6529393
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Chief_Ukorz_Sandscalp
 
 Chief Ukorz Sandscalp is an elite sand troll, and is the end boss of Zul'Farrak. He is accompanied by Ruuzlu, his trusty comrade and right hand.
 He is the chief of the Sandfury tribe and ruler of their city, Zul'Farrak. He can be accessed by talking to Weegli Blastfuse or by starting the optional fight with Sergeant Bly.
 When Mazoga betrayed the adventurer for Sul'thraze, Ukorz killed Mazoga. In turn, Mazoga's spirit asked the raiding adventurers to kill Ukorz.
+
+== Background ==
+
+=== Adventure Guide ===
+Chief Ukorz Sandscalp is obsessed with restoring his tribe to its former glory. He was raised on stories of a time when trolls lorded over their ancient lands without interference from goblins, gnomes, pirates, ogres, and other foreign interlopers. Sandscalp has called on his trusted comrade Ruuzlu to help him begin a new chapter in Sandfury history in the only way their tribe knows how: with swift and blinding violence.
+
+=== Traveler ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+Aramar Thorne and his group of friends were captured in Zul'Farrak by Zathra, intended to be sacrificed to the loa. At the pyramid, Ukorz and the other sand trolls summoned the loa Kimbul, Shadra, and Mueh'zala with the blood of the prisoners that Ukorz had taken. He then witnessed Mueh'zala's speech to Aram about their reckoning coming at a different time. Ukorz and the other trolls just stood there, shocked at the vision. Afterward, Aramar and his friends just left the troll city.

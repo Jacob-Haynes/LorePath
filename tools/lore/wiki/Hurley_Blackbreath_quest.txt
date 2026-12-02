@@ -1,0 +1,55 @@
+title: Hurley Blackbreath (quest)
+revision: 6965763
+part: whole
+quest: 4126
+url: https://warcraft.wiki.gg/wiki/Hurley_Blackbreath_%28quest%29
+
+This quest is part of the Ragnar Thunderbrew quest chain.  This quest chain starts with  [55D] Ragnar Thunderbrew.
+
+
+== Objectives ==
+Bring the Lost Thunderbrew Recipe to Ragnar Thunderbrew in Kharanos.
+
+ [Lost Thunderbrew Recipe]
+
+
+== Description ==
+The Dark Iron dwarves, led by the villain Hurley Blackbreath, stole one of the Thunderbrew's best recipes, Thunderbrew Lager. The villains! They don't deserve such a fine brew!
+<Name>, I have a tough task for you. Go to the Blackrock Depths in the Burning Steppes, destroy any kegs of Thunderbrew Lager you find, and bring back our recipe for Thunderbrew Lager!
+Please, get that recipe back, even if you have to turn Blackrock Depths upside down to do it!
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Swiftstrike Cudgel]
+ [Limb Cleaver]
+You will also receive:
+
+1 65
+7050 XP (or 42 at max level)
+10  [Dark Dwarven Lager]
+
+
+== Progress ==
+Do you have the recipe, <name>?  I can't stand the idea of those Dark Iron dwarves drinking my family's drink!
+
+
+== Completion ==
+You found it!  Well done!  And I hope you gave those Dark Irons, and Hurley Blackbreath, a good thumping!
+The Thunderbrews are at your service, <name>.  You are a hero of heroes!
+
+
+== Progression ==
+ [55D] Ragnar Thunderbrew
+ [55D] Hurley Blackbreath
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

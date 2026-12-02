@@ -1,0 +1,10 @@
+title: Postmaster Malown
+revision: 6289810
+part: story
+url: https://warcraft.wiki.gg/wiki/Postmaster_Malown
+
+Postmaster Malown is an elite human ghost mini-boss found in Stratholme.
+
+== Background ==
+Malown was the Postmaster for Stratholme, and when the Scourge attacked was unable to escape their masses. He now haunts the city making sure that nobody tampers with the mail, and he has sworn that not even hail, sleet, or snow shall stop him.
+Malown is the sole source of the Postmaster set.
