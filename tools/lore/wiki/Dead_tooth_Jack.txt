@@ -1,0 +1,59 @@
+title: Dead-tooth Jack
+revision: 6904742
+part: whole
+quest: 1667
+url: https://warcraft.wiki.gg/wiki/Dead-tooth_Jack
+
+== Objectives ==
+Retrieve Haggard's Badge from Dead-tooth Jack's camp, and return to Marshal Haggard.
+
+ [Marshal Haggard's Badge]
+
+
+== Description ==
+Burlguard sent you, did he? Yes, I have spare weapons around here, but first I have a task for you...
+A while ago a Defias villain Dead-tooth Jack tricked me. It was dark and he was wearing a Stormwind tabard and I thought he was Marshal Dughan. He said he needed my old Stormwind Marshal's badge and I gave it to him... and then he laughed and ran off before I could catch him!
+Get back my badge! Dead-tooth Jack probably has it stowed in his camp to the south.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Haggard's Axe]
+ [Haggard's Hammer]
+ [Haggard's Dagger]
+ [Haggard's Sword]
+You will also receive:
+
+850 XP
+
+
+== Progress ==
+Do you have my badge? I don't want to think of the mischief Dead-tooth Jack could cause with it.
+
+
+== Completion ==
+Great, you found it!  I feared it was gone forever, used by the Defias to impersonate a Stormwind official.  Well that won't happen now, thanks to you.
+Here are some weapons I used when I was a Marshal.  I kept them in great shape--take your pick!
+
+
+== Notes ==
+The badge is contained in Dead-tooth's Strongbox. To open the box, you must kill Dead-Tooth Jack and take  [Dead-Tooth's Key] from him.
+On quest completion:
+Marshal Haggard salutes.
+Marshal Haggard says: Thank you, <name>.  And good luck!
+
+
+== Progression ==
+  [10] Marshal Haggard
+  [10] Dead-tooth Jack
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

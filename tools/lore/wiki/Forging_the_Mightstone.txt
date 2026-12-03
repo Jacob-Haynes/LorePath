@@ -1,0 +1,72 @@
+title: Forging the Mightstone
+revision: 6983648
+part: whole
+quest: 8418
+url: https://warcraft.wiki.gg/wiki/Forging_the_Mightstone
+
+This quest completes the Paladin-only series of quests of the same name: Forging the Mightstone.
+
+
+== Objectives ==
+Bring the voodoo feathers to Ashlam Valorfist. 
+
+ [Amber Voodoo Feather] (2)
+ [Blue Voodoo Feather] (2)
+ [Green Voodoo Feather] (2)
+
+
+== Description ==
+Now we must combine the inert scourgestones and create a weapon to shatter the ranks of undead. This is no trivial task, <name>. Only the trolls of the sunken temple carry the kind of rare magic able to turn the evil of something against itself.
+In the temple, the trolls are known as Gasher, Mijan, Zolo, Hukku, Zul'lor, and Loro. Do not feel remorse for their corrupt souls... they are not without evil.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Lightforged Blade]
+ [Chivalrous Signet]
+ [Sanctified Orb]
+You will also receive:
+
+1 55
+6350 XP (or 37 50 at max level)
++350 reputation with Argent Dawn
+ [Holy Mightstone]
+
+
+== Progress ==
+Have you slain the wretched trolls? 
+
+
+== Completion ==
+This is excellent, <name>. I would say I am surprised, but I knew without question that you wouldn't let us down.
+It is my honor to bestow one of the Holy Mightstones to you. Use it well.
+
+
+== Notes ==
+The Temple of Atal'Hakkar, also known as "The Sunken Temple", is in the Sunken Temple. The trolls are on the level above the serpent statues. The feathers you gather are a group loot - anyone on a quest needing them gets one.
+
+
+== Progression ==
+
+  [52] Chillwind Camp
+  [52] Dispelling Evil
+  [52] Inert Scourgestones
+  [52D] Forging the Mightstone
+
+   [52] To The Bulwark
+   [52] Prove Your Hatred
+   [52] Wisdom of the Banshee Queen
+   [52D] Ancient Evil
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 2.3.0 (2007-11-13): Reputation increased from 350 to 1000.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

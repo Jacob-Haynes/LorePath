@@ -9,7 +9,8 @@ Built for **WoW Forever** on English clients. It's lightweight and doesn't track
 ## What you get
 
 - **Storyline maps** for every zone, dungeon, raid and battleground, following chains across zones, with level ranges and progress at a glance.
-- **Zone lore:** a short summary on every page, and over 450 story chapters that unlock as you finish quests. Lore is shared across your characters.
+- **Zone lore:** a short summary on every page, and over 500 story chapters that unlock as you finish quests. Lore is shared across your characters.
+- **Class lore:** who your class are in Azeroth, on the Class page, with chapters that unlock as you finish your class's quest chains.
 - **Who's who:** click a quest giver for their page: who they are, their story as you uncover it, and their quests. Names in the lore link to them, each page lists the people connected to them, figures of history like Arthas and Gul'dan have pages too, and every dungeon lists its bosses, each with their own lore.
 - **Story so far:** reread any storyline's quests in order, with nothing ahead spoiled.
 - **Only your quests:** filtered for your faction, race, class and professions, coloured by status and difficulty.

@@ -1,0 +1,51 @@
+title: Mage's Wand
+revision: 6985969
+part: whole
+quest: 1952
+url: https://warcraft.wiki.gg/wiki/Mage%27s_Wand
+
+This quest concludes the Mage's Wand quest chain.
+
+
+== Objectives ==
+Speak with Tabetha after her ritual.
+
+
+== Description ==
+I'll go make the wands now.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Ragefire Wand]
+ [Icefury Wand]
+ [Nether Force Wand]
+You will also receive:
+
+3150 XP (or 19 20 at max level)
+
+
+== Completion ==
+Here are the wands I made. Take your pick!
+
+
+== Progression ==
+  [38] Journey to the Marsh
+Two independent parts:
+  [40] Items of Power
+and
+  [38] Hidden Secrets
+  [30] Get the Scoop
+  [40D] Rituals of Power
+  [40] Mage's Wand
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

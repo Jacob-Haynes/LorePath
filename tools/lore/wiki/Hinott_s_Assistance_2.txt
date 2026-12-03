@@ -1,0 +1,46 @@
+title: Hinott's Assistance (2)
+revision: 6964686
+part: whole
+quest: 2480
+url: https://warcraft.wiki.gg/wiki/Hinott%27s_Assistance_%282%29
+
+== Objectives ==
+Wait for Serge Hinott to complete the cure. 
+
+Cure Completed
+
+
+== Description ==
+I have never seen such wondrous results from a poison! Zanzil you say? Never heard of him, however, I must commend him on the creation of this concoction.
+So, I am to cure you of this and then teach you how to make use of the poison?
+Give me a few moments to examine the toxin, <name>. 
+
+
+== Rewards ==
+You will receive:
+
+160 XP
+ [Hinott's Oil]
+
+
+== Completion ==
+The cure is ready! Drink this anti-toxin and the creeping madness will stop, however, I will not be able to do anything about the smell.
+
+
+== Progression ==
+  [24] Rogues of the Shattered Hand
+  [20] The Shattered Salute
+  [20] Deep Cover
+  [21] Mission: Possible But Not Probable
+  [21] Hinott's Assistance
+  [21] Hinott's Assistance
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

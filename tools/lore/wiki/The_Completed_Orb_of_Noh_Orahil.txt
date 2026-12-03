@@ -1,0 +1,48 @@
+title: The Completed Orb of Noh'Orahil
+revision: 6853242
+part: whole
+quest: 4975
+url: https://warcraft.wiki.gg/wiki/The_Completed_Orb_of_Noh%27Orahil
+
+== Objectives ==
+Wait for Menara Voidrender to complete the Orb of Noh'Orahil and then speak to her again.
+
+Wait for Menara Voidrender to complete your item
+
+
+== Description ==
+I will get started immediately on crafting your orb and infusing your new demon into it. When done, you will have the choice of having it in the form of a staff or orb. I always felt it was important to cater to a warlock's chosen weapon... I see no reason not to continue that practice.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Orb of Noh'Orahil]
+ [Staff of Noh'Orahil]
+You will also receive:
+
+3900 XP
+
+
+== Completion ==
+It is done, <name>. Simply tell me which you'd prefer: a staff that would require you to use both hands, or an orb so you may use a dagger or sword as your weapon.
+Tackling the infernal was a great feat on your part and this reward will fit you nicely. I wish you further success in the arts, <name>.
+
+
+== Progression ==
+  [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil
+  [40] Fragments of the Orb of Orahil
+  [40] Shard of an Infernal or   [40] Shard of a Felhound
+  [40G] Cleansing of the Orb of Orahil
+  [40] Returning the Cleansed Orb
+  [40] The Completed Orb of Noh'Orahil or   [40] The Completed Orb of Dar'Orahil
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

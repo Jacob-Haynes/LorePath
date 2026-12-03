@@ -1,0 +1,63 @@
+title: Body and Heart (Alliance)
+revision: 6594961
+part: whole
+quest: 6001
+url: https://warcraft.wiki.gg/wiki/Body_and_Heart_%28Alliance%29
+
+== Objectives ==
+Use the Cenarion Moondust on the Moonkin Stone of Auberdine to bring forth Lunaclaw. From there, you must face Lunaclaw and earn the strength of body and heart it possesses.
+Speak with Mathrengyl Bearwalker in Darnassus when you are done.
+
+Face Lunaclaw and earn the strength of body and heart it possesses.
+ [Cenarion Moondust] (provided)
+
+
+== Description ==
+Directly east of Auberdine lay many moonkin caves. The one closest to Auberdine has a Moonkin Stone inside it. Lunaclaw, the defender of the stone, will face you only when Cenarion Moondust is applied to it. Lunaclaw possesses within it a strength that you must use as one of the Claw.
+You've earned the right to use this Cenarion Moondust, <name>... now show me that you've earned the right to possess the strength of body and the strength of heart needed as a druid!
+
+
+== Rewards ==
+You will learn:
+
+ [Bear Form]
+ [Growl]
+ [Maul] (Rank 1)
+You will receive:
+
+850 XP
++100 or +250 reputation with Cenarion Circle
+
+
+== Progress ==
+When you have faced the challenge that lies before you, your understanding of strength of body and strength of heart will be fully realized.  Until that time, I cannot help you further.
+
+
+== Completion ==
+You have finally taken your large step into a much larger world, <name>.  I sense the teaching of the Great Bear Spirit within you, and I sense that you have received the strength that Lunaclaw possessed.
+There are no further obstacles in your way... let me now teach you what it means to be a Druid of the Claw!
+
+
+== Notes ==
+The Moonkin Stone is located inside a cave east of Auberdine, at . You must fight through the moonkin outside the cave to reach the stone, summon Lunaclaw, and slay it. If you misplace your  [Cenarion Moondust] or use it and fail to kill Lunaclaw, you can get more by abandoning the quest and picking it up again.
+After Lunaclaw is dead, the Spirit of Lunaclaw will appear above its body. Speak to it:
+
+Six hours after completion, Mathrengyl sends a mail:
+
+
+== Progression ==
+  [10] Heeding the Call
+  [10] Moonglade
+  [10] Great Bear Spirit
+   [10] Back to Darnassus /    [10] Back to Thunder Bluff
+  [10] Body and Heart
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

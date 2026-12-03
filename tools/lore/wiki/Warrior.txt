@@ -1,0 +1,20 @@
+title: Warrior
+revision: 6955202
+part: story
+url: https://warcraft.wiki.gg/wiki/Warrior
+
+Warriors are a melee fighter class highly trained in the arts of weaponry. These mighty warriors, strong and quick on the battlefield, depend on their heavy plate armor, shields, and battle prowess to defend themselves and ensure enemies don’t focus on their softer-skinned allies. Weapon mastery is a staple of warrior training, and they are capable of delivering high damage with enormous two-handed weapons or by wielding two weapons. As warriors deal or take damage, their rage grows, allowing them to deliver truly crushing attacks in the heat of battle.
+Warriors are usually leading the charge into battle, tearing across the battlefield and using furious shouts and terrifying banners to rally their allies and intimidate their enemies. Whether striking down opponents with mighty two-handed weapons, tearing into packs of enemies in a whirlwind of steel, or standing firm in the face of death itself, warriors excel at battle with a range of powerful attacks and battlefield maneuvers, as masters of both skillful strikes and devastating blows.
+A warrior is a living weapon, an embodiment of burning rage that can take down a hundred enemies in one battle without feeling wounds or fatigue.
+Warriors equip themselves carefully for combat and engage their enemies head-on, letting attacks glance off their heavy armor. They use diverse combat tactics and a wide variety of weapon types to protect their more vulnerable allies. Warriors must carefully master their rage – the power behind their strongest attacks – in order to maximize their effectiveness in combat.
+Warrior talents can improve their already considerable defenses with a shield, increase their deadliness with two-handed weapons, or bolster their savagery while dual-wielding.
+
+Arms warriors are battle-hardened masters of weapons, using mobility and overpowering attacks to strike their opponents down.
+Fury warriors are furious berserkers unleashing a flurry of attacks to carve their opponents to pieces.
+Protection warriors are stalwart protectors who use their shield to safeguard themselves and their allies.
+
+== Background ==
+
+=== Ancient times ===
+When Odyn the All-Father created the Valarjar, he looked after the mighty vrykul to fill its ranks, as he had always admired their innate courage and strength. He saw the vrykul, above all other titan-forged, as the perfect expression of the warrior spirit.
+The vrykul Heimir of the Black Fist, king of the Tideskorn clan, was responsible for the training of the first mortal warriors of Azeroth. He showed them the rudiments of battle, demonstrating the forms and techniques that would lay the foundation for honorable warfare. He would then remain there, training, until they showed that they had truly developed a warrior's spirit. Then he would leave and would not return until generations had passed. In time, the warrior tradition grew as the students continued their training until they became masters who instructed new acolytes in their ways. Since Heimir no longer needed to teach the mortals the basics, he trained them in new, advanced techniques. Then he would leave, until generations later he returned to build their knowledge yet again. The king's dream was that one day these outsiders would become mighty warriors in their own right, equal to any vrykul. As a protector of Azeroth, there was no better occupation for him than teaching the weakest the ways of strength.

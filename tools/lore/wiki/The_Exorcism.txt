@@ -1,0 +1,55 @@
+title: The Exorcism
+revision: 6270493
+part: whole
+quest: 1955
+url: https://warcraft.wiki.gg/wiki/The_Exorcism
+
+The Exorcism is the 3rd quest in the Return to the Marsh quest chain.
+
+
+== Objectives ==
+Kill the Demon of the Orb, then speak with Tabetha.
+
+Demon of the Orbs slain
+
+
+== Description ==
+Now that we have a summoner's orb, we must exorcise the demon within it. I can do that. That's the easy part.
+You're the one who has the hard job. You're the one who has to kill the demon once it's out.
+And you'll have to be quick. If you take too long then he'll jump back in the orb and we'll have to start over!
+So get yourself ready. Prepare your strongest spells and keep your potions handy, and go get a friend if you have one. Because this isn't going to be pretty.
+
+
+== Rewards ==
+You will receive:
+
+3250 XP (or 19 80 at max level)
+
+
+== Progress ==
+You'll have to kill that demon to remove its taint from the orb, <name>.
+
+
+== Completion ==
+Nicely done, <name>!  You gave that demon a lesson he won't soon forget.
+He'll think twice before he sticks his ugly head back in this world, looking for the stupid mortal who beat him.  Probably with friends this time.  Big, scaly friends who'd want nothing more than to tear you into little <race> pieces.
+I didn't scare you, did I...<name>?
+
+
+== Progression ==
+  [40] Return to the Marsh
+  [40] The Infernal Orb
+  [40G] The Exorcism
+  [40D] Power in Uldaman
+  [40] Mana Surges
+  [40] Celestial Power
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

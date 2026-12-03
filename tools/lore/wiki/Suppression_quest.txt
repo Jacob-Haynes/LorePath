@@ -1,0 +1,57 @@
+title: Suppression (quest)
+revision: 6391655
+part: whole
+quest: 7583
+url: https://warcraft.wiki.gg/wiki/Suppression_%28quest%29
+
+== Objectives ==
+Venture forth into the Tainted Scar and locate a Doomguard Commander.
+Use the Glowing Crystal Prison on the Doomguard Commander. Be prepared for a ferocious onslaught of attacks, as the demon attempts to escape capture.
+Should you succeed, return the Imprisoned Doomguard to Daio in the Tainted Scar.
+
+ [Imprisoned Doomguard]
+ [Glowing Crystal Prison] (provided)
+
+
+== Description ==
+The prison is ready. Now for the most difficult portion of this task.
+You must find and capture a Doomguard Commander within the Tainted Scar using this crystal prison.
+Be warned! A Doomguard is a cunning and lethal adversary and will seek to destroy you as you begin the ritual of imprisonment. It will flail wildly in its attempts to escape imprisonment.
+It will focus on nothing but you, <name>. Because of this, I must recommend that you take companions capable of keeping you alive!
+
+
+== Rewards ==
+Upon completion of this quest you will gain: 
+
+2650 experience (or a 7 59 compensation at level 70)
+You will learn:
+
+ [Ritual of Doom]
+You will also receive:
+
+ [Tome of Sacrifice]
+
+
+== Progress ==
+Hrm? Well?
+
+
+== Completion ==
+You have done as I have asked. You are ready to be given the knowledge to conjure and control the beast.
+
+
+== Progression ==
+  [60] The Prison's Bindings
+  [60] The Prison's Casing
+  [60G] Suppression
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.4.0 (2005-04-19): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,60 @@
+title: Da Voodoo
+revision: 6783495
+part: whole
+quest: 8413
+url: https://warcraft.wiki.gg/wiki/Da_Voodoo
+
+== Objectives ==
+Bring the voodoo feathers to Bath'rah the Windwatcher.
+
+ [Amber Voodoo Feather] (2)
+ [Blue Voodoo Feather] (2)
+ [Green Voodoo Feather] (2)
+
+
+== Description ==
+The spirit totem just isn't enough. We be needin' some voodoo magic to make it work jus' right.
+The trolls in the sunken temple have feathers strong with voodoo magics. Go there and kill Gasher, Mijan, Zolo, Hukku, Zul'lor, and Loro. Then we have magic enough for a real spirit totem.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Azurite Fists]
+ [Enamored Water Spirit]
+ [Wildstaff]
+You will also receive:
+
+1 55
+11,000 XP
+
+
+== Progress ==
+Where's the feathers, mon? 
+
+
+== Completion ==
+It's about time this troll got a full night's rest!  The spirit totem will watch over me.
+I been a long time collectin' things, maybe you want somethin' for all your trouble? 
+
+
+== Notes ==
+The quest leads into the Temple of Atal'Hakkar (Sunken Temple) in the Swamp of Sorrows.
+The six trolls that need to be killed are on balconies around the center chamber. They are always killed during a normal run of the instance.
+
+
+== Progression ==
+  [52] Elemental Mastery
+  [52] Spirit Totem
+  [52D] Da Voodoo
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

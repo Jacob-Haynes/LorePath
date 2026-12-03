@@ -1,0 +1,54 @@
+title: Call of Water (7)
+revision: 6228510
+part: whole
+quest: 63
+url: https://warcraft.wiki.gg/wiki/Call_of_Water_%287%29
+
+== Objectives ==
+Defeat the Corrupt Manifestation of Water and place the Corrupt Manifestation's Bracers along with the Remaining Drops of Purest Water on the Brazier of Everfount in Silverpine Forest.
+
+ [Corrupt Manifestation's Bracers]
+ [Remaining Drops of Purest Water] (provided)
+
+
+== Description ==
+Along the coast of Silverpine, west of the Sepulcher, you will find a shrine that has become tainted by the plague. The spirits there no longer speak to our people and it will be up to you to defeat the manifestation and cleanse the pool.
+Take the elemental's bracers, along with the remaining drops of Brine's potion, and place them on the brazier. The ritual should be enough to summon a pure spirit for you to communicate with.
+Bring me proof the task is done, and I will reward you with your totem.
+
+
+== Rewards ==
+You will receive:
+
+140-1400 XP
+
+
+== Progress ==
+The brazier still reflects the ambient light from the area, and the flame shifts slightly as you move closer.
+The corruption along the hills seems to have kept its distance, and besides the missing components, the brazier looks prepared for the ritual to summon a cleansed manifestation of water.
+
+
+== Completion ==
+You place the bracers atop the brazier and then pour the remaining drops of Brine's potion into the flame. The drops crackle as they hit the flame and you begin to incant the simple words Islen taught you....
+
+
+== Progression ==
+Call of Water - Started from several quest givers.
+  [22] Call of Water
+  [22] Call of Water
+  [22] Call of Water
+  [23] Call of Water
+  [23] Call of Water
+  [23] Call of Water
+  [23] Call of Water
+  [23] Call of Water
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

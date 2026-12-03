@@ -1,0 +1,65 @@
+title: Body and Heart (Horde)
+revision: 6329118
+part: whole
+quest: 6002
+url: https://warcraft.wiki.gg/wiki/Body_and_Heart_%28Horde%29
+
+== Objectives ==
+Use the Cenarion Lunardust on the Moonkin Stone between Mulgore and the Barrens to bring forth Lunaclaw. From there, you must face Lunaclaw and earn the strength of body and heart it possesses.
+Speak with Turak Runetotem in Thunder Bluff when you are done. 
+
+Face Lunaclaw and earn the strength of body and heart it possesses.
+ [Cenarion Lunardust] (provided)
+
+
+== Description ==
+On land west of Taurajo in the Barrens - just before it turns into Mulgore - lies a Moonkin Stone. The moonkin are special beasts, not native to these parts. Lunaclaw, the stone's defender, will face you when Cenarion Lunardust is applied to it. Lunaclaw possesses within it a strength that you must use as one of the Claw.
+You've earned the right to use this Cenarion Lunardust, <name>... now show me that you've earned the right to possess the strength of body and the strength of heart needed as a druid!
+
+
+== Rewards ==
+You will learn the following abilities:
+
+ [Bear Form]
+ [Growl]
+Maul (Rank 1)
+You will receive:
+
+850 XP
++100 or +250 reputation with Cenarion Circle
+
+
+== Progress ==
+When you have faced the challenge that lies before you, your understanding of strength of body and strength of heart will be fully realized.  Until that time, I cannot help you further.
+
+
+== Completion ==
+You have finally taken your large step into a much larger world, <name>.  I sense the teaching of the Great Bear Spirit within you, and I sense that you have received the strength that Lunaclaw possessed.
+There are no further obstacles in your way... let me now teach you what it means to be a Druid of the Claw!
+
+
+== Notes ==
+To find the Moonkin Stone, take the road from Mulgore to the Barrens (pick up the flight path in Camp Taurajo). Near the border to Mulgore is a tent on the south side of the road. Walk a short way south, behind a tree, and you will see the stone.
+To defeat Lunaclaw, buff yourself with  [Mark of the Wild] and  [Thorns] before you activate the stone. When he runs towards you, stop him with  [Entangling Roots] before he comes close, then hit him with  [Wrath] and  [Moonfire]. When you run out of mana, fight him in melee for a while or root him and run away until you have mana for spells again.
+If you lose the fight, you need to travel back to Thunder Bluff to get another sample of Cenarion Lunadust. It's easiest to go up the road to Camp Taurajo and fly back via the flight path rather than walk back.
+After Lunaclaw is dead, the Spirit of Lunaclaw will appear above its body. Speak to it:
+
+Six hours after completion, Turak sends a mail:
+
+
+== Progression ==
+  [10] Heeding the Call
+  [10] Moonglade
+  [10] Great Bear Spirit
+   [10] Back to Darnassus /    [10] Back to Thunder Bluff
+  [10] Body and Heart
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

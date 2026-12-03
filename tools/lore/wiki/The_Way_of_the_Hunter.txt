@@ -1,0 +1,67 @@
+title: The Way of the Hunter
+revision: 6889618
+part: whole
+quest: 92482
+url: https://warcraft.wiki.gg/wiki/The_Way_of_the_Hunter
+
+== Objectives ==
+Read the Scribbled Note and then speak with Tai'ree Farsight in Thendal Grove.
+
+Scribbled Note (provided)
+
+
+== Description ==
+While you were away dealing with our vuldren problem, our resident hunter trainer--Tai'ree Farsight--left this note for you. You can find her just over yonder near the center of the village. Read the note then seek her out.
+
+
+== Rewards ==
+You will receive:
+
+90 XP
++50 reputation with Windshapers ( only)
++50 reputation with High Order ( only)
+
+
+== Progress ==
+<Tai'ree nods at you curtly.>
+
+
+== Completion ==
+The way of the hunter is fraught with danger, and only those with the keenest senses and quickest reflexes can thrive in the wilds. I look at you and I am reminded of myself when I stood before my mentor, so many years ago. I believe that you have what it takes, but in the end that is up to you alone.
+Speak with me again if you wish to take your next steps.
+
+
+== Progression ==
+ [1] Coming of Age
+ [1] Harmony in Balance → class quests
+ [2] Infestation Investigation →  [3] The Cirrusfly Queen
+ [2] Falling With Style
+ [2] The Anchors of Zephras
+ [4] Harvesting Windstones
+ [4] Reading the Leylines -or-  [4] The Gift of Skysight
+ [3] Elemental Unrest
+ [3] Agitators
+ [4] Return to Rorian
+ [4] Aetheen of the Gales
+ [5] Foul Matriarch
+ [4] Aggressive Encroachment
+ [5] The Next Step
+ [5] Al'Aketh Thugs,  [6] The Adventurer →
+Class quests:
+
+  [2] A Student of Nature
+  [2] The Way of the Hunter
+  [2] A Student of the Arcane
+  [2] At Home in the Shadows
+  [2] Embracing the Elements → Call of Earth (Zephras Isle) → Call of Earth (Zephras Isle 2)
+  [2] The Warrior's Path
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

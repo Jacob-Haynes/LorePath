@@ -9,7 +9,7 @@ import sys
 from lupa import LuaRuntime
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", ".."))
-FILES = ["Data/Quests.lua", "Data/QuestNotes.lua", "Data/QuestStarts.lua", "Data/QuestText.lua", "Data/CommunityText.lua", "Data/BreadcrumbNPCs.lua", "Data/NPCNames.lua", "Data/Attunements.lua", "Data/Lore.lua", "Data/NPCLore.lua", "Core.lua", "UI.lua", "Detail.lua", "QuestLog.lua", "Share.lua", "Settings.lua", "Pins.lua", "Main.lua"]
+FILES = ["Data/Quests.lua", "Data/QuestNotes.lua", "Data/QuestStarts.lua", "Data/QuestText.lua", "Data/CommunityText.lua", "Data/BreadcrumbNPCs.lua", "Data/NPCNames.lua", "Data/Attunements.lua", "Data/Lore.lua", "Data/NPCLore.lua", "Data/ClassLore.lua", "Core.lua", "UI.lua", "Detail.lua", "QuestLog.lua", "Share.lua", "Settings.lua", "Pins.lua", "Main.lua"]
 
 lua = LuaRuntime(unpack_returned_tuples=True)
 lua.execute("unpack = table.unpack")  # WoW runs Lua 5.1, which has a global unpack
@@ -793,7 +793,78 @@ other_row["__scripts"]["OnClick"](other_row)
 check(section("lore:" + str(other_row["zoneID"])) is None and canvas_sources() == [],
       "a page with no lore has no About section")
 ns.ZoneLore[other_row["zoneID"]] = saved_other_lore
-check(ns.GetZoneLore("class") is None, "special pages have no lore")
+check(ns.GetZoneLore("prof:171") is None, "a profession page has no lore")
+
+# --- Class lore (Data/ClassLore.lua): the Class page shows your class's ---
+saved_class_lore, saved_tier = ns.ClassLore, ns.ZoneLore[-318]
+saved_who = (char["race"], char["class"], char["faction"])
+class_q = next(i for i, q in ns.Quests.items() if q["cl"] and 2 in list(q["cl"].values()) and q["z"] != -318)
+tier_q = next(i for i, q in ns.Quests.items() if q["z"] == -318)
+ns.ClassLore = lua.table_from({2: lua.table_from({
+    "articles": lua.table_from(["Paladin"]), "text": "Paladins wield the Light.",
+    "chapters": lua.table_from([lua.table_from({"after": class_q, "articles": lua.table_from(["Paladin Quest"]),
+                                                "text": "The charger answered."})])})})
+ns.ZoneLore[-318] = lua.table_from({"articles": lua.table_from(["Bodley"]), "text": "Deliana seeks heroes.",
+    "chapters": lua.table_from([lua.table_from({"after": tier_q, "articles": lua.table_from(["Tier Quest"]),
+                                                "text": "The amulet was whole."})])})
+ns.ClearChapterIndex()
+char["race"], char["class"], char["faction"] = 1, 2, "Alliance"
+ns.RefreshPlayer()
+pal = ns.GetZoneLore("class")
+check(pal is not None and pal["text"] == "Paladins wield the Light."
+      and [c["after"] for c in pal["chapters"].values()] == [class_q, tier_q],
+      "the Class page's lore is your class's, with the Tier 0.5 chapters after its own")
+check(ns.LoreName("class") == "the Paladins" and ns.StoryLabel("class") == "Class story"
+      and ns.StoryLabel(1429) == "Zone story" and ns.LoreName(1429) == ns.GetMapName(1429),
+      "it's about the Paladins, read in a Class story")
+check(ns.GetChapter(class_q)["zone"] == "class" and ns.GetChapter(tier_q)["zone"] == "class",
+      "a class chapter and a Tier 0.5 chapter are both read on the Class page")
+char["class"] = 1
+ns.RefreshPlayer()
+war = ns.GetZoneLore("class")
+check(war is not None and war["text"] == "Deliana seeks heroes.",
+      "a class with no lore of its own still gets the Tier 0.5 lore")
+char["class"] = 2
+ns.RefreshPlayer()
+g.LorePathDB["collapsed"] = lua.table()
+ns.HideDetail()
+ns.OpenZone("class")
+class_sec = section("lore:class")
+check(class_sec is not None and class_sec["title"]["__text"] == "About the Paladins",
+      "the Class page starts with About the Paladins")
+check("Paladins wield the Light." in canvas_texts() and "More of the Paladins' story to uncover" in canvas_texts(),
+      "with the class's summary, and more of its story to uncover")
+check(not zone_story_button().IsShown(zone_story_button()), "and no story button before a chapter is unlocked")
+char["completed"][class_q] = True
+ns.RefreshCompleted()
+ns.Refresh()
+zb = zone_story_button()
+check(zb.IsShown(zb) and zb["__text"] == "Class story" and tooltip_of(zb)[0] == "Class story",
+      "finishing the class quest gives it a Class story button")
+zb["__scripts"]["OnClick"](zb)
+check(panel_has("The Paladins") and panel_has("Paladins wield the Light.") and panel_has("The charger answered.")
+      and not panel_has("The amulet was whole.") and panel_has("More of the Paladins' story to uncover."),
+      "which opens the class's story with the unlocked chapter, and not the locked Tier 0.5 one")
+check(g.LorePathDetailFrame["titleText"]["__text"] == "Class story", "titled Class story")
+ns.HideDetail()
+char["completed"][class_q] = None
+ns.RefreshCompleted()
+ns.ClassLore, ns.ZoneLore[-318] = saved_class_lore, saved_tier
+char["race"], char["class"], char["faction"] = saved_who
+ns.RefreshPlayer()
+ns.ClearChapterIndex()
+
+# The real class lore: every class has a summary the size of a zone's, and each
+# chapter follows a quest of that class.
+CLASSES = {1: "Warrior", 2: "Paladin", 3: "Hunter", 4: "Rogue", 5: "Priest", 7: "Shaman", 8: "Mage",
+           9: "Warlock", 11: "Druid"}
+check(sorted(ns.ClassLore.keys()) == sorted(CLASSES), "every class has lore")
+long_class = [CLASSES[c] for c, lore in ns.ClassLore.items() if len(str(lore["text"]).split()) > 160]
+check(not long_class, f"each class summary is short enough for the About section: {long_class}")
+off_class = [(c, ch["after"]) for c, lore in ns.ClassLore.items() for ch in (lore["chapters"] or lua.table()).values()
+             if not (ns.Quests[ch["after"]] and ns.Quests[ch["after"]]["cl"]
+                     and c in list(ns.Quests[ch["after"]]["cl"].values()))]
+check(not off_class, f"each class chapter follows a quest for that class: {off_class}")
 back_row = [r for r in zone_rows() if r["zoneID"] is not None and ns.GetMapName(r["zoneID"]) == zone_before_lore][0]
 back_row["__scripts"]["OnClick"](back_row)
 

@@ -1,0 +1,38 @@
+title: A Paladin's Steed
+revision: 6975904
+part: whole
+quest: 94971
+url: https://warcraft.wiki.gg/wiki/A_Paladin%27s_Steed
+
+== Objectives ==
+Speak with Danitha Morr to learn to summon your Warhorse.
+
+
+== Description ==
+One of the most important parts of a paladin's arsenal has always been their warhorse. These specially consecrated animals bear paladins and their arms into battle, and are as fearless and bold as the best of us.
+While our situation has changed, our need for steeds to bear us into battle has not. It's time that you had such a mount for yourself.
+
+
+== Rewards ==
+You will learn:
+
+ [Summon Warhorse]
+You will also receive:
+
+780 XP
++100 reputation with Undercity
+
+
+== Completion ==
+The bestowing of a steed is a key rite of passage for all paladins. I am pleased to present you now with your very own warhorse.
+May this warhorse serve you well, paladin of the Forsaken.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

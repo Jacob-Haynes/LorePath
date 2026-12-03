@@ -1,0 +1,49 @@
+title: War on the Shadowsworn
+revision: 5636095
+part: whole
+quest: 8424
+url: https://warcraft.wiki.gg/wiki/War_on_the_Shadowsworn
+
+== Objectives ==
+Slaughter the Shadowsworn in the Blasted Lands and return to the Fallen Hero of the Horde. 
+
+Shadowsworn Adept slain (20)
+Shadowsworn Cultist slain (10)
+Shadowsworn Thug slain (20)
+
+
+== Description ==
+The continued presence of the shadowsworn in the Blasted Lands bring great pain to me. Their dark rituals and spells cause agony unlike any I felt while alive.
+Through you I can deliver my own message of pain. Go forth and deliver my wrath. 
+
+
+== Rewards ==
+You will gain:
+
+7350 XP
+
+
+== Progress ==
+The shadowsworn are not easily defeated, are they? But you are a warrior, and you will triumph or perish trying.
+
+
+== Completion ==
+Already you have subdued my pain and honored me.  Thank you, Warrior.
+
+
+== Progression ==
+  [52] A Troubled Spirit
+  [52] Warrior Kinship
+  [52] War on the Shadowsworn
+  [52D] Voodoo Feathers
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

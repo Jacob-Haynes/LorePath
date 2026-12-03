@@ -1,0 +1,54 @@
+title: The Touch of Zanzil (3)
+revision: 6726252
+part: whole
+quest: 2609
+url: https://warcraft.wiki.gg/wiki/The_Touch_of_Zanzil_%283%29
+
+== Objectives ==
+Bring Doc Mixilpixil one bundle of Simple Wildflowers, one Leaded Vial, one Bronze Tube, and one Spool of Light Chartreuse Silk Thread. The 'itis' doesn't cure itself, young <fella/lady>.
+
+ [Simple Wildflowers]
+ [Leaded Vial]
+ [Bronze Tube]
+ [Spool of Light Chartreuse Silk Thread]
+
+
+== Description ==
+It's unanimous, <name>. You've got the 'itis.'
+Luckily, I have a cure for the 'itis.'
+Here's what I need: One bundle of Simple Wildflowers, one Leaded Vial, one Bronze Tube, and last but certainly not least, one Spool of Light Chartreuse Silk Thread. Ol' Emma left a spool of it for me at 'The Finest Thread.' You can find the shop along the canals.
+Hurry along now, <name>, and try not to touch anyone until you're cured. Oh, and Dr. Montgomery says you need a shower—his words, not mine.
+
+
+== Rewards ==
+You will receive:
+
+1,150 XP
+ [Eau de Mixilpixil]
+
+
+== Progress ==
+If you want the 'itis' cured, you're going to have to try harder than that, <name>. Where are the reagents for the cure?
+
+
+== Completion ==
+What am I doing? What does it look like I'm doing? I'm devising a cure for your 'itis!' Don't get indignant with me now, <name>!
+Just a few more seconds. There! Just spray this, um, fantastic smelling medicine on yourself and you'll be as good as new.
+
+
+== Progression ==
+  [20] Mathias and the Defias
+  [24] Klaven's Tower
+  [20] The Touch of Zanzil
+  [20] The Touch of Zanzil
+  [20] The Touch of Zanzil
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

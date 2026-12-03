@@ -1,0 +1,54 @@
+title: Garments of the Moon
+revision: 6687714
+part: whole
+quest: 5621
+url: https://warcraft.wiki.gg/wiki/Garments_of_the_Moon
+
+Garments of the Moon is an Alliance only priest quest in Teldrassil, the night elf starting zone. In this quest, players are sent by Laurna Morninglight the priest trainer to heal and fortify a wounded Sentinel, just south of Dolanaar. Note that only priests can receive this quest.    [4] In Favor of Elune Is not required for this quest, but cannot be completed once this quest is completed.
+
+
+== Objectives ==
+Find Sentinel Shaya and heal her wounds using  [Lesser Heal] (Rank 2). Afterwards, grant her  [Power Word: Fortitude] and then return to Laurna Morninglight in Dolanaar.
+
+Heal and fortify Sentinel Shaya
+
+
+== Description ==
+I need your help, <name>. I am needed here to train the other students, but you, you can help one of our injured Sentinels just south of Dolanaar. She was hurt patrolling the town and could use our aid. Her name is Shaya.
+When you find her, heal her wounds, and then fortify her body with your spells. This will at least protect her from harm longer if she finds trouble. Return to me here after you've done your duty to Elune.
+
+
+== Rewards ==
+You will receive:
+
+270 XP
+ [Moon Robes of Elune]
+
+
+== Progress ==
+Our spells of Fortify are very powerful, <name>. They allow our companions to take further injury from all types of attacks and survive in situations where they would normally fall. But this is nothing when compared to our abilities to heal. There are no greater healers than a priest—do well to remember that. Your power alone can turn the tides of battle easily.
+
+
+== Completion ==
+You have done well and you have served Elune. For that, I thank you.
+Please, take this robe as a token of my thanks. It signifies you have earned your place among our order. If you wish, wear it with pride, but either way, we will always recognize you as one of our own.
+Go with Elune, <name>, and thank you.
+
+
+== Notes ==
+Laurna Morninglight can be found inside the northern building of Dolanaar. 
+
+
+== Progression ==
+   [4] In Favor of Elune
+   [4] Garments of the Moon
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,52 @@
+title: Brought to Heel
+revision: 6006292
+part: whole
+quest: 81919
+url: https://warcraft.wiki.gg/wiki/Brought_to_Heel
+
+== Objectives ==
+Bring the fel lifeblood of Calefactus the Unleashed to Bloodmage Lynnore in the Blasted Lands
+
+ [Fel Lifeblood]
+ [Infernal Lasso] (provided)
+
+
+== Description ==
+I have fashioned a tool from the chain links you found. Those of your vocation might call it a "lasso" of sorts.
+The energy within this chain is best suited for binding demons, but seeing as Calefactus may be from beyond the dark portal, I suspect it will work on him as well.
+If you take him down bring me a sample of his fel lifeblood. Such an anomalous being warrants further study.
+Calefactus' current location among these wastes is unknown, but I trust you'll track him down, <class>.
+
+
+== Rewards ==
+You will receive:
+
+4700 XP
+75
+ [Infernal Lasso]
+ [Rune of the Ravenous]
+
+
+== Progress ==
+Find that core hound quickly, <name>. Before the Twilight's Hammer finds him first.
+
+
+== Completion ==
+Such an exquisite sample! Who knows what mysteries lie in the essence of a beast from beyond the portal?
+As thanks, you may keep the lasso. I doubt I'll ever have use for such a thing, anyway.
+
+
+== Progression ==
+  [50] The Burning Beast
+  [50] Chains That Bind
+  [50] Brought to Heel
+
+
+== Patch changes ==
+ Patch 1.15.2 (2024-04-02): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,75 @@
+title: Trial of the Sea Lion
+revision: 6831760
+part: whole
+quest: 30
+url: https://warcraft.wiki.gg/wiki/Trial_of_the_Sea_Lion
+
+Third in the series that leads a druid to gaining  [Aquatic Form].
+
+
+== Objectives ==
+Find the Half Pendant of Aquatic Agility and the Half Pendant of Aquatic Endurance. Speak with the residents of Moonglade to learn clues as to where these items may be located.
+Form the Pendant of the Sea Lion from the two pendant halves. You need to be in proximity of the Shrine of Remulos to do this.
+Bring the joined pendant to Dendrite Starblaze in the village of Nighthaven, Moonglade.
+
+ [Pendant of the Sea Lion]
+
+
+== Description ==
+For the second trial, you'll need the two halves that make the Pendant of the Sea Lion. One half draws power from the agility of the sea lion aspect, gliding through water; the other draws power from the incredible endurance of the sea lion aspect. Druids draw on both these traits equally to embody the aspect of their aquatic form.
+Speak with the locals of Moonglade to learn where the parts may lie, and bring both here to join them together. Once formed, take the pendant to Dendrite Starblaze.
+
+
+== Rewards ==
+You will receive:
+
++75 or +150 reputation with Cenarion Circle
+
+
+== Progress ==
+Have you formed your pendant for me to inspect, <name>? If you need help in locating the parts, try asking the local populace for information. Not only will you find what you seek, but it will give you a reason to explore this wondrous and sacred glade.
+
+
+== Completion ==
+You've completed the Trial of the Sea Lion, <name> - congratulations.
+Each task in acquiring the pendant shows that both agility and endurance are necessary to act in harmony with what you desire to do underwater.  Neither can exist without the other, and both cannot be done without your willingness to embrace the aspect of the sea lion.
+Remember these lessons well, and count on them once you have gained your aquatic form.
+
+
+== Notes ==
+The Flight Masters Silva Fil'naveth and Bunthen Plainswind can tell you where to find the pendant halves.
+To  Alliance players, they say:
+
+Bunthen Plainswind
+The waters of Westfall are where you mush search, due west-northwest of where the Gold Coast Quarry meets with the shore. An anchor shows where a boat has sunk beyond it, deep within the water. The underwater pressure is fierce here: swimming too far will crush even the mightiest swimmer from fatigue.
+Look for a natural formation to aid you, <name> - a bubbly fissure is near here, offering deep-water swimmers a chance for renewed breath.
+Silva Fil'naveth
+In the northern part of Darkshore runs the Cliffspring River, flowing down from the lands now known as Felwood. As the river flows out and empties out into the Mist's Edge, travel north to where the deepest parts of the ocean begin. A stone formation that some call the Stone Claw due to its shape is where you may find what you seek.
+Be warned - threshers gather by the Stone Claw, and will attack those who trespass on their territory.
+To  Horde players, they say:
+
+Bunthen Plainswind
+In the Silverpine Forest along the edges of the North Tide's Run, a derelict boat rests on the shore. Out to the west of this lies what you seek, swim too far and the ocean will crush you from fatigue. It resides on the ocean floor in a lockbox, waiting for you to claim it.
+You'll be hard pressed to survive a dive to such depths without aid, so take heart; a bubbly fissure offers renewed breath to divers seeking this half of the pendant. Use it wisely.
+Silva Fil'naveth
+In the northeastern Barrens lies a pool of water sickened by pollution. The locals call it the Sludge Fen; the Venture Company has turned the once crystal-blue waters into a mire of industrial byproducts and waste. In the heart of this fen lies what you seek, name.
+Be warned - the Venture Company does not tolerate trespassers, and they consider anyone who does not work for them as such. You'll especially be a target as a protector of nature, something they vehemently oppose.
+After speaking with them, go to the following locations to loot the required items from the Strange Lockboxes:
+
+ Alliance players go to Darkshore 48.9 11.3 and Westfall 17.9 33.
+ Horde players go to the Barrens 56.7 8.3 and Silverpine Forest 29.6 29.5.
+After having both, return to Moonglade and join the items at the Shrine of Remulos.
+
+
+== Progression ==
+  [16] A Lesson to Learn
+  [16] Trial of the Lake
+  [16] Trial of the Sea Lion
+  [16] Aquatic Form
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed   
+
+
+== External links ==

@@ -1,0 +1,48 @@
+title: The Completed Orb of Dar'Orahil
+revision: 6230208
+part: whole
+quest: 4964
+url: https://warcraft.wiki.gg/wiki/The_Completed_Orb_of_Dar%27Orahil
+
+== Objectives ==
+Wait for Menara Voidrender to complete the Orb of Dar'Orahil and then speak to her again.
+
+Wait for Menara Voidrender to complete your item
+
+
+== Description ==
+I will get started immediately on crafting your orb and infusing your new demon into it. When done, you will have the choice of having it in the form of a staff or orb. I always felt it was important to cater to a warlock's chosen weapon... I see no reason not to continue that practice.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Staff of Dar'Orahil]
+ [Orb of Dar'Orahil]
+You will also receive:
+
+3900 XP (or 23 40 at max level)
+
+
+== Completion ==
+It is done, <name>. Simply tell me which you'd prefer: a staff that would require you to use both hands, or an orb so you may use a dagger or sword as your weapon.
+Tackling a felhound was a great feat on your part. I am sure your item will serve you well in the future. Continue to work hard in the arts, <name>. I will be awaiting details of your exploits.
+
+
+== Progression ==
+  [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil
+  [40] Fragments of the Orb of Orahil
+  [40] Shard of an Infernal or   [40] Shard of a Felhound
+  [40G] Cleansing of the Orb of Orahil
+  [40] Returning the Cleansed Orb
+  [40] The Completed Orb of Noh'Orahil or   [40] The Completed Orb of Dar'Orahil
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

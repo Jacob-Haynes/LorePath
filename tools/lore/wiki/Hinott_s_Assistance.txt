@@ -1,0 +1,49 @@
+title: Hinott's Assistance
+revision: 5637733
+part: whole
+quest: 2479
+url: https://warcraft.wiki.gg/wiki/Hinott%27s_Assistance
+
+== Objectives ==
+Travel to Tarren Mill in Hillsbrad Foothills and deliver the Sample of Zanzil's Mixture to Serge Hinott.
+To get to Tarren Mill, take the Zeppelin to the Undercity and follow the road south through Silverpine and towards Hillsbrad. Follow the signs! 
+
+ [Sample of Zanzil's Altered Mixture] (provided)
+
+
+== Description ==
+Take a sample of the mixture to Serge Hinott in Tarren Mill.
+If anyone can cure you, it's Serge. Live long enough and Serge will show you the ways of poison creation and use.
+
+
+== Rewards ==
+You will receive:
+
+1050 XP
+
+
+== Progress ==
+What's this???
+
+
+== Completion ==
+You look deliciously pale, <class>. And what is that foul aroma you are giving off? I must know!
+
+
+== Progression ==
+  [24] Rogues of the Shattered Hand
+  [20] The Shattered Salute
+  [20] Deep Cover
+  [21] Mission: Possible But Not Probable
+  [21] Hinott's Assistance
+  [21] Hinott's Assistance
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

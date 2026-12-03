@@ -1,0 +1,49 @@
+title: Garments of the Light (Dun Morogh)
+revision: 6945757
+part: whole
+quest: 5625
+url: https://warcraft.wiki.gg/wiki/Garments_of_the_Light_%28Dun_Morogh%29
+
+== Objectives ==
+Find Mountaineer Dolf and heal his wounds using  [Lesser Heal] (Rank 2). Afterwards, grant him  [Power Word: Fortitude] and then return to Maxan Anvol in Kharanos. 
+
+Heal and fortify Mountaineer Dolf
+
+
+== Description ==
+It's usually about this time that one of your power is tested to see if they're worthy of wearing robes denoting their place in the church. But to be honest, I got more pressing matters to look into. Citizen of Kharanos' just came in here and told me 'bout a hurt mountaineer just outside town to the south—name's Dolf.
+You heal Dolf and give him Fortitude, and I'll consider you done with proving yourself. How's that sound? 
+
+
+== Rewards ==
+You will receive:
+
+340 XP (or 1 50 at max level)
+ [Friar's Robes of the Light]
+
+
+== Progress ==
+Have you found Dolf yet, <name>?
+You've probably already learned this, but our ability to heal is very useful. Not only are we able to take care of the wounded, but we're vital to the survival of all those would-be heroes out there trying to make a name for themselves. With Fortitude to increase the amount of blows we can take, and our healing magic to keep them alive, there's nothing we can't overcome!
+
+
+== Completion ==
+Well done, <name>. You got the Light inside you, that's for sure.
+Here, take this robe. It'll denote your role in the church and help people recognize you as a <class>--wear it if you want.
+Later, there will be more tests that you'll have to go through. Do what you can to learn about your abilities and what you're capable of. Try your hand at a fight or two alone, and then again with other travelers.
+But don't fret none... you're as powerful as they come. 
+
+
+== Progression ==
+  [4] In Favor of the Light
+  [4] Garments of the Light
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

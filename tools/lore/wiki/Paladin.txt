@@ -1,0 +1,36 @@
+title: Paladin
+revision: 6992858
+part: story
+url: https://warcraft.wiki.gg/wiki/Paladin
+
+The paladin is a holy knight, a hybrid class with the ability to play a variety of different roles — healing (holy), tanking (protection), and DPS (retribution). Firstly introduced in Warcraft II, then as hero units in Warcraft III and a character class of World of Warcraft, paladins stand directly in front of their enemies, relying on heavy armor and healing in order to survive incoming attacks. Whether with massive shields or crushing two-handed weapons, they are able to keep claws and swords from their weaker fellows – or use healing magic to ensure that they remain on their feet.
+Stalwart paladins are trained to use the heaviest armor and shields, and can utilize their skill to ensure that enemies focus on them, defending weaker members of their group. Their potent healing abilities ensure that their allies remain in fighting shape and can be resurrected, while they charge their weapons with holy might, allowing them to deal additional damage with their strikes. As champions of order, paladins are extremely potent in a group – their blessings and auras can improve damage and survivability for both themselves and their party, while withstanding heavy physical damage with plate armor and strong defensive abilities. The greatest strength of a paladin is their conviction, that determination to strive to be good in all things.
+Paladin talents increase their ability to heal the wounded, strengthen their capacity to protect their companions, and allow them to deal out vicious damage in the name of justice:
+
+Holy paladins invoke the power of the Light to heal and protect allies and vanquish evil from the darkest corners of the world.
+Protection paladins use holy magic to shield themselves and defend allies from attackers. Through the use of a shield and the wearing of plate armor, they can mitigate quite a bit of physical damage.
+Retribution paladins are righteous crusaders who judge and punish opponents with weapons and Holy magic.
+
+== Background ==
+
+The first paladins may have been draenei, who were introduced to the Light by the naaru after fleeing their home planet of Argus. Many of them joined the ranks of the Army of the Light, and through a ritual during which they infused themselves with the Holy Light, they became Lightforged draenei and waged war against the Burning Legion throughout the Twisting Nether.
+
+=== Warcraft II ===
+ This section concerns content related to Warcraft II: Tides of Darkness or its expansion Beyond the Dark Portal.
+
+Founded during the Second War, the paladins were a holy order of warriors whose purpose was to defend and shepherd the war-torn populace of Lordaeron. The Archbishop Alonsus Faol had perceived that the pious Clerics of Northshire, who had suffered such terrible attrition in the First War, were ill-suited for the dangers of combat. Along with many of the surviving Clerics of Northshire, he sought those of only the greatest virtue among the knighthood of Lordaeron and tutored them in the ways of magic. Led by the crusading Uther the Lightbringer, it now rested upon the new paladins - christened the Knights of the Silver Hand - to heal the wounds sustained in combat and to restore faith in the promise of freedom from orcish tyranny.
+Paladins were also known to minister to the masses during the war, gathering inside churches to deepen their faith. Through meditating, communing and tithing at these sanctified sites, they discovered new ways to channel their healing and spiritual powers.
+
+=== Warcraft III ===
+ This section concerns content related to Warcraft III: Reign of Chaos or its expansion The Frozen Throne.
+
+Although the paladins were once loved and revered throughout the lands of Lordaeron, by the time of the Third War, they had since fallen into hard times. The entire Order of the Silver Hand was disbanded for refusing to kill innocent townsfolk who were believed to be contaminated by the dreaded Undead plague. Disenfranchised and driven from their former homes, the paladins still worked selflessly to protect humanity from the gnawing jaws of evil. Empowered by the Light, these mighty warriors brandish both their warhammers and holy fire in the battle against all who would trample the meek and innocent.
+Many paladins traveled to quarantined lands to ease the suffering of those left within the plague-ridden colonies, but although the paladins were immune to disease of any kind, they were persecuted by the general populace who believed that they had been infected by the foul plague. Some of these paladins traveled to Northrend. When they finally reached Ner'zhul's icy fortress, embittered by the trials they had to suffer through, they had become dark and brooding. The Lich King offered them untold power in exchange for their services and loyalty, and they accepted to become death knights to his service.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+Following the Third War, the humans of Stormwind City and the dwarves of Ironforge trained their own paladins as members of the Knights of the Silver Hand.
+During the third invasion of the Burning Legion, the Silver Hand was formally reestablished and supported by each major paladin order on Azeroth, united under the leadership of the Highlord.
+In his grimoire, the broker Ta'lora mentioned that the paladins of Azeroth, alongside the Light-Bearers from the planet Fanlin'Deskor, were an example of mortals who dedicated themselves to service and duty in life and whose souls were consequently sent to Bastion in the Shadowlands after death.
+When the Devouring Host invaded Quel'Danas, the paladins of Azeroth were summoned by the worldsoul to defend the Sunwell, fighting against the forces of the Void as part of the Vanguard of the Light.
