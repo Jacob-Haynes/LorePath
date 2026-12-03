@@ -1,0 +1,56 @@
+title: Dogran's Captivity
+revision: 6176478
+part: whole
+quest: 1515
+url: https://warcraft.wiki.gg/wiki/Dogran%27s_Captivity
+
+== Objectives ==
+Bring Ken'zigla's Draught to Dogran in the Barrens.
+
+ [Ken'zigla's Draught] (provided)
+
+
+== Description ==
+You've made it this far, so if you want to see this through to the end, I won't stop you. I can't spare you any additional manpower though, you'll be on your own.
+Dogran is being held in a quilboar camp to the north of here. Look for a group of two huts. He'll be heavily guarded—that is, if they haven't killed him yet, or he hasn't succumbed to his wounds.
+Good luck.
+
+
+== Rewards ==
+You will receive:
+
+1,150 XP
+
+
+== Progress ==
+Urrrghhhh...
+
+
+== Completion ==
+Foul tasting brew...
+I can feel the strength in me now, enough to hobble away... But my leg, I will have lost it for the rest of my life. My arm, too.
+
+
+== Notes ==
+You can find Dogran to the north of Camp Taurajo, around coordinates 43,49. Occasionally there will be a level 22 elite quilboar around Dogran so you might have some trouble. Many warlock who do this solo will send in the voidwalker first to take aggro, then run in a talk to Dogran. Right before the voidwalker dies, sacrifice it for the shield and get out of there fast.
+
+
+== Progression ==
+  [20] Devourer of Souls
+  [20] Blind Cazul
+  [20] News of Dogran
+  [20] News of Dogran
+  [20] Ken'zigla's Draught
+  [20] Dogran's Captivity
+  [20] Love's Gift
+  [20] The Binding
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

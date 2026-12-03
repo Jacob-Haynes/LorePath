@@ -1,0 +1,60 @@
+title: Potential Panacea
+revision: 6997043
+part: whole
+quest: 86813
+url: https://warcraft.wiki.gg/wiki/Potential_Panacea
+
+== Objectives ==
+Administer Bramblesnap's Panacea to Furze.
+
+Panacea administered
+Bramblesnap's Panacea (provided)
+
+
+== Description ==
+I must say, <class>. I have not felt this optimistic in some time. This tincture could be the panacea that saves us from the satyr's ever-expanding blight. Even if we remain in these camps for the rest of our lives we will stand strong and free of corruption.
+Go to Furze and give him this panacea. He has suffered for long enough. Return to me to report any findings.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+Timbermaw Prayer Beads
+Mourner's Shroud
+Amice of Sorrow
+You will also receive:
+
+2,650 XP
++50 reputation with Timbermaw Hold
+
+
+== Progress ==
+How fares Furze? Did the panacea heal him as it did the beasts?
+
+
+== Completion ==
+What!? No...
+<The elder's face falls with grief.>
+I don't understand. Why Furze and not the beasts? Was he too weak to withstand its effects? Was his corruption too far along? I can't know without giving the panacea to another, but how could I justify doing so now?
+This is a great setback, and Furze may sadly never recover. Nonetheless, I must continue my research. The panacea is close. I can't give up now.
+This did not end how we wanted, <name>, but I still thank you for all you have done.
+
+
+== Progression ==
+ [53] Encroaching Corruption
+ [53] An Unlikely Source
+ [53] Toil and Trouble
+ [53] Felfire Burn, Cauldron Bubble
+ [53] Running Firewater
+ [53] Transmuted Tincture
+ [53] Potential Panacea
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

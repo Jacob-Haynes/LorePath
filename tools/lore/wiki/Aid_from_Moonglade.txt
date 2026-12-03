@@ -1,0 +1,59 @@
+title: Aid from Moonglade
+revision: 6989372
+part: whole
+quest: 92612
+url: https://warcraft.wiki.gg/wiki/Aid_from_Moonglade
+
+== Objectives ==
+Travel to Nighthaven, in Moonglade, and ask Dendrite Starblaze for assistance on Ketharas' behalf.
+
+Ketharas' Note (provided)
+
+
+== Description ==
+<Ketharas takes the branch and studies it. He begins to whisper a druidic incantation and the branch begins to glow brighter. The sickly green crystal begins to react as well, seeming to draw in the light surrounding it.>
+The secrets this branch holds are regrettably beyond my ability to discern. But I do sense... something.
+Take the branch and go to town of Nighthaven in Moonglade. Ask Dendrite Starblaze for assistance.
+
+
+== Rewards ==
+You will receive:
+
+620 XP
+
+
+== Progress ==
+Did you need something?
+
+
+== Completion ==
+"Old friend" he names me in this note? That's rich. Well, the old hermit wouldn't send you to me asking for help unless it was truly urgent. His stubborn pride wouldn't allow it.
+<Dendrite studies the glowing branch.>
+This magic... it is druidic in nature to be sure, but this crystal is all wrong. It stinks of fel magic.
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

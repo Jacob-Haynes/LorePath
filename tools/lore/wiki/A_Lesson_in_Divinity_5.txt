@@ -1,0 +1,57 @@
+title: A Lesson in Divinity (5)
+revision: 6970935
+part: whole
+quest: 94438
+url: https://warcraft.wiki.gg/wiki/A_Lesson_in_Divinity_%285%29
+
+== Objectives ==
+Take the Symbol of Life and use it to resurrect Deathguard Falgan at Venomweb Vale. 
+Should you misplace your Symbol of Life, return to Danitha Morr for a replacement.
+
+Take the  [Symbol of Life] and use it to resurrect Deathguard Falgan at Venomweb Vale.
+
+
+== Description ==
+Falgan and I were sent on a mission to scout out scarlet activity in Venomweb Vale. We managed to sneak close enough to one of their camps to hear about new orders involving an attack on Brill. Before we could decide what to do next, I stepped on a twig and the noise alerted them to us.
+Falgan yelled at me to run, so I ran. By the time I realized he wasn't with me, I was halfway to Brill. That brave idiot probably stayed behind to hold them off for me.
+Please, find my friend and help him if you can.
+
+
+== Rewards ==
+You will receive:
+
+910 XP
++75 reputation with Undercity
+
+
+== Completion ==
+I'm... back? And saved by a paladin no less? I see you carry a Symbol of Life. I've not seen one of those since... well, since before the war when Lordaeron was a very different place. I can only assume you are here to help. Billmuth and I were sent here to scout out the scarlet activity here, and we found out that they are planning some kind of attack.
+If you would be willing to help more, there may yet be more that you can do to help the Forsaken.
+
+
+== Notes ==
+Deathguard Falgan is at . Use the Symbol of Light to resurrect him.
+
+After resurrection
+Deathguard Falgan stands up.
+Deathguard Falgan says: Thank you, stranger. I'd have never expected a paladin to do such a thing for me. I am in your debt.
+
+
+== Progression ==
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

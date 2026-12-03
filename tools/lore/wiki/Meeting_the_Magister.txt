@@ -1,0 +1,43 @@
+title: Meeting the Magister
+revision: 6989805
+part: whole
+quest: 93394
+url: https://warcraft.wiki.gg/wiki/Meeting_the_Magister
+
+== Objectives ==
+Locate Magister Kirandis inside the temple of Shen'dralas.
+
+
+== Description ==
+I suspect your curiosity is luring you toward the grand structure now, yes? Good!
+The Shen'dralar there are unlikely to welcome you with open arms, but so long as you tread respectfully, I do not think you will run into any trouble.
+With any luck, my old friend Kirandis might be easy to find. Of everyone, he is the most likely to be amicable to your presence.
+
+
+== Rewards ==
+You will receive:
+
+360 XP
+
+
+== Completion ==
+It is remarkable to see that the pylons' power burns brightly once more. I am surprised I hadn't noticed before you arrived. I was beginning to think that this one would soon suffer the same fate, and we would be lost to time.
+Thank you for tethering us back in full to Shen'dralas. Try to meet some of our denizens. They may be wary of you, but that will pass.
+
+
+== Progression ==
+ [43] Strange Pylons
+ [41] Fragments of the Pylons
+ [43] Powering the Pylons
+ [43] A Brief History Lesson
+ [43] Meeting the Magister
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

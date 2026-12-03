@@ -1,0 +1,43 @@
+title: Argent Arbiter
+revision: 6983263
+part: whole
+quest: 97986
+url: https://warcraft.wiki.gg/wiki/Argent_Arbiter
+
+== Objectives ==
+Speak with the medic at the other Argent Dawn field camp northwest of Blackwood Lake in Eastern Plaguelands.
+
+
+== Description ==
+One of our argent scouts, Hailen, is assigned to the outskirts and highlands. She tends to come back to camp every fortnight.
+Judging by your description, it's possible it was her remains you found. But we haven't seen any other skyborne like you saw at the river bank.
+We have another field camp, northwest of Blackwood Lake. The medic there may know something about this as well. Quite a bit more to see on the front lines.
+
+
+== Rewards ==
+You will receive:
+
+600 XP
+
+
+== Completion ==
+Are we finally gettin' some reinforcements?
+Light's Hope sent ya? It's true, we see the worst cases in all the Plaguelands at this small post.
+
+
+== Progression ==
+ [57] River Ends
+ [57] Rapid Escape
+ [57] Argent Arbiter
+ [57] Bleeding Edge
+ [57] Stormwind's High Order or  [57] Orgrimmar's Windshapers
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

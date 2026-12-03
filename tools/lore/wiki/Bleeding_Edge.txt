@@ -1,0 +1,44 @@
+title: Bleeding Edge
+revision: 6983264
+part: whole
+quest: 98109
+url: https://warcraft.wiki.gg/wiki/Bleeding_Edge
+
+== Objectives ==
+Speak with Adon the high elf northwest of the ruins of Northdale, on the road to Quel'Thalas.
+
+
+== Description ==
+Hailen last said she was only going to survey the north reaches, so if it was her you found, there must be more to the story. Her last report contained useful intelligence regarding the stalwart ranger redoubt of Quel'Lithien Lodge.
+There is a high elf, Adon, that resides northwest of the ruins of Northdale, near the road to Quel'Thalas. He might have a better understanding of the elven movements through these territories.
+I'll ensure we have a burial for this soul, whomever it may be.
+
+
+== Rewards ==
+You will receive:
+
+600 XP
+
+
+== Completion ==
+Not... what I expected a visit about. 
+I do recognize this fabric. It's of Shen'Dorei origin. You found this in Thondroril river?
+Hmm...
+
+
+== Progression ==
+ [57] River Ends
+ [57] Rapid Escape
+ [57] Argent Arbiter
+ [57] Bleeding Edge
+ [57] Stormwind's High Order or  [57] Orgrimmar's Windshapers
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

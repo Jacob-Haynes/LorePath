@@ -1,0 +1,52 @@
+title: Twisted Hatred (2)
+revision: 6989895
+part: whole
+quest: 98403
+url: https://warcraft.wiki.gg/wiki/Twisted_Hatred_%282%29
+
+== Objectives ==
+Kill 8 Befouled Webwoods and bring Xethorr the Wicked's Mature Fel Moss to Tallonkai Swiftroot in Dolanaar.
+
+Befouled Webwood slain (8)
+Mature Fel Moss
+
+
+== Description ==
+Lord Melenas did not act alone; he was at the behest of another. The one you seek is Xethorr the Wicked. It seems he has twisted the spiders that call Teldrassil home, intending their venom for some foul plan.
+He has taken residence deep in the forest, in the area to the northwest of here known as the Cleft. Take caution, and bring allies, for Xethorr is not an opponent to be trifled with.
+Dispatch his brood, and bring me anything that may tell us more of the satyr's work here.
+
+
+== Rewards ==
+You will receive:
+
+910 XP
+ [Webwood Slicer]
++150 reputation with Darnassus
+
+
+== Progress ==
+<Tallonkai lowers his voice.>
+Does Xethorr still walk freely?
+
+
+== Completion ==
+I should have known this was being used to twist the spiders of this land.
+I have heard whispers of this substance being the source of much of the corruption plaguing us. Though this is not the original, it is an older sample and may yield more information than what we have obtained so far.
+Normally I would have you send this to Darnassus for further study. However, it is best we keep this quiet for the moment, or Dolanaar will never recover its reputation.
+I trust you to do the same.
+
+
+== Progression ==
+ [1-30] Twisted Hatred
+ [12E] Twisted Hatred
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

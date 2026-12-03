@@ -1,0 +1,44 @@
+title: Grim Tidings (Forever)
+revision: 6998088
+part: whole
+quest: 99081
+url: https://warcraft.wiki.gg/wiki/Grim_Tidings_%28Forever%29
+
+== Objectives ==
+Bring Longwalker Malah's Report to Brave Wildrunner in Bloodhoof Village.
+
+ [Longwalker Malah's Report] (provided)
+
+
+== Description ==
+You can see what appears to be a new centaur camp in the direction the arrows in Malah's back would have come from. There is a stir of activity, suggesting a small raiding party has made its way into Mulgore.
+The Longwalker has a report in her still-clenched hand. Brave Wildrunner will want to know of Malah's fate--and her killers.
+
+
+== Rewards ==
+You will receive:
+
+80 XP
++10 reputation with Thunder Bluff
+
+
+== Completion ==
+This is most dire news indeed. We must inform Baine at once!
+
+
+== Progression ==
+ [9] Longwalker Malah
+ [9] Grim Tidings
+ [9] Our Ancient Enemy
+ [11] Drive Them Out
+ [11] The High Chieftain
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

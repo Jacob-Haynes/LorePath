@@ -1,0 +1,69 @@
+title: No Orc Left Behind (Alcaz Prison)
+revision: 6989318
+part: whole
+quest: 95309
+url: https://warcraft.wiki.gg/wiki/No_Orc_Left_Behind_%28Alcaz_Prison%29
+
+== Objectives ==
+Enter the Alcaz Prison and find Commander Folkar.
+
+Find Commander Folkar
+
+
+== Description ==
+Your orders are simple-- Go into the dungeons beneath the keep and find Commander Folkar. Free him if he lives, and learn what you can about what in the twisting nether is going on here.
+There's an army waiting for you down there and you won't survive on your own. I hope you have allies... preferably strong ones.
+
+
+== Rewards ==
+You will receive:
+
+1 39 19
+12,100 XP
++150 reputation with Orgrimmar
+
+
+== Progress ==
+Wh...what? Ulka is alive?
+
+
+== Completion ==
+So Ulka survived and sent you in here after me? You found her surrounded by bodies? Ulka is a credit to the Kor'kron and I will see to it that she gets a field promotion when we are done here.
+We can't leave yet though. Our mission is not yet complete.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

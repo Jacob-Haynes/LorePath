@@ -1,0 +1,53 @@
+title: A Lesson in Divinity (7)
+revision: 6970958
+part: whole
+quest: 94441
+url: https://warcraft.wiki.gg/wiki/A_Lesson_in_Divinity_%287%29
+
+== Objectives ==
+Speak with Danitha Morr in the keep at Bandarion Keep.
+
+
+== Description ==
+Please give my thanks to Danitha Morr and tell her that the rest of the Deathguard will hear about the service that the paladins of Bandarion Keep performed for us.
+You have a lot of promise as a paladin, and I am proud to have those like you among the ranks of the Forsaken. Dark Lady watch over you, <name>.
+
+
+== Rewards ==
+The following will be cast on you:
+
+ [Redemption]
+You will also receive:
+
+230 XP
++100 reputation with Undercity
++25 reputation with Horde
+
+
+== Completion ==
+The Symbol of Life is only able to be used by a paladin who is ready to make use of one of the light's greatest blessings. I'm proud to count you among us, and I now bestow upon you the gift of redemption. With this you will be able to resurrect your fallen companions. Use this new boon wisely.
+You have done well for both the Forsaken as well as the paladins of Bandarion Keep. Any steps we can take to win the hearts and minds of our fellow Forsaken is well worth the effort. Go with the light, <name>.
+
+
+== Trivia ==
+In the Forever beta, Bandarion Keep was refered to as "Tyr's Watch", it has since been changed before the release.
+
+
+== Progression ==
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

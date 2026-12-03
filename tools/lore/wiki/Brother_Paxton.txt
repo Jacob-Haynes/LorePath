@@ -1,0 +1,11 @@
+title: Brother Paxton
+revision: 6943453
+part: story
+url: https://warcraft.wiki.gg/wiki/Brother_Paxton
+
+Brother Paxton is a human quest giver located just northwest of the Northshire Abbey in Elwynn Forest. He is the caretaker of the Northshire library as well as a scribe. He makes ink for his scribing using his own recipe. One ingredient of this recipe is  [Rethban Ore], which he receives from Foreman Oslow in Lakeshire. He once borrowed the book The Stresses of Iron to make a copy of it.
+He is currently keeping the Stormwind Infantry healed as they fight off worgs belonging to the invading Blackrock orcs. The soldiers do not seem very appreciative of his efforts.
+In Classic, he can be found in the library inside the abbey.
+
+ This section concerns content related to Dragonflight.
+When the Northshire Valley was attacked by the forces of Count Clessington, Paxton was seen healing an Injured Commoner near the entrance to the valley.

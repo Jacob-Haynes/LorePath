@@ -1,0 +1,54 @@
+title: A Token of Good Faith
+revision: 6970864
+part: whole
+quest: 95803
+url: https://warcraft.wiki.gg/wiki/A_Token_of_Good_Faith
+
+A Token of Good Faith continues the Forever-exclusive Bandarion Keep storyline for Forsaken paladins, introducing them to Sylvanas Windrunner, the Banshee Queen, leader of the Forsaken. This storyline continues after reaching level 12 with    [12] A Lesson in Divinity from Danitha Morr at the keep.
+
+
+== Objectives ==
+Bring the head of Rudolph Gelhardt to Sylvanas Windrunner in the Undercity.
+
+Rudolph Gelhardt's Head (provided)
+
+
+== Description ==
+Now that we've claimed the head of the tarnished commander, I need you to deliver it to the Undercity. Sylvanas Windrunner mistrusts us greatly, and all but openly disparages us.
+Deliver Rudolph Gelhardt's head to the Dark Lady. Show her that we tend to our own house and are devoted to the prosperity of the forsaken.
+
+
+== Rewards ==
+You will receive:
+
+5
+910 XP
++50 reputation with Undercity
+
+
+== Progress ==
+Why are you addressing me, paladin?
+
+
+== Completion ==
+I don't doubt Danitha's sincerity and desire to earn a place for your kind amongst the Forsaken. However, I suspect that this isn't the last time we'll see one of your brothers and sisters go mad and turn the light against their own people.
+There may come a time when I decide that tolerating your misbegotten order is no longer in the best interests of the Forsaken. I suggest you continue to serve your people diligently.
+We will be watching.
+
+
+== Progression ==
+   [11] A Second Home (optional)
+   [11] Murlocs at the Gates
+   [11] Touring the Grounds
+   [12] The Tarnished,    [11] Making Repairs
+   [12] A Token of Good Faith
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

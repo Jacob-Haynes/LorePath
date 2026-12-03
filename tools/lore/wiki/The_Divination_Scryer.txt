@@ -1,0 +1,71 @@
+title: The Divination Scryer
+revision: 5613984
+part: whole
+quest: 7646
+url: https://warcraft.wiki.gg/wiki/The_Divination_Scryer
+
+The Divination Scryer starts the Scryer segment of the Summoning the Charger quest chain.
+
+
+== Objectives ==
+Bring an Azerothian Diamond and a Pristine Black Diamond to Lord Grayson Shadowbreaker in the Cathedral District of Stormwind.
+
+ [Azerothian Diamond]
+ [Pristine Black Diamond]
+
+
+== Description ==
+We now must assemble a  [Divination Scryer] - this will begin the trial that will allow you to redeem the fallen charger. Your scryer, actually, is almost done. The exorcism censer used in Terrordale is the catalyst for it, and I will fashion a suitable housing for the device.
+The last components needed, though, are two diamonds. They must be as juxtaposed in brilliance as they are in purpose - an Azerothian and a Pristine Black. These two will be the beacon by which the scryer will pierce the shadows!
+
+
+== Rewards ==
+You will receive:
+
+4750 XP
++75 reputation with Stormwind
+
+
+== Progress ==
+You have come so very far, <name>. Your final act of worldly-item sacrifice will be the genesis for one of your greatest accomplishments. I can feel it in the very fiber of my being!
+
+
+== Completion ==
+These are fine specimens, <name> - the final pieces are now in place. At long last, your time has come!
+In the depths of the Great Ossuary of Scholomance are the skeletal remains of many beings. Amongst them is a once-noble charger. The hollowed soul of this charger now serves as the steed for Death Knight Darkreaver. It is he whom you will face, and it is this steed that you will pass judgment upon. Only you, <name>, can redeem its soul and save it from the torment of its servitude.
+
+
+== Notes ==
+Azerothian Diamonds are found by miners from Thorium and Rich Thorium veins in various parts of Azeroth.
+Pristine Black Diamonds are considerably rarer, coming from elite creatures of about level 55 on up.
+
+
+== Progression ==
+  [60] Lord Grayson Shadowbreaker (optional)
+The paladin must complete both the Censer series, and the Barding series, after which he is offered the Scryer quests.  The two series are otherwise independent.
+
+The Censer
+  [60] Emphasis on Sacrifice
+  [60] To Show Due Judgment
+  [60] Exorcising Terrordale
+The Barding
+  [60] The Work of Grimand Elmore
+  [60D] Collection of Goods
+  [60] Grimand's Finest Work
+  [60D] Ancient Equine Spirit
+requiring   [60] Manna-Enriched Horse Feed
+  [60] Blessed Arcanite Barding
+The Scryer (after both Censer and Barding are complete)
+  [60] The Divination Scryer
+  [60D] Judgment and Redemption
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.4.0 (2005-04-19): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

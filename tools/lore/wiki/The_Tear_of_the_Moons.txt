@@ -1,0 +1,54 @@
+title: The Tear of the Moons
+revision: 6971268
+part: whole
+quest: 857
+url: https://warcraft.wiki.gg/wiki/The_Tear_of_the_Moons
+
+== Objectives ==
+Feegly the Exiled wants you to retrieve for him the Tear of the Moons.
+
+ [Tear of the Moons]
+
+
+== Description ==
+The power was mine! In my very hands! And I want it back! Back I say!
+Those dirty excavators uncovered it... so beautiful it was. Deemed the Tear of the Moons, it was the first great discovery we made at Bael Modan.
+It should have been mine! Mine I say!
+General Twinbraid grew jealous of the power it gave me. He locked it away in the Keep. Called it cursed, he did! The fool!
+Others wanted it and they had to be stopped! That bastard Twinbraid drove me off.
+Now I want it back. Back I say!
+
+
+== Rewards ==
+You will receive:
+
+25
+2450 XP (or 15 at max level)
+
+
+== Progress ==
+Where is the Tear of the Moons? I need it now! Need I say! 
+
+
+== Completion ==
+At last, the power is mine again! Mine I say! 
+
+
+== Notes ==
+Upon completion
+Feegly gleefully takes the Tear.
+Feegly the Exiled says: The power of the Tear of the Moons is mine! Mine I say!
+Feegly the Exiled begins to rub the Tear of the Moons
+Feegly the Exiled says: Power! Glorious power!
+Feegly the Exiled begins to make strange grunting noises. The Tear of the Moons drops to the ground and shatters.
+Feegly then turns into a trogg and dies shortly after.
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

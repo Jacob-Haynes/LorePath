@@ -1,0 +1,6 @@
+title: Rabine Saturna
+revision: 6350578
+part: story
+url: https://warcraft.wiki.gg/wiki/Rabine_Saturna
+
+Rabine Saturna is a night elf quest giver located in Nighthaven in Moonglade. He is Keeper Remulos' majordomo in Moonglade.

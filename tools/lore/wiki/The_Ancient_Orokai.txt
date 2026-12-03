@@ -1,0 +1,50 @@
+title: The Ancient, Orokai
+revision: 6989377
+part: whole
+quest: 96209
+url: https://warcraft.wiki.gg/wiki/The_Ancient%2C_Orokai
+
+== Objectives ==
+Seek out Orokai in Moonglade.
+
+
+== Description ==
+The ancient, Orokai, stands vigil just outside of town. Take this to him. The ancients are wondrous and wise. Provided this branch has not been separated from its parent tree for too long, he will be able to "speak" with it to learn what tales it has to tell.
+You can find Orokai to the southwest of the town, not too far away.
+
+
+== Rewards ==
+You will receive:
+
+620 XP
+
+
+== Completion ==
+What is this, little mortal? A branch? How curious...
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

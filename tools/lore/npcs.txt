@@ -3592,3 +3592,845 @@ source: Blackmaw Hold (instance) @ 6996543
 source: Blackmaw Hold @ 6984596
 
 The Unbound Spirit is found in Blackmaw Hold, the village of the Blackmaw furbolgs in the northern mountains of Azshara and the tribe's capital since before the War of the Ancients, whose people are hostile to outsiders.
+
+== 2993 Baine Bloodhoof
+source: Baine Bloodhoof @ 6972032
+
+Baine Bloodhoof is the son of Cairne Bloodhoof, High Chieftain of the tauren, and watches over Bloodhoof Village in his father's name.
+
+Born to Cairne and Tamaala, he grew up with no home but his wandering people. After the Third War, as the tauren settled in Mulgore, centaurs under Khiragg kidnapped him, and Cairne sank into despair until Rexxar found their camp and brought Baine home. He has been his father's adviser ever since, and as Cairne grows older Baine takes up more of the tauren's leadership each year, leading the tribes whenever the High Chieftain is away. From Bloodhoof Village he is looking into the Venture Company's work to the east and the Palemane gnolls to the west, and he fears for the spirits of the earth, wounded by the explosives of the dwarven miners at Bael'dun.
+
+after 99082 The High Chieftain
+source: The High Chieftain (Forever) @ 6998128
+source: Drive Them Out @ 6998127
+
+A raiding party of Galak centaur rode into Mulgore, and was cut down at its camp before it could reach Bloodhoof Village or send to the Barrens for help; Baine kept the head of its leader, Herak the Pillager, as a warning to any others. He sent word to his father in Thunder Bluff, and Cairne, who had driven the centaur from these plains beside the young Warchief Thrall, was outraged that they dared show themselves there again, and hoped the defeat would remind them what awaits them if they return.
+
+== 7564 Marin Noggenfogger
+title: Baron of Gadgetzan
+source: Marin Noggenfogger @ 6954035
+
+Marin Noggenfogger is the goblin baron of Gadgetzan, an eccentric schemer with a head full of money-making ideas.
+
+He grew up in Undermine, studied at its Commerce College, and joined the Steamwheedle Cartel around the same time as his old friend Gazlowe; the two left Undermine together and went their own ways in Kalimdor. He climbed the cartel's ranks by greasing palms and selling elixirs. His latest notion comes from tales of the Thistleshrub Dew Collectors southwest of the city, which store water in glands he believes could make a thirst-quenching brew. The chef Sprinkle, an old friend who has helped him before, thinks him eccentric.
+
+after 2662 Noggenfogger Elixir
+source: Noggenfogger Elixir (quest) @ 6176896
+source: Marin Noggenfogger @ 6954035
+
+The first brew from the dew gland was so foul that Marin spat it out, so he turned to Sprinkle. Her secret was the Violet Tragan, a mushroom that grows only under the waters of Valorwind Lake in the Hinterlands, and with the violet powder she made from it, Marin spilled a little and perfected his Noggenfogger Elixir. He is sure it will make him millions, and laughs off Sprinkle's message that he owes her a favour.
+
+== 3432 Mankrik
+source: Mankrik @ 6985314
+
+Mankrik is an orc warrior who keeps watch at the Crossroads, searching the horizon for quilboar and for any sign of his lost wife.
+
+He and his wife Olgra were fighting quilboar at a small tauren camp when overwhelming numbers drove them apart. He saw her surrounded, turned on her attackers in a rage, and was brought down. A tauren druid found him fallen on the Gold Road and tended his wounds, but he does not know whether Olgra still lives. Every day he waits at the Crossroads, hungry for quilboar blood, and Thork refuses to help him, saying his rage clouds his judgement.
+
+== 8379 Archmage Xylem
+source: Archmage Xylem @ 6873370
+
+Archmage Xylem is a powerful human archmage who lives in a tower high in the mountains of northern Azshara, reached only by his apprentices' magic.
+
+In the Third War he fought with the human forces in the Stonetalon Mountains, where the Warsong clan under Grom Hellscream attacked his base. Long ago the green drake Morphaz ambushed him and swallowed one of his apprentices whole, and with the apprentice an arcane shard of enormous power; Xylem has sworn to hunt the drake down and recover the shard from its stomach. Jediga calls him very dangerous, and odd even for a human.
+
+== 14627 Hansel Heavyhands
+source: Hansel Heavyhands @ 6577946
+
+Hansel Heavyhands is a Dark Iron dwarf of the Thorium Brotherhood in the Searing Gorge, almost as bulky as an orc.
+
+Taskmaster Scrange and Master Smith Burninate have given him jobs to do around the gorge, from the incendosaurs in the Cauldron to the great lava spiders, but his sore feet, and a cold he blames on the frigid climate, keep him from doing them himself.
+
+== 8115 Witch Doctor Uzer'i
+source: Witch Doctor Uzer'i @ 6986981
+
+Witch Doctor Uzer'i is a jungle troll of Camp Mojache in Feralas, working on a way to tap the power of muisek, the spirits of creatures.
+
+The night elves have long drawn on the powers of the creatures of the land, he says, and it is time the Horde had them too. He knows a great deal about the spirits of Azeroth, and has heard tales of the Sunken Temple.
+
+== 469 Lieutenant Doren
+source: Lieutenant Doren @ 6468705
+
+Lieutenant Doren is a human officer who leads the Rebel Camp in northern Stranglethorn Vale, against the commander he once served.
+
+He and his men came into Stranglethorn on an expedition under Colonel Kurzen, until the colonel and his closest followers sank into madness. Doren and a few others rebelled and made camp to the north, meaning to learn what drove Kurzen mad and to stop him. As the camp's highest-ranking officer he trades for supplies with Krazek in Booty Bay, and he wants to know who betrayed Private Thorsen while Thorsen was spying in Kurzen's Compound, suspecting Bookie Herod.
+
+after 202 Colonel Kurzen
+source: Colonel Kurzen (quest) @ 5749290
+
+Colonel Kurzen and his leaders were defeated in the Stockpile, the cave from which he commanded his men, and his head was brought to the Rebel Camp. Doren could hardly believe the reports: the jungle holds menaces of every kind, he said, but none with Kurzen's cruel intellect, and his rebels could breathe easier now that the colonel was gone.
+
+== 3387 Jorn Skyseer
+source: Jorn Skyseer @ 6911273
+
+Jorn Skyseer is a tauren hunter at Camp Taurajo, a guide and mentor to the young Horde adventurers who train in the wilds of the Barrens.
+
+== 4488 Parqual Fintallas
+source: Parqual Fintallas @ 6899076
+
+Parqual Fintallas is one of the Forsaken of the Undercity's Apothecarium, in life a great historian who knew all there was to know about Lordaeron.
+
+Before the plague took him, he lived in modest rooms in Lordaeron's capital with his wife Mina and their daughter Philia, so lost in his tomes that Mina would send the girl to fetch him for supper; as Philia grew she helped him in the library. Since rising he does not know what became of them, though he believes his daughter still lives. The Forsaken are strongly discouraged from returning to their old lives, and when he tried to smuggle books from his old lodgings he was caught and his tomes were taken.
+
+== 10840 Argent Officer Pureheart
+source: Argent Officer Pureheart @ 6572998
+
+Argent Officer Pureheart is a human officer of the Argent Dawn at Chillwind Camp in the Western Plaguelands, where she gathers the scourgestones of the undead.
+
+After the Third War she was present when the death of Highlord Alexandros Mograine came to light. As the surviving Silver Hand of Lordaeron grew fanatical and remade itself as the Scarlet Crusade, she was among those, with Lord Maxwell Tyrosus, who believed their comrades had lost their noble purpose and left to found the Argent Dawn. She sends her subordinate Gregor Greystone to Everlook to speak for the Argent Dawn to the Steamwheedle Cartel.
+
+== 239 Grimbooze Thunderbrew
+source: Grimbooze Thunderbrew @ 6883314
+
+Grimbooze Thunderbrew is a jovial dwarven brewer in the Dagger Hills of Westfall, who likes to give his clues in rhyme.
+
+== 7771 Marvon Rivetseeker
+source: Marvon Rivetseeker @ 6946979
+
+Marvon Rivetseeker is a goblin scientist and treasure hunter camped at the Broken Pillar in Tanaris, who has studied many ancient places of the world.
+
+He left his workshop in Ratchet in his assistant's hands to set off on an expedition into Tanaris, heading south from Gadgetzan. He is friends with Larion and Fronkle, and is keen to study the Gahz'ridian ornaments of the desert's trolls. He once went into the Sunken Temple and barely found his way out again.
+
+after 3447 Secret of the Circle
+source: Secret of the Circle @ 6568869
+
+Marvon's clouded memories of the lights he lit from the Sunken Temple's main altar led to the secret of its circle of serpent statues. Woken in the right order, they raised a guarded altar from the water below, and behind the glittering eye of an idol lay a hidden treasure of the Atal'ai.
+
+== 823 Deputy Willem
+source: Deputy Willem @ 6989588
+
+Deputy Willem is a soldier of the Stormwind Army who oversees the defence of Northshire Valley, reporting to Marshal McBride.
+
+He stands before the abbey's garrison, and his chief concern is the Defias Brotherhood, which has become a real menace to the valley.
+
+== 11056 Alchemist Arbington
+source: Alchemist Arbington @ 6678958
+
+Alchemist Arbington is a human alchemist at Chillwind Camp in the Western Plaguelands, who has spent a good part of his life studying Scholomance.
+
+== 16012 Mokvar
+source: Mokvar @ 6701455
+
+Mokvar is an orc of Grommash Hold in Orgrimmar, once a member of the Veiled Blade mercenary company.
+
+He is one of its two surviving members; the other is Deliana.
+
+== 11053 High Priestess MacDonnell
+source: High Priestess MacDonnell @ 6572997
+
+High Priestess MacDonnell is Commander Ashlam Valorfist's second-in-command at Chillwind Camp in the Western Plaguelands.
+
+She has been put in charge of countering the plague cauldrons the Scourge has set across the Plaguelands.
+
+== 1435 Zardeth of the Black Claw
+source: Zardeth of the Black Claw @ 6687486
+
+Zardeth of the Black Claw is a human warlock of the Slaughtered Lamb, the warlocks' den beneath Stormwind's Mage Quarter.
+
+Lord Baurles K. Wishock has learned of the warlocks' establishment and is lobbying for a full investigation of them. Knowing that Wishock is fond of liquor, Zardeth has a plan to keep him preoccupied.
+
+after 336 A Noble Brew
+source: A Noble Brew (2) @ 6029928
+source: Zardeth of the Black Claw @ 6687486
+
+From a Tear of Tilloa picked in Stalvan's garden outside Darkshire and a Musquash Root from beneath the Stonewrought Dam, Zardeth brewed a special Black Claw Stout. The hypocrite Wishock, who spent his days trying to close the warlocks' tavern and his nights drinking upstairs on a bill he never paid, took it gladly in the Hall of Petitioners. It packed quite a punch: he grew dizzy and hot, and died where he stood.
+
+== 4198 Braelyn Firehand
+source: Braelyn Firehand @ 6572464
+
+Braelyn Firehand is a blood elf at Sun Rock Retreat in the Stonetalon Mountains, and why the Horde tolerates her there is something of a mystery.
+
+She wants the flow of magic in the mountains restored, and blames the night elf druids and the sons of Cenarius at Stonetalon Peak, who she believes have stopped it.
+
+after 1088 Ordanus
+source: Ordanus (quest) @ 5757524
+source: Braelyn Firehand @ 6572464
+
+The druids had spirited the Keeper Ordanus, one of the eldest sons of Cenarius, away from Stonetalon Peak, but Braelyn's magic found him atop a great tree at Raynewood Retreat in Ashenvale, and his head was brought to her. She had known him long ago, she said, and he had held himself above even the Highborne. She let slip that a master had sent her to the peak, which she called an ancient temple of Azshara; she works for the Shadow Council at Jaedenar.
+
+== 3139 Gar'Thok
+source: Gar'Thok @ 6941363
+
+Gar'Thok is an orc of Razor Hill in Durotar, who teaches young members of the Horde to deal with Durotar's troubles.
+
+He guarded the orc base in the Battle of Mount Hyjal, and when Thrall founded Durotar he was stationed at an outpost as Nazgrel's lieutenant. There he told Rexxar of the quilboar troubling it, and when Rexxar left to warn Thrall of the humans gathering on Durotar's shores, Gar'Thok stayed behind and lived through the Kul Tiran sailors' attack that slaughtered his men. He has stayed in Razor Hill since, where the remnants of the Kul Tiran force are still among his concerns.
+
+== 4944 Captain Garran Vimes
+source: Captain Garran Vimes @ 6901912
+
+Captain Garran Vimes is a human officer of Foothold Citadel on Theramore Isle, investigating the burning of the Shady Rest Inn.
+
+He knows the orcish tongue better than most.
+
+== 3663 Delgren the Purifier
+source: Delgren the Purifier @ 6582052
+
+Delgren the Purifier is a human paladin of the Argent Dawn at Maestra's Post in Ashenvale, fighting the Cult of the Dark Strand.
+
+With Balthule Shadowstrike and Feero Ironhand he came to Ashenvale in a company of Argent Dawn paladins, to help the night elves purge their lands of demons and undead. Much to his superiors' disdain, he has learned Orcish.
+
+== 3391 Gazlowe
+source: Gazlowe @ 6943372
+
+Gazlowe is a goblin engineer of the Steamwheedle Cartel, and the founder and boss of Ratchet, the neutral port on the coast of the Barrens.
+
+He grew up in Undermine and hated it, and left with his old friend Marin Noggenfogger, swearing never to go back. After the Third War, Thrall hired him as Durotar's chief engineer to find water for Orgrimmar; when his diggers broke into a kobold den, Rexxar guarded the sappers who sealed the breaches. Well paid for the city's building, he founded Ratchet at the mouth of the Southfury River. He takes Alliance gold as readily as anyone's while staying close to the Horde, and treats his crews well, so they are the best goblin crews there are. Now the Southsea Freebooters have settled on the Merchant Coast and are preying on Ratchet's trade.
+
+== 11406 High Priest Rohan
+source: High Priest Rohan @ 6887994
+
+High Priest Rohan is a dwarf, the highest-ranking member of the Church of the Holy Light in Ironforge, who trains priests in the Hall of Mysteries.
+
+He paces the hall teaching young priests of many races, and once he has taught them all he knows, he sends them on to High Priestess Laurena in Stormwind or to the Temple of the Moon in Darnassus to prove themselves. He keeps an exorcism censer he has used in exorcisms of his own, and sends his priests wherever there are people in need, as far as the Cenarion Circle's camps in Azshara.
+
+== 376 High Priestess Laurena
+source: High Priestess Laurena @ 6943477
+
+High Priestess Laurena is a human priestess of high rank in the Church of the Holy Light, who trains priests behind the altar of Stormwind's Cathedral of Light.
+
+She first came to Stormwind as a refugee, when the Scourge destroyed Lordaeron, and her whole family was lucky enough to escape with her. Now she takes on promising priests whose devotion has caught their elders' eye, teaching them to shield themselves and their companions against those who wield the arcane, and sends them on to other masters once she has nothing more to teach.
+
+== 4606 Aelthalyste
+source: Aelthalyste @ 6907379
+
+Aelthalyste is a banshee, a head priestess of the Cult of Forgotten Shadows, who trains priests in the War Quarter of the Undercity.
+
+She has asked all the cult's priests to send their younger members back to her for more training. Troll students she sends home to Ur'kyo of the Darkspear tribe, who takes it as a mark of great respect.
+
+== 7406 Oglethorpe Obnoticus
+alias: Oglethorpe
+source: Oglethorpe Obnoticus @ 6945429
+
+Oglethorpe Obnoticus is a gnome engineer in Booty Bay, a master of gnomish engineering and the inventor of the OOX mechanical chickens.
+
+He has nothing to say to anyone who speaks for Gnomeregan, whose rulers, he says, cast him out as an intellectual threat and so lost one of the greatest gnome engineers alive; he has a particular dislike for Tinkmaster Overspark. In truth, he once built an unbeatable robot for a friendly contest of inventors, and Sicco Thermaplugg stole its blueprints, built the Crowd Pummeler 9-60 from them and set it loose in Gnomeregan. The gnomes' ruling council blamed Oglethorpe and banished him.
+
+== 7572 Fallen Hero of the Horde
+source: Fallen Hero of the Horde @ 6945417
+
+The Fallen Hero of the Horde is the ghost of an orc who stands beside the road south out of the Swamp of Sorrows, warning travellers of the Blasted Lands beyond.
+
+Those lands consumed him and the soldiers he led, and he lingers at their border.
+
+after 2801 A Tale of Sorrow
+source: A Tale of Sorrow @ 5620181
+
+The Fallen Hero told how he failed in his darkest hour: he fled as his soldiers were overwhelmed, and when he went back to rescue them he was captured and tortured to death beside his lieutenant, Kirith. Lord Razelikh, the demon overlord of the Blasted Lands, had torn out his men's souls, keeping nine for himself, bound by stones near the Dark Portal, and giving the rest to Archmage Allistarj and Lady Sevine of the Shadowsworn and to Grol the Destroyer of the Dreadmaul ogres. Soulless, they cannot be killed, but Kirith had found their weakness: beaten to the edge of breaking, they leave their stones of binding open to attack, and the hero called for all eighteen stones to be shattered.
+
+after 3628 You Are Rakh'likh, Demon
+source: You Are Rakh'likh, Demon (Classic) @ 6948396
+
+Razelikh the Defiler, the demonic overlord of the Blasted Lands, was called forth at his altar atop the highest mountain there and slain. His severed horn went to the Fallen Hero as a symbol of hope, proof that heroes still exist in a war-torn world, and the ward used to summon him was given up to be destroyed, so that it could never fall into the wrong hands.
+
+== 7854 Jangdor Swiftstrider
+source: Jangdor Swiftstrider @ 6822951
+
+Jangdor Swiftstrider is a tauren leatherworker at Camp Mojache in Feralas, and one of the finest students of Una of Thunder Bluff.
+
+Una first taught him the craft, and he has grown into a dedicated worker who takes pride in his leather. He has gathered hard-won lore about the wildvine and its properties, and takes on Horde leatherworkers as apprentices to teach them to make wild leather armour. Always looking for finer materials, he has lately set his sights on the hides of the yetis of Feralas.
+
+== 3616 Onu
+source: Onu @ 6943471
+
+Onu is an Ancient of Lore of the Circle of Ancients, patient and wise, who dwells in the Grove of the Ancients in Darkshore.
+
+He waits for word from Fandral Staghelm on the goings-on in Teldrassil, though he finds the archdruid always in a hurry, unlike Malfurion Stormrage. Troubled by the naga and the Twilight's Hammer on the coast, he relies on young Alliance adventurers, speaking to them through a special bowl, and wants old relics from the Ruins of Mathystra studied to learn what the cult intends.
+
+== 9087 Bashana Runetotem
+source: Bashana Runetotem @ 6941671
+
+Bashana Runetotem is a tauren of the Cenarion Circle on the Elder Rise in Thunder Bluff, and the daughter of Hamuul Runetotem.
+
+Like her father, she serves the Circle, and she helps with its morrowgrain research, giving Tharlendris seeds to those willing to grow samples in soil from Un'Goro Crater. She can also tell travellers about the Argent Dawn.
+
+== 2263 Marshal Redpath
+alias: Marcus Redpath
+source: Marshal Redpath @ 6709177
+
+Marshal Marcus Redpath is the marshal of Southshore, the human town he has served since before the Second War.
+
+As Southshore's headman in those days, he greeted Anduin Lothar, Khadgar and the refugees of Stormwind when they reached Lordaeron, and sent his fastest rider, Willem, to tell King Terenas Menethil II of their arrival. Now he is eager to rid the region of its threats: the murlocs, the Crushridge ogres and the naga.
+
+== 4722 Rau Cliffrunner
+source: Rau Cliffrunner @ 6824220
+
+Rau Cliffrunner is a tauren at Freewind Post in Thousand Needles, working with his associate Zangen Stonehoof of Thunder Bluff.
+
+The Galak centaur of the Needles guard an artifact from the time of the centaurs' creation, kept within an eternal flame, and Rau wants it. He has asked for water from one of the night elves' moonwells, to break through the flame's protection.
+
+after 1197 The Sacred Flame
+source: The Sacred Flame (3) @ 6063127
+
+The moonwell water doused the flame in Splithoof Hold just long enough for the Cloven Hoof to be taken from the Galak. Rau sensed a strange energy coming from it, and set to deciphering its mysteries, sure that it would tell him surprising things about the centaur.
+
+== 5694 High Sorcerer Andromath
+alias: Andromath
+source: High Sorcerer Andromath @ 6943578
+
+High Sorcerer Andromath is a human mage of the Wizard's Sanctum in Stormwind's Mage Quarter, one of the finest sorcerers not locked away in Dalaran.
+
+From the top of the sanctum he calls on the city's promising mages for help, and he sends adventurers to Watchmaster Sorigal in Darkshire to help carry supplies through hostile land to Nethergarde Keep, where mages are studying the Dark Portal.
+
+== 6179 Tiza Battleforge
+source: Tiza Battleforge @ 6777264
+
+Tiza Battleforge is a dwarf of the Knights of the Silver Hand, among the most respected paladins in Ironforge, who trains young paladins in the Hall of Mysteries.
+
+She sets aspiring paladins on the path of virtue, often through deeds of charity and penance, as they devote themselves to the Light and learn to defend Azeroth from the Scourge and other threats.
+
+== 10838 Commander Ashlam Valorfist
+alias: Ashlam Valorfist
+source: Commander Ashlam Valorfist @ 6574203
+
+Commander Ashlam Valorfist is a human officer who leads Chillwind Camp in the Western Plaguelands.
+
+The Kingdom of Stormwind sent him to fight the Scourge in Andorhal and the lands around it, with High Priestess MacDonnell as his second-in-command.
+
+== 2104 Captain Stoutfist
+source: Captain Stoutfist @ 6943540
+
+Captain Stoutfist is a dwarf who commands the defences of Menethil Harbor in the Wetlands.
+
+The Dragonmaw orcs under Nek'rosh Skullcrusher have pushed into Dun Algaz and threaten to cut the harbor off from Loch Modan. Stoutfist has called for more soldiers, and Valstag Ironjaw sends him what willing adventurers he can.
+
+== 1719 Warden Thelwater
+source: Warden Thelwater @ 6705781
+
+Warden Thelwater is the human warden of the Stormwind Stockade, the high-security prison hidden beneath the canal district of Stormwind City.
+
+The Stockade holds petty crooks, political insurgents, murderers and some of the most dangerous criminals in the land. When the Defias prisoners began breaking out, the riot caught him unprepared; he held his ground, and is calling for brave adventurers to go into the prison.
+
+== 951 Brother Paxton
+source: Brother Paxton @ 6943453
+
+Brother Paxton is a human of Northshire Abbey in Elwynn Forest, the caretaker of its library and a scribe.
+
+He mixes the ink for his scribing to his own recipe, which calls for Rethban Ore that he gets from Foreman Oslow in Lakeshire, and he once borrowed the book The Stresses of Iron to make a copy of it.
+
+== 2080 Denalan
+source: Denalan @ 6597933
+
+Denalan is a famed night elf herbalist who keeps a small tent and a row of plants on the eastern shore of Lake Al'Ameth in Teldrassil.
+
+He is working to cure the new World Tree of its corruption and to deal with the raging timberlings, and has enchanted special soil to purge the taint.
+
+== 14470 Impsy
+source: Impsy @ 6579676
+
+Impsy is a fel imp in Felwood, near the Emerald Sanctuary, and the minion of the warlock Niby the Almighty.
+
+He holds his master in low esteem, calling him an idiot and daft, and is jealous that Niby, as a warlock, can summon a minion of his own. As consolation, Impsy wants a pet too, even if only a stuffed toy.
+
+== 3650 Asterion
+source: Asterion @ 6190360
+
+Asterion is the spirit of a Highborne mage who lingers at a shrine in the ruins of Bashal'Aran in Darkshore.
+
+Ameth'Aran and Bashal'Aran were the foremost towns on the lakeshore, built with Queen Azshara's touch for her Highborne and governed by Athrikus Narassin. Asterion was his second, as known for his physical prowess as for his arcane skill, and lived in Bashal'Aran while seeing to the needs of its twin. Now satyrs and grells overrun the ruins, feeding on their magic, but they never go near the shrine where he stays.
+
+after 957 Bashal'Aran
+source: Bashal'Aran (4) @ 6853708
+
+The seal that bound Asterion was destroyed in the ancient flame of Ameth'Aran, and he was free for the first time since the Well of Eternity stood. It had been made by his former master, Athrikus, and Asterion sensed that his jailer still lives; his long despair began to give way to thoughts of vengeance.
+
+== 786 Grelin Whitebeard
+source: Grelin Whitebeard @ 6989605
+
+Grelin Whitebeard is a dwarf sent by the Senate of Ironforge to deal with the Frostmane trolls of Coldridge Valley, where he keeps a camp with his apprentice.
+
+With the Senate's hands full with the troggs, Grelin and his brother Senir were sent to handle the trolls alone, and a letter signed by the king himself has ordered him to find a quick solution. Trolls from the caves in the south of the valley have been raiding beyond them, so Grelin is turning to local recruits, trusting them more than his absent-minded apprentice. He is a good friend of Jona Ironstock.
+
+== 5636 Gryphon Master Talonaxe
+alias: Talonaxe
+source: Gryphon Master Talonaxe @ 6580152
+
+Gryphon Master Talonaxe is a dwarf at Aerie Peak in the Hinterlands, master of its gryphons.
+
+His father worked on the Explorers' League excavation that discovered Uldaman.
+
+after 2994 Saving Sharpbeak
+source: Saving Sharpbeak @ 5622407
+
+Sharpbeak was freed from his cage atop Jintha'Alor, the key taken from the Vilebranch priestess Hexx, and flew home to Aerie Peak with his parents, Swiftwind and Keenclaw, who fussed over him like new parents. The sight brought a mist to the old gryphon master's eyes, and he promised that Aerie Peak's gryphons and riders would long sing of the rescue.
+
+== 5398 Warug
+source: Warug @ 6236211
+
+Warug is a centaur leader of the Magram clan in Desolace, who speaks for his clan in its dealings with the Horde and the Alliance.
+
+His mind is mostly on the Magram's struggle for supremacy over the other centaur clans, and he looks to outsiders for help against them. He also has a soft spot for gadgets, and finds target dummies and other gnomish inventions strange and entertaining.
+
+== 12736 Je'neu Sancrea
+source: Je'neu Sancrea @ 6899434
+
+Je'neu Sancrea is a jungle troll of the Earthen Ring, stationed at Zoram'gar Outpost on the coast of Ashenvale.
+
+== 3429 Thork
+source: Thork @ 6941465
+
+Thork is an orc who leads the defences of the Crossroads in the Barrens.
+
+When Mankrik came to him asking for help, Thork turned him down.
+
+== 715 Hemet Nesingwary
+source: Hemet Nesingwary @ 6988247
+
+Hemet Nesingwary is a dwarven big-game hunter, held by many to be the greatest on Azeroth, and the author of The Green Hills of Stranglethorn.
+
+He fought in many battles in Lordaeron, and his servant Barnil Stonepot calls him a war hero of the Alliance. He has hunted in Desolace beside his tauren friend Roon Wildmane and ordered ammunition from Kravel Koalbeard at the Shimmering Flats. He learned the meaning of an honourable kill in Winterspring, where he hunted down a band of poachers to save three orphaned nightsaber cubs. Now he camps at Nesingwary's Expedition in Stranglethorn Vale among his fellow hunters and their trophies, teaching young adventurers to stalk the local game.
+
+== 16013 Deliana
+source: Deliana @ 6577657
+
+Deliana is a human mercenary of the Veiled Blade company, waiting in Ironforge's Great Forge for an audience with King Magni Bronzebeard.
+
+The Veiled Blade was hired to steal Lord Valthalak's spellbook, and everyone who took part has since died or vanished. Deliana fled to the dwarven city, and she is looking for someone willing to gather frostsaber and bear blood in Winterspring for her, without yet saying what it is for.
+
+== 10929 Haleh
+title: Matron Protectorate of Mazthoril
+source: Haleh @ 6742743
+source: Drakefire Amulet (quest) @ 6991524
+
+Haleh is a blue dragon, the Matron Protectorate of Mazthoril, her flight's lair in the cold of Winterspring.
+
+Studious and proud, she pores over every text and scrap of knowledge she finds, and she is more careful with magic than most. The Dragon Aspects insist that the flights keep out of mortal affairs, but word of the horrors done to her kind in Blackrock Spire has moved her to defy them, and she wants Nefarian and his chromatic dragonflight destroyed.
+
+after 6502 Drakefire Amulet
+source: Drakefire Amulet (quest) @ 6991524
+source: Haleh @ 6742743
+
+The Dragon's Eye was shattered in the fight that unmasked Onyxia, and on its own it was useless. With the blood of General Drakkisath, Haleh enchanted the broken scale into the Drakefire Amulet, and while its bearer holds it, the wards around Onyxia's lair in Dustwallow Marsh can no longer bar the way.
+
+== 1646 Baros Alexston
+title: City Architect of Stormwind
+source: Baros Alexston @ 6992270
+
+Baros Alexston is Stormwind's chief architect, working from the City Hall in Cathedral Square.
+
+He grew up on the Alexston Farmstead in Westfall, a home since burned and taken over by thieves; his father could not save everything and hid much of it on the farm. Baros joined the Stonemasons' Guild and worked beside Edwin VanCleef for years rebuilding Stormwind after the First War. When the House of Nobles refused to pay the masons and disbanded the guild, VanCleef led them out of the city in revolt, and Baros, who had his own differences with the guild, took the post of city architect instead, making an enemy of his old friend. Master Mathias Shaw owes him a favour, though no one says why.
+
+after 396 An Audience with the King
+source: An Audience with the King @ 6851264
+
+Baros's report on the Defias Brotherhood was carried to Stormwind Keep with an account of all that had been found. The throne commended the service done for the kingdom, for had VanCleef's schemes succeeded, Stormwind would have suffered greatly.
+
+== 16033 Bodley
+source: Bodley @ 6348332
+source: Deliana @ 6577657
+
+Bodley is the ghost of a gnome mercenary, haunting a balcony of Blackrock Spire where nobody can see him without special help.
+
+He belonged to the Veiled Blade, the same mercenary company as Anthion Harmon, Falrin Treeshaper and Theldren, and died in Blackrock Spire, where his spirit has been stuck ever since. Only an Extra-Dimensional Ghost Revealer lets the living see him.
+
+after 8995 Mea Culpa, Lord Valthalak
+source: Mea Culpa, Lord Valthalak @ 6682699
+
+With his amulet made whole, Lord Valthalak was summoned back into flesh in his old chamber in upper Blackrock Spire and slain a second time. His reunited spirit took back the amulet the Veiled Blade had stolen from him, sparing its bearer only because they had not been among the thieves.
+
+== 1231 Grif Wildheart
+source: Grif Wildheart @ 6582056
+
+Grif Wildheart is a dwarf hunter of the Unseen Path who trains young hunters at Kharanos in Dun Morogh.
+
+He once roamed the wilds with his companions Theodore and Huey, and he seems to know the gnome Mimiron. The guards say he spends a bit too much time with animals, but none doubt that he knows the hunter's path, and he teaches new hunters the art of taming beasts.
+
+== 14753 Illiyana Moonblaze
+source: Illiyana Moonblaze @ 6957176
+
+Illiyana Moonblaze is a roguish night elf officer at Silverwing Grove in Ashenvale, and no Sentinel.
+
+She comes from a group most Sentinels do not much like, and her dark corseted garb, twin longswords and manner recall a wild pirate. Her rank is official, but her real worth lies in her unofficial work: a seasoned tracker, she does what is called scouting only for want of a better word.
+
+== 6171 Duthorian Rall
+source: Duthorian Rall @ 6792449
+
+Duthorian Rall is a human paladin and Knight of the Silver Hand in Stormwind's Cathedral of Light, one of the most influential paladins of the Alliance.
+
+He sets young paladins on the path of virtue, testing those sent to him by Brother Wilhelm and Brandur Ironhammer through acts of charity, penance and valour, and teaching them to devote themselves to the Light and defend Azeroth from the Scourge and other threats.
+
+== 4630 Pozzik
+source: Pozzik @ 6704939
+
+Pozzik is a goblin tinker of the Mechanical Engineers' Guild of Azeroth and a rocket car enthusiast at the Mirage Raceway in Thousand Needles.
+
+Once one of the most respected tinkerers in Undermine, he retired to Thousand Needles, where he built the raceway with his long-standing rival Fizzle Brassbolts so that each could prove his own race's engineering the better. Both built rocket cars and hired teams to drive them, and Pozzik developed his team's two-engine racers.
+
+== 6122 Gakin the Darkbinder
+source: Gakin the Darkbinder @ 6899152
+
+Gakin the Darkbinder is a human warlock of the Slaughtered Lamb, in Stormwind's Mage Quarter.
+
+His student Surena Caledon has stolen a bloodstone choker from him.
+
+== 11801 Rabine Saturna
+source: Rabine Saturna @ 6350578
+
+Rabine Saturna is a night elf of Nighthaven in Moonglade, majordomo to Keeper Remulos.
+
+== 11286 Magistrate Marduke
+source: Magistrate Marduke @ 6667769
+source: The Lich, Ras Frostwhisper (Classic) @ 6739599
+
+Magistrate Marduke is the ghost of a leading citizen of Caer Darrow, lingering by the entrance to the Scholomance and invisible to most of the living.
+
+When the evil of the Scholomance consumed his town, most of its slain folk were left as mindless ghosts going through the motions of their old lives. Marduke, though dead too, remembers everything that happened, and he seeks the destruction of Ras Frostwhisper, master of the dark school.
+
+after 5466 The Lich, Ras Frostwhisper
+source: The Lich, Ras Frostwhisper (Classic) @ 6739599
+
+In his lair in the Scholomance, Ras Frostwhisper was forced back into mortal form by the Soulbound Keepsake and then struck down, and his human head was brought to Marduke. The ten thousand restless souls of Caer Darrow cried out together, and the Scourge and its masters were dealt a mortal blow.
+
+== 10537 Cliffwatcher Longhorn
+source: Cliffwatcher Longhorn @ 6824246
+
+Cliffwatcher Longhorn is a tauren of Freewind Post in Thousand Needles, and by his manner and gear the one in charge there.
+
+Reports of growing hostility from the Galak centaurs keep reaching him, and he means to punish them for it. His brother Nataka Longhorn lives in Desolace, though Cliffwatcher has not written to him in a year.
+
+== 6176 Bath'rah the Windwatcher
+source: Bath'rah the Windwatcher @ 6938285
+source: Whirlwind Weapon @ 6930908
+
+Bath'rah the Windwatcher is a jungle troll shaman and weaponcrafter, living as a hermit in the ruins of Chillwind Point in the Alterac Mountains.
+
+A great elemental of the winds, Cyclonian, dwells in the ruins, and Bath'rah longs to forge a mighty weapon around its heart. He has waited for a champion able to defeat it.
+
+after 1792 Whirlwind Weapon
+source: Whirlwind Weapon @ 6930908
+
+Cyclonian was defeated and its whirlwind heart brought to Bath'rah at last. He set it within a weapon of the champion's choosing, and the power of Cyclonian now lives in its blade.
+
+== 7363 Kum'isha the Collector
+source: Kum'isha the Collector @ 6947391
+
+Kum'isha the Collector is a Lost One near the Rise of the Defiler in the Blasted Lands, searching for draenethyst crystals.
+
+He believes greed is behind all the evil in the world, and that every race reeks of it. He hopes the crystals will let him return to his old home beyond the Dark Portal.
+
+== 3894 Pelturas Whitemoon
+source: Pelturas Whitemoon @ 6579673
+source: Fallen Sky Lake (quest) @ 6418417
+
+Pelturas Whitemoon is a night elf of Astranaar in Ashenvale, father of the young Relara.
+
+He and his daughter used to gather moonstones at Fallen Sky Lake, until the Shadethicket bog beasts came. Now Relara has fallen gravely ill, and with Orendil Broadleaf's advice he is searching for a cure.
+
+after 1035 Fallen Sky Lake
+source: Fallen Sky Lake (quest) @ 6418417
+source: Pelturas Whitemoon @ 6579673
+
+Elune's Tear and a poultice of stardust slowed Relara's sickness and broke her fever, but left her too weak to recover. The Shadethicket Oracle hoarded the lake's fallen moonstones and was slain for one, and Pelturas crushed it into a cup of tea. Relara drank it, woke and asked to go out and play, and her father wept for joy, giving away his most treasured possession in thanks.
+
+== 4501 Draz'Zilb
+source: Draz'Zilb @ 6618348
+
+Draz'Zilb is an ogre of the Stonemaul clan at Brackenwall Village in Dustwallow Marsh, and far cleverer than most ogres.
+
+He was at Stonemaul Village when Rexxar came, won his place in the clan, and called the Stonemaul to fight beside the Horde against Admiral Proudmoore. Rexxar later stepped down and left Overlord Mok'Morokk in charge, and when black dragons raided Stonemaul Village and claimed it, Draz'Zilb was among the survivors Mok'Morokk led to Brackenwall. While the overlord wallows in his power, Draz'Zilb wants to learn who leads the dragons, so that the clan can one day take its home back.
+
+== 1378 Pilot Bellowfiz
+alias: Fizzer
+source: Pilot Bellowfiz @ 6577124
+
+Pilot Bellowfiz, called Fizzer, is a dwarf pilot of the Ironforge Siege Brigade at Steelgrill's Depot in Dun Morogh.
+
+He flies the siege engine Jetsteam, and he and his fellow pilot Stonegear often talk siege engines together.
+
+== 10304 Aurora Skycaller
+source: Aurora Skycaller @ 6576741
+
+Aurora Skycaller is a high elf at Northpass Tower in the Eastern Plaguelands, with an interest in the shattered Crystal of Zin-Malor.
+
+She grieves for the elves, broken apart like the crystal itself, and believes the past must never be forgotten.
+
+== 3338 Sergra Darkthorn
+source: Sergra Darkthorn @ 6938044
+
+Sergra Darkthorn is an orc shaman in charge of the Crossroads in the Barrens.
+
+She champions equality between the sexes in the Horde, praising women who have the initiative to push into the Barrens and warning men not to slight her for being one. That has earned her the dislike of some orcs, Kargal Battlescar among them.
+
+== 7505 Bloodmage Drazial
+source: Bloodmage Drazial @ 6706429
+
+Bloodmage Drazial is an elven bloodmage near the entrance to the Blasted Lands, a wielder of blood magic like his sister Lynnore.
+
+== 3448 Tonga Runetotem
+source: Tonga Runetotem @ 6580806
+source: Hamuul Runetotem (quest) @ 6229992
+
+Tonga Runetotem is a tauren of the Crossroads who knows the Barrens better than anyone.
+
+Thunder Bluff sent him to find the source of a strange power seeping into the Barrens, and he is studying its oases and wildlife for signs of it. He has also asked Moonglade for help against the poisoning of the northern Barrens' water and animals.
+
+after 1489 Hamuul Runetotem
+source: Hamuul Runetotem (quest) @ 6229992
+source: Tonga Runetotem @ 6580806
+
+The shells brought back from the oases carried a taint Tonga had never seen before. He became certain the oasis water was to blame, the land confused as if it dreamed and could not wake, and that the taint came from the Wailing Caverns. He sent word to the elder druid Hamuul Runetotem on Thunder Bluff's Elder Rise, who has a dire task in mind.
+
+== 2921 Lotwil Veriatus
+source: Lotwil Veriatus @ 6383557
+source: The Rise of the Machines (3) @ 6725227
+
+Lotwil Veriatus is a gnome scholar of some renown in the elemental sciences, camped just east of Kargath in the Badlands.
+
+He is good friends with the goblin Bro'kin.
+
+after 4063 The Rise of the Machines
+source: The Rise of the Machines (3) @ 6725227
+
+Lotwil had killed Argelmach himself ten years ago, a dwarf bent on twisting Lotwil's life's work to his own ends, so the golems rising under that name in Blackrock Depths shook him. The head brought back from the Manufactory was not flesh at all but a dark iron machine, a shadow of Argelmach, and Lotwil fears another will soon rise to take its place.
+
+== 11036 Leonid Barthalomew the Revered
+alias: Leonid Barthalomew
+source: Leonid Barthalomew the Revered @ 6967082
+
+Leonid Barthalomew the Revered is an undead member of the Argent Dawn at Light's Hope Chapel, honoured by his comrades for all he has given up.
+
+He was killed in the Scourging of Lordaeron and raised as one of the Lich King's mindless servants, and in Stratholme he watched Ras Frostwhisper pledge himself to the Lich King and become a lich. Freed by Sylvanas Windrunner, he gave his loyalty to the Argent Dawn instead. He treats his undeath as an illness to be managed, and also as a gift: an undead body, he believes, makes him a fine weapon against the Scourge. Now he is looking into Ras Frostwhisper's return.
+
+after 5531 Betina Bigglezink
+source: Betina Bigglezink (quest) @ 6296864
+source: Leonid Barthalomew the Revered @ 6967082
+
+The frozen black dragon eggs that Tinkee Steamboil was gathering were meant for the Scourge's experiments to breed a plagued dragonflight, and would have brought that day much closer. Leonid tricked Tinkee into having the eggs brought to him instead, and passed them to Betina Bigglezink, who kept the eggs to study and used their container for Dawn's Gambit, a device she made to destroy Scholomance's undead scholars.
+
+== 8737 Linken
+source: Linken @ 6349068
+
+Linken is a gnome warrior at Marshal's Refuge in Un'Goro Crater, who has lost his memory and can't recall why he came there.
+
+A warrior at heart, he cares nothing for the gadgets and experiments most gnomes love, and he speaks of a homeland and of journeys long ago. He arrived at the refuge confused and alone, remembering only an old piece of advice to climb the mountain ahead, and J.D. Collie took him in.
+
+after 3962 It's Dangerous to Go Alone
+source: It's Dangerous to Go Alone @ 6972652
+source: Linken @ 6349068
+
+Linken's memories have come back. He had come to Un'Goro on the last step of a long journey, to defeat the fire elemental Blazerunner and take the Golden Flame, an artifact from his homeland, before a crash in the marshes knocked his memory from him. Deciding that the one who had helped him was now the true hero, he let them face Blazerunner in his place. The Golden Flame is going back to his homeland, to be guarded and never again used for evil.
+
+== 2700 Captain Nials
+alias: Veronica Nials
+source: Captain Nials @ 6855598
+
+Captain Veronica Nials is an officer of Stromgarde's army in the Arathi Highlands, holding out against the ogres and the Syndicate who have taken the fallen city.
+
+She and her soldiers are bound by honour and duty not to leave the Highlands until their kingdom is theirs again, so she refused the dwarves of Thandol Span when they begged her for soldiers. When the Syndicate began paying for the badges of slain Stromgarde militiamen, she looked for help to hunt the killers and bring the badges home to the fallen soldiers' families.
+
+== 3691 Raene Wolfrunner
+source: Raene Wolfrunner @ 6948378
+
+Raene Wolfrunner is a night elf hunter of the Sentinels and the Unseen Path in Astranaar, with scouts and Sentinels under her command.
+
+She came from Darnassus to Ashenvale to deal with the furbolgs, whose corruption is ruining the forest and who attack travellers and Astranaar's people. She knows and loves Ashenvale's woods deeply, and would rather face the Horde alone than see them hack their way through the trees. Her saber cat Korra and her wolf Dagri go with her.
+
+after 1046 Raene's Cleansing
+source: Raene's Cleansing (11) @ 6957248
+source: Raene's Cleansing @ 6840712
+source: Raene Wolfrunner @ 6948378
+
+Raene's old friend Teronis died seeking a gem for Dartol's Rod of Transformation, a dead wizard's rod he hoped would slow the furbolg attacks; murlocs left his body on an island in Lake Falathim. Raene took up his work, and with the remade rod an uncorrupted furbolg, Krolg, was found, at whose urging Ran Bloodtooth, the fiercest furbolg threat in Ashenvale, was slain. Raene set Ran's skull and Dartol's rod in a place of reverence, sure that Teronis would have been proud.
+
+== 4217 Mathrengyl Bearwalker
+source: Mathrengyl Bearwalker @ 6943524
+
+Mathrengyl Bearwalker is a night elf druid of the Cenarion Enclave in Darnassus, trainer of the Alliance's druids and second to Arch Druid Fandral Staghelm.
+
+Counted among the wisest and most respected druids of Teldrassil, he truly walks in balance with nature. His own training on the path of the Claw brought him before the Great Bear Spirit, a meeting he found bewildering but intense, and he now guides young druids through the same trials. He has been gathering morrowgrain for his archdruid, though he admits it leaves him uneasy.
+
+== 3033 Turak Runetotem
+source: Turak Runetotem @ 6941487
+
+Turak Runetotem is a tauren druid in the Hall of Elders on Thunder Bluff's Elder Rise, trainer of the Horde's druids and one of Hamuul Runetotem's assistants.
+
+Wise and patient, he walks in balance with nature. His own training on the path of the Claw brought him before the Great Bear Spirit, a meeting he found bewildering but intense, and he now guides young druids through the same trials, sending them to Moonglade and beyond as they grow.
+
+== 3649 Thundris Windweaver
+source: Thundris Windweaver @ 6943430
+
+Thundris Windweaver is the elder of Auberdine in Darkshore, a respected night elf who oversees the village's daily affairs with wisdom and fairness.
+
+An old friend of Huntress Kella Nightbow, he watches over the ruins around the village and the Highborne magic that still lingers in them. Lately the Cliffspring River has begun to turn foul, and he fears its taint will reach Auberdine. He suspects the Blackwood furbolgs up-river, though he doubts they are its true source, and thinks it may be a corruption from Felwood that he has seen before.
+
+after 4763 The Blackwood Corrupted
+source: The Blackwood Corrupted @ 6616792
+source: Thundris Windweaver @ 6943430
+
+The Blackwood furbolgs' corruption came from the satyrs, who held them through talismans. Food from the furbolgs' camp, mixed with water from Auberdine's moonwell, cleansed them just long enough to draw out the satyr corruptor Xabraxxis, and his Talisman of Corruption was brought to Thundris to be destroyed. It was a battle won rather than the war, but what was learned may one day free the furbolgs for good.
+
+== 2276 Magistrate Henry Maleb
+alias: Henry Maleb
+alias: Magistrate Maleb
+source: Henry Maleb @ 6579169
+
+Magistrate Henry Maleb is the human magistrate of Southshore in the Hillsbrad Foothills.
+
+He calls himself newly appointed, having taken the post after the Syndicate assassinated the last magistrate, though in truth he has led the town for a good while. Shadowy assassins still creep around Southshore.
+
+after 537 Dark Council
+source: Dark Council @ 6258308
+
+The Syndicate has an ally: the Argus Wake, whose envoy Nagaz and his shadow mages were found in the Uplands north of Strahnbrad and slain. Maleb knew nothing of the Argus Wake and wanted no part of it running the Syndicate, but Nagaz was only another's servant, and the order may reach across the continent, or the world.
+
+== 3430 Mangletooth
+source: Mangletooth @ 6706426
+
+Mangletooth is a quilboar of the Razormane tribe, caged at Camp Taurajo in the Barrens by the orcs and tauren and waiting to be executed.
+
+He urges the Horde's adventurers against the Bristlebacks, his tribe's enemies, hoping his own people will come to save him. For blood shards, he calls down the blessings of Agamaggan on those who help him.
+
+after 906 Betrayal from Within
+source: Betrayal from Within (2) @ 6230049
+source: Betrayal from Within (1) @ 6295528
+source: Mangletooth @ 6706426
+
+Mangletooth's tribemates left him to die in his cage, and he took his revenge. The three who came out of Razorfen Kraul to lead the Razormane raids on the Horde, Nak, Kuz and their leader Lok Orcbane, are dead, and Lok's skull was carried to Thork at the Crossroads, who had taken the raids' leader for some other quilboar. Mangletooth expects no mercy for himself, and regrets nothing.
+
+== 7875 Hadoken Swiftstrider
+source: Hadoken Swiftstrider @ 6822778
+
+Hadoken Swiftstrider is a tauren of Camp Mojache in Feralas, a seasoned tactician who has seen his share of battle plans.
+
+He has long led the camp's fight against the Woodpaw gnolls, whose raids are a constant threat to Mojache. He believes someone or something is driving them into a frenzy, and means to find out what.
+
+== 14463 Daio the Decrepit
+source: Daio the Decrepit @ 6348473
+
+Daio the Decrepit is an elderly human warlock who teaches the infernal arts to young recruits at an altar in the Tainted Scar of the Blasted Lands.
+
+== 7804 Trenton Lighthammer
+source: Trenton Lighthammer @ 6580266
+
+Trenton Lighthammer is a high elf blacksmith of the Mithril Order, hammering at an anvil by the southern gates of Gadgetzan in Tanaris.
+
+He has just finished his training under Galvan the Ancient, one of his finest pupils, and admits armorsmiths into the Order. He has long been fascinated by the sand trolls of Zul'Farrak and their craft.
+
+== 8479 Kalaran Windblade
+source: Kalaran Windblade @ 6947739
+
+Kalaran Windblade is a human found among mutilated Dark Iron remains southeast of Thorium Point in the Searing Gorge, swearing vengeance for his father.
+
+He tells of his father's slaughter at the hands of the Dark Iron dwarves, and asks those who pass to help him avenge the death.
+
+after 3481 Trinkets...
+source: Kalaran Windblade @ 6947739
+source: Trinkets... @ 6581903
+
+Kalaran's tale was a lie. Once he had what he wanted, he showed his true form, a black drake called Kalaran the Deceiver, and flew off to Blackrock Mountain. He spared those who had helped him, and left them a chest of trinkets from the black dragonflight's hoard.
+
+== 197 Marshal McBride
+alias: Douglas McBride
+source: Marshal McBride @ 6943449
+
+Marshal Douglas McBride is a marshal of the Stormwind Army, commanding the garrison of Northshire Abbey and the defence of Northshire Valley in Elwynn Forest.
+
+Kobolds have overrun the woods of the valley and moved into the Echo Ridge Mine, and McBride is gathering paladins of the Silver Hand, warriors and other recruits to drive them out.
+
+== 3442 Sputtervalve
+source: Sputtervalve @ 6350626
+
+Sputtervalve is a goblin engineer of the Tinkers' Union in Ratchet, put in charge of shredder research and development by Director Riddlevox.
+
+He is under a strict deadline, and the Venture Company's new shredders, with their interchangeable hands and control grips, are better than his latest. He is not above stealing their secrets, and will happily "borrow" schematics and anything else he needs.
+
+== 3341 Gann Stonespire
+source: Gann Stonespire @ 6580719
+
+Gann Stonespire is a tauren who wanders the roads of the southern Barrens, near the dwarven dig at Bael Modan.
+
+The land around Bael Modan was once home to his tribe and other tauren, and provided for them, until the Bael'dun dwarves began their work there and drove many of them from their ancestral lands. Attempts at diplomacy with the dwarves have failed, and Gann wants revenge.
+
+after 849 Revenge of Gann
+source: Revenge of Gann (2) @ 6230154
+source: Gann Stonespire @ 6580719
+
+Prospector Khazgorm is dead, and from the plans in his journal Gann made a bomb out of the dwarves' own supplies. It blew up Bael Modan's flying machine, a weapon of war and a symbol of the dwarves' power that Gann saw as an insult to his tribe's memory, and gave his lost tribe its revenge.
+
+== 2771 Drum Fel
+source: Drum Fel @ 6623786
+
+Drum Fel is an orc of Hammerfall in the Arathi Highlands, married to Korin Fel.
+
+Hammerfall is beset by the Boulderfist ogres and the Witherbark trolls, and he means to break its enemies so that the settlement can thrive in the Highlands.
+
+== 289 Abercrombie
+source: Abercrombie @ 6659654
+
+Abercrombie is a human hermit who lives alone in a shack northeast of Raven Hill Cemetery in Duskwood.
+
+after 160 Note to the Mayor
+source: Note to the Mayor (Classic) @ 6879629
+
+Abercrombie sent a note to Lord Ello Ebonlocke, claiming they were old friends and laughing at how pleased the mayor would be. Ello had never heard of him, and could not read the note: it was written in some ancient language.
+
+== 14567 Derotain Mudsipper
+source: Derotain Mudsipper @ 6580289
+
+Derotain Mudsipper is a Dark Iron dwarf of the Thorium Brotherhood, working by the forge and anvil in Gadgetzan.
+
+== 2792 Gor'mul
+source: Gor'mul @ 6709408
+
+Gor'mul is an orc warrior of the Old Horde in Hammerfall, once a prisoner of the internment camp that stood there.
+
+After years without hope, he saw Thrall and Orgrim Doomhammer come to free the prisoners, and saw Doomhammer lanced in the back by a human knight. The other orcs escaped, but Gor'mul was left behind, and wandered alone and aimless for years until the Horde came back to settle Hammerfall. Wishing he had died beside Doomhammer, he stays sunk in gloom, and the stories of victories and of mighty Orgrimmar that the others tell him move him not at all.
+
+after 847 Guile of the Raptor
+source: Guile of the Raptor (3) @ 6960271
+source: Guile of the Raptor (2) @ 5632418
+source: Gor'mul @ 6709408
+
+Tor'gan's orb filled Gor'mul with the guile of the raptor, and he felt his strength return. Seeing the power of shamanism that his Horde now holds, he agreed to hear the shaman out, and before Tor'gan left the camp he taught Gor'mul to call up the same boon for the warriors of Hammerfall.
+
+== 2706 Tor'gan
+source: Tor'gan @ 5617475
+
+Tor'gan is a Darkspear troll shaman who came with the Horde expedition that resettled Hammerfall in the Arathi Highlands.
+
+He has taken pity on the gloomy old orc Gor'mul, and hopes the Horde's newfound shamanism can bring him back to life. He has also felt a strangeness in the air, and followed it to the traces of demonic summoning at Northfold Manor, where the Syndicate's warlocks are at work.
+
+== 4201 Ziz Fizziks
+source: Ziz Fizziks @ 6348700
+
+Ziz Fizziks is a goblin in a hut in Windshear Crag in the Stonetalon Mountains, who walked out on the Venture Company in a rage.
+
+The company's hiring of the gnome Gerenzo Wrenchwhistle was too much for him, and he asked Sputtervalve to find him work with the Tinkers' Union instead. Sputtervalve has set him tasks to prove his loyalty to the Union first.
+
+after 1096 Gerenzo Wrenchwhistle
+source: Gerenzo Wrenchwhistle (quest) @ 6850669
+source: Ziz Fizziks @ 6348700
+
+Gerenzo Wrenchwhistle, who watched over the Venture Company's works from high above Cragpool Lake, his rotting flesh grafted with metal limbs, is dead. Ziz kept his mechanical arm as proof for Sputtervalve, and hopes he has done enough to be posted to a Tinkers' Union workshop in Gadgetzan, or even Undermine.
+
+== 7879 Quintis Jonespyre
+source: Quintis Jonespyre @ 6304063
+
+Quintis Jonespyre is a night elf researcher at Feathermoon Stronghold in Feralas, whose specialty is curses.
+
+He is troubled that Arch Druid Fandral Staghelm is using the Cenarion Circle's name and resources to gather vast amounts of morrowgrain, an herb he has heard can behave like those used in primitive curses. He and Shandris Feathermoon have talked long about the archdruid, and hoped in vain that Tyrande Whisperwind would rebuke him, but she reminded them the Circle is outside her authority. Quintis feels safe from Staghelm only under Shandris's watch.
+
+== 14338 Knot Thimblejack
+source: Knot Thimblejack @ 6580376
+
+Knot Thimblejack is a goblin held prisoner by the Gordok ogres in the Halls of Destruction of Dire Maul.
+
+== 294 Marshal Haggard
+source: Marshal Haggard @ 6578356
+
+Marshal Haggard is a retired leader of the Stormwind Guard, living near the Eastvale Logging Camp in Elwynn Forest.
+
+His home was once the Flintridge family's summer cottage, and in a chest upstairs he found a bundle of old papers, among them a page from Stalvan Mistmantle's journal, but his failing eyes can barely make out a letter now. That weakness cost him: a Defias thief in a Stormwind tabard, Dead-Tooth Jack, fooled him in the dark into handing over his old marshal's badge, and Haggard fears what the Defias could do impersonating an officer of Stormwind.
+
+== 11863 Azore Aldamort
+source: Azore Aldamort @ 6974818
+
+Azore Aldamort is a human agent of the Argent Dawn at Ethel Rethor in Desolace.
+
+He is after the Sceptre of Light, an artifact held by the Burning Blade in Thunder Axe Fortress, and is determined to unravel the secrets of the naga.
+
+== 11063 Carlin Redpath
+source: Carlin Redpath @ 6349484
+
+Carlin Redpath is a human of the Argent Dawn at Crown Guard Tower in the Eastern Plaguelands, and the brother of Joseph Redpath.
+
+He fell in the battle of Darrowshire, terribly wounded but not dead. Days later, agents of the Argent Dawn found him wandering near Corin's Crossing, weak with thirst and fever, tended his wounds and took him to Light's Hope Chapel. Grateful, he joined their ranks, and now fights a war of vengeance against the Scourge.

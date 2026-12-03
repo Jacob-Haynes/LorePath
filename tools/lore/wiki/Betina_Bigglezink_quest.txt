@@ -1,0 +1,62 @@
+title: Betina Bigglezink (quest)
+revision: 6296864
+part: whole
+quest: 5531
+url: https://warcraft.wiki.gg/wiki/Betina_Bigglezink_%28quest%29
+
+Betina Bigglezink is part of the Dawn's Gambit quest chain.
+
+
+== Objectives ==
+Bring the Frozen Eggs to Betina Bigglezink.
+
+ [Frozen Eggs] (provided)
+
+
+== Description ==
+The eggs you brought were to be used in Scourge experiments to create a plagued dragonflight. These frozen black dragon eggs would have been invaluable in their studies, and would have assuredly quickened their timetable.
+Now, it is time we ended their research.
+Take the frozen eggs to Betina Bigglezink outside. She is well-learned in science and alchemy, and has produced a weapon we can use against the Scourge. With your help, we will deal them a heavy blow.
+
+
+== Rewards ==
+You will receive:
+
+99
+1650 XP (or 14 40 at max level)
++25 reputation with Argent Dawn
+
+
+== Progress ==
+Hello, <name>! I heard you were here with some dragon eggs? Well, let's see them!
+
+
+== Completion ==
+There they are! And in such a nice container. The perfect size!
+We'll keep these eggs in a safe place so we can study them later, but right now we need that thing you brought them in.
+I have created a device with a very specific use: to destroy the undead scholars of the Scholomance. They are studying dragons in their efforts to create a plagued dragonflight, and we must halt their progress.
+I call the device Dawn's Gambit, because... I'm not sure if it works!
+Will you find out for us?
+
+
+== Progression ==
+ [52] Broodling Essence
+ [54] Felnok Steelspring
+ [54] Chillwind Horns
+ [54] Return to Tinkee
+ [60R] Tinkee Steamboil (optional?)
+ [60R] Egg Freezing
+ [60R] Egg Collection
+ [60D] Leonid Barthalomew
+ [60D] Betina Bigglezink
+ [60D] Dawn's Gambit
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

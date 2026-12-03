@@ -1,0 +1,56 @@
+title: An Oldstone But An Old Friend
+revision: 6989370
+part: whole
+quest: 96131
+url: https://warcraft.wiki.gg/wiki/An_Oldstone_But_An_Old_Friend
+
+== Objectives ==
+Take the Faintly Glowing Branch to Ketharas.
+
+Faintly Glowing Staff
+
+
+== Description ==
+I'm sure you've met that old stick-in-the-mud, that lives in the cave south of here?
+You must take this staff to him along with my feather. He will know what it means. Or he won't! Either way it will get his attention.
+He may be an oldstone, but he is reliable. He's one of the few mortals I would trust with a matter as grave as this.
+Quickly, Dirtwalker! I fear a shadow is falling over Hyjal we cannot see.
+
+
+== Rewards ==
+You will receive:
+
+620 XP
+
+
+== Completion ==
+<Ketharas gently takes the staff and feather from you. He holds the feather in his palm for a moment and closes his eyes, then frowns deeply.>
+Come, <class>, you must tell me all about this staff you have found.
+This magic... I feel that this could be the beginning of a very important turning point for us here on the mountain. For good, perhaps? More likely, I fear, it is for ill.
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

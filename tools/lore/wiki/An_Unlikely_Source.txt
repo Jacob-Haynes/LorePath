@@ -1,0 +1,46 @@
+title: An Unlikely Source
+revision: 6997162
+part: whole
+quest: 86804
+url: https://warcraft.wiki.gg/wiki/An_Unlikely_Source
+
+== Objectives ==
+Find a way to get Legashi Firewater in the Legashi Encampment.
+
+
+== Description ==
+Furze is not the first with his affliction. Since the Legashi's attacks against us began, many Blackmaw have presented with a similar illness. Each one eventually fell to corruption, becoming mindless and destructive.
+I have been working towards a cure. My studies indicate that one could possibly be made by transmuting the Legashi's own firewater, but I cannot acquire it myself.
+You might find firewater, or a way to brew it, in the Legashi camps to the east. You would be a great help in doing so.
+
+
+== Rewards ==
+You will receive:
+
+83 94
+3,950 XP
++100 reputation with Timbermaw Hold
+
+
+== Completion ==
+This looks promising.
+
+
+== Progression ==
+ [53] Encroaching Corruption
+ [53] An Unlikely Source
+ [53] Toil and Trouble
+ [53] Felfire Burn, Cauldron Bubble
+ [53] Running Firewater
+ [53] Transmuted Tincture
+ [53] Potential Panacea
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

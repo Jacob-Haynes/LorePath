@@ -1,0 +1,45 @@
+title: Her World
+revision: 6983630
+part: whole
+quest: 95975
+url: https://warcraft.wiki.gg/wiki/Her_World
+
+== Objectives ==
+Gather 20 Wildflowers and deliver them to Tessa Dawnbright in Farholde Keep.
+
+Wildflower (20)
+
+
+== Description ==
+Tess says little Emm can't sleep without me? And you did all that for them? A total stranger? Damn it. What was I thinking...
+Even if I can't guarantee a perfect world for her, I still need to be a part of it. What am I even fighting for if I can't hope for a brighter future?
+Thank you for helping my family in my absence, friend, but it's time for me to go home. If I could ask one more favor, can you pick some flowers and take them to Tess? Let her know I'll be home soon? I need to clean up first.
+
+
+== Rewards ==
+You will receive:
+
+3300 XP
++100 reputation with Brotherhood of the Horse
+
+
+== Progress ==
+Good to see you again, <name>. Did you find my husband?
+
+
+== Completion ==
+Oh these are lovely! Gray got these for me? He's always such a ray of sunshine. It's no wonder our little Emma here misses him so much. She'll be so happy when he gets back.
+Isn't that right Emma? Daddy's coming home soon! Say daddy. Daddy.
+<The baby stops crying and spits up on her blankets.>
+It's a start. Thank you for everything, <name>. You've been such a blessing. Feel free to visit us any time!
+
+
+== Patch changes ==
+ Hotfix (2026-11-17): Wildflowers will no longer be tracked by  [Find Herbs] unless you are on the quest. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

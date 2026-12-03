@@ -1,0 +1,62 @@
+title: Ve'han's Fall
+revision: 6989417
+part: whole
+quest: 92833
+url: https://warcraft.wiki.gg/wiki/Ve%27han%27s_Fall
+
+== Objectives ==
+Use the Staff of the Mountain to strip Ve'han Talongrasp of his stolen power, then destroy him.
+
+Ve'han Talongrasp slain
+Staff of the Mountain (provided)
+
+
+== Description ==
+Ve'han now claims the Nordrassil Lodge, under the boughs of the great tree, as his lair. It is time for us to put this magic to the ultimate test.
+Take the staff and bring it to bear against Ve'han. Dispel the magic protecting him and bring him to justice!
+
+
+== Rewards ==
+You will receive:
+
+3 39
+8,300 XP
++150 reputation with Guardians of Hyjal
++150 reputation with Cenarion Circle
+
+
+== Progress ==
+Ve'han is flush with wild magic. Use the staff to strip it away and he will be vulnerable!
+
+
+== Completion ==
+At last! With Ve'han gone, the cult will be in disarray. We can safely bolster our defenses and, if we're lucky, maybe even retake part of the summit.
+As powerful as Ve'han was, I suspect that his power pales in comparison to his master, the Wild King.
+If allowed to harm more of the Wild Gods, the Blackthorne Pact could damage the balance of nature on Mount Hyjal forever.
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

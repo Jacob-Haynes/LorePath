@@ -1,0 +1,67 @@
+title: Our Man in Theramore
+revision: 6987238
+part: whole
+quest: 95194
+url: https://warcraft.wiki.gg/wiki/Our_Man_in_Theramore
+
+Our Man in Theramore begins one of two Alliance quests for Alcaz Prison in Forever. Find Master Mathias Shaw at SI:7 in Stormwind City to begin. The other quest,  [53D] The Dragon's Journal, starts in Dalaran in Alterac Mountains.
+
+
+== Objectives ==
+Seek out the SI:7 agent stationed on Theramore Isle.
+
+Find Shaw's Agent in Theramore
+
+
+== Description ==
+Greetings, <name>. There's a matter that SI:7 could use your help with. Our man on Theramore Isle tells us that Jaina Proudmoore's marines just brought in a man found washed up on the shore.
+Normally this wouldn't be of much interest to us but it seems that this man told the marines that he was none other than the king of Stormwind, Varian Wrynn. Go to Theramore and meet a dwarf named Sully at the inn. He's expecting you and will give you instructions when you arrive.
+Find out what's going on.
+
+
+== Rewards ==
+You will receive:
+
+1,300 XP
++25 reputation with Stormwind
+
+
+== Completion ==
+Shaw sent you then? Good. I was wonderin' if Renzik even got my message. Come on then, it's not safe to talk here.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

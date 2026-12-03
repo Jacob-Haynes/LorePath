@@ -1,0 +1,48 @@
+title: Field Marshal's Log (quest)
+revision: 6981268
+part: whole
+quest: 94885
+url: https://warcraft.wiki.gg/wiki/Field_Marshal%27s_Log_%28quest%29
+
+== Objectives ==
+Deliver the Field Marshal's Log to Demar Brant in Farholde Keep.
+
+Field Marshal's Log
+
+
+== Description ==
+The log is full of meticulous recordings on the comings and goings of Twilight's Hammer forces throughout the Riverglades. 
+The author is nowhere to be found, but this information could help shed light on enemy movements.
+Someone in Farholde will want to see this.
+
+
+== Rewards ==
+You will receive:
+
+25
+3,150 XP
+
+
+== Progress ==
+What have you found?
+
+
+== Completion ==
+These notes come too late, I'm afraid. We are now well aware of the dangers within Sunnyglade. What's more troubling is that you have found them.
+
+
+== Progression ==
+ [40] Field Marshal's Log
+ [47] Saving Marshal Ryan
+ [47] Dying Wish
+ [47] Delivering Closure
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

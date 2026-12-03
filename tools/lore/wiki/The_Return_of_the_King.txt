@@ -1,0 +1,76 @@
+title: The Return of the King?
+revision: 6987224
+part: whole
+quest: 95198
+url: https://warcraft.wiki.gg/wiki/The_Return_of_the_King%3F
+
+== Objectives ==
+Use the SI:7 Disguise Kit to eavesdrop on Jaina and her inner circle at the Theramore Mage Tower.
+
+Relieve Jaina's guard and eavesdrop
+ [SI:7 Disguise Kit] (provided)
+
+
+== Description ==
+Take this. It's a handy bit o' glamour that the mages back home put together to make a quick disguise. It'll make you look like a Kul Tiras Marine which should do nicely for this mission.
+Sneak in to the tower and do yer best to listen for any mention of the man that washed up on the beach. I warn you though, do not get too close to Jaina. She will see right through this disguise.
+Come back and see me if you lose your disguise, I'll set you up with a new one.
+
+
+== Rewards ==
+You will receive:
+
+1,300 XP
++100 reputation with Stormwind
+
+
+== Progress ==
+Well?
+
+
+== Completion ==
+So it seems the human they found isn't our man. But a prison on Alcaz... with the Defias involved? I agree with Jaina, that is no coincidence. 
+If there's a chance what you heard is true and that he was being held with the king, we've got to get in there and get him out as soon as we can. Lady Proudmoore can sit around thinkin' about it if she wants, but my orders are to take whatever action is needed to return the king to Stormwind, and that's just what we are going to do!
+Are you with me, <name>?
+
+
+== Notes ==
+Use the provided  [SI:7 Disguise Kit], enter the tower at the center of the island, get to the top floor, and speak with the guard next to Archmage Tervosh at  and tell him he has been relieved.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Hotfix (2026-11-16): Fixed an issue that could halt progress on the quest. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

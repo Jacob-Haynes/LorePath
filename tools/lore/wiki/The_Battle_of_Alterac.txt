@@ -1,0 +1,51 @@
+title: The Battle of Alterac
+revision: 6963973
+part: whole
+quest: 7141
+url: https://warcraft.wiki.gg/wiki/The_Battle_of_Alterac
+
+== Objectives ==
+Enter Alterac Valley, defeat the Horde general Drek'thar, and then return to Prospector Stonehewer in the Alterac Mountains.
+
+Defeat Drek'thar.
+
+
+== Description ==
+The Explorers' League believes there are artifacts in Alterac Valley, but the Frostwolf orcs won't let us explore. We can't allow the Horde to stop our scholarly pursuits! Defeat the Frostwolf general, Drek'Thar. With him dead, the orcs will lose their edge.
+Drek'Thar is in Frostwolf Keep, in the south of Alterac Valley. Vanquish him, and then return to me.
+
+
+== Rewards ==
+You will receive:
+
+2 70
+9950 XP
++500 reputation with Stormpike Guard
++500 reputation with Ironforge
+
+
+== Progress ==
+Go, <name>. Go to Alterac Valley and defeat the orc general!
+
+
+== Completion ==
+Well done, <name>!  With the Horde's nose bloodied after the death of their general, we'll have the breathing room we need to explore!
+
+
+== Notes ==
+In essence, this quest requires you to win AV. You should pick up this quest before you head into the battleground for the first time.
+
+
+== Progression ==
+ [20-80P] The Battle of Alterac
+ [20-80P] Hero of the Stormpike
+
+
+== Patch changes ==
+ Patch 1.5.0 (2005-06-07): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,61 @@
+title: Guile of the Raptor (2)
+revision: 5632418
+part: whole
+quest: 702
+url: https://warcraft.wiki.gg/wiki/Guile_of_the_Raptor_%282%29
+
+Guile of the Raptor is the sixth step in the Hammerfall quest chain. Once completed, wait a few seconds and the final part will become available.
+
+
+== Objectives ==
+Give Tor'gan's Orb to Gor'mul. 
+
+ [Tor'gan's Orb] (provided)
+
+
+== Description ==
+Take this orb and use its energy to give Gor'mul the essence of the raptor. Surely this will invigorate his spirit and give him new purpose in life. With him returned to normal, we can explain to him the current state of the Horde, and we will have a great warrior's assistance in our unceasing battles.
+
+
+== Rewards ==
+You will receive:
+
+390 XP
++25 reputation with Orgrimmar
+
+
+== Progress ==
+Returned again have you? Indeed there is nothing more I could wish for now than more of Tor'gan's pity.
+What have you for me this time? Perhaps a piece of brightly colored string? Or a length of rope to end this misery of mine...
+
+
+== Completion ==
+At least it is something interesting you bring to me this time. A strange power it emits...
+
+
+== Notes ==
+Upon completion
+Gor'mul watches as his blood beings to stir, and the guile of the raptor slips through him.
+Gor'mul casts Guile of the Raptor.
+Gor'mul says: What is this power that flows through me? Is this the power of shamanism that Tor'gan spoke of...?
+Gor'mul says: Amazing! I feel... renewed. My strength returns!
+
+
+== Progression ==
+ [34] Hammerfall
+ [34] Raising Spirits
+ [34] Raising Spirits
+ [34] Raising Spirits
+ [37] Guile of the Raptor
+ [37] Guile of the Raptor
+ [37] Guile of the Raptor
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

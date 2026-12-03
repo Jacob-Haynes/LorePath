@@ -1,0 +1,51 @@
+title: Master Feardred (quest)
+revision: 6983373
+part: whole
+quest: 86777
+url: https://warcraft.wiki.gg/wiki/Master_Feardred_%28quest%29
+
+== Objectives ==
+Kill Master Feardred, and bring his amulet to Korsa.
+
+Feardred's Amulet
+
+
+== Description ==
+Many satyr corrupt Azshara, but none are as terrible as the Legashi. Led by Varrox Bleakhoof, their camps litter the northern peninsula. They have driven us from our homes, and I fear they will ransack Ursolan before long.
+We must strike back if we are to have any chance of survival.
+Master Feardred, a servant of Varrox, oversees a nearby camp to the south. You can see it from here. Feardred is a key target in weakening Varrox's forces. Kill him, and bring me his amulet.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+Feardred's Cleansed Amulet
+Rageroar's Best Club
+ [Adventurer's Lost Boots]
+You will also receive:
+
+5,250 XP
++100 reputation with Timbermaw Hold
+
+
+== Progress ==
+Is Feardred slain, <class>?
+
+
+== Completion ==
+Well done! With one of their key commanders slain, we've struck a decisive blow against the Legashi.
+Be well, <name>, and keep up the fight.
+
+
+== Progression ==
+...
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

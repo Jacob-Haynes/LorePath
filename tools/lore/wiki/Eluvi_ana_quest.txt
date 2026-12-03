@@ -1,0 +1,43 @@
+title: Eluvi'ana (quest)
+revision: 6967955
+part: whole
+quest: 97029
+url: https://warcraft.wiki.gg/wiki/Eluvi%27ana_%28quest%29
+
+Eluvi'ana is part of the  [Befouled Water Globe] secret in Forever. Find the  [Ancient Skyborne Blade] at various locations on Zephras Isle including  and . It's a small blue glowing object on the ground. All locations are marked with the  in the Notes section below.
+
+
+== Objectives ==
+Deliver the Ancient Skyborne Blade to Ealaane Nimbuswalker to learn more about it.
+
+ [Ancient Skyborne Blade]
+
+
+== Rewards ==
+You will receive:
+
+ [Eluvi'ana]
+
+
+== Progress ==
+If I may beg your pardon, that blade you carry there, may I see it? Much like the ancient hilt you brought me previously, I believe that blade was also created by the same master magesmith, Luminarian.
+If I am correct, it is called Eluvi'ana and it was the twin of the blade whose hilt you gave me, which itself was called Eluvi'tor. What are the odds that you would come into possession of both of these priceless artifacts? It must be fate.
+Let me inspect it to be sure ...
+
+
+== Completion ==
+Yes, this is in fact Eluvi'ana. This sword has been missing for centuries, and was thought lost. Its magic seems weak, but it still has a deadly edge and will serve you well in battle.
+I'd suggest you keep that blade safe as it is a priceless artifact. Who knows, someday there might be a way to restore both blades to their former glory?
+
+
+== Notes ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

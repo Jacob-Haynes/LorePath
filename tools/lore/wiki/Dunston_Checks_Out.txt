@@ -1,0 +1,44 @@
+title: Dunston Checks Out
+revision: 6990558
+part: whole
+quest: 94927
+url: https://warcraft.wiki.gg/wiki/Dunston_Checks_Out
+
+== Objectives ==
+Help Dunston break out of Bolder'ok then return to Watcher Cornelius.
+
+Help Dunston break out of Bolder'ok
+
+
+== Description ==
+When you're ready, I'll unlock my shackles, and we'll commence the escape. We'll take the quickest route, right through the center of camp. Be prepared for a fight.
+Once we're out, I'll return to Farholde for medical treatment. As a final favor, I ask that you update Cornelius on my whereabouts. Frankly, the last thing I want after all this is to get an earful from that man.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Dunston's Ogre Duster]
+ [Prisoner Handwraps]
+ [Bolder'ok Loincloth]
+You will also receive:
+
+4650 XP
++150 reputation with Brotherhood of the Horse
+
+
+== Completion ==
+Dunston's gone back to Farholde? Finally! Next time I see him, he'll be paying for our drinks.
+Thank you for the help. I might finally get to see a real bed soon.
+
+
+== Patch changes ==
+ Hotfix (2026-11-23): Dunston Willis once again runs near the end of the escort. 
+ Hotfix (2026-11-20): Dunston Willis no longer runs partway through the quest. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

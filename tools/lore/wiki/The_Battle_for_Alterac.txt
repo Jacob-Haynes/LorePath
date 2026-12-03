@@ -1,0 +1,53 @@
+title: The Battle for Alterac
+revision: 6963968
+part: whole
+quest: 7142
+url: https://warcraft.wiki.gg/wiki/The_Battle_for_Alterac
+
+== Objective ==
+Enter Alterac Valley and defeat the dwarven general, Vanndar Stormpike. Then, return to Voggah Deathgrip in the Alterac Mountains.
+
+Defeat Vanndar Stormpike.
+
+
+== Description ==
+The Stormpike dwarves and their allies have invaded Alterac Valley, and we must drive them out! To win the battle for Alterac, we must defeat their general, Vanndar Stormpike!
+You will find Vanndar in Dun Baldar, in the north of Alterac Valley.
+Destroy him, <name>, and then return to me.
+
+
+== Rewards ==
+You will receive:
+
+2 70
+26,800 XP
++500 reputation with Frostwolf Clan
++500 reputation with Orgrimmar
+
+
+== Progress ==
+We will not suffer the dwarves in our home! Fall upon our foes and defeat their leader, general Stormpike!
+
+
+== Completion ==
+Well done, <name>!  Stormpikes have no hope in this foolish invasion.
+Hah!  So far, all they've done is get their general killed!
+
+
+== Notes ==
+In essence, this quest requires you to win AV. You should pick up this quest before you head into the battleground for the first time.
+
+
+== Progression ==
+ [20-80P] The Battle for Alterac
+ [20-80P] Hero of the Frostwolf
+
+
+== Patch changes ==
+ Patch 1.5.0 (2005-06-07): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

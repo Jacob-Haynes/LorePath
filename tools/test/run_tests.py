@@ -573,7 +573,9 @@ check("Long ago, a test." in canvas_texts(), "and clicking again shows it")
 # playing there can reveal it.
 HOME_RACES = {1429: ("Alliance", (1,)), 1426: ("Alliance", (3, 7)), 1438: ("Alliance", (4,)),
               1411: ("Horde", (2, 8)), 1412: ("Horde", (6,)), 1420: ("Horde", (5,)),
-              1413: ("Horde", (2, 5, 6, 8, 96)), 1442: ("Horde", (2, 5, 6, 8, 96))}
+              1442: ("Horde", (2, 5, 6, 8, 96))}
+# The Barrens is contested: Alliance warlocks (Heartswood) and WoW Forever's
+# Alliance quests (Chol'aruk the Ravener) are done there too.
 saved_who = (char["race"], char["class"], char["faction"])
 unreachable = []
 for zone, lore in ns.ZoneLore.items():

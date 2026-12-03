@@ -1,0 +1,48 @@
+title: Saving Marshal Ryan
+revision: 6985551
+part: whole
+quest: 94887
+url: https://warcraft.wiki.gg/wiki/Saving_Marshal_Ryan
+
+== Objectives ==
+Find Marshal Ryan within the Twilight's Shroud.
+
+Marshal Ryan found
+Field Marshal's Log (provided)
+
+
+== Description ==
+Field Marshal Ryan is one of our best. His keen eyes and reliable intel have been paramount to our war efforts.
+His final reports refer to a Twilight's Hammer fortress to the west. Find him before it's too late. And take his logbook with you. It may offer more clues as to the whereabouts of our missing marshal.
+
+
+== Rewards ==
+You will receive:
+
+2,100 XP
++100 reputation with Brotherhood of the Horse
+
+
+== Completion ==
+<Marshal Ryan barely reacts to your approach. He looks to be on the verge of collapse.>
+
+
+== Trivia ==
+The name of this quest is likely a reference to the 1998 movie Saving Private Ryan
+
+
+== Progression ==
+ [40] Field Marshal's Log
+ [47] Saving Marshal Ryan
+ [47] Dying Wish
+ [47] Delivering Closure
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB
