@@ -1,0 +1,441 @@
+title: World of Warcraft: Forever
+revision: 6990541
+part: whole
+url: https://warcraft.wiki.gg/wiki/World_of_Warcraft%3A_Forever
+
+World of Warcraft: Forever (referred to by members of the community as Classic+ and internally during development as Camelot) is a massively multiplayer online roleplaying game (MMORPG) developed and published by Blizzard Entertainment. It was announced at BlizzCon 2026 and released on 4 November 2026. This game version of World of Warcraft is an alternative version that retains the core mechanics and aesthetic of the game's original 2004 release. However, it distinguishes itself by introducing new storylines, features, and content entirely distinct from the original historical timeline. It operates as a standalone branch of the MMO, running concurrently with both retail and Classic.
+Forever is indefinitely set in the first year of World of Warcraft (25 ADP), after the events of the Forsaken Kingdom campaign in Warcraft III Reforged: Forsaken Kingdom but before the events of The Burning Crusade. Forever does not exist in the same continuity as retail World of Warcraft.
+Forever has its roots in Classic, drawing on the design philosophies of said game. This means a more grounded storyline, more "crunchy" systems, and an emphasis on community building over auto-matchmaking. However, Forever will still streamline elements from Classic. Talent trees and specs will be rebalanced, with the intent on making each class viable.
+
+
+== Features ==
+New zones: Mount Hyjal, Riverglades, Shen'dralas, Zephras Isle
+Expanded original zones
+Dalaran in the Alterac Mountains
+Updated world visuals
+New lighting and global illumination, volumetric fog and god rays, improved water graphics (with flowing water) and shadows.
+New dungeons and raids
+New skills and talents
+New race and class combinations
+New playable race: Skyborne
+New camping and Legacy systems
+New battleground: Darkspear Islands
+Account-wide Collections (with new transmog, toys, mounts, and companions)
+Over 1,000 new quests
+New items, rewards, and tradeskills content
+SD/HD Character model toggle
+Level cap at 60, indefinitely
+First and last names
+Players are split up by ruleset (Normal/PvP/RP/RP-PvP/Hardcore) on one "mega-realm" per ruleset per region
+Hardcore will be available at a later date
+
+
+== Launch timeline ==
+
+As announced at BlizzCon 2026, Blizzard posted a roadmap with scheduled dates. All dates and times in this section are presented in your browser's time zone.
+
+September 17
+Beta, until 17:00 UTC
+October 21
+Stress test, from 21:00 – 25:00 UTC
+October 27
+Early name reservation, starting 20:00 UTC, up to three reserved characters per account
+
+November 4/5
+Launch, at 23:00 UTC
+December 9
+Raids unlock: Barrow Deeps, Hyjal Summit, Onyxia's Lair
+Winter 2026/2027
+Hardcore mode launches
+Spring 2027
+2 new raids, 2 new dungeons, new quests and playable area, new legendary questline, PvP season refresh
+Summer 2027
+Revamped iconic raid, new raid, expanded world content, 2 new dungeons, PvP season refresh, professions and legacy updates
+
+
+== Races and classes ==
+
+
+=== Race class combinations ===
+The six new playable race combinations for old races (when compared to classic) are marked with the  icon. Only Alliance skyborne can be mages, while Horde skyborne can be shaman.
+Playable races introduced from The Burning Crusade onward will not be playable in Forever.
+
+
+=== Racial abilities ===
+Races have new or updated racial abilities from Classic or Modern, each with two active abilities and two passive traits.
+
+Dwarf
+ [Artisan's Precision]
+ [Big Game Hunter]
+ [Find Treasure]
+ [Stoneform]
+
+Gnome
+ [Engineering Specialization]
+ [Escape Artist]
+ [Eureka!]
+ [Expansive Mind]
+
+Human
+ [Perception]
+ [Ruthless]
+ [The Human Spirit]
+ [Will to Survive]
+
+Night elf
+ [Elune's Light]
+ [Quickness]
+ [Shadowmeld]
+ [Wisp Spirit]
+
+High order skyborne
+ [Elemental Insight]
+ [Read Leyline]
+ [Walk on Air]
+ [Wind Blessed]
+
+Orc
+ [Blood Fury]
+ [Command]
+ [Hardiness]
+ [Shatter Curse]
+
+Tauren
+ [Cultivation]
+ [Endurance]
+ [Plainsrunning]
+ [War Stomp]
+
+Troll
+ [Beast Slaying]
+ [Berserking]
+ [Rapid Regeneration]
+ [Regeneration]
+
+Undead
+ [Cannibalize]
+ [Touch of the Grave]
+ [Underwater Breathing]
+ [Will of the Forsaken]
+
+Windshaper skyborne
+ [Elemental Insight]
+ [Skysight]
+ [Walk on Air]
+ [Wind Blessed]
+
+
+=== Class abilities and talents ===
+All nine classes have new or updated abilities and talents from Classic. To keep this page from getting too long, they're listed on their individual pages:
+
+
+=== Dual talent specialization ===
+Dual spec is available at level 40 from class trainers for 50. Once unlocked, players may freely swap between two specs at any time outside of combat or battlegrounds. The respec fee still applies if players want to change the active talents in the current spec. Each spec has its own respec fee that will slowly drop its way down to 1 over time.
+
+
+=== Mounts and racial reputations ===
+Apprentice riding skill for rare-quality mounts is available at level 40 for 90 from the character's racial mount trainer and lets mounts move 60% faster than run speed. The first mount is free, and additional mounts cost 20. Apprentice riding is required even to use mounts from the shop or packs like the Skyborne Heroic Pack.
+Characters can use their own race's mounts with no reputation requirements, but characters who wish to use another race's mounts will need to be exalted with that faction. For example, non-humans who wish to ride horses will need to be exalted with Stormwind. Characters can only gain reputation standing with their own faction's races, so gnomes will never be able to mount up on orcs' wolves. Non-racial mounts have no reputation requirements, just that of riding skill.
+Build up reputation by completing quests for that faction. Quests will award reputation regardless of the difficulty of the quest, so even if quests are trivial (grey) difficulty, they still grant their full reputation reward. Quests in the general vicinity of the capital tend to reward reputation with the faction. So, quests in Tirisfal Glades and Silverpine Forest award Undercity reputation. After that, turn in cloth from  [Wool Cloth] to  [Runecloth] in the A Donation of Wool series of quests.
+Journeyman riding skill for epic-quality mounts is available at level 60 for 900 from the same sources as apprentice skill. Epic mounts cost 200 each and move at +100% of run speed.
+
+
+== Dungeons and raids ==
+Below are all dungeons and raids available in Forever. Dungeon levels come from the in-game Looking for Group tool:
+
+
+=== New or updated sets ===
+Many dungeon and raid armor sets have been updated. This article lists some highlights while leveling. 
+
+
+=== Raid attunements ===
+Upper Blackrock Spire requires one member of the raid to have the  [Seal of Ascension] from the  [60D] Seal of Ascension quest chain, started by an  [Unadorned Seal of Ascension] that drops randomly from creatures in Lower Blackrock Spire.
+Onyxia's Lair requires every member of the raid to have the  [Drakefire Amulet], a reward from the end of a long quest chain starting with  [60D] Warlord's Command or  [54] Dragonkin Menace.
+
+
+== Zones and quests ==
+These levels are based on the in-game Looking For Group tool. New zones are marked with the  icon.
+
+
+== Transport connections ==
+Forever has a number of new transport connections when compared to Classic. New connections are marked with the  icon.
+
+
+=== Alliance ===
+Stormwind City
+↔ Auberdine, Darkshore 
+↔ Ironforge (via Deeprun Tram)
+Auberdine, Darkshore
+↔ Rut'theran Village, Teldrassil
+→ Menethil Harbor, Wetlands
+↔ Stormwind City
+Rut'theran Village, Teldrassil
+↔ Auberdine, Darkshore
+Menethil Harbor, Wetlands
+↔ Theramore Isle, Dustwallow Marsh
+→ Southshore, Hillsbrad Foothills 
+Southshore, Hillsbrad Foothills
+→ Auberdine, Darkshore 
+Forgotten Coast, Feralas
+↔ Feathermoon Stronghold, Feralas
+Valanaar Skydocks, Zephras Isle 
+↔ Dalaran, Alterac Mountains
+
+
+=== Horde ===
+Orgrimmar
+↔ Undercity
+↔ Grom'gol Base Camp, Stranglethorn Vale
+Undercity
+↔ Grom'gol Base Camp, Stranglethorn Vale
+↔ Orgrimmar
+Grom'gol Base Camp, Stranglethorn Vale
+↔ Orgrimmar
+↔ Undercity
+Valanaar Skydocks, Zephras Isle 
+↔ Skywatcher Plateau, Mulgore
+
+
+=== Neutral ===
+Booty Bay, Stranglethorn Vale
+↔ Ratchet, Barrens
+Gadgetzan, Tanaris
+↔ Powderfuse Port, Riverglades 
+
+
+== New and updated systems ==
+
+
+=== Legacy ===
+
+The Legacy System is the Forever version of achievements, and instead of just earning achievement points that can't be traded for anything, completing Legacy Challenges like leveling a class to levels 25, 40, and 60 award Legacy Points that can be used in skill trees that improve the leveling experience for alts or tradeskills. Points are earned account-wide, but each character can individually fill out their own trees and respec the trees as necessary at class trainers, so if one character is already maxed out and doesn't need any help with leveling with perks like  [Well Rested] or  [Talented], that character can spend points on tradeskill perks like  [Working Overtime] or  [Bountiful Harvest] instead.
+There are 65 total Legacy Points available with the launch of Forever, and players earn account-wide rewards at point thresholds:
+
+
+=== Camping ===
+
+Camping is a new system in Forever, building on the Cooking Fire used in cooking. The intent is that players set up a campfire and hang out for a bit, as other adventurers come by and apply their tradeskill buffs, hopefully making connections (and maybe even friends) with other players.
+Unlock camping at roughly level 5 by finding an adventurer outside the starting zone's major quest hub and complete a few quests like  [6] The Great Outdoors.
+All tradeskills provide upgradable utility when used while camping, starting at skill level 20. The buffs provided while camping do not stack with the equivalent class abilities, so the stamina from the  [First Aid Kit] crafted with First Aid won't stack with a priest's  [Power Word: Fortitude].
+High-end versions of tradeskill camping abilities drop from dungeons, and can provide crafting stations that are required for high-end crafting abilities.
+
+
+=== Tradeskills ===
+As in all other versions of the game, characters can learn two primary tradeskills, and all three secondary skills: Cooking, First Aid, and Fishing.
+Each tradeskill in Forever has dozens of new and updated recipes, many of which are acquired from the Azeroth Commerce Authority or Durotar Supply and Logistics, which return from Season of Discovery. High-end recipes both cost  [Merchant's Favor] and have a reputation requirement.
+Just like in Season of Discovery, loot crates from around the world, fill them, then take them to either faction's camp to trade them for reputation and Merchant's Favor. The Azeroth Commerce Authority's camp is located at  at Three Corners in the Redridge Mountains. Durotar Supply and Logistics is located at  west of the Crossroads in the Barrens.
+Leveling the six primary non-gathering tradeskills awards Legacy Points for the Legacy System, and there's a Legacy Tree devoted to tradeskills, with perks like  [Working Overtime], which increases the chance to gain a skill point by 4-20%, and  [Dedicated Study], a daily-cooldown ability that raises the lowest learned tradeskill by one point.
+Some notable changes include moving basic healing potions (like the  [Minor Healing Potion]) from Alchemy to First Aid, armor crafters have many new Bind on Pickup patterns, the tauren's  [Cultivation] racial ability will duplicate herb nodes, and so on.
+
+Unlike other game versions, professions are introduced early on in Forever by having profession trainers and new resource nodes found within the starting zones.
+
+
+=== Reagent bags ===
+Brought over from retail (introduced with Dragonflight), reagent bags made their way to Forever. Players can purchase or craft reagent bags and insert it into the reagent bag slot on their bag slots located next to the Micro Menu. This helps keep the 4 original slots available for regular bags and loot.
+Reagent bags consist of bags for a specific profession or general reagent bags that can contain any item marked as a crafting reagent.
+
+Specific profession bags, like the new  [Apprentice's Herb Pouch], are also available in Forever.
+
+
+=== Weekly quests ===
+At level 60, Pix Xizzix in Booty Bay offers a weekly quest that rewards an  [Undermine Satchel] that contains an item that sells for 10-100 and some high-end crafting reagents for completing max-level dungeons:
+
+ [60W] In Demand - Ancient Elven Curiosities
+ [60W] In Demand - Blackrock Legal Records
+ [60W] In Demand - Plague Records
+ [60W] In Demand - Titan Relics
+
+
+== New creatures ==
+
+
+== Season of Discovery carryovers ==
+A few previously Season of Discovery-only features have been carried over to Forever.
+
+
+=== Cozy Sleeping Bag ===
+
+The  [Cozy Sleeping Bag] provides a stacking experience buff and also serves as a portable rest area, allowing players to gain rested experience while not logged in. Complete a scavenger hunt starting at level 14 in either Westfall or the Barrens with  [40] ...and that note you found to pick up the bag.
+The quest chain takes about two hours of travel time and visits some level 25-30 areas. It also rewards a 12-slot  [Sturdy Lunchbox] and 8  [Student Fodder], which each give 500 HP, 900 mana, 50 rage, 100 energy, and 176 HP every 2 sec for 12 sec when used.
+
+
+=== Chronoboon Displacer ===
+The  [Chronoboon Displacer] is also available, but it is only useful in the open world and dungeons, as world buffs are removed inside raids.
+
+
+=== Library books ===
+Previously a mage-only endeavor, library books are available for all classes in Forever. Turn in 10, 20, 25, and 35 books to Garion Wendell inside the Wizard's Sanctum of Stormwind City, or Owen Thadd in the Magic Quarter of Undercity to pick up quests with unique rewards:
+
+10 -   [20] Friend of the Library -  [Scholarly Pendant] or  [Erudite's Amulet]
+20 -   [35] Greater Friend of the Library -  [Field Researcher's Loop] or  [Philanthropist's Ring]
+25 -   [45] Greater Friend of the Library -  [Truthseeker's Bow],  [Crest of Elucidation], or  [Researcher's Night Light]
+35 -   [60] Greater Friend of the Library -  [Antique Bulwark],  [Museum Keeper's Chain], or  [Artifact Seeker's Pendant]
+Mages who turn in at least one book learn  [Study] from   [20] Research Access, which gives a bundle of solved comprehension scrolls on an hourly cooldown when used at a turn-in location.
+
+
+=== Comprehension scrolls ===
+The  [Comprehension Charm] from SoD is now the mage  [Comprehend Scroll] ability. Use it on scrolls that drop in the world like  [Scroll: LOWER PING WHOMEVER] to turn them into standard stat scrolls like  [Scroll of Intellect]. Higher-skill scrolls can turn into interesting cantrips like  [Scroll of Liminal Passage], and even higher-skill scrolls can turn into the  [Scroll of the Blade], which can transform a  [Hypnotic Blade] to a  [Narpas Sword] or a  [Scroll of Wit] to convert  [Witchblade] into  [Wit's Edge].
+
+
+=== Tarnished Undermine Reals ===
+The  [Tarnished Undermine Real] currency is present, dropping from level 55+ dungeon bosses. Pix Xizzix is at her same spot at  in Booty Bay, Stranglethorn Vale, where she trades armor, crafting reagents, and recipes for the reals.
+
+
+=== Runes ===
+Many rune system puzzles have been carried over to Forever, but reward other items instead of runes. These secrets are open to all classes despite any class labels on quests. Library books are covered above, but additionally, for example, the puzzle to obtain the  [Pain Suppression] rune from the Remnant in the Scarlet Monastery Library instead awards the  [Scarlet Banner] for use while camping.
+The  [Shockwave] quest chain, starting with   [60] Beach Bot at Land's End Beach in Tanaris is in, still rewarding the 16-slot  [Red Bag] and a cloth version of the  [Sun Shades].
+The  [Rune of Divine Light] secret quest for Alliance paladins is in, and paladins only can get the  [Unholy Icon] as a replacement from   [10] A Taste of Darkness.
+
+
+== Secrets ==
+Several new secrets have been found in Forever:
+
+ [Ancient Heirloom] &  [Night Watchman's Torch]
+ [Ornate Shackle Key] →  [Mason's Note] →  [Document Box] →  [Alcaz Operative Insignia]
+ [Befouled Water Globe]
+ [Traveler's Symbols]
+ [Scarlet Hearthstone]
+Ta'shkal (hunter tame)
+
+
+== Editions ==
+
+World of Warcraft: Forever can be played in full by having game time on the account; no additional purchase is necessary (with the exception of the Skyborne race). The Skyborne Heroic Pack and Skyborne Epic Pack are optional editions that provide access to the Skyborne and the Zephras Isle storyline, as well as vanity goodies in both Forever and retail.
+The following vanity goodies are available in the packs:
+
+Forever-only
+Skyborne race
+ [Lordaeron Forever] and  [Shen'dorei Tabard]
+ [Zergling Leash],  [Panda Collar],  [Diablo Stone], and  [Pachimari] pets
+Retail-only
+Skyborne housing decor ( [Handmade Shen'dorei Pillow],  [Shen'dorei Standard],  [Windshaper's Chimes],  [Windwell],  [Zephras Drapery])
+Both
+ [Cerulean Prideclaw] (ground mount)
+ [Ensemble: Shen'dorei Skyseer's Garb] (transmog set)
+ [Veteran Adventurer's Rucksack] (transmog)
+ [Shen'dorei Windwell] (toy)
+ [Veteran Adventurer's Loyal Companion] (ground mount)
+ [Ensemble: Veteran Adventurer's Outdoor Wear] (transmog set)
+The Warcraft Forever Collection is also available for a limited time that provides everything listed above, the full Warcraft III: Reforged game, Warcraft III Reforged: Forsaken Kingdom expansion, and Forsaken and Human figurines housing decor in retail ( [Boardcraft Forsaken Figurine],  [Boardcraft Human Figurine]).
+
+
+== Tie-in literature ==
+Unbowed (short story)
+Cost of Honor (short story)
+Al'Aketh Rising (comic)
+
+
+== Development ==
+The idea of what became Forever originated after the launch of Classic, when it was noted that a group of players didn't want to move on to The Burning Crusade, but instead wanted to have new experiences at level 60. Eventually, Blizzard used Season of Discovery as an experiment to explore the limits of that idea.
+When development began on Forever, the four following pillars were used:
+
+Approachable and familiar: Every addition is measured against the spirit of the original rather than against novelty. No flying mounts, no level scaling, Azeroth remains dangerous; challenge comes from preparation and cooperation rather than arbitrary difficulty.
+The world is the main character:  New zones, quests, and rewards across all levels of play. Not every story has to be about saving the world.
+Journey before destination: No level cap increases; players can only catch up through levelling.
+Protect and nurture social experiences: Systems are designed with the understanding that quality-of-life concessions can affect how players interact with each other.
+The idea of a "WoW Mythos" was looked at when developing Forever. The "mythos" in question was the unfinished content of the original World of Warcraft; elements such as raids, dungeons, zones, battlegrounds, incomplete storylines, unused characters, etc. The level journey of 1–60 was important to retain, due to it only being found in Classic. Another focus was to retain the traditional World of Warcraft art style.
+
+
+== End of beta event ==
+
+At 10 AM PDT on October 22, the end of beta event started, continuing the tradition since the original beta back in 2004. All creatures started dropping BoE Molten Core loot with no level requirement, like Tier 1 armor and weapons like  [Shadowstrike] as well as special elixirs and scrolls. Out in the world, high-level Infernals appeared as well.
+
+In quest hubs like Brill and Goldshire as well as outside of capital cities, Azuregos, Lord Kazzak, Super Hogger, Thunderaan, and Voracious were attacking. Bosses were dropping  [Sulfuras, Hand of Ragnaros],  [Thunderfury, Blessed Blade of the Windseeker],  [Benediction],  [Quel'Serrar],  [Rhok'delar, Longbow of the Ancient Keepers], and other powerful weapons.
+Appearing at most quest hubs and outside of cities, Gabbi Goodwhistle sells a few elixirs and is also a weapon trainer.
+At around 5 PM PDT, Conspicuous Crates and Plague Zombies from the Scourge Invasion started spawning. This was teased by Blizzard employees on social media a few hours earlier.
+
+	End of beta activities
+		
+		
+		
+		
+		
+		
+
+
+== Gallery ==
+
+		
+		
+		
+		
+		
+		
+		
+		
+
+Promotional screenshots
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+
+== Videos ==
+
+Announce Cinematic (New Horizons)
+Gameplay Reveal
+What is Forever?
+AMV Launch Trailer (WARPATH)
+
+
+== References ==
+
+
+== External links ==

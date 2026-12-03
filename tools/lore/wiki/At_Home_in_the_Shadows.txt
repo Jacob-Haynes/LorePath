@@ -1,0 +1,69 @@
+title: At Home in the Shadows
+revision: 6889619
+part: whole
+url: https://warcraft.wiki.gg/wiki/At_Home_in_the_Shadows
+
+== Objectives ==
+Read the Simple Note then speak with Akeri Duskblade within the watchtower in Thendal Grove.
+
+Simple Note (Zephras Isle) (provided)
+
+
+== Description ==
+While you were away dealing with our vuldren problem, our resident rogue trainer--Akeri Duskblade--has requested to speak with you. He left this note, so read that first, then seek him out inside the watchtower, here in the village.
+He's a shady fellow, but then again, so are you. I think you'll get along well.
+
+
+== Rewards ==
+You will receive:
+
+90 XP
++50 reputation with Windshapers ( only)
++50 reputation with High Order ( only)
+
+
+== Progress ==
+<Akeri eyes you suspiciously.>
+
+
+== Completion ==
+I almost did not hear you approach me, young rogue.
+Almost.
+Almost won't be good enough when you leave Thendal Grove. You must be a slender blade, silent and steady. Ever vigilant and ever mindful of your surroundings. You might have what it takes to survive the dangers of Zephras. You also might end up with your throat slit in a ditch. Ultimately that's entirely up to you.
+Speak with me again if you wish to take your next steps.
+
+
+== Progression ==
+ [1] Coming of Age
+ [1] Harmony in Balance → class quests
+ [2] Infestation Investigation →  [3] The Cirrusfly Queen
+ [2] Falling With Style
+ [2] The Anchors of Zephras
+ [4] Harvesting Windstones
+ [4] Reading the Leylines -or-  [4] The Gift of Skysight
+ [3] Elemental Unrest
+ [3] Agitators
+ [4] Return to Rorian
+ [4] Aetheen of the Gales
+ [5] Foul Matriarch
+ [4] Aggressive Encroachment
+ [5] The Next Step
+ [5] Al'Aketh Thugs,  [6] The Adventurer →
+Class quests:
+
+  [2] A Student of Nature
+  [2] The Way of the Hunter
+  [2] A Student of the Arcane
+  [2] At Home in the Shadows
+  [2] Embracing the Elements → Call of Earth (Zephras Isle) → Call of Earth (Zephras Isle 2)
+  [2] The Warrior's Path
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

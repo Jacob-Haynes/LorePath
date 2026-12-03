@@ -728,8 +728,10 @@ Falrin's price was blood: he loathes the ogres around him, King Gordok's and Hig
 alias: Tortheldrin
 source: Prince Tortheldrin @ 6988466
 source: Shen'dralar @ 6987316
+source: The Rebellion In Eldre'Thalas, Part 2 @ 6997815
+source: The Rebellion In Eldre'Thalas, Part 3 @ 6997811
 
-Prince Tortheldrin is a Highborne night elf, once a loyal servant of Queen Azshara, and the leader of the Shen'dralar, the secretive society that dwells in the Athenaeum of Eldre'Thalas, the city now called Dire Maul. After the Well of Eternity was destroyed, he had pylons raised to imprison the demon Immol'thar, and his people have drawn its energy to stay immortal ever since, from around the time Dath'Remar Sunstrider led his exiles away. He keeps to the Capital Gardens, and receives visitors in friendship.
+Prince Tortheldrin is a Highborne night elf, once a loyal servant of Queen Azshara, and the leader of the Shen'dralar, the secretive society that dwells in the Athenaeum of Eldre'Thalas, the city now called Dire Maul. After the Well of Eternity was destroyed, he had pylons raised to imprison the demon Immol'thar, and his people have drawn its energy to stay immortal ever since, from around the time Dath'Remar Sunstrider led his exiles away. He keeps to the Capital Gardens, and receives visitors in friendship. In WoW Forever's telling, his plan met resistance: in a single bloody night he had dozens of noble houses that opposed it destroyed, and a masked rebel known as the Shal'nan rose against him.
 
 after 7461 The Madness Within
 source: The Madness Within (Classic) @ 5586906
@@ -2781,7 +2783,7 @@ When Varian vanished on his way to Theramore, ten-year-old Anduin was crowned at
 alias: Ansirem Runeweaver
 source: Ansirem Runeweaver @ 6938268
 
-Archmage Ansirem Runeweaver sits on the Council of Six, the leaders of the Kirin Tor. Never the best student, he once made an enchanted gem to cheat at his exams, failed anyway, and learned his craft the hard way. When the Scourge came for Dalaran in the Third War he fought outside the city as Kel'Thuzad summoned Archimonde, and he survived its fall. His daughter Catelyn spurned a mage's life to become a pirate with the Blackwater Raiders, but he still loves her, and pays a few friends in Booty Bay to keep him informed. On a visit to Stranglethorn he found an ancient troll blade and gave it to her, and she ran off with it. He has also worked with Baron Revilgaz.
+Archmage Ansirem Runeweaver sits on the Council of Six, the leaders of the Kirin Tor. Never the best student, he once made an enchanted gem to cheat at his exams, failed anyway, and learned his craft the hard way. When the Scourge came for Dalaran in the Third War he fought outside the city as Kel'Thuzad summoned Archimonde, and he survived its fall. His daughter Catelyn spurned a mage's life to become a pirate with the Blackwater Raiders, but he still loves her, and pays a few friends in Booty Bay to keep him informed. On a visit to Stranglethorn he found an ancient troll blade and gave it to her, and she ran off with it. He has also worked with Baron Revilgaz. In WoW Forever the Kirin Tor have lowered Dalaran's shield early, while the city is still being rebuilt, and Ansirem is in the Violet Citadel. It was to him that Elaadrin Evengale of the Skyborne's High Order turned for help, bringing his people into the Kirin Tor's friendship and the Alliance.
 
 == 3936 Shandris Feathermoon
 title: General of the Sentinels
@@ -4188,7 +4190,7 @@ source: Leonid Barthalomew the Revered @ 6967082
 
 Leonid Barthalomew the Revered is an undead member of the Argent Dawn at Light's Hope Chapel, honoured by his comrades for all he has given up.
 
-He was killed in the Scourging of Lordaeron and raised as one of the Lich King's mindless servants, and in Stratholme he watched Ras Frostwhisper pledge himself to the Lich King and become a lich. Freed by Sylvanas Windrunner, he gave his loyalty to the Argent Dawn instead. He treats his undeath as an illness to be managed, and also as a gift: an undead body, he believes, makes him a fine weapon against the Scourge. Now he is looking into Ras Frostwhisper's return.
+He was killed in the Scourging of Lordaeron and raised as one of the Lich King's mindless servants, and in Stratholme he watched Ras Frostwhisper pledge himself to the Lich King and become a lich. Freed by Sylvanas Windrunner, he gave his loyalty to the Argent Dawn instead. He treats his undeath as an illness to be managed, and also as a gift: an undead body, he believes, makes him a fine weapon against the Scourge. Now he is looking into Ras Frostwhisper's return. In WoW Forever he fought beside the Forsaken paladin Danitha Morr when Naxxramas attacked the Undercity, and writes to her still, hoping to bring her order into the Argent Dawn.
 
 after 5531 Betina Bigglezink
 source: Betina Bigglezink (quest) @ 6296864

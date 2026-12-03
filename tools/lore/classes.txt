@@ -86,10 +86,11 @@ Word of a merchant on Theramore Isle carrying another strange orb drew Katherine
 == 3 Hunter
 source: Hunter @ 6952868
 source: The Way of the Hunter @ 6889618
+source: World of Warcraft: Forever @ 6990541
 
 Hunters are trackers and survivalists who fight with bow, gun or crossbow, laying traps and snares for their prey. Their strength comes from their bond with the natural world and respect for all creatures: they tame wild beasts as companions, and those beasts fight beside them and shield them from harm. They study what they hunt, from cunning animals to monsters and the deadliest quarry of all, other people, and often roam alone far into hostile lands, living by their wits.
 
-On Zephras Isle, the Skyborne learn the way of the hunter from Tai'ree Farsight in Thendal Grove.
+In WoW Forever humans can be hunters too, and on Zephras Isle the Skyborne learn the way of the hunter from Tai'ree Farsight in Thendal Grove.
 
 after 6103 Training the Beast
 source: Training the Beast (night elf) @ 6591436
@@ -112,10 +113,11 @@ source: Rogue @ 6967509
 source: SI:7 @ 6952761
 source: The Shattered Hand @ 6953126
 source: Ravenholdt @ 6770970
+source: At Home in the Shadows @ 6889619
 
 Rogues are thieves, spies and assassins who fight from the shadows. They open with a strike from hiding, wear a foe down with a chain of chosen blows, and finish the work with poisoned blades. Most rely on skill and the odd magic trinket.
 
-Each side trains its own. Stormwind's rogues answer to SI:7, the king's covert service under Mathias Shaw, busy hunting the Defias Brotherhood. The Horde's learn stealth and poison from the Shattered Hand in Orgrimmar's Cleft of Shadow, an old orcish clan that now takes trolls, goblins and others, with allies among the Forsaken Deathstalkers. In the Alterac Mountains, Lord Jorach Ravenholdt's Assassin's League admits only the most gifted, and wages a long war on the Syndicate.
+Each side trains its own. Stormwind's rogues answer to SI:7, the king's covert service under Mathias Shaw, busy hunting the Defias Brotherhood. The Horde's learn stealth and poison from the Shattered Hand in Orgrimmar's Cleft of Shadow, an old orcish clan that now takes trolls, goblins and others, with allies among the Forsaken Deathstalkers. In the Alterac Mountains, Lord Jorach Ravenholdt's Assassin's League admits only the most gifted, and wages a long war on the Syndicate. On Zephras Isle, Akeri Duskblade trains the Skyborne's rogues from the watchtower in Thendal Grove.
 
 after 1978 The Deathstalkers
 source: The Deathstalkers (4) @ 6699745
@@ -204,7 +206,7 @@ source: Call of Water (Dwarf) @ 6990119
 
 Shaman are mediators between the elements of earth, fire, water and air. They commune with the ancestors, set down totems, and call on the elements to strike foes, empower their weapons and heal.
 
-The tauren have long been shaman, and the trolls worshipped the spirits they call loa. Among the orcs the path nearly died on Draenor, when Kil'jaeden twisted their bond with the spirits and most of their shaman became warlocks. Thrall revived it, and the New Horde is led by a shaman. The Earthen Ring, founded by the tauren, gathers shaman of both factions to keep the elements in balance. In WoW Forever two more peoples take up the path: the Skyborne, the first elves who can be shaman, guided by the Windshapers; and the dwarves, whose shaman teach the rites of fire and water in Dun Morogh and Loch Modan.
+The tauren have long been shaman, and the trolls worshipped the spirits they call loa. Among the orcs the path nearly died on Draenor, when Kil'jaeden twisted their bond with the spirits and most of their shaman became warlocks. Thrall revived it, and the New Horde is led by a shaman. The Earthen Ring, founded by the tauren, gathers shaman of both factions to keep the elements in balance. In WoW Forever two more peoples take up the path: the Skyborne, the first elves who can be shaman, guided by the Windshapers, whom the Earthen Ring has brought into the Horde from Camp Gev'rek in Mulgore; and the dwarves, whose shaman teach the rites of fire and water in Dun Morogh and Loch Modan.
 
 after 1518 Call of Earth
 source: Call of Earth (Durotar 3) @ 6345228
@@ -251,9 +253,9 @@ source: Kirin Tor @ 6971921
 source: Skyborne @ 6986649
 source: Glyphic Parchment (Forever) @ 6908630
 
-Mages are masters of the arcane, scholars who bend the fabric of reality. Humans first learned the art from the high elves during the Troll Wars, and the city-state of Dalaran became the haven of human magi, ruled by the wizard council of the Kirin Tor. Their power is held in awe and suspicion, and taught only to those willing to bear its burdens.
+Mages are masters of the arcane, scholars who bend the fabric of reality. Humans first learned the art from the high elves during the Troll Wars, and the city-state of Dalaran became the haven of human magi, ruled by the wizard council of the Kirin Tor.
 
-In the Third War the Scourge and the Burning Legion laid Dalaran waste and killed Archmage Antonidas. The survivors have sealed their ruined city beneath an impenetrable dome to rebuild under Archmage Rhonin, while other Kirin Tor mages study the Dark Portal from Nethergarde Keep. In WoW Forever orcs can be mages, taught in the Valley of Trials by Mai'ah. On Zephras Isle, the Skyborne mages of the High Order seek to recover the arcane lore of their Highborne ancestors.
+In the Third War the Scourge and the Burning Legion laid Dalaran waste and killed Archmage Antonidas. The survivors sealed their ruined city beneath an impenetrable dome to rebuild, while other Kirin Tor mages study the Dark Portal from Nethergarde Keep. In WoW Forever they have lowered the dome early, with the city still under repair, and allied with the High Order, the Skyborne mages who seek the lost arcane lore of their Highborne ancestors, bringing them into the Alliance. Orcs can be mages in WoW Forever too, taught in the Valley of Trials by Mai'ah.
 
 after 92481 A Student of the Arcane
 source: A Student of the Arcane @ 6889629
@@ -285,10 +287,11 @@ Archmage Xylem, in his tower in the mountains of northern Azshara, wanted the pr
 
 == 9 Warlock
 source: Warlock @ 6991346
+source: World of Warcraft: Forever @ 6990541
 
 Warlocks wield fel and shadow magic, the dark arts born among the eredar, and bind demons to serve them. Kil'jaeden taught these arts to the orcs through Gul'dan, whose Shadow Council spread them across Draenor, while in the human kingdoms the Kirin Tor forbade demonology and stamped out those who practised it.
 
-Since the Third War, the Alliance and the Horde have pressed warlocks into their service: their arts are still thought disreputable, but no one denies their worth in battle. Most still practise in hidden enclaves, away from public prejudice: a coven beneath the Slaughtered Lamb in Stormwind, a cramped refuge in Ironforge under King Magni Bronzebeard's careful watch, and the Cleft of Shadow in Orgrimmar.
+Since the Third War, the Alliance and the Horde have pressed warlocks into their service: their arts are still thought disreputable, but no one denies their worth in battle. Most still practise in hidden enclaves, away from public prejudice: a coven beneath the Slaughtered Lamb in Stormwind, a cramped refuge in Ironforge under King Magni Bronzebeard's careful watch, and the Cleft of Shadow in Orgrimmar. In WoW Forever trolls can be warlocks too.
 
 after 4786 The Completed Robe
 source: The Completed Robe @ 6524241

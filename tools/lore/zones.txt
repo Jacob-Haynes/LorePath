@@ -3701,10 +3701,12 @@ To reach Onyxia, the Horde turned to illusion. Rexxar sent a champion to Myranda
 
 == 234 Dire Maul
 source: Dire Maul @ 6886122
+source: The Rebellion In Eldre'Thalas, Part 3 @ 6997811
+source: The Rebellion In Eldre'Thalas, Part 4 @ 6997816
 
 Dire Maul, in the north of Feralas, was once Eldre'Thalas, a city built twelve thousand years ago by Highborne sorcerers to protect Queen Azshara's most prized arcane secrets. The Great Sundering ravaged it, but much of it still stands, its stones bound with arcane power.
 
-Its three quarters are overrun now: satyrs and corrupted guardians of nature in the Warpwood Quarter, spectral Highborne in the Capital Gardens, and the Gordunni ogres of King Gordok in the Gordok Commons. Of the city's elves, only a secretive sect called the Shen'dralar remains, withdrawn into its heart.
+Its three quarters are overrun now: satyrs and corrupted guardians of nature in the Warpwood Quarter, spectral Highborne in the Capital Gardens, and the Gordunni ogres of King Gordok in the Gordok Commons. Of the city's elves, only a secretive sect called the Shen'dralar remains, withdrawn into its heart. Not all the city followed its prince: in WoW Forever's telling, a masked rebel known as the Shal'nan rose against Prince Tortheldrin's plan to draw power from a demon, and his surviving rebels fled west by ship from the port of Eldre'narr on Feralas's coast.
 
 after 5526 Shards of the Felvine
 source: Shards of the Felvine (Classic) @ 6859874
