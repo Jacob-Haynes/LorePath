@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 1.6.0
+
+Everything from the 1.6.0 betas (details below): who's who, lore for every boss, and lore for your class. The highlights:
+
+- **Who's who:** quest givers, bosses and the figures of history they talk about have their own pages in the side panel: who they are, their story as you uncover it, their quests, and the people connected to them. Their names are links wherever the lore mentions them, and a quest's giver shows their first line under "Quest giver".
+- **Every boss:** each dungeon and raid's About section lists its bosses in order, each with their lore, WoW Forever's own dungeons' bosses among them.
+- **Class lore:** the Class page has an About section for your class: who they are in Azeroth, every one of WoW Forever's race and class pairings, and a **Class story** whose chapters unlock as you finish your class's quest chains, the Tier 0.5 chains among them.
+- **Every place has its lore:** every zone, dungeon and raid page now has a summary, Mount Hyjal and Blackmaw Hold among them, with more chapters for Shen'dralas, Alterac Valley, the Riverglades, Zephras Isle and more.
+- **WoW Forever's own history:** lore written from Classic now follows WoW Forever where it differs, from Dalaran's lowered dome to the Windshapers joining the Horde.
+
 ## 1.6.0-beta5
 
 The lore follows WoW Forever rather than Classic: every new race and class pairing, and Forever's own history where it differs.
