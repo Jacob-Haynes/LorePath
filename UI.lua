@@ -1272,13 +1272,14 @@ RenderZone = function()
     if lore then
         local width = viewWidth - PAD * 2
         local s, collapsed
-        s, collapsed, top = RenderSection(canvas, "lore:" .. selectedZone, "About " .. ns.GetMapName(selectedZone),
+        s, collapsed, top = RenderSection(canvas, "lore:" .. selectedZone, "About " .. ns.LoreName(selectedZone),
             0, 0, false, width, top)
         s.count:SetText("")
         local _, _, more = ns.GetLoreView(lore)
         if #ns.ZoneChapters(lore) > 0 then
             local button = frame.zoneStoryButton
             button.zone = selectedZone
+            button:SetText(ns.StoryLabel(selectedZone))
             button:ClearAllPoints()
             button:SetPoint("RIGHT", s, "RIGHT", -4, 0)
             button:Show()
@@ -1302,7 +1303,7 @@ RenderZone = function()
                 -- Names no quest, so it gives nothing away.
                 local hint = AcquireText(canvas, "GameFontNormalSmall")
                 hint:SetPoint("TOPLEFT", canvas, "TOPLEFT", PAD + 8, -top)
-                hint:SetText("More of " .. ns.Possessive(ns.GetMapName(selectedZone)) .. " story to uncover")
+                hint:SetText("More of " .. ns.Possessive(ns.LoreName(selectedZone)) .. " story to uncover")
                 top = top + 18
             end
             local sources = AcquireLoreSources(canvas)
@@ -2110,8 +2111,8 @@ local function CreateMainFrame()
     end)
     zoneStory:SetScript("OnEnter", function(self)
         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-        GameTooltip:AddLine("Zone story", 1, 0.82, 0)
-        GameTooltip:AddLine("Read " .. ns.Possessive(ns.GetMapName(self.zone)) .. " story so far: the chapters you and your characters have unlocked.", 1, 1, 1, true)
+        GameTooltip:AddLine(ns.StoryLabel(self.zone), 1, 0.82, 0)
+        GameTooltip:AddLine("Read " .. ns.Possessive(ns.LoreName(self.zone)) .. " story so far: the chapters you and your characters have unlocked.", 1, 1, 1, true)
         GameTooltip:Show()
     end)
     zoneStory:SetScript("OnLeave", GameTooltip_Hide)

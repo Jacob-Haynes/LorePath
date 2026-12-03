@@ -1,0 +1,42 @@
+title: Toxic Test
+revision: 5613791
+part: whole
+quest: 9051
+url: https://warcraft.wiki.gg/wiki/Toxic_Test
+
+== Objectives ==
+Stab a Devilsaur with the  [Devilsaur Barb]. Return to Torwa Pathfinder in Un'Goro Crater when you have completed this task.
+
+Devilsaur stabbed with barb
+ [Devilsaur Barb] (provided)
+
+
+== Description ==
+The toxin you helped me create is for a special purpose. The great devilsaurs of the crater make it dangerous to hunt and difficult for me to survive. Even if I possessed the necessary strength, killing a devilsaur simply allows another to move into its territory.
+Take this poisoned barb and stab it deep into a living devilsaur. The toxin should pacify the creature, though I do not know how quickly... 
+
+
+== Completion ==
+Thank you, <name>.  You are brave and wise.
+Tell me, how did the devilsaur react to the toxin?
+
+
+== Notes ==
+To complete the quest you simply need to stab the Devilsaur with the provided barb. It's not necessary to kill it. This makes the quest easily soloable, despite it being marked as a Group Quest. One trick is to use  [Hibernate] to make the beast fall sleep, then use the barb, shapeshift into travel form and run away.
+
+
+== Progression ==
+  [52] Torwa Pathfinder
+  [52] Bloodpetal Poison
+  [52G] Toxic Test
+  [52D] A Better Ingredient
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

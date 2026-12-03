@@ -1,0 +1,59 @@
+title: The Forging of Quel'Serrar (2)
+revision: 6177022
+part: whole
+quest: 7509
+url: https://warcraft.wiki.gg/wiki/The_Forging_of_Quel%27Serrar_%282%29
+
+This quest resulted in one of the ultimate tanking swords of its day.  It is still a rarely seen item, in large part due to the scarcity of  [Nostro's Compendium of Dragon Slaying].
+
+
+== Objectives ==
+You must get Onyxia to breathe fire on the  [Unfired Ancient Blade]. Once this is done, pick up the now  [Heated Ancient Blade]. Be warned, a Heated Ancient Blade will not remain heated forever - time is of the essence.
+The last step before returning to me is to slay the beast and drive the Heated Ancient Blade into her corpse.
+Do this and Quel'Serrar will be yours. 
+
+ [Unfired Ancient Blade] (provided)
+ [Treated Ancient Blade]
+
+
+== Description ==
+Take the unfired ancient blade to the lair of Onyxia and engage her in battle.
+Some trickery must be utilized for the heating of the blade. While in combat, she will surely try to incinerate you with her fiery breath. You must plant the unfired ancient blade nearby and hope that the fiery breath heats the blade. If you live beyond this, pick up the now heated ancient blade and finish off the dragon.
+Plunge the heated ancient blade into her smoldering corpse to fashion the treated ancient blade. 
+
+
+== Rewards ==
+
+You will gain:
+
+9950 XP (or 60 at level 70)
+
+
+== Progress ==
+Perhaps one day, another will wield the prismatic blade. 
+
+
+== Completion ==
+<Lydros murmurs something unintelligible.>
+As promised, <class>, the blade of Quel'Serrar.
+
+
+== Progression ==
+ [60D] Nostro's Compendium
+ [60D] The Forging of Quel'Serrar
+ [60R] The Forging of Quel'Serrar
+
+
+== Notes ==
+Many things can happen that could fail the quest. Onyxia can miss the Unfired Ancient Blade with her fire breath, you can mistakenly use the Unfired Ancient Blade somewhere randomly, someone can skin her before you stab her with the Heated Ancient Blade, etc. Simply abandon the quest you got from Lorekeeper Lydros, destroy the Unfired Ancient Blade if you still have it and return to the Dire Maul library to get another Unfired Ancient Blade and accept the quest once again. In other words, you will not have to get another Nostro's Compendium of Dragon Slaying.
+
+
+== Patch changes ==
+ Patch 3.2.2 (2009-09-22): Removed.   
+ Patch 1.3.0 (2005-03-07): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

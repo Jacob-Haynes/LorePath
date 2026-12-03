@@ -1,0 +1,35 @@
+title: The Touch of Zanzil
+revision: 5587046
+part: whole
+quest: 2607
+url: https://warcraft.wiki.gg/wiki/The_Touch_of_Zanzil
+
+== Objectives ==
+Speak with Doc Mixilpixil in the cellar of the Barracks.
+
+
+== Description ==
+It appears as if you've brought back more information than even I expected. This certainly is a strange turn of events, <name>.
+A cure? Hrm... Go down to the cellar and speak with Doc Mixilpixil - he may be able to help.
+
+
+== Completion ==
+It's about time! Just put the cheese on the table and skedaddle. Osborne will pay you on the way out.
+
+
+== Progression ==
+  [20] Mathias and the Defias
+  [24] Klaven's Tower
+  [20] The Touch of Zanzil
+  [20] The Touch of Zanzil
+  [20] The Touch of Zanzil
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,40 @@
+title: Torwa Pathfinder (quest)
+revision: 6177084
+part: whole
+quest: 9063
+url: https://warcraft.wiki.gg/wiki/Torwa_Pathfinder_%28quest%29
+
+== Objectives ==
+Speak with Torwa Pathfinder in Un'Goro Crater. 
+
+
+== Description ==
+A hunter by the name of Torwa Pathfinder has requested the help of a druid. He said only we would possess the necessary skills and respect for nature to help him.
+There is a road that connects the Un'Goro Crater and the desert of Tanaris. As that road enters the crater, you will find Torwa close by. 
+
+
+== Completion ==
+You have traveled far to meet with me, <class>, and not a moment too soon.
+
+
+== Notes ==
+There is a road leading to the southwestern region of Tanaris that connects to the Un'Goro Crater and the desert of Tanaris. It is one of a few entrances (safe) to the crater from Tanaris.
+Torwa Pathfinder is located near the bottom of the ramping path, standing high on a rock bluff, near the waterfalls, east of the path at the bottom of the sloping ramp. The sloping ramp into the crater is located in the south-western region of Tanaris. 
+
+
+== Progression ==
+  [52] Torwa Pathfinder
+  [52] Bloodpetal Poison
+  [52G] Toxic Test
+  [52D] A Better Ingredient
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

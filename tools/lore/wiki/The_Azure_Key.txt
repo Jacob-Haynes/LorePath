@@ -1,0 +1,57 @@
+title: The Azure Key
+revision: 6037264
+part: whole
+quest: 8236
+url: https://warcraft.wiki.gg/wiki/The_Azure_Key
+
+The Azure Key is the Rogue class-specific Sunken Temple Quest.  It is a long quest chain that yields a very good rare item for its level.
+
+
+== Objectives ==
+Return the Azure Key to Lord Jorach Ravenholdt.
+
+ [Azure Key]
+
+
+== Description ==
+It will take some time to decipher the fragments and remove the enchantment. When I am complete, I'll deliver the bag to Lord Ravenholdt personally.
+There is still the matter of the key, said to be held by a green drake known as Morphaz. The drake has made its home deep in the Temple of Atal'Hakkar, the entrance to which lies in the Swamp of Sorrows.
+Gather your friends and venture to his lair. Lord Ravenholdt will await your return with the key.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Ebon Mask]
+ [Whisperwalk Boots]
+ [Duskbat Drape]
+You will also receive:
+
+75
+
+
+== Progress ==
+The bag has already arrived from Archmage Xylem, have you found the key?
+
+
+== Completion ==
+The key!  I thought it lost forever.  Please, take an enchanted garment from my stores—they are reserved for rogues of exceptional skill and loyalty.  It should be known that <name> is not to be trifled with!
+<Jorach opens the bag and is bathed by a golden glow from within.  His eyes widen and he stares...>
+
+
+== Progression ==
+  [52] A Simple Request
+  [52] Sealed Azure Bag
+  [52] Encoded Fragments
+  [52D] The Azure Key
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.7.0 (2005-09-13): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

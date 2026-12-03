@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Class lore:** the Class page has an About section for your class: who they are in Azeroth, WoW Forever's new race and class pairings among them, with chapters that unlock as you finish your class's quest chains (**Class story**).
+- **The Tier 0.5 chains' lore now shows:** its chapters were written but never shown, since those quests are on the Class page. They're in Class story now.
+
 ## 1.6.0-beta3
 
 The people who give you quests: pages for 96 quest givers, and 43 more chapters, the first for Mount Hyjal, Shen'dralas and Alterac Valley among them.

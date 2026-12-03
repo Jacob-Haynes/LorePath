@@ -1,0 +1,56 @@
+title: Cleansing of the Orb of Orahil
+revision: 6270529
+part: whole
+quest: 4961
+url: https://warcraft.wiki.gg/wiki/Cleansing_of_the_Orb_of_Orahil
+
+== Objectives ==
+Kill the Demon of the Orb, then speak with Tabetha. 
+
+Demon of the Orb slain
+
+
+== Description ==
+Ah, a summoner's orb—this is where the taint must be coming from. We must exorcise the demon within it if you're to use it. That I can do easily.
+You're the one who has the hard job. You must kill the demon once I release it.
+And you'll have to be quick. If you take too long then he'll return to the orb and we'll have to start over!
+So get yourself ready, <name>. Prepare your strongest spells and keep your potions handy, and go get a friend if you have one. Because this isn't going to be pretty.
+
+
+== Rewards ==
+You will receive:
+
+ [Cleansed Infernal Orb]
+2350 XP (or 14 40 at max level)
+
+
+== Progress ==
+You'll have to kill that demon to remove its presence permanently from the orb, <name>.
+
+
+== Completion ==
+Nicely done, <name>!  You gave that demon a lesson he won't soon forget.  You've shown great power and skill.  Now I suppose it's time you return to Menara with your cleansed orb so you can put it to good use.
+Good luck, <class>.  Perhaps our paths will cross again. 
+
+
+== Notes ==
+See Warlock quests#Orb of Orahil for details of the chain.
+
+
+== Progression ==
+  [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil or   [35] Knowledge of the Orb of Orahil
+  [40] Fragments of the Orb of Orahil
+  [40] Shard of an Infernal or   [40] Shard of a Felhound
+  [40G] Cleansing of the Orb of Orahil
+  [40] Returning the Cleansed Orb
+  [40] The Completed Orb of Noh'Orahil or   [40] The Completed Orb of Dar'Orahil
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

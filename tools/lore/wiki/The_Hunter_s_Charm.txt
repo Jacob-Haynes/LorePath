@@ -1,0 +1,50 @@
+title: The Hunter's Charm
+revision: 5608447
+part: whole
+quest: 8151
+url: https://warcraft.wiki.gg/wiki/The_Hunter%27s_Charm
+
+The Hunter's Charm is the start of a Hunter quest chain.
+
+
+== Objectives ==
+Speak to Ogtinc in Azshara.
+
+
+== Description ==
+Ogtinc of Azshara has sent out a call for seasoned hunters such as yourself. He is a furbolg hunter who has left his tribe to aid the Cenarion Circle. His teachings are meant to enrich the wisdom of others who share his craft, and guide them toward maintaining a balance. You would do well to speak with him.
+Ogtinc resides atop the cliffs of Azshara, northeast from the Ruins of Eldarath.
+
+
+== Rewards ==
+You will gain:
+
+1250 XP
+
+
+== Completion ==
+It is no longer my purpose to hunt, but to teach the hunter. That is what fate has handed to me.
+Craft with me a hunter's charm—a collection of trophies from fallen prey that will remind you of your past trials and triumphs. In the end I will keep the charm, but reward you with something else.
+
+
+== Notes ==
+The quest is offered by the hunter trainers in all major capital cities as of patch 2.4
+Ogtinc is literally on top of the cliffs above The Shattered Strand , just northeast from the Ruins of Eldarath.
+
+
+== Progression ==
+  [52] The Hunter's Charm
+  [52] Courser Antlers
+  [52] Wavethrashing
+  [52D] The Green Drake
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.7.0 (2005-09-13): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

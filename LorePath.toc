@@ -19,6 +19,7 @@ Data\NPCNames.lua
 Data\Attunements.lua
 Data\Lore.lua
 Data\NPCLore.lua
+Data\ClassLore.lua
 Core.lua
 UI.lua
 Detail.lua

@@ -1,0 +1,55 @@
+title: Garments of Darkness
+revision: 6889045
+part: whole
+quest: 5650
+url: https://warcraft.wiki.gg/wiki/Garments_of_Darkness
+
+== Objectives ==
+Find Deathguard Kel and heal his wounds using Lesser Heal (Rank 2). Afterwards, grant him Power Word: Fortitude and then return to Dark Cleric Beryl in Brill. 
+
+Heal and fortify Deathguard Kel
+
+
+== Description ==
+Our power comes from darkness and shadow, <name>, but that is not your only role. You have acknowledged that there is merit in knowing the healing arts. This is wise. But before you can know the dark, you must also know the light. And for this, I have a test for you.
+North of the cemetery is a wounded Deathguard—Deathguard Kel. He has protected us from gnolls for some time, and needs healing. But, you must also fortify his body before he can return to duty. Do both with your spells, and then return to me. 
+
+
+== Rewards ==
+You will receive:
+
+270 XP (or 1 50 at max level)
+ [Acolyte's Sacrificial Robes]
+
+
+== Progress ==
+Our powers make us ideal for so many situations, <name>. You'll find that no matter what though, our ability to mend wounds and increase the amount of damage our companions can take will always be the most desired talents we have access to. Do not let that dissuade you from pursuing other paths as a <class>--you can be effective in many ways. But... if you truly wish to destroy your enemies with magical energy, perhaps the arcane is more to your liking.
+
+
+== Completion ==
+You have passed my test with ease. Good.
+Soon, you will be ready to take on more responsibility and that road will lead to darker powers—powers that no <class> of another race has.
+Take this robe as a symbol of your station. You have earned it. If you do not wish to wear it, then so be it, you may do with it as you will. I and others like us will always acknowledge you for what you've achieved in our ranks.
+
+
+== Notes ==
+Quotes
+Deathguard Kel says: Ah, <priest/priestess>, you came along just in time. I appreciate it.
+Deathguard Kel says: Argh, the pain. Will it ever leave me?
+Deathguard Kel says: Farewell to you, and may shadow always protect you!
+Deathguard Kel says: Thank you! Thank you, <priest/priestess>. Now I can take on those gnolls with your power to back me!
+
+
+== Progression ==
+   [4] In Favor of Darkness
+   [4] Garments of Darkness
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

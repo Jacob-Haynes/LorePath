@@ -1,0 +1,40 @@
+title: A Troubled Spirit
+revision: 5995133
+part: whole
+quest: 8417
+url: https://warcraft.wiki.gg/wiki/A_Troubled_Spirit
+
+== Objectives ==
+Speak with the Fallen Hero of the Horde at the entrance to the Blasted Lands.
+
+
+== Description ==
+In the Blasted Lands, there is a troubled spirit who was once a great hero of the horde. A warrior's honor does not die with the body, and it would serve you well to speak with him.
+
+
+== Rewards ==
+You will gain:
+
+725 XP
+
+
+== Completion ==
+So, you have come to alleviate my pain.  I wish you could simply strike me down, but it is not that simple...
+
+
+== Progression ==
+  [52] A Troubled Spirit
+  [52] Warrior Kinship
+  [52] War on the Shadowsworn
+  [52D] Voodoo Feathers
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

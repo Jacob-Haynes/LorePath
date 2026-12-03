@@ -1,0 +1,50 @@
+title: Warlock
+revision: 6991346
+part: story
+url: https://warcraft.wiki.gg/wiki/Warlock
+
+The warlock is a damage-dealing spell-caster class, known for their wide range of debuffs and damage over time effects. They are magical practitioners that seek to understand darker magics, among other fel-based and destructive spells. While many warlocks willingly follow the Burning Legion, there are those who work against it, using their magic to fight against evil. They have proven themselves to be powerful allies, as well as powerful foes, and are known to be interested in seeking power in the darkest of places and making bargains most people in their right minds wouldn't make.
+Warlocks burn and destroy weakened foes with a combination of crippling illnesses and dark magic. While their pets, which may be both demons and aberrations, protect and enhance them, they strike at their enemies from a distance. As physically weak spellcasters bereft of heavy armor, cunning warlocks allow their minions to take the brunt of enemy attacks in order to save their own skin. They deliver fire and shadow damage with their spells, and they're able to hurt others both instantly and with ongoing afflictions. Warlocks are adept at summoning their allies to their presence, whether said allies are other heroes or bloodthirsty demons. Warlocks bind demons to their will; these infernal denizens defend their masters with their lives or rain death upon their enemies. They also make use of debilitating curses to weaken and disable enemies, reducing their ability to fight back.
+Warlock talents can improve the damage of their searing magics, increase the potency of their curses and persistent damaging spells, and empower their demonic servants:
+
+Affliction warlocks are masters of shadow magic who specialize in drains and damage-over-time spells.
+Demonology warlocks are commanders of demons who twist the souls of their army into devastating power.
+Destruction warlocks are masters of chaos who call down fire to burn and demolish enemies.
+
+== Background ==
+
+Born of the Eredar race, warlocks are absolutely corrupt and unimaginably powerful. Their chaos magics have burnt out whole worlds and annihilated countless species over the aeons. Kil'jaeden taught the orcs the secrets of warlock magics, but the orcs could never master the powers of entropy and destruction as well the wicked Eredar. Under Archimonde's command, the warlocks serve as the Legion's tacticians and strategists – Warcraft III: Reign of Chaos Manual - Warlock
+
+=== Before the Dark Portal ===
+
+The first known eredar who Sargeras whispered to and instructed in the art of summoning demons and using fel was Thal'kiel and his Wakeners. Archimonde was at this time an apprentice under him, but ultimately betrayed him to the Second Duumvirate (Kil'jaeden and Velen), guaranteeing his rise to power, and would eventually be the first to accept Sargeras among the eredar.
+In the human societies of Azeroth, there were legends among the populace of the First Days, where demons roamed free and great heroes arose to drive them out. Knowing the real truth, the Kirin Tor forbade demonology—any attempt to summon demons were to be found and stopped at once, often by force. As such, demons had a limited public impact on the people of the Seven Kingdoms, mostly existing through rumors and folk legends. Most situations involving demon worship ended up taken care of by local authorities, with individuals such as teenagers indulging in magicks they didn't understand or venal farmhands and greedy merchants committing sacrifices and other foul acts in the name of some old demon whose name they couldn't even properly pronounce after hearing their whispers in their sleep. Real ceremonies involving demon summoning and fel spells did happen, such as with the case of Zmodlor's cult at Jortas, but they were secretly neutralized by the efforts of the Kirin Tor and the Council of Tirisfal. In time however, some of those mages charged with hunting demons turned to the dark arts themselves, and Aegwynn fought against some of the greatest spellcasters of her age when they fell into demonic lore.
+On the world of Draenor, Kil'jaeden himself created a new generation of warlocks by instructing the orc shaman in the use of fel and demonic magics. The demon lord first targeted Gul'dan, a weak and crippled orc who the elements had refused, offering him a taste of shadowy power. The orc became an avid student of demonic magic and developed into the most powerful mortal warlock in history. He then faked becoming the apprentice of the elder shaman Ner'zhul, who himself ultimately resisted the eredar lord's promises of untold power. But Gul'dan still taught other orcs the arcane arts and strove to eradicate the orcs' shamanistic traditions. Gul'dan showed this new brand of magic to his brethren, a terrible new power that reeked of doom. Kil'jaeden, seeking to tighten his hold over the orcs, helped Gul'dan found the Shadow Council, a secretive sect that manipulated the clans and spread the use of warlock magics throughout Draenor. The first orc warlocks other than Gul'dan were from the Blackrock clan, but more and more shaman volunteered for warlock training once they stopped hearing from the elements after they had started genociding the draenei. Blackhand also ordered the new warlocks to artificially age every orcish child in order to bolster the ranks of the nascent Horde with a plethora of fresh soldiers. As more and more orcs began to wield warlock magics, the gentle fields and streams of Draenor began to blacken and fade. Over time, the vast prairies the orcs had called home for generations withered away, leaving only red barren soil. The demon energies were slowly killing the world.
+Not all orc warlocks joined the Shadow Council. Some, such as Drek'Thar and Nekros Skullcrusher, stayed loyal to their clans instead.
+
+=== First War ===
+ This section concerns content related to Warcraft: Orcs & Humans.
+
+During the First War, the warlocks were the most powerful of the orcish sects. These dark brethren went where no others dared in search of ultimate power. Their towers held the keys to unleashing the very essence of evil upon those they saw as a threat to their devious plans. Spells that channeled fire, brimstone, and shadow through their bodies, or could summon forth great creatures - even daemons - were theirs to use.
+There are references to a Warlock clan, though they may be euphemisms for more formally named clans, such as the Shadowmoon clan and Stormreaver clan, who included warlocks in their ranks. They may refer to the warlock class as a group, separate from their clan membership.
+
+=== Second War ===
+ This section concerns content related to Warcraft II: Tides of Darkness or its expansion Beyond the Dark Portal.
+Most warlocks of the Shadow Council were slaughtered by Orgrim Doomhammer at Blackrock Spire. Gul'dan later transferred some of their spirits into the first death knights, while the magical energies of other long dead warlocks were infused into the bodies of the ogre magi.
+Few living warlocks had survived Doomhammer's rampage. Most of them joined Gul'dan's Stormreaver clan, where they fought alongside death knights in the battle for Hillsbrad. Other warlocks were involved in the creation of the first Altar of Storms.
+The orcs of Draenor also learned of Doomhammer's defeat of the Shadow Council. This resulted in a purge of the warlock and dark magic user ranks on Draenor too, as the Draenic orcs feared they would afflict any more of them.
+
+=== Third War ===
+ This section concerns content related to Warcraft III: Reign of Chaos or its expansion The Frozen Throne.
+
+During the Third War, orc warlocks could still be found among the ranks of the Old Horde (notably the Blackrock Warlocks) and of the Stormreaver exiles.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+Warlocks would remain shunned and hunted out by society until after the Third War, where their expertise on demonic subjects would be employed for the good of their respective factions. The Alliance and the Horde as such began pressing warlocks into their service. Although many societies considered such dark arts disreputable, their efficacy in combat was considered undeniable. Most warlocks still kept practicing their arts in secret within hidden enclaves so that they could escape the prejudice of the public, however.
+In Stormwind City, when Lord Wishock was made aware of the warlock coven under the Slaughtered Lamb, he lobbied for a full investigation and closure of the tavern. Zardeth of the Black Claw, however, implied that the noble was actually trying to shut the establishment down in order to avoid paying his tab there. In the end, the warlocks had Lord Wishock assassinated. Officially, the Knights of the Silver Hand reject the presence of warlocks in the city, but unofficially they use their knowledge when dealing with demonic forces.
+In Khaz Modan, all warlocks were trained under the auspices of the masters of Gnomeregan. However, after the fall of the city, they were all forced to relocate into a "rat's hole" in Ironforge and to send their novices to Stormwind for training as King Magni Bronzebeard decided to keep a careful watch on them.
+In Orgrimmar, warlocks operated discreetly in the Cleft of Shadow. Neeru Fireblade was a warlock who claimed not to wish to destroy the Horde from within or gain control over it, but he was secretly an agent of the Shadow Council. Thrall knew about this and tolerated his presence in order to fool him and better watch over him.
+In Silvermoon City, demons were more accepted than elsewhere, as the succubus Nimrida was walking with her master Keyanomir in the Murder Row of the city.
+During the war against the Lich King, warlocks were still considered as pariahs, operating in the shadows of polite society but were now starting to be respected on the battlefronts.

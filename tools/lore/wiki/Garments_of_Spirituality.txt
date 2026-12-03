@@ -1,0 +1,59 @@
+title: Garments of Spirituality
+revision: 6907225
+part: whole
+quest: 5648
+url: https://warcraft.wiki.gg/wiki/Garments_of_Spirituality
+
+Garments of Spirituality is the 2nd quest in the In Favor of Spirituality quest chain.
+
+
+== Objectives ==
+Find Grunt Kor'ja and heal her wounds using  [Lesser Heal] (Rank 2). Afterwards, grant her  [Power Word: Fortitude] and then return to Tai'jin at Razor Hill.
+
+Heal and fortify Grunt Kor'ja
+
+
+== Description ==
+You be ready for your first test, <name>. South of Razor Hill, just outta town, one of our grunts be hurt fightin' off some o' Proudmoore's old troops. She not doin' too well, an' she benefit much if one of our kind could help her. Find her—her name be Kor'ja—heal her wounds, an' give her the blessin' of our ancestors.
+You do this, an' me thinks that be sufficient proof that you ready to move on in our ways.
+
+
+== Rewards ==
+You will receive:
+
+270 XP (or 1 50 at max level)
+ [Juju Hex Robes]
+
+
+== Progress ==
+Most think it logical that healin' magics be powerful, but not many understand how powerful. You can keep many alive when instead they should be meetin' their own ancestors. This healin' magic mixed with the ability of Fortitude are a very powerful combination of spells. You remember this. It helpful to all manner of people: warriors, mages and everything in between.
+
+
+== Completion ==
+Good, then Kor'ja lives and goes off to defend our town from those malicious humans. I often wish to remember days of battle; where power was shown in combat and it was the wise who often destroyed those who relied on just their strength.
+You done good by me, <name>. You take this robe now. Maybe it help, maybe you not care, but you earned it and I'm proud to call you brother.
+
+
+== Notes ==
+Heal Kor'ja.
+
+Grunt Kor'ja says: Ah, priest, you came along just in time. I appreciate it.
+Then fortify her.
+
+Grunt Kor'ja says: Thank you! Thank you, priest. Now I can take on those humans with your power to back me!
+Grunt Kor'ja says: Farewell to you, and may our ancestors be with you always!
+
+
+== Progression ==
+  [4] In Favor of Spirituality
+  [4] Garments of Spirituality
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

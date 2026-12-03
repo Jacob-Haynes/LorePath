@@ -1,0 +1,51 @@
+title: The Completed Robe
+revision: 6524241
+part: whole
+quest: 4786
+url: https://warcraft.wiki.gg/wiki/The_Completed_Robe
+
+== Objectives ==
+Wait for Menara Voidrender to complete your robe and then speak to her again.
+
+Wait for Menara Voidrender to complete your item
+
+
+== Description ==
+I will put the robe together for you now. It will take but a few moments. Do not go far.
+
+
+== Rewards ==
+You will receive:
+
+3,550 XP
+ [Enchanted Gold Bloodrobe]
+
+
+== Progress ==
+A moment, <name>...
+
+
+== Completion ==
+It is done, <name>. Here you are. Wear it with pride.
+You've worked hard and I see great things in your future. Remember, to defy the corruption that comes with our path takes great will and fortitude. As long as your will is your own, then you shall have great success.
+
+
+== Progression ==
+  [31] In Search of Menara Voidrender /   [31] In Search of Menara Voidrender /   [31] In Search of Menara Voidrender /   [31] In Search of Menara Voidrender (optional breadcrumbs)
+  [31] Components for the Enchanted Gold Bloodrobe
+  [34] Components for the Enchanted Gold Bloodrobe
+  [34] Components for the Enchanted Gold Bloodrobe
+  [37] Components for the Enchanted Gold Bloodrobe
+  [37] Components for the Enchanted Gold Bloodrobe
+  [37] Fine Gold Thread
+  [38] The Completed Robe
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

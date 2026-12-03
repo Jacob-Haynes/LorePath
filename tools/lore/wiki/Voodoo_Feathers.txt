@@ -1,0 +1,62 @@
+title: Voodoo Feathers
+revision: 6037331
+part: whole
+quest: 8425
+url: https://warcraft.wiki.gg/wiki/Voodoo_Feathers
+
+Voodoo Feathers is the last part of the level 50 warrior quest chain.
+
+
+== Objectives ==
+Fallen Hero of the Horde in Swamp of Sorrows wants you to kill the 6 Troll minibosses in the Sunken Temple and bring him the Voodoo Feathers that they drop.
+
+ [Amber Voodoo Feather] (2)
+ [Blue Voodoo Feather] (2)
+ [Green Voodoo Feather] (2)
+
+
+== Description ==
+Your honor has brought some peace to me. It is only right that I offer you something in return.
+My weapons and armor were splendid in life, and yet they are of no use to me now. They would be better served in your possession.
+Travel to the sunken temple and destroy the troll guardians Gasher, Mijan, Zolo, Hukku, Zul'Lor, and Loro. They carry magic feathers that can reform my physical body long enough to grant you a reward.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Fury Visor]
+ [Diamond Flask]
+ [Razorsteel Shoulders]
+You will gain:
+
+6350 XP
+
+
+== Progress ==
+Are you back so soon? Time is not the same to me any more, perhaps it has indeed been a long journey for you...
+
+
+== Completion ==
+At last I can feel the cold touch of steel again, even if only for a moment.
+
+
+== Notes ==
+The Voodoo Feathers all come from the 6 Troll minibosses in the Sunken Temple. They are the 6 trolls around the top floor that must be killed in order to fight Eranikus. Most groups will kill these anyway so you can just pick them up on any normal run.
+
+
+== Progression ==
+  [52] A Troubled Spirit
+  [52] Warrior Kinship
+  [52] War on the Shadowsworn
+  [52D] Voodoo Feathers
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

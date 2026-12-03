@@ -1,0 +1,48 @@
+title: Justice and Retribution
+revision: 6985859
+part: whole
+quest: 97185
+url: https://warcraft.wiki.gg/wiki/Justice_and_Retribution
+
+== Objectives ==
+Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger.
+Give the Spirit of Retribution and the Blessed Enchanted Barding to Darkreaver's Fallen Charger.
+
+Spirit of Retribution
+ [Blessed Arcanite Barding]
+ [Charger's Lost Soul]
+ [Divination Scryer]
+Danitha's Satchel (provided)
+
+
+== Description ==
+In this satchel you will find the items you will need for your trial. Use the divination scryer in the heart of the Great Ossuary's basement to bring forth accursed spirits to face justice. The power of your judgements will be extremely valuable in this battle, so use them wisely.
+Once you have dispersed these spirits, Darkreaver will appear. Defeat him and claim the lost soul of the charger. Show it the path of justice and retribution that you walk and with luck, it will take its place at your side.
+
+
+== Rewards ==
+You will learn:
+
+ [Summon Forsaken Charger]
+You will also receive:
+
+19,900 XP
++200 reputation with Undercity
+
+
+== Progress ==
+...
+
+
+== Completion ==
+...
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

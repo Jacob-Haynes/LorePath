@@ -1,0 +1,39 @@
+title: Heirloom Weapon
+revision: 6963818
+part: whole
+quest: 1822
+url: https://warcraft.wiki.gg/wiki/Heirloom_Weapon
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Heirloom Axe]
+ [Heirloom Hammer]
+ [Heirloom Dagger]
+ [Heirloom Sword]
+You will also receive:
+
+880 XP
+
+
+== Completion ==
+I will keep three of the weapons you returned to me, as mementos of my pain and loss.  But please, <name>, choose your favorite of the heirlooms and keep it for yourself.
+May it serve you greater than it served its cursed, former owners.
+
+
+== Progression ==
+  [10] Speak with Dillinger
+  [10] Ulag the Cleaver
+  [10] Speak with Coleman
+  [11] Agamand Heirlooms
+  [11] Heirloom Weapon
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

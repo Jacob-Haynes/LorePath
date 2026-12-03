@@ -1,0 +1,47 @@
+title: Seeking the Kor Gem
+revision: 6840717
+part: whole
+quest: 1442
+url: https://warcraft.wiki.gg/wiki/Seeking_the_Kor_Gem
+
+== Objectives ==
+Bring a Kor Gem to Thundris Windweaver in Darkshore.
+
+ [Corrupted Kor Gem]
+
+
+== Description ==
+Greetings, <name>. What can I do for one who follows a holy path?
+Ah, yes, Stilwell, the blacksmith... from long ago. I remember him well, though, I have not heard his name in some time.
+He never struck me as an impudent man, so I can only assume his desire for a Kor gem is noble.
+If you truly wish for one of the gems, then you must head to the northwest of Ashenvale.  You will find Blackfathom Deeps there within some ancient ruins. The naga who still use the gems are down below. Do not go alone, <class>.
+
+
+== Rewards ==
+You will receive:
+
+ [Purified Kor Gem]
+
+
+== Progress ==
+I would be less trustful of one not on a holy path if they came asking about a Kor gem. But I trust your kind more than some of my kin. I do not judge your entire order based on the actions of just one of your fallen kind.
+
+
+== Completion ==
+This is indeed the gem Stilwell desires, but before I can allow you to bring it to him, it must be purified of corruption—the naga wenches imbue the gems with power, that much is true, but of their own, evil kind.
+Let Stilwell know that its power is intact, and it should work well for whatever ritual he wishes it to be part of.
+I hope you know what you're doing, <class>, this is no simple item you possess.
+
+
+== Notes ==
+You must be on   [22D] The Test of Righteousness for this quest to be available to you.
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

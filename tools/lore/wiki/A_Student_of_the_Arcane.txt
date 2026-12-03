@@ -1,0 +1,70 @@
+title: A Student of the Arcane
+revision: 6889629
+part: whole
+quest: 92481
+url: https://warcraft.wiki.gg/wiki/A_Student_of_the_Arcane
+
+== Objectives ==
+Examine the Glowing Recall Crystal, then speak with Dorii Brightwhisper in Thendal Grove.
+
+Glowing Recall Crystal (provided)
+
+
+== Description ==
+While you were away dealing with our vuldren problem, our resident mage trainer--Dorii Brightwhisper--left this recall crystal for you. It contains some sort of message for you, so give it a look. Afterwards, you can find Dorii in the structure just behind me.
+
+
+== Rewards ==
+You will receive:
+
+90 XP
++50 reputation with High Order
+
+
+== Progress ==
+Greetings, <name>. I'm pleased to have the privilege of furthering your magical studies.
+
+
+== Completion ==
+Let me have a look at you. Yes, I believe you will make a fine young mage. The power of the arcane has waned amongst our people, but there are those who would seek to rediscover much of what we've lost in the millennia we've spent here amongst the clouds. I am sure that you will lead the charge in this never ending search for arcane knowledge, and ultimately make us proud.
+Speak with me again if you wish to take your next steps.
+
+
+== Notes ==
+The crystal reads:
+
+
+== Progression ==
+ [1] Coming of Age
+ [1] Harmony in Balance → class quests
+ [2] Infestation Investigation →  [3] The Cirrusfly Queen
+ [2] Falling With Style
+ [2] The Anchors of Zephras
+ [4] Harvesting Windstones
+ [4] Reading the Leylines -or-  [4] The Gift of Skysight
+ [3] Elemental Unrest
+ [3] Agitators
+ [4] Return to Rorian
+ [4] Aetheen of the Gales
+ [5] Foul Matriarch
+ [4] Aggressive Encroachment
+ [5] The Next Step
+ [5] Al'Aketh Thugs,  [6] The Adventurer →
+Class quests:
+
+  [2] A Student of Nature
+  [2] The Way of the Hunter
+  [2] A Student of the Arcane
+  [2] At Home in the Shadows
+  [2] Embracing the Elements → Call of Earth (Zephras Isle) → Call of Earth (Zephras Isle 2)
+  [2] The Warrior's Path
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

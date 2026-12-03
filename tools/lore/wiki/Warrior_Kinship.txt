@@ -1,0 +1,55 @@
+title: Warrior Kinship
+revision: 5632771
+part: whole
+quest: 8423
+url: https://warcraft.wiki.gg/wiki/Warrior_Kinship
+
+Warrior Kinship is part of the level 50 warrior quest chain.
+
+
+== Objectives ==
+Kill 7 Helboar in the Blasted Lands and return to the Fallen Hero of the Horde.
+
+Helboar slain (7)
+
+
+== Description ==
+<The Hero looks you over.>
+You are a warrior, no doubt. I would ask an honorable task of you, but I must test your strength.
+It is said that Rexxar would measure the sharpness of his blades by killing a helboar with a single, swift strike. Now I will measure your strength by killing them.
+
+
+== Rewards ==
+You will gain:
+
+7350 XP
+
+
+== Progress ==
+The burning spines of the helboar leave horrific scars. Do not fear the pain and disfigurement, warrior, they are nothing compared to the prison to which I am bound.
+
+
+== Completion ==
+I need no proof to know what you have done, warrior.  I can see the determination etched in your expression.
+
+
+== Notes ==
+Helboar can be found right around the entrance to the Tainted Scar 
+
+
+== Progression ==
+  [52] A Troubled Spirit
+  [52] Warrior Kinship
+  [52] War on the Shadowsworn
+  [52D] Voodoo Feathers
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB
