@@ -811,9 +811,15 @@ ns.ClearChapterIndex()
 char["race"], char["class"], char["faction"] = 1, 2, "Alliance"
 ns.RefreshPlayer()
 pal = ns.GetZoneLore("class")
+zone_pal = [c["after"] for z in sorted(k for k in ns.ZoneLore.keys() if k > 0)
+            for c in (ns.ZoneLore[z]["chapters"] or lua.table()).values()
+            if ns.Quests[c["after"]] and ns.Quests[c["after"]]["cl"]
+            and 2 in list(ns.Quests[c["after"]]["cl"].values()) and c["after"] != class_q]
 check(pal is not None and pal["text"] == "Paladins wield the Light."
-      and [c["after"] for c in pal["chapters"].values()] == [class_q, tier_q],
-      "the Class page's lore is your class's, with the Tier 0.5 chapters after its own")
+      and [c["after"] for c in pal["chapters"].values()] == [class_q] + zone_pal + [tier_q],
+      "the Class page's lore is your class's, then its zone chapters, then the Tier 0.5 chapters")
+check(91317 in zone_pal and 95140 in zone_pal and 1806 not in zone_pal,
+      "the zone chapters are the ones after paladin quests: Bandarion Keep's and Old Fire-Eye's")
 check(ns.LoreName("class") == "the Paladins" and ns.StoryLabel("class") == "Class story"
       and ns.StoryLabel(1429) == "Zone story" and ns.LoreName(1429) == ns.GetMapName(1429),
       "it's about the Paladins, read in a Class story")

@@ -3,6 +3,8 @@
 ## Unreleased
 
 - **Dwarf shaman:** the Shaman lore now says that dwarves can be shaman in WoW Forever, with chapters for their fire and water trials under Bruegs Kindleborn and Norric Lochthane.
+- **WoW Forever's class pairings:** the class lore now covers more of them: the Forsaken paladins of Bandarion Keep, gnome priests, orc mages and the Skyborne's Nightclaw Druids.
+- **Class story:** the chapters about your class's quests that sit in a zone's story (the Forsaken paladins' in Tirisfal Glades and Silverpine Forest) are in your Class story too.
 
 ## 1.6.0-beta4
 

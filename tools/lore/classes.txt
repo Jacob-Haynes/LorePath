@@ -49,10 +49,11 @@ source: Paladin @ 6992858
 source: Knights of the Silver Hand @ 6992857
 source: Rediscovering the Light @ 6971354
 source: Danitha Morr @ 6968149
+source: Paladin races @ 6946134
 
 Paladins are holy warriors who channel the Light to heal, shield and smite. The first order, the Knights of the Silver Hand, was founded in the Second War by Archbishop Alonsus Faol and led by Uther the Lightbringer. The Third War broke it: Prince Arthas suspended the order after Stratholme, Uther fell, and once Highlord Alexandros Mograine was murdered, its survivors in Lordaeron split between the Scarlet Crusade and the Argent Dawn.
 
-In Stormwind and Ironforge the order lives on, guided from the Cathedral of Light by Lord Grayson Shadowbreaker and Valgar Highforge. In Tirisfal Glades, Danitha Morr leads Forsaken paladins at Bandarion Keep, who must relearn the Light even as it burns them.
+In Stormwind and Ironforge the order lives on, guided from the Cathedral of Light by Lord Grayson Shadowbreaker and Valgar Highforge. In WoW Forever the Forsaken have paladins too. Inspired by Garek Bandarion, whose sacrifice saved the Undercity from Naxxramas, Danitha Morr leads them from Bandarion Keep in Tirisfal Glades. They must push through the pain the Light causes them, and other Forsaken are wary of them.
 
 after 1806 The Test of Righteousness
 source: The Test of Righteousness (3) @ 6292928
@@ -158,10 +159,11 @@ source: Church of the Holy Light @ 6938171
 source: Sisterhood of Elune @ 6981385
 source: Cult of the Forgotten Shadow @ 6984613
 source: Skyborne @ 6986649
+source: Confounding Flash @ 6974257
 
 Priests are healers and keepers of faith. They mend wounds, shield allies and raise the fallen, and strike foes with holy power or with shadow that tears at the mind.
 
-Humans found the Holy Light first, and the Church of the Holy Light, led by Archbishop Benedictus in Stormwind, spread its teachings to the dwarves, whose priests gather in Ironforge's Hall of Mysteries. The night elf priestesses of the Sisterhood of Elune serve the moon goddess under Tyrande Whisperwind in Darnassus. Many Forsaken priests have turned from the Light to the Cult of the Forgotten Shadow, which follows Natalie Seline's teachings and preaches a balance between Light and darkness. In WoW Forever the Skyborne have no priests of their own: among them, the priesthood belongs to a cult of Al'Akir.
+Humans found the Holy Light first, and the Church of the Holy Light, led by Archbishop Benedictus in Stormwind, spread its teachings to the dwarves, whose priests gather in Ironforge's Hall of Mysteries. The night elf priestesses of the Sisterhood of Elune serve the moon goddess under Tyrande Whisperwind in Darnassus. Many Forsaken priests have turned from the Light to the Cult of the Forgotten Shadow, which follows Natalie Seline's teachings and preaches a balance between Light and darkness. In WoW Forever gnomes can be priests too, with a spell no other priest has, Confounding Flash. The Skyborne have no priests of their own: among them, the priesthood belongs to a cult of Al'Akir.
 
 after 5624 Garments of the Light
 source: Garments of the Light (Elwynn Forest) @ 6945758
@@ -247,10 +249,11 @@ Stendel's Pond near Moonbrook in Westfall, once a pure spring, had been fouled, 
 source: Mage @ 6992885
 source: Kirin Tor @ 6971921
 source: Skyborne @ 6986649
+source: Glyphic Parchment (Forever) @ 6908630
 
 Mages are masters of the arcane, scholars who bend the fabric of reality. Humans first learned the art from the high elves during the Troll Wars, and the city-state of Dalaran became the haven of human magi, ruled by the wizard council of the Kirin Tor. Their power is held in awe and suspicion, and taught only to those willing to bear its burdens.
 
-In the Third War the Scourge and the Burning Legion laid Dalaran waste and killed Archmage Antonidas. The survivors have sealed their ruined city beneath an impenetrable dome to rebuild under Archmage Rhonin, while other Kirin Tor mages study the Dark Portal from Nethergarde Keep. On Zephras Isle, the Skyborne mages of the High Order seek to recover the arcane lore of their Highborne ancestors.
+In the Third War the Scourge and the Burning Legion laid Dalaran waste and killed Archmage Antonidas. The survivors have sealed their ruined city beneath an impenetrable dome to rebuild under Archmage Rhonin, while other Kirin Tor mages study the Dark Portal from Nethergarde Keep. In WoW Forever orcs can be mages, taught in the Valley of Trials by Mai'ah. On Zephras Isle, the Skyborne mages of the High Order seek to recover the arcane lore of their Highborne ancestors.
 
 after 92481 A Student of the Arcane
 source: A Student of the Arcane @ 6889629
@@ -322,10 +325,11 @@ Impsy, the imp who serves Niby the Almighty in Felwood, thinks little of his mas
 source: Druid @ 6916696
 source: Cenarion Circle @ 6971910
 source: Skyborne @ 6986649
+source: Druid races @ 6901242
 
 Druids draw on nature and the Emerald Dream to heal, to call down nature's fury and to take the shapes of beasts. Malfurion Stormrage, taught by the demigod Cenarius, was the first mortal druid, and he founded the Cenarion Circle to guide and watch over all who follow the path.
 
-In Malfurion's absence since the Third War, Arch Druid Fandral Staghelm leads the Circle. Its losses in that war opened its ranks to women and to other races: Keeper Remulos welcomed the tauren, against Fandral's wishes, and Hamuul Runetotem became the first tauren druid in nearly twenty generations. On Zephras Isle, the rare druids of the Skyborne keep traditions of their own, learning their animal forms from the great wind spirits of their homeland.
+In Malfurion's absence since the Third War, Arch Druid Fandral Staghelm leads the Circle. Its losses in that war opened its ranks to women and to other races: Keeper Remulos welcomed the tauren, against Fandral's wishes, and Hamuul Runetotem became the first tauren druid in nearly twenty generations. On Zephras Isle, the rare druids of the Skyborne keep traditions of their own, learning their animal forms from the great wind spirits of their homeland. They descend from commoners of Eldre'Thalas who took up nature magic in the Shal'nan's rebellion against Prince Tortheldrin, and the Nightclaw Druids of Shadowgale Forest keep largely to themselves.
 
 after 92485 A Student of Nature
 source: A Student of Nature @ 6889617
