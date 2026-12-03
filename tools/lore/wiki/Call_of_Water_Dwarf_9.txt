@@ -1,0 +1,55 @@
+title: Call of Water (Dwarf, 9)
+revision: 6990172
+part: whole
+quest: 94505
+url: https://warcraft.wiki.gg/wiki/Call_of_Water_%28Dwarf%2C_9%29
+
+== Objectives ==
+Bring the Shard of Water to Norric Lochthane in Loch Modan.
+
+ [Shard of Water] (provided)
+
+
+== Description ==
+Take shard. Take shard and give life.
+Give life and understand. Understand water is life... corruption stops life.
+You protect and give life with water's power.
+
+
+== Rewards ==
+You will also learn:  [Healing Stream Totem]
+You will also receive:
+
+2,750 XP
+ [Water Totem]
+
+
+== Progress ==
+How fared your journey to Westfall? Success there is hard to measure, but even small victories carry weight.
+
+
+== Completion ==
+Aye, this is the proof I asked for, and ye've done well, <name>. I'm proud to be the first to offer my congratulations--and yer water totem. Use it wisely, and may fortune walk beside ye.
+Yer next trial won't come soon, so take this time to learn. Pure water heals, aye, but its gifts go far beyond mending wounds.
+
+
+== Progression ==
+   [20] Call of Water
+   [22] Call of Water
+   [22] Call of Water
+   [22] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

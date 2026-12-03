@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Dwarf shaman:** the Shaman lore now says that dwarves can be shaman in WoW Forever, with chapters for their fire and water trials under Bruegs Kindleborn and Norric Lochthane.
+
 ## 1.6.0-beta4
 
 Class lore: who your class are in Azeroth, on the Class page, with chapters that unlock as you finish your class's quest chains.

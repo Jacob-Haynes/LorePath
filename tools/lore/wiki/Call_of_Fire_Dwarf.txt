@@ -1,0 +1,41 @@
+title: Call of Fire (Dwarf)
+revision: 6990033
+part: whole
+quest: 94449
+url: https://warcraft.wiki.gg/wiki/Call_of_Fire_%28Dwarf%29
+
+== Objectives ==
+Find Bruegs Kindleborn in Dun Morogh.
+
+
+== Description ==
+It's been long since ye were last tested, <name>. Ye've shown patience, aye -- but now it's time ye learned of chaos... of destruction. Fire's call is loud, and if ye're ready to pay its price, it'll speak to ye.
+Seek out Bruegs Kindleborn, far east in the mountains. He dwells in a cave above South Gate Outpost. He'll know if ye're truly ready.
+
+
+== Rewards ==
+You will receive:
+
+420 XP
+
+
+== Completion ==
+Hmm... that elder sent ye, eh? Well, a shaman's word is solid, so I'll not argue. That means ye're ready for the next sapta. The sapta of fire. I see it in yer eyes already -- the burnin', the hunger. Ye've tasted power, and now ye want more. But mind yerself, <name>. Remember what the stone taught ye. Fire's easy to wield, but harder to master. Know when to hold back.
+
+
+== Progression ==
+   [10] Call of Fire
+   [11] Call of Fire
+   [14] Call of Fire
+   [14] Call of Fire
+   [14] Call of Fire
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

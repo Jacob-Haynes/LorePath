@@ -197,10 +197,12 @@ Eris Havenfire once failed to save the peasants cut down as they fled Stratholme
 source: Shaman @ 6963644
 source: Earthen Ring @ 6899778
 source: Skyborne @ 6986649
+source: Call of Fire (Dwarf) @ 6990033
+source: Call of Water (Dwarf) @ 6990119
 
 Shaman are mediators between the elements of earth, fire, water and air. They commune with the ancestors, set down totems, and call on the elements to strike foes, empower their weapons and heal.
 
-The tauren have long been shaman, and the trolls worshipped the spirits they call loa. Among the orcs the path nearly died on Draenor, when Kil'jaeden twisted their bond with the spirits and most of their shaman became warlocks. Thrall revived it, and the New Horde is led by a shaman. The Earthen Ring, founded by the tauren, gathers shaman of both factions to keep the elements in balance. In WoW Forever the Skyborne are the first elves who can be shaman, guided by the Windshapers, who seek to restore their people's bond with the winds.
+The tauren have long been shaman, and the trolls worshipped the spirits they call loa. Among the orcs the path nearly died on Draenor, when Kil'jaeden twisted their bond with the spirits and most of their shaman became warlocks. Thrall revived it, and the New Horde is led by a shaman. The Earthen Ring, founded by the tauren, gathers shaman of both factions to keep the elements in balance. In WoW Forever two more peoples take up the path: the Skyborne, the first elves who can be shaman, guided by the Windshapers; and the dwarves, whose shaman teach the rites of fire and water in Dun Morogh and Loch Modan.
 
 after 1518 Call of Earth
 source: Call of Earth (Durotar 3) @ 6345228
@@ -225,6 +227,21 @@ source: Spirit Totem (quest) @ 6720104
 source: Elemental Mastery (quest) @ 6783491
 
 Bath'rah the Windwatcher, who lives in ruins up the river east of Tarren Mill, had fallen out with the elemental spirits there, and they had been trying to kill him. He wanted a spirit totem to protect him, made with the elements, then with claws and eyes from the beasts of the Western Plaguelands, and last with voodoo. Feathers from six trolls of the Temple of Atal'Hakkar finished it, and with the totem watching over him, Bath'rah can finally sleep through the night.
+
+after 94468 Call of Fire
+source: Call of Fire (Dwarf, 5) @ 6990043
+source: Call of Fire (Dwarf, 4) @ 6990042
+source: Call of Fire (Dwarf) @ 6990033
+
+At the Shrine of Eternal Flame above Loch Modan, a minor spirit of fire was struck down and its glowing ember laid in the shrine's brazier, kindling the Torch of Eternal Flame. Bruegs Kindleborn, in his cave above South Gate Outpost in Dun Morogh, took the torch with pride, named the young shaman flameborn and gave them their Fire Totem, saying that their kin would one day come to them for guidance.
+
+after 94505 Call of Water
+source: Call of Water (Dwarf, 9) @ 6990172
+source: Call of Water (Dwarf, 8) @ 6990168
+source: Call of Water (Dwarf, 7) @ 6990165
+source: Call of Water (Dwarf, 6) @ 6990163
+
+Stendel's Pond near Moonbrook in Westfall, once a pure spring, had been fouled, and its spirits had fallen silent. With a sapta made from water blessed by Hervdana, its corruption was faced and broken, and a cleansed spirit of water rose to give thanks, warning that life still waned and that guarding it falls to the shaman. It gave a Shard of Water, which Norric Lochthane in Loch Modan accepted as proof, granting the Water Totem with a reminder that pure water does far more than heal.
 
 == 8 Mage
 source: Mage @ 6992885
