@@ -1,0 +1,53 @@
+title: Call of Water (Dwarf, 6)
+revision: 6990163
+part: whole
+quest: 94501
+url: https://warcraft.wiki.gg/wiki/Call_of_Water_%28Dwarf%2C_6%29
+
+== Objectives ==
+Bring the Vial of Purest Water to Norric Lochthane in Loch Modan.
+
+ [Vial of Purest Water] (provided)
+
+
+== Description ==
+Norric will have one more task for ye before rewarding ye with the water totem rites. The vial of water I've given ye is necessary for whatever that task is. Go now and find him. We shall meet again some day.
+
+
+== Rewards ==
+You will receive:
+
+460 XP
+ [Water Sapta]
+
+
+== Progress ==
+Hello again, <name>. Yer looking well.
+What brings you back to me so soon?
+
+
+== Completion ==
+Ahh, water blessed by Hervdana herself, and gathered by your own hands? A gift indeed.
+These vials shall birth your sapta, letting you glimpse the water spirits at Stendel's Pond, near Moonbrook. The last few drops of the water have an equally important purpose... waste not even a cork stopper dampened with sacred water.
+
+
+== Progression ==
+   [20] Call of Water
+   [22] Call of Water
+   [22] Call of Water
+   [22] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

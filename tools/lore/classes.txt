@@ -49,10 +49,11 @@ source: Paladin @ 6992858
 source: Knights of the Silver Hand @ 6992857
 source: Rediscovering the Light @ 6971354
 source: Danitha Morr @ 6968149
+source: Paladin races @ 6946134
 
 Paladins are holy warriors who channel the Light to heal, shield and smite. The first order, the Knights of the Silver Hand, was founded in the Second War by Archbishop Alonsus Faol and led by Uther the Lightbringer. The Third War broke it: Prince Arthas suspended the order after Stratholme, Uther fell, and once Highlord Alexandros Mograine was murdered, its survivors in Lordaeron split between the Scarlet Crusade and the Argent Dawn.
 
-In Stormwind and Ironforge the order lives on, guided from the Cathedral of Light by Lord Grayson Shadowbreaker and Valgar Highforge. In Tirisfal Glades, Danitha Morr leads Forsaken paladins at Bandarion Keep, who must relearn the Light even as it burns them.
+In Stormwind and Ironforge the order lives on, guided from the Cathedral of Light by Lord Grayson Shadowbreaker and Valgar Highforge. In WoW Forever the Forsaken have paladins too. Inspired by Garek Bandarion, whose sacrifice saved the Undercity from Naxxramas, Danitha Morr leads them from Bandarion Keep in Tirisfal Glades. They must push through the pain the Light causes them, and other Forsaken are wary of them.
 
 after 1806 The Test of Righteousness
 source: The Test of Righteousness (3) @ 6292928
@@ -85,10 +86,11 @@ Word of a merchant on Theramore Isle carrying another strange orb drew Katherine
 == 3 Hunter
 source: Hunter @ 6952868
 source: The Way of the Hunter @ 6889618
+source: World of Warcraft: Forever @ 6990541
 
 Hunters are trackers and survivalists who fight with bow, gun or crossbow, laying traps and snares for their prey. Their strength comes from their bond with the natural world and respect for all creatures: they tame wild beasts as companions, and those beasts fight beside them and shield them from harm. They study what they hunt, from cunning animals to monsters and the deadliest quarry of all, other people, and often roam alone far into hostile lands, living by their wits.
 
-On Zephras Isle, the Skyborne learn the way of the hunter from Tai'ree Farsight in Thendal Grove.
+In WoW Forever humans can be hunters too, and on Zephras Isle the Skyborne learn the way of the hunter from Tai'ree Farsight in Thendal Grove.
 
 after 6103 Training the Beast
 source: Training the Beast (night elf) @ 6591436
@@ -111,10 +113,11 @@ source: Rogue @ 6967509
 source: SI:7 @ 6952761
 source: The Shattered Hand @ 6953126
 source: Ravenholdt @ 6770970
+source: At Home in the Shadows @ 6889619
 
 Rogues are thieves, spies and assassins who fight from the shadows. They open with a strike from hiding, wear a foe down with a chain of chosen blows, and finish the work with poisoned blades. Most rely on skill and the odd magic trinket.
 
-Each side trains its own. Stormwind's rogues answer to SI:7, the king's covert service under Mathias Shaw, busy hunting the Defias Brotherhood. The Horde's learn stealth and poison from the Shattered Hand in Orgrimmar's Cleft of Shadow, an old orcish clan that now takes trolls, goblins and others, with allies among the Forsaken Deathstalkers. In the Alterac Mountains, Lord Jorach Ravenholdt's Assassin's League admits only the most gifted, and wages a long war on the Syndicate.
+Each side trains its own. Stormwind's rogues answer to SI:7, the king's covert service under Mathias Shaw, busy hunting the Defias Brotherhood. The Horde's learn stealth and poison from the Shattered Hand in Orgrimmar's Cleft of Shadow, an old orcish clan that now takes trolls, goblins and others, with allies among the Forsaken Deathstalkers. In the Alterac Mountains, Lord Jorach Ravenholdt's Assassin's League admits only the most gifted, and wages a long war on the Syndicate. On Zephras Isle, Akeri Duskblade trains the Skyborne's rogues from the watchtower in Thendal Grove.
 
 after 1978 The Deathstalkers
 source: The Deathstalkers (4) @ 6699745
@@ -158,10 +161,11 @@ source: Church of the Holy Light @ 6938171
 source: Sisterhood of Elune @ 6981385
 source: Cult of the Forgotten Shadow @ 6984613
 source: Skyborne @ 6986649
+source: Confounding Flash @ 6974257
 
 Priests are healers and keepers of faith. They mend wounds, shield allies and raise the fallen, and strike foes with holy power or with shadow that tears at the mind.
 
-Humans found the Holy Light first, and the Church of the Holy Light, led by Archbishop Benedictus in Stormwind, spread its teachings to the dwarves, whose priests gather in Ironforge's Hall of Mysteries. The night elf priestesses of the Sisterhood of Elune serve the moon goddess under Tyrande Whisperwind in Darnassus. Many Forsaken priests have turned from the Light to the Cult of the Forgotten Shadow, which follows Natalie Seline's teachings and preaches a balance between Light and darkness. In WoW Forever the Skyborne have no priests of their own: among them, the priesthood belongs to a cult of Al'Akir.
+Humans found the Holy Light first, and the Church of the Holy Light, led by Archbishop Benedictus in Stormwind, spread its teachings to the dwarves, whose priests gather in Ironforge's Hall of Mysteries. The night elf priestesses of the Sisterhood of Elune serve the moon goddess under Tyrande Whisperwind in Darnassus. Many Forsaken priests have turned from the Light to the Cult of the Forgotten Shadow, which follows Natalie Seline's teachings and preaches a balance between Light and darkness. In WoW Forever gnomes can be priests too, with a spell no other priest has, Confounding Flash. The Skyborne have no priests of their own: among them, the priesthood belongs to a cult of Al'Akir.
 
 after 5624 Garments of the Light
 source: Garments of the Light (Elwynn Forest) @ 6945758
@@ -197,10 +201,12 @@ Eris Havenfire once failed to save the peasants cut down as they fled Stratholme
 source: Shaman @ 6963644
 source: Earthen Ring @ 6899778
 source: Skyborne @ 6986649
+source: Call of Fire (Dwarf) @ 6990033
+source: Call of Water (Dwarf) @ 6990119
 
 Shaman are mediators between the elements of earth, fire, water and air. They commune with the ancestors, set down totems, and call on the elements to strike foes, empower their weapons and heal.
 
-The tauren have long been shaman, and the trolls worshipped the spirits they call loa. Among the orcs the path nearly died on Draenor, when Kil'jaeden twisted their bond with the spirits and most of their shaman became warlocks. Thrall revived it, and the New Horde is led by a shaman. The Earthen Ring, founded by the tauren, gathers shaman of both factions to keep the elements in balance. In WoW Forever the Skyborne are the first elves who can be shaman, guided by the Windshapers, who seek to restore their people's bond with the winds.
+The tauren have long been shaman, and the trolls worshipped the spirits they call loa. Among the orcs the path nearly died on Draenor, when Kil'jaeden twisted their bond with the spirits and most of their shaman became warlocks. Thrall revived it, and the New Horde is led by a shaman. The Earthen Ring, founded by the tauren, gathers shaman of both factions to keep the elements in balance. In WoW Forever two more peoples take up the path: the Skyborne, the first elves who can be shaman, guided by the Windshapers, whom the Earthen Ring has brought into the Horde from Camp Gev'rek in Mulgore; and the dwarves, whose shaman teach the rites of fire and water in Dun Morogh and Loch Modan.
 
 after 1518 Call of Earth
 source: Call of Earth (Durotar 3) @ 6345228
@@ -226,14 +232,30 @@ source: Elemental Mastery (quest) @ 6783491
 
 Bath'rah the Windwatcher, who lives in ruins up the river east of Tarren Mill, had fallen out with the elemental spirits there, and they had been trying to kill him. He wanted a spirit totem to protect him, made with the elements, then with claws and eyes from the beasts of the Western Plaguelands, and last with voodoo. Feathers from six trolls of the Temple of Atal'Hakkar finished it, and with the totem watching over him, Bath'rah can finally sleep through the night.
 
+after 94468 Call of Fire
+source: Call of Fire (Dwarf, 5) @ 6990043
+source: Call of Fire (Dwarf, 4) @ 6990042
+source: Call of Fire (Dwarf) @ 6990033
+
+At the Shrine of Eternal Flame above Loch Modan, a minor spirit of fire was struck down and its glowing ember laid in the shrine's brazier, kindling the Torch of Eternal Flame. Bruegs Kindleborn, in his cave above South Gate Outpost in Dun Morogh, took the torch with pride, named the young shaman flameborn and gave them their Fire Totem, saying that their kin would one day come to them for guidance.
+
+after 94505 Call of Water
+source: Call of Water (Dwarf, 9) @ 6990172
+source: Call of Water (Dwarf, 8) @ 6990168
+source: Call of Water (Dwarf, 7) @ 6990165
+source: Call of Water (Dwarf, 6) @ 6990163
+
+Stendel's Pond near Moonbrook in Westfall, once a pure spring, had been fouled, and its spirits had fallen silent. With a sapta made from water blessed by Hervdana, its corruption was faced and broken, and a cleansed spirit of water rose to give thanks, warning that life still waned and that guarding it falls to the shaman. It gave a Shard of Water, which Norric Lochthane in Loch Modan accepted as proof, granting the Water Totem with a reminder that pure water does far more than heal.
+
 == 8 Mage
 source: Mage @ 6992885
 source: Kirin Tor @ 6971921
 source: Skyborne @ 6986649
+source: Glyphic Parchment (Forever) @ 6908630
 
-Mages are masters of the arcane, scholars who bend the fabric of reality. Humans first learned the art from the high elves during the Troll Wars, and the city-state of Dalaran became the haven of human magi, ruled by the wizard council of the Kirin Tor. Their power is held in awe and suspicion, and taught only to those willing to bear its burdens.
+Mages are masters of the arcane, scholars who bend the fabric of reality. Humans first learned the art from the high elves during the Troll Wars, and the city-state of Dalaran became the haven of human magi, ruled by the wizard council of the Kirin Tor.
 
-In the Third War the Scourge and the Burning Legion laid Dalaran waste and killed Archmage Antonidas. The survivors have sealed their ruined city beneath an impenetrable dome to rebuild under Archmage Rhonin, while other Kirin Tor mages study the Dark Portal from Nethergarde Keep. On Zephras Isle, the Skyborne mages of the High Order seek to recover the arcane lore of their Highborne ancestors.
+In the Third War the Scourge and the Burning Legion laid Dalaran waste and killed Archmage Antonidas. The survivors sealed their ruined city beneath an impenetrable dome to rebuild, while other Kirin Tor mages study the Dark Portal from Nethergarde Keep. In WoW Forever they have lowered the dome early, with the city still under repair, and allied with the High Order, the Skyborne mages who seek the lost arcane lore of their Highborne ancestors, bringing them into the Alliance. Orcs can be mages in WoW Forever too, taught in the Valley of Trials by Mai'ah.
 
 after 92481 A Student of the Arcane
 source: A Student of the Arcane @ 6889629
@@ -265,10 +287,11 @@ Archmage Xylem, in his tower in the mountains of northern Azshara, wanted the pr
 
 == 9 Warlock
 source: Warlock @ 6991346
+source: World of Warcraft: Forever @ 6990541
 
 Warlocks wield fel and shadow magic, the dark arts born among the eredar, and bind demons to serve them. Kil'jaeden taught these arts to the orcs through Gul'dan, whose Shadow Council spread them across Draenor, while in the human kingdoms the Kirin Tor forbade demonology and stamped out those who practised it.
 
-Since the Third War, the Alliance and the Horde have pressed warlocks into their service: their arts are still thought disreputable, but no one denies their worth in battle. Most still practise in hidden enclaves, away from public prejudice: a coven beneath the Slaughtered Lamb in Stormwind, a cramped refuge in Ironforge under King Magni Bronzebeard's careful watch, and the Cleft of Shadow in Orgrimmar.
+Since the Third War, the Alliance and the Horde have pressed warlocks into their service: their arts are still thought disreputable, but no one denies their worth in battle. Most still practise in hidden enclaves, away from public prejudice: a coven beneath the Slaughtered Lamb in Stormwind, a cramped refuge in Ironforge under King Magni Bronzebeard's careful watch, and the Cleft of Shadow in Orgrimmar. In WoW Forever trolls can be warlocks too.
 
 after 4786 The Completed Robe
 source: The Completed Robe @ 6524241
@@ -305,10 +328,11 @@ Impsy, the imp who serves Niby the Almighty in Felwood, thinks little of his mas
 source: Druid @ 6916696
 source: Cenarion Circle @ 6971910
 source: Skyborne @ 6986649
+source: Druid races @ 6901242
 
 Druids draw on nature and the Emerald Dream to heal, to call down nature's fury and to take the shapes of beasts. Malfurion Stormrage, taught by the demigod Cenarius, was the first mortal druid, and he founded the Cenarion Circle to guide and watch over all who follow the path.
 
-In Malfurion's absence since the Third War, Arch Druid Fandral Staghelm leads the Circle. Its losses in that war opened its ranks to women and to other races: Keeper Remulos welcomed the tauren, against Fandral's wishes, and Hamuul Runetotem became the first tauren druid in nearly twenty generations. On Zephras Isle, the rare druids of the Skyborne keep traditions of their own, learning their animal forms from the great wind spirits of their homeland.
+In Malfurion's absence since the Third War, Arch Druid Fandral Staghelm leads the Circle. Its losses in that war opened its ranks to women and to other races: Keeper Remulos welcomed the tauren, against Fandral's wishes, and Hamuul Runetotem became the first tauren druid in nearly twenty generations. On Zephras Isle, the rare druids of the Skyborne keep traditions of their own, learning their animal forms from the great wind spirits of their homeland. They descend from commoners of Eldre'Thalas who took up nature magic in the Shal'nan's rebellion against Prince Tortheldrin, and the Nightclaw Druids of Shadowgale Forest keep largely to themselves.
 
 after 92485 A Student of Nature
 source: A Student of Nature @ 6889617

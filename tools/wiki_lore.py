@@ -492,7 +492,9 @@ def fetch_category(category):
 # that start what came after vanilla: a biography runs in order, so the rest of
 # a section from one of those on is left out.
 STORY_SECTIONS = {"history", "biography", "background", "lore", "personality", "appearance",
-                  "description", "adventure guide", "dungeon journal"}
+                  "description", "adventure guide", "dungeon journal",
+                  # WoW Forever's own telling, which LorePath follows.
+                  "forever", "in forever", "world of warcraft: forever"}
 LATER = re.compile(r"Burning Crusade|Wrath of the Lich King|Cataclysm|Shattering|Mists of Pandaria|"
                    r"Warlords of Draenor|Legion|Battle for Azeroth|Shadowlands|Dragonflight|War Within|"
                    r"Midnight|Classic", re.I)
@@ -834,8 +836,13 @@ def snapshot_titles(titles, entries, forever=frozenset()):
     # A class summary's articles (the class's own, its orders') keep their story too.
     story |= {title for title, _, e, c in all_sources(entries) if not c and "class" in e
               and title not in zone_cited}
-    story = (story | new) - quests
-    pages = fetch_pages(titles, forever | quests, story)
+    # Except a class's "<Class> races" article and the WoW Forever article, kept
+    # whole: they say which races can be the class (Forsaken paladins), in a
+    # section per race or a table, not a story section.
+    races = {title for title, _, e, _ in all_sources(entries) if "class" in e
+             and (title.endswith(" races") or title == "World of Warcraft: Forever")}
+    story = (story | new) - quests - races
+    pages = fetch_pages(titles, forever | quests | races, story)
     changed = 0
     for title in titles:
         page = pages.get(title)

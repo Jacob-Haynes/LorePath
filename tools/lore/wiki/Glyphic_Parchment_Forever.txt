@@ -1,0 +1,44 @@
+title: Glyphic Parchment (Forever)
+revision: 6908630
+part: whole
+url: https://warcraft.wiki.gg/wiki/Glyphic_Parchment_%28Forever%29
+
+== Objectives ==
+Read the Glyphic Parchment and speak with Mai'ah near the entrance to the Den in the Valley of Trials.
+
+Glyphic Parchment (Forever item) (provided)
+
+
+== Description ==
+Ah, while you were gone a parchment came for you, <name>.
+Read it when you have time. If I'm not mistaken, it came from the mage trainer Mai'ah. She would have words with you when you're ready.
+
+
+== Rewards ==
+You will receive:
+
+40 XP
++50 reputation with Orgrimmar
+
+
+== Progress ==
+Ya come to Mai'ah ready to learn. Dat be good. Ya got da power to touch da strands of da cosmos, but ya also got da wisdom to know dat you need guidance. I can teach ya da first steps to wield dat power.
+
+
+== Completion ==
+Da magic dat flows through you be da greatest power in da universe, but ya must be patient. Wait for da perfect moment to strike. Choose da right response to da problem at hand. If you be smart, and you watch carefully, dere be nothing you can't do.
+When ya tink you be ready for trainin', come back to Mai'ah. She teach you what you ready to learn, no problem.
+
+
+== Progression ==
+Template:Durotar starting storyline
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

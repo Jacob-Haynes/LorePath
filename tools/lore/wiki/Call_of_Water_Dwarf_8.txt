@@ -1,0 +1,45 @@
+title: Call of Water (Dwarf, 8)
+revision: 6990168
+part: whole
+quest: 94503
+url: https://warcraft.wiki.gg/wiki/Call_of_Water_%28Dwarf%2C_8%29
+
+== Objectives ==
+Speak to the Minor Manifestation of Water in Westfall.
+
+
+== Description ==
+Light erupts as the final word leaves your lips. The hiss of water turning to mist fades into silence, and your senses reel as the corrupt spirits around you unravel, their essence scattered like ash in the wind.
+
+
+== Rewards ==
+You will receive:
+
+190 XP
+
+
+== Completion ==
+Thanks to you. Thanks to the shamans.
+Corruption ebbs but life continues to wane. Up to shamans to protect life.
+
+
+== Progression ==
+   [20] Call of Water
+   [22] Call of Water
+   [22] Call of Water
+   [22] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

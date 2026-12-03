@@ -909,8 +909,9 @@ local function PlayerClassID()
 end
 
 -- The Class page's lore (Data/ClassLore.lua): the player's class's summary and
--- chapters, then the chapters of the lore of the headers whose quests are on
--- the Class page (the Tier 0.5 chains, which every class does). Built once per
+-- chapters, then the zones' chapters that follow the class's quests, then the
+-- chapters of the lore of the headers whose quests are on the Class page (the
+-- Tier 0.5 chains, which every class does). Built once per
 -- class, as a zone's lore is shaped; nil with none.
 local classPageLore = {}
 
@@ -927,8 +928,28 @@ function ns.ClassPageLore()
     local lore
     if own then
         lore = { text = own.text, articles = own.articles, people = own.people, chapters = {} }
+        local seen = {}
         for _, chapter in ipairs(own.chapters or {}) do
             table.insert(lore.chapters, chapter)
+            seen[chapter.after] = true
+        end
+        -- A zone's chapters that follow this class's quests (the Forsaken
+        -- paladins' in Tirisfal), which are on the Class page too; by zone ID.
+        local zones = {}
+        for zone, zoneLore in pairs(ns.ZoneLore or {}) do
+            if type(zone) == "number" and zone > 0 and zoneLore.chapters then
+                table.insert(zones, zone)
+            end
+        end
+        table.sort(zones)
+        for _, zone in ipairs(zones) do
+            for _, chapter in ipairs(ns.ZoneLore[zone].chapters) do
+                local q = ns.Quests and ns.Quests[chapter.after]
+                if q and q.cl and not seen[chapter.after] and Contains(q.cl, classID) then
+                    table.insert(lore.chapters, chapter)
+                    seen[chapter.after] = true
+                end
+            end
         end
         for header in pairs(ns.CLASS_PAGE_HEADERS) do
             local shared = ns.ZoneLore and ns.ZoneLore[header]

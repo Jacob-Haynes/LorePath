@@ -1,0 +1,51 @@
+title: Call of Fire (Dwarf, 5)
+revision: 6990043
+part: whole
+quest: 94468
+url: https://warcraft.wiki.gg/wiki/Call_of_Fire_%28Dwarf%2C_5%29
+
+== Objectives ==
+Bring the Torch of Eternal Flame to Bruegs Kindleborn in Dun Morogh.
+
+ [Torch of the Eternal Flame] (provided)
+
+
+== Description ==
+Torch firmly in hand, you turn away from the brazier and look out over Loch Modan. You feel an excitement tugging at your spirit as the wind picks up and forces the flame to dance violently.
+You start off down the path back to Dun Morogh in search of Bruegs Kindleborn.
+
+
+== Rewards ==
+You will learn:  [Searing Totem]
+You will also receive:
+
+1,250 XP
+ [Fire Totem]
+Totem of Charged Flames
+
+
+== Progress ==
+Aye, <name>? What do ye have there?
+
+
+== Completion ==
+By Madoran's beard, yer spirit burns brighter than any torch I've laid eyes on, <name>--and that's somethin' to be proud of.
+Keep walkin' this path, and the elements'll bend to yer will. Our kin will come to ye for wisdom and guidance. So let me be the first to offer me hearty congratulations--and present ye with yer newest totem. Ye've earned it, flameborn.
+
+
+== Progression ==
+   [10] Call of Fire
+   [11] Call of Fire
+   [14] Call of Fire
+   [14] Call of Fire
+   [14] Call of Fire
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB
