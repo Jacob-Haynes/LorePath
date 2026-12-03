@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.6.0-beta4
+
+Class lore: who your class are in Azeroth, on the Class page, with chapters that unlock as you finish your class's quest chains.
+
 - **Class lore:** the Class page has an About section for your class: who they are in Azeroth, WoW Forever's new race and class pairings among them, with chapters that unlock as you finish your class's quest chains (**Class story**).
 - **The Tier 0.5 chains' lore now shows:** its chapters were written but never shown, since those quests are on the Class page. They're in Class story now.
 
