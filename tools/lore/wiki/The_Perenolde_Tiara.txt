@@ -1,0 +1,44 @@
+title: The Perenolde Tiara
+revision: 6770820
+part: whole
+quest: 543
+url: https://warcraft.wiki.gg/wiki/The_Perenolde_Tiara
+
+== Objectives ==
+Bring the Perenolde Tiara to Remington Ridgewell in Stormwind.
+
+ [Perenolde Tiara]
+
+
+== Description ==
+The Perenolde Tiara is an old heirloom of the Perenolde "nobles" - the ruling family of Alterac before that kingdom fell to ruin. It is said to have been crafted by master jewelers in Ironforge, and fitted with the finest of emeralds.
+When Alterac was destroyed the Tiara was lost, but there are rumors that an Ogre Mage, Grel'borg the Miser, found the tiara and now wanders the Ruins of Alterac searching for more treasures.
+We would have you acquire the tiara for us.
+
+
+== Rewards ==
+You will receive:
+
+1 50
+6550 XP (or 39 at max level)
++500 reputation with Stormwind
+ [Jewelcrafter's Tent]
+
+
+== Progress ==
+Salutations, <name>. Do try to avoid stepping on my pant cuffs. This outfit is newly tailored. 
+
+
+== Completion ==
+Ah, this is splendid. This will have to be cleaned of course, but you really outdid yourself, <name>. I will have someone prepare the tiara and place it within our collection posthaste.
+As I'm sure you will agree, our gratitude is as grand as our collection.
+
+
+== Patch changes ==
+ Patch 11.2.7 (2025-12-02): Decor reward added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

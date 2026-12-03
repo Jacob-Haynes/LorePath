@@ -1,0 +1,54 @@
+title: Delivering Closure
+revision: 6981286
+part: whole
+quest: 94893
+url: https://warcraft.wiki.gg/wiki/Delivering_Closure
+
+== Objectives ==
+Deliver Marshal Ryan's Crest to Abigail Lawson in the Cathedral Square of Stormwind City.
+
+Marshal Ryan's Crest (provided)
+
+
+== Description ==
+So, his final thoughts were of Abigail?
+I know this is not your business, friend, but I must ask you to deliver the news of the Marshal's passing on my behalf. Ryan's betrothed, Abigail Lawson, did not join us when we established Farholde Keep. The two of them apparently had a disagreement, and while I do not know the specifics, I do know that she now resides within Stormwind City.
+Please take the Marshal's crest to Terry[sic] for me. I don't think my presence would be a welcome one.
+
+
+== Rewards ==
+You will receive:
+
+70
+4,200 XP
++100 reputation with Stormwind
+
+
+== Progress ==
+I suppose it was only a matter of time before someone came asking about Ryan.
+When his family was killed during the orc invasion, something changed in him. His vendetta against the Horde warped from a sense of duty into an all-consuming hatred. I tried to convince him to come live with my parents and me here in Stormwind but he wouldn't budge. He swore to remain until he purged his home of the orcs.
+We hadn't spoken since.
+
+
+== Completion ==
+Thank you for bringing this, <class>. I understand why that coward Demar wouldn't show his face to me.
+If you are going to stay and help them, take care of yourself. Demar is a hero, but that's the thing about heroes--they excel at getting other people killed.
+<Terry[sic] clutches Ryan's crest to his[sic] heart.>
+Idiot...
+
+
+== Progression ==
+ [40] Field Marshal's Log
+ [47] Saving Marshal Ryan
+ [47] Dying Wish
+ [47] Delivering Closure
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

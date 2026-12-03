@@ -1,0 +1,68 @@
+title: Thrall Needs to Know
+revision: 6987254
+part: whole
+quest: 95483
+url: https://warcraft.wiki.gg/wiki/Thrall_Needs_to_Know
+
+== Objectives ==
+Bring word of Varian Wrynn's fate to Thrall in Orgrimmar.
+
+
+== Description ==
+Thrall needs to know what happened here. I will meet up with Ulka and see to it that he is fit to travel before returning to Orgrimmar, so I am trusting you to bring this information to the warchief in my stead.
+Go now, soldier of the Horde. Tell our warchief what fate befell Varian Wrynn.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Fatebound Buckler]
+ [Courier's Clasp]
+ [Dustwallow Dirk]
+You will also receive:
+
+2,400 XP
++100 reputation with Orgrimmar
+
+
+== Completion ==
+It pains me to hear that most of Folkar's Kor'kron were lost to bring us this information, but I am thankful that we have it.
+For now we will use this knowledge to strengthen our positions across Azeroth. Varian was an honorable man and I do not celebrate his passing, but anything that weakens the Alliance strengthens the Horde. We must seize any advantage we can get.
+The Horde owes you a debt, <name>. Please, accept this as a token of my gratitude for your aid.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,48 @@
+title: Threat from Below
+revision: 6986389
+part: whole
+quest: 99049
+url: https://warcraft.wiki.gg/wiki/Threat_from_Below
+
+== Objectives ==
+Find signs of what attacked Heglan Shadeeye.
+
+Orcish Dagger
+Banner Scrap
+Broken Bone Trident
+
+
+== Description ==
+The nearby area is destroyed with obvious signs of a skirmish. Whatever ambushed Heglan didn't make it out unscathed. There's probably signs nearby of what happened.
+Orgnil will probably want to see any evidence left by the attackers.
+
+
+== Rewards ==
+You will receive:
+
+390 XP
++50 reputation with Orgrimmar
++50 reputation with Darkspear Trolls
+
+
+== Progress ==
+Did you find her?
+
+
+== Completion ==
+This banner and blade piece belong to the naga! They must have come down the coast from the north.
+We cannot let them establish a foothold here. The pressure from both directions would be too much for Razor Hill.
+
+
+== Progression ==
+...
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

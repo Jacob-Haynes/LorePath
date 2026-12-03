@@ -1,0 +1,44 @@
+title: The Ancient Hilt
+revision: 6967015
+part: whole
+quest: 93161
+url: https://warcraft.wiki.gg/wiki/The_Ancient_Hilt
+
+The Ancient Hilt is a Forever-only quest as part of the  [Befouled Water Globe] secret. To find the hilt, equip the  [Night Watchman's Torch] from Duskwood and head to the back of the Ruins of Ban'aethal. Pull and reset Altairus first to access the hilt.
+
+
+== Objectives ==
+Find someone who would be interested in the Ancient Hilt you found in the ruins of Ban'aethal.
+
+ [Ancient Hilt] (provided)
+
+
+== Description ==
+In the faint illumination of your torchlight, you can make out a small glint of metal. Upon further inspection, it's clear that this is the broken hilt of an ancient sword.
+Despite missing a blade, you can clearly see that this hilt is a product of masterful workmanship. This is a precious heirloom, and there may be those who are interested to learn more about this.
+
+
+== Rewards ==
+You will receive:
+
+ [Ancient Hilt]
+
+
+== Progress ==
+Wait... what is that you have there? Could it be?
+
+
+== Completion ==
+This item is valuable to my people beyond words. This sword was forged by the legendary magesmith, Luminarian.
+Luminarian accompanied our people when we fled from Kalimdor and went on to continue his work in the Skyborne Isles for centuries. Many of the weapons and armor you see wielded on Zephras today are fashioned in the style of his incredible work.
+The blade is broken and its magic spent, but not beyond repair. Take it. Find someone who knows more of Luminarian's works. Perhaps they can help.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

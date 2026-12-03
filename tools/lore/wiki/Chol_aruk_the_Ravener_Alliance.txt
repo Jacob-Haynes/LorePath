@@ -1,0 +1,55 @@
+title: Chol'aruk the Ravener (Alliance)
+revision: 6987078
+part: whole
+quest: 97005
+url: https://warcraft.wiki.gg/wiki/Chol%27aruk_the_Ravener_%28Alliance%29
+
+== Objectives ==
+Bring Chol'aruk's Head to Bainham in the Barrens.
+
+Chol'aruk's Head
+
+
+== Description ==
+There are rumors of a colossal abomination that makes its lair at a cave to the northwest of here, on the plateau known as Thorn Hill. The Razormane call it Chol'aruk or "The Ravener" and those that have seen it say it's so massive that it can swallow an orc whole.
+Few believe such tales, but I do... because I've fought one like it myself. On the honor of those I lost to these things, this beast must die.
+Gather strong allies and find the lair of Chol'aruk. Kill the abomination and bring me its head.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Chol'aruk's Trophy Sword]
+ [Big Bad Basher]
+ [Quilboar Toothpick]
+ [Thornwoven Shield]
+You will also receive:
+
+50
+4,100 XP
++150 reputation with Stormwind
++150 reputation with Ratchet
+
+
+== Progress ==
+It took six of us to defeat one of these creatures, and it still managed to kill all but myself and one other before we were able to bring it down.
+This far from alliance lands I should leave it well enough alone. Light knows I'll lose little sleep over a few tauren savages or orcish brutes. However, the honor of my fallen brothers demands action.
+
+
+== Completion ==
+My dead men will rest easier knowing that there is one less of these monsters in the world. You've done well, and are a true and stalwart defender of the Alliance. Thank you.
+Go with honor, <name>.
+
+
+== Progression ==
+...
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

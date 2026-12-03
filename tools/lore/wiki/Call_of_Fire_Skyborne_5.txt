@@ -1,0 +1,58 @@
+title: Call of Fire (Skyborne, 5)
+revision: 6990057
+part: whole
+quest: 97257
+url: https://warcraft.wiki.gg/wiki/Call_of_Fire_%28Skyborne%2C_5%29
+
+== Objectives ==
+Wait for Olariaan to begin the ritual at the Brazier of Offering and follow his instructions.
+You must deliver the Eternal Flame to Valanaar before the timer runs out.
+
+Complete the Ritual with Olariaan
+Light the Brazier of Eternal Flame
+Torch of Eternal Flame (provided)
+
+
+== Description ==
+Now we will perform the ritual.
+I will place the materials onto the altar and call forth the spirits of flame. If the offering is accepted, they will appear and light the Eternal Flame. You will then hold your torch forth and capture the flame.
+Carry the lit torch to Valanaar and place it in the Brazier of Eternal Flames. You must do so quickly, for the flames of the Firelands are quick to dissipate here in Skywall.
+
+
+== Rewards ==
+You will also learn:  [Searing Totem]
+You will also receive:
+
+3 50
+1,050 XP
++25 reputation with Windshapers
+ [Fire Totem]
+Totem of Charged Flames
+
+
+== Progress ==
+You have done well to come this far. You do the Windshapers honor, <name>.
+
+
+== Completion ==
+It is done. The Eternal Flame burns once again.
+Your trial is now complete. I am pleased to present you with your Fire Totem. Use this icon of power well in your travels, <name>.
+Just remember, the power of the elemental plane serves those that respect it, and consumes those who do not. This is our way.
+
+
+== Progression ==
+   [10] Call of Fire
+  [10] Call of Fire
+  [10] Call of Fire
+  [10] Call of Fire
+  [10] Call of Fire
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

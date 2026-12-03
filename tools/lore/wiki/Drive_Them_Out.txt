@@ -1,0 +1,54 @@
+title: Drive Them Out
+revision: 6998127
+part: whole
+quest: 99080
+url: https://warcraft.wiki.gg/wiki/Drive_Them_Out
+
+== Objectives ==
+Kill 6 Galak Centaur, 4 Galak Outrunners, and bring the head of Herak the Pillager to Baine Bloodhoof.
+
+Galak Centaur slain (6)
+Galak Outrunner slain (4)
+ [Herak's Head]
+
+
+== Description ==
+Hear my words well: we will not yield a single blade of grass to the centaur.
+Go to their camp now, before they have rested and have a chance to ride to our village. Slaughter them all. Ensure none escape to the Barrens to rally others to their aid.
+If you find the leader of this would-be raiding party, bring me his head so that it may serve as a warning to others who dare tread on our ancestral homeland.
+
+
+== Rewards ==
+You will receive:
+
+2
+880 XP
++100 reputation with Thunder Bluff
+
+
+== Progress ==
+Is the deed done?
+
+
+== Completion ==
+You are covered in centaur blood. Remember this feeling. It is an honor unlike any other among our people.
+I could hear the moment the last fell, and their thunderous stampede echoed no longer. Well done!
+Today marks a great victory for our village, and a sense of security our young ones need now more than ever. You have my deepest thanks, young <class>.
+
+
+== Progression ==
+ [9] Longwalker Malah
+ [9] Grim Tidings
+ [9] Our Ancient Enemy
+ [11] Drive Them Out
+ [11] The High Chieftain
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

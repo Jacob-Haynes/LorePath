@@ -1,0 +1,54 @@
+title: Transmuted Tincture
+revision: 6997168
+part: whole
+quest: 86812
+url: https://warcraft.wiki.gg/wiki/Transmuted_Tincture
+
+== Objectives ==
+Use the Satyrweed Tincture on 3 Mosshoof Coursers or Thunderhead Skystormers after weakening them.
+
+Satyrweed Tincture tested (3)
+Satyrweed Tincture (Forever) (provided)
+
+
+== Description ==
+I have transmuted the firewater into a tincture which I believe will be the key to undoing the Legashi's corruption. Eager as I am to ease the suffering of the Blackmaw, it must be tested.
+I have seen many of the coursers and skystormers east of Ursolan suffering from the satyr's corruption. They will serve as our test subjects.
+Go, and test my would-be cure on the afflicted beasts. Before giving the tincture the beast must be weakened to ensure it can be administered with little resistance.
+
+
+== Rewards ==
+You will receive:
+
+3,950 XP
+Manual: Powerful Poultice
++100 reputation with Timbermaw Hold
+
+
+== Progress ==
+I await your findings with bated breath. With this tincture perhaps Azshara and the Blackmaw will finally be able to heal.
+
+
+== Completion ==
+So the tincture healed the affected beasts? This is incredible news!
+I think it is time to pay Furze a visit and put an end to my people's suffering.
+
+
+== Progression ==
+ [53] Encroaching Corruption
+ [53] An Unlikely Source
+ [53] Toil and Trouble
+ [53] Felfire Burn, Cauldron Bubble
+ [53] Running Firewater
+ [53] Transmuted Tincture
+ [53] Potential Panacea
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

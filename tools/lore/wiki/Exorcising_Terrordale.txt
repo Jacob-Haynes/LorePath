@@ -1,0 +1,66 @@
+title: Exorcising Terrordale
+revision: 6270470
+part: whole
+quest: 7640
+url: https://warcraft.wiki.gg/wiki/Exorcising_Terrordale
+
+This quest is part of the Censer segment of the Summoning the Charger quest chain.
+
+
+== Objectives ==
+Use the Exorcism Censer to drive out the spirits that torment Terrordale. When you have slain 25 Terrordale Spirits, return to Lord Grayson Shadowbreaker in the Cathedral District of Stormwind.
+
+Terrordale Spirit  slain (25)
+ [Exorcism Censer] (provided)
+
+
+== Description ==
+I have added a pinch of dirt from the tainted ground of Terrordale in the Eastern Plaguelands to the censer. You will now use this censer to find areas there that show signs of spiritual turmoil and disturbance. Look for green auras that permeate the ground as the physical world buckles under the torment of the spirit realm and use the censer to drive out the evil spirits.
+When you have passed sufficient judgment on the spirits there, you will be ready to proceed.
+
+
+== Rewards ==
+Upon completion of this quest you will gain:
+
+9500 XP (or 39 at level 70)
++250 reputation with Stormwind
+
+
+== Progress ==
+It is good to see you again <name>. Is your work done in Terrordale?
+
+
+== Completion ==
+Well done, <name>. To render the judgment of the Light on those that dwell in darkness is a task we must approach with vim and zeal; you have done just that with your sacrifice in Ironforge and your judgments of the spirits in Terrordale.
+Your next steps will call on both sacrifice and judgment again as you now strive to reclaim the spirit of a fallen charger who now serves a Death Knight known as Darkreaver.
+
+
+== Progression ==
+  [60] Lord Grayson Shadowbreaker (optional)
+The paladin must complete both the Censer series, and the Barding series, after which he is offered the Scryer quests.  The two series are otherwise independent.
+
+The Censer
+  [60] Emphasis on Sacrifice
+  [60] To Show Due Judgment
+  [60] Exorcising Terrordale
+The Barding
+  [60] The Work of Grimand Elmore
+  [60D] Collection of Goods
+  [60] Grimand's Finest Work
+  [60D] Ancient Equine Spirit
+requiring   [60] Manna-Enriched Horse Feed
+  [60] Blessed Arcanite Barding
+The Scryer (after both Censer and Barding are complete)
+  [60] The Divination Scryer
+  [60D] Judgment and Redemption
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.4.0 (2005-04-19): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

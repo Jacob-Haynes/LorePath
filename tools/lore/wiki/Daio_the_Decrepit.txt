@@ -1,0 +1,9 @@
+title: Daio the Decrepit
+revision: 6348473
+part: story
+url: https://warcraft.wiki.gg/wiki/Daio_the_Decrepit
+
+Daio the Decrepit is an elderly human warlock who trains young recruits in the infernal arts, found at an altar in the northern part of the Tainted Scar in the Blasted Lands. He was once a member of the Kirin Tor, but was exiled after helping Arrexis conduct a ritual that accidentally summoned the eredar mage-hunter Balaadur and resulted in the massacre of Arrexis and his mage followers. The disaster caused Daio to give up the arcane and instead begin a personal quest to understand demons and their fel energies.
+
+ This section concerns content related to Legion.
+Frost mages in search of  [Ebonchill] seek out Daio at the Tainted Scar to learn more about Arrexis' fate. Before Daio agrees to help the mage with recreating the disastrous ritual, he has them fight several of his demons in order to see if they are as capable as they claim. Once the mage defeats all of Daio's minions, he gives them a  [Demon Stone] from Balaadur's home realm in order to better attune their ritual to demonic energies.

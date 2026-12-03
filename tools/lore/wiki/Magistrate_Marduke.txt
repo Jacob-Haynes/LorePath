@@ -1,0 +1,7 @@
+title: Magistrate Marduke
+revision: 6667769
+part: story
+url: https://warcraft.wiki.gg/wiki/Magistrate_Marduke
+
+Magistrate Marduke is a human ghost located by the entrance to the Scholomance on Caer Darrow in the Western Plaguelands. He is normally invisible, and can only be seen once the player had equipped the  [Spectral Essence] item from the quest  [43D] Kirtonos the Herald or from Legacy of Scholomance.
+Marduke was most likely a magistrate and leading citizen of the town of Caer Darrow. When the evil of Scholomance consumed the town and killed the residents, most citizens were left as simple, mindless ghosts going through the motions of their daily lives. However, Marduke, though dead, remembers all that happened and actively sought to destroy the leader of the dark school, Ras Frostwhisper.

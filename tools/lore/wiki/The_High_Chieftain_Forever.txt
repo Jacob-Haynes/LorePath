@@ -1,0 +1,49 @@
+title: The High Chieftain (Forever)
+revision: 6998128
+part: whole
+quest: 99082
+url: https://warcraft.wiki.gg/wiki/The_High_Chieftain_%28Forever%29
+
+== Objectives ==
+Seek audience with High Chieftain Cairne Bloodhoof in Thunder Bluff.
+
+
+== Description ==
+Your bravery defending your people demands recognition. Journey to Thunder Bluff to the northwest, our mighty city whose shadow grants us shade in the warmer months, and seek audience with my father.
+It was he who led the charge with the young Warchief Thrall to reclaim these plains and drive the centaur away for good. As High Chieftain, he will reward you generously for your part in ensuring his own bravery is honored.
+You must take a lift to reach the High Chieftain, who sits on the central rise.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Proud Brave's Guard]
+ [Centaur Skull Basher]
+You will also receive:
+
+90 XP
++10 reputation with Thunder Bluff
+
+
+== Completion ==
+The Galak centaur dare show themselves in Mulgore?!
+You have brought pride to your ancestors by driving them out. Perhaps that will remind them of the pain that awaits them should they do so again!
+Please accept this gift in honor of this. May it serve you well as you venture out into the Earth Mother's kingdom, to the far reaches of this world.
+
+
+== Progression ==
+ [9] Longwalker Malah
+ [9] Grim Tidings
+ [9] Our Ancient Enemy
+ [11] Drive Them Out
+ [11] The High Chieftain
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

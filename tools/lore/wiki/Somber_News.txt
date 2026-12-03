@@ -1,0 +1,61 @@
+title: Somber News
+revision: 6987242
+part: whole
+quest: 95263
+url: https://warcraft.wiki.gg/wiki/Somber_News
+
+== Objectives ==
+Return to Sully McCleary[sic] in Dustwallow Marsh.
+
+
+== Description ==
+<The King is dead--killed in an escape attempt just before the Naga attacked. This is devastating news and will shake Stormwind to its core. You need to return to Sully and tell him what you've learned as quickly as possible.>
+
+
+== Rewards ==
+You will receive:
+
+2,850 XP
++75 reputation with Stormwind
+
+
+== Completion ==
+<You hand Sully the note and his expression darkens as he reads it.>
+Thank ye, <class>. This is terrible news.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

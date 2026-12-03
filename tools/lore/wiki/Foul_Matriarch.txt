@@ -1,0 +1,81 @@
+title: Foul Matriarch
+revision: 6972723
+part: whole
+quest: 92470
+url: https://warcraft.wiki.gg/wiki/Foul_Matriarch
+
+== Objectives ==
+Slay 8 Ursera Scavengers and collect the head of the den mother, Urs'anah in Thendal Grove.
+
+Ursera Scavenger slain (8)
+Head of Urs'anah 
+
+
+== Description ==
+Rorian informed you that I've been watching you. I now offer you a test of resolve. However, be warned--it will send you into great danger.
+Go to the caves to the south. Thin out the ursera's numbers there, and find their matriarch, one the rangers call "Urs'anah". Put her down and bring me proof of her demise. Once you have done that, you will have taken an important step on your path.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Worn Greatsword]
+ [Novice's Quarterstaff]
+ [Scout Ranger's Dagger]
+ [Peacekeeper's Pickhammer]
+ [Refined Shortbow]
+You will also receive:
+
+1
+560 XP
++50 reputation with Windshapers ( only)
++50 reputation with High Order ( only)
+
+
+== Progress ==
+What I ask of you is not easy, but you must be prepared for much greater challenges if you are to survive long enough to be of service to Zephras Isle.
+
+
+== Completion ==
+Very well done. You've felled beasts and laid low cultist interlopers. You have shown great promise but your path must soon take you beyond the relative safety of Thendal Village.
+
+
+== Notes ==
+Before leaving the village, pick up  [4] Aggressive Encroachment from Valreaa Valewind just south of town.
+The ursera (bears) are up the hill to the southwest inside the Thendal Cave. The matriarch is in the back.
+
+
+== Progression ==
+ [1] Coming of Age
+ [1] Harmony in Balance → class quests
+ [2] Infestation Investigation →  [3] The Cirrusfly Queen
+ [2] Falling With Style
+ [2] The Anchors of Zephras
+ [4] Harvesting Windstones
+ [4] Reading the Leylines -or-  [4] The Gift of Skysight
+ [3] Elemental Unrest
+ [3] Agitators
+ [4] Return to Rorian
+ [4] Aetheen of the Gales
+ [5] Foul Matriarch
+ [4] Aggressive Encroachment
+ [5] The Next Step
+ [5] Al'Aketh Thugs,  [6] The Adventurer →
+Class quests:
+
+  [2] A Student of Nature
+  [2] The Way of the Hunter
+  [2] A Student of the Arcane
+  [2] At Home in the Shadows
+  [2] Embracing the Elements → Call of Earth (Zephras Isle) → Call of Earth (Zephras Isle 2)
+  [2] The Warrior's Path
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

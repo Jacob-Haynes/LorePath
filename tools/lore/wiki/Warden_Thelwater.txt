@@ -1,0 +1,11 @@
+title: Warden Thelwater
+revision: 6705781
+part: story
+url: https://warcraft.wiki.gg/wiki/Warden_Thelwater
+
+Warden Thelwater is a human quest giver who presided over the Stormwind Stockade, a high-security prison complex, hidden beneath the canal district of Stormwind City, and the home to petty crooks, political insurgents, murderers, and a score of the most dangerous criminals in the land.
+
+== History ==
+ This section concerns content related to the original World of Warcraft.
+
+Warden Thelwater was the warden of the Stockades during the time of the Riots, he was unprepared and caught off guard when the first Defias started breaking out. He managed to defend himself, and enlisted brave adventurers to venture into the prison and kill the uprising's mastermind, Bazil Thredd. The incident was solved unnoticed and has been kept secret from society.

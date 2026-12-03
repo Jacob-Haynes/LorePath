@@ -1,0 +1,56 @@
+title: Stormwind's High Order
+revision: 6995637
+part: whole
+quest: 97987
+url: https://warcraft.wiki.gg/wiki/Stormwind%27s_High_Order
+
+== Objectives ==
+Speak with Saera Wirraway in Stormwind in The Park.
+
+
+== Description ==
+Around the time these cliffs collapsed, I heard elvish ballistae firing. Bolts struck dangerously close to my home along the road to Quel'Thalas.
+I fled, leaving the avalanche of trees and rubble behind. I heard shouts in what could only have been shen'dorei! It was harsh even to my ear. I caught only a few words: "traitor," "blood," "enemy."
+My suggestion: take this knowledge to Saera Wirraway, a high order skyborne in Stormwind's Park. Though not of one line, we once shared a heart for answers.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [High Order Pendant]
+ [Shen'dorei Signet]
+You will also receive:
+
+6,000 XP
+
+
+== Completion ==
+Are you lost?
+Ahem. These sound like the ramblings of an elixir-addled brain.
+Skyborne would have absolutely no reason to be involved with Quel'Thalas. To suggest the High Order or Windshapers could be attempting to use others for their own benefit is an insult I will hear no more of.
+Begone from my sight.
+
+
+== Notes ==
+On complete:
+
+Saera Wirraway says: The nascent scouts who have fallen from the nest must be dealt with. Ensure this mess doesn't linger.
+Valaquenia says: I'll pen a missive for dispatch immediately.
+
+
+== Progression ==
+ [57] River Ends
+ [57] Rapid Escape
+ [57] Argent Arbiter
+ [57] Bleeding Edge
+ [57] Stormwind's High Order or  [57] Orgrimmar's Windshapers
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

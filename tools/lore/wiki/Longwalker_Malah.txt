@@ -1,0 +1,43 @@
+title: Longwalker Malah
+revision: 6998084
+part: whole
+quest: 99079
+url: https://warcraft.wiki.gg/wiki/Longwalker_Malah
+
+== Objectives ==
+Find Longwalker Malah Longwind east of Bloodhoof Village, near the edge of Mulgore.
+
+
+== Description ==
+The Longwalkers are our people's most trusted scouts. Though their loyalty lies with the High Chieftain alone, young Baine Bloodhoof at times seeks their aid.
+This is one such time. Longwalker Malah was dispatched near our borders to the east and did not return last night after three days. When this occurs, it is our duty to confirm their safety.
+I must ensure the village remains safe. Prove yourself, and seek Malah out. You will know her by her headband and feathered staff, emblematic of the Longwalkers.
+
+
+== Rewards ==
+You will receive:
+
+80 XP
++10 reputation with Thunder Bluff
+
+
+== Completion ==
+It is clear that Malah did not die naturally. Arrows cover her back and the ground nearby.
+
+
+== Progression ==
+ [9] Longwalker Malah
+ [9] Grim Tidings
+ [9] Our Ancient Enemy
+ [11] Drive Them Out
+ [11] The High Chieftain
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

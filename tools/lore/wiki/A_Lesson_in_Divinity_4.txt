@@ -1,0 +1,50 @@
+title: A Lesson in Divinity (4)
+revision: 6970929
+part: whole
+quest: 94436
+url: https://warcraft.wiki.gg/wiki/A_Lesson_in_Divinity_%284%29
+
+== Objectives ==
+Speak with Deathguard Billmuth at Bandarion Keep.
+Should you misplace your Symbol of Life, return to Danitha Morr for a replacement.
+
+
+== Description ==
+It's time to demonstrate your ability to channel one of the light's greatest gifts.
+The item I just gave you is called the Symbol of Life. Take care, as it may cause you some discomfort to handle a talisman of the light such as this. The light may be anathema to the force that created us, but it is still our guide and ally. The pain reminds us of this.
+Go see Deathguard Billmuth downstairs. He just arrived and he has petitioned us for aid. Show him and the Forsaken what a true paladin can do.
+
+
+== Rewards ==
+You will receive:
+
+90 XP
+
+
+== Completion ==
+So you'll help me, then? Good, good. I'll admit I'm not proud of resorting to... well, resorting to asking paladins for aid. The priests waved me away and you might be my friend's only chance.
+Please, help me.
+
+
+== Notes ==
+If the Symbol of Light is removed:
+
+
+== Progression ==
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

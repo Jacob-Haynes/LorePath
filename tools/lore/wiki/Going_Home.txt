@@ -1,0 +1,40 @@
+title: Going Home
+revision: 6983644
+part: whole
+quest: 93125
+url: https://warcraft.wiki.gg/wiki/Going_Home
+
+== Objectives ==
+Maintain your reputation with the Gelkis, and escort Rokren out of the Outcast Hideaway. Then inform Nerlokh near the Valley of Bones about what happened.
+
+Gelkis Clan Centaur (Honored)
+Escort Rokren out of the Outcast Hideaway
+
+
+== Description ==
+You! I saw you outside fighting the outcasts. I know not where you come from, but I need your help.
+I was lured here by my Gelkis brethren with an assurance of safety. I knew the war in the Desolace was escalating beyond our control, but I never imagined my own people turning to necromancy in a convoluted bid to defect to the Magram clan. When I spoke out against this, they threatened to kill me if I ever stepped hoof outside this tent!
+
+
+== Rewards ==
+You will receive:
+
+2700 XP
++500 reputation with Gelkis Clan Centaur
+
+
+== Completion ==
+Rokren, yes! We spoke briefly as he passed by. I am grateful that he is alive and well.
+Between the other Gelkis you rescued and Rokren, I am feeling a renewed sense of hope and courage. Our clan's true numbers are higher than we thought, and so many "outcasts" here were Gelkis lured out and held against their will.
+There is a chance the Gelkis will survive this, <name>.
+
+
+== Patch changes ==
+ Hotfix (2026-11-17): Rokren has had his escape speed reduced. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

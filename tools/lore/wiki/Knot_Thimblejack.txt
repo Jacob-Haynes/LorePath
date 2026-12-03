@@ -1,0 +1,6 @@
+title: Knot Thimblejack
+revision: 6580376
+part: story
+url: https://warcraft.wiki.gg/wiki/Knot_Thimblejack
+
+Knot Thimblejack is a goblin quest giver located in the Halls of Destruction in Dire Maul North, where he is being held by the Gordok ogres.

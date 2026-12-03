@@ -1,0 +1,8 @@
+title: Alchemist Arbington
+revision: 6678958
+part: story
+url: https://warcraft.wiki.gg/wiki/Alchemist_Arbington
+
+Alchemist Arbington is a human quest giver located at Chillwind Camp in the Western Plaguelands.
+He is well versed on Scholomance as he spent a fair portion of his life studying it.
+He also sells  [Arcane Quickener], a reagent formerly used in the repeatable Argent Dawn reputation quests.

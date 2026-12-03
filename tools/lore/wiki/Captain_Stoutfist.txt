@@ -1,0 +1,12 @@
+title: Captain Stoutfist
+revision: 6943540
+part: story
+url: https://warcraft.wiki.gg/wiki/Captain_Stoutfist
+
+Captain Stoutfist is a dwarf quest giver located at Menethil Harbor in the Wetlands. He is the captain in charge of the town's defenses.
+
+== Background ==
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+In Year 25 ADP, when the Dragonmaw orcs expanded into Dun Algaz and threatened to cut off Loch Modan from Menethil Harbor, Captain Stoutfist requested more willing soldiers, Valstag Ironjaw recommended and sent him Alliance adventurers. Stoutfist enlisted them to destroy their catapults and attack their encampment at the Whelgar's Excavation Site. He also tasked them to bring back the head of their leader, Nek'rosh Skullcrusher, thus ending the Dragonmaw threat to the harbor.

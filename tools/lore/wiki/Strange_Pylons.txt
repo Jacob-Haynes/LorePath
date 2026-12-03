@@ -1,0 +1,56 @@
+title: Strange Pylons
+revision: 6989916
+part: whole
+quest: 92914
+url: https://warcraft.wiki.gg/wiki/Strange_Pylons
+
+== Objectives ==
+Explore Shen'dralas in an effort to find other pylons like the one you found.
+
+
+== Description ==
+<You approach the strange crystal, guarded mere moments ago by emaciated mana elementals.
+Its pedestal, though ancient, is noticeably less dilapidated than the elven ruins it is built upon.
+A weak hum of power radiates from the fractured gemstone, but with its magic so heavily depleted its purpose will ultimately remain a mystery for the time being.
+Perhaps there is more to discover nearby.>
+
+
+== Rewards ==
+You will receive:
+
+30
+3,600 XP
+
+
+== Progress ==
+A living <race>, all the way out here? Your presence honors me. I was beginning to think that I would spend the remainder of my mortality skulking in the shadows away from the centaur. To what do I owe this surprise encounter?
+
+
+== Completion ==
+To hear that the crystal within the temple shines brightly is an immense weight off my shoulders. I was worried that the centaur had breached the temple grounds now, too. It would seem they continue to be off-put by what's inside.
+As for the other pylons, if elementals are still standing vigilant over them, then they are quite capable of being restored.
+I hope the temple's denizens didn't frighten you. They are friendly enough, just bitter. Understandably bitter.
+
+
+== Notes ==
+ - western pylon
+ - eastern pylon
+ - temple pylon
+
+
+== Progression ==
+ [43] Strange Pylons
+ [41] Fragments of the Pylons
+ [43] Powering the Pylons
+ [43] A Brief History Lesson
+ [43] Meeting the Magister
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

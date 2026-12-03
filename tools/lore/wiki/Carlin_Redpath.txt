@@ -1,0 +1,9 @@
+title: Carlin Redpath
+revision: 6349484
+part: story
+url: https://warcraft.wiki.gg/wiki/Carlin_Redpath
+
+Carlin Redpath is a human quest giver located at Crown Guard Tower in the Eastern Plaguelands.
+
+== History ==
+Brother to Captain Joseph Redpath, Carlin fell during the battle of Darrowshire. Although terribly wounded, he was not slain. Days later, agents of the Argent Dawn found Carlin wandering, weak from thirst and fever, near Corin's Crossing. They tended to his wounds and brought him to Light's Hope Chapel. Grateful for their charity, Carlin joined the ranks of the Argent Dawn and now fights a battle of vengeance against the Scourge.

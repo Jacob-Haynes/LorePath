@@ -1,0 +1,62 @@
+title: River Ends
+revision: 6997839
+part: whole
+quest: 7790
+url: https://warcraft.wiki.gg/wiki/River_Ends
+
+River Ends starts from the corpse of a Fallen Skyborne on the eastern edge of the Thondroril River bordering the Eastern and Western Plaguelands in Forever. A few yards away is a Drowned Skyborne. What happened here?
+This quest chain rewards 8,100 XP and either the  [Shen'dorei Signet] or the  [High Order Pendant] /  [Windshaper Pendant].
+
+
+== Objectives ==
+Look for the cause of the Skyborne struggle along Thondroril River.
+
+
+== Description ==
+A grisly scene, these two elves appear to have died locked in combat to the end. What could have brought such viciousness to their normally reserved demeanor?
+Their bags and equipment are strewn along the shore. Was it a deal gone bad? A rival's ambush?
+Search the source of the river for clues to the demise that was washed downstream.
+
+
+== Rewards ==
+You will receive:
+
+600 XP
+
+
+== Completion ==
+Rotting on the soggy riverbank are badly decomposed remains. A tattered shred of black cloth with silver trim still glistens even in this dim light. This could have been somebody who met their unfortunate end swimming down the river until the waterfall overtook them.
+Could this have been what the two skyborne were here for?
+
+
+== Trivia ==
+The quest reuses an unused vanilla ID with the following initial data.
+
+Objective
+Defeat Warsong Mill
+Description
+Defeat the Warsong Mill, then return to me.
+It was later renamed from REUSE to The Written Word.
+
+Objective
+Words Written (15000)
+Description
+Here's something you didn't expect....
+
+
+== Progression ==
+ [57] River Ends
+ [57] Rapid Escape
+ [57] Argent Arbiter
+ [57] Bleeding Edge
+ [57] Stormwind's High Order or  [57] Orgrimmar's Windshapers
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

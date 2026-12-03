@@ -1,0 +1,49 @@
+title: A Brief History Lesson
+revision: 6989804
+part: whole
+quest: 93016
+url: https://warcraft.wiki.gg/wiki/A_Brief_History_Lesson
+
+== Objectives ==
+Speak with Mordent Evenshade in Shen'dralas for information about the crystals you repaired.
+
+Speak with Mordent Evenshade
+
+
+== Description ==
+You will have to forgive me for sending you on such a series of tasks without providing any context. I hadn't considered how suspicious this may have seemed, more so now that the skies have taken on such a dramatic appearance.
+I will gladly answer your questions.
+
+
+== Rewards ==
+You will receive:
+
+360 XP
+
+
+== Progress ==
+Do you have further questions?
+
+
+== Completion ==
+I hope that explanation alleviated any concerns you might have had, <name>. As you see, I was not acting out of any foul intent, and my failure to explain the situation thoroughly from the start was purely due to my enthusiasm of having a chance to see the crystals' lights shine again.
+I am excited to visit the temple of Shen'dralas again, though it may take some time before I muster the courage to speak with the Shen'dralar there.
+You, on the other hand...
+
+
+== Progression ==
+ [43] Strange Pylons
+ [41] Fragments of the Pylons
+ [43] Powering the Pylons
+ [43] A Brief History Lesson
+ [43] Meeting the Magister
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB
