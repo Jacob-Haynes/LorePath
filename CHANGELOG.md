@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.6.0-beta3
+
+The people who give you quests: pages for 96 quest givers, and 43 more chapters, the first for Mount Hyjal, Shen'dralas and Alterac Valley among them.
+
 - **The people who give you quests:** 96 more quest givers have a page, among them Baine Bloodhoof, Mankrik, Gazlowe, Hemet Nesingwary, Bodley and Marin Noggenfogger. Their first line shows under "Quest giver" in each quest they give.
 - **More chapters:** 43 more chapters, including the first for Mount Hyjal, Shen'dralas and Alterac Valley, and more for the Barrens, Stormwind, Alcaz Prison, the Riverglades and Zephras Isle.
 
