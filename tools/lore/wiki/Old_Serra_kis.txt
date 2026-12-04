@@ -1,0 +1,11 @@
+title: Old Serra'kis
+revision: 6524395
+part: story
+url: https://warcraft.wiki.gg/wiki/Old_Serra%27kis
+
+Old Serra'kis is a huge threshadon hidden mini-boss found in the Forgotten Pool in Blackfathom Deeps.
+After the Cataclysm, it was driven out by the Guardian of the Deep so that the monstrous crab could lay eggs in its territory.
+It appears as a half-devoured skeleton entitled <The Devoured> in the Season of Discovery version of the instance. It seems to be eaten by Ghamoo-ra.
+
+== Adventure Guide ==
+Many of the creatures swimming beneath the Moonshrine Ruins were killed for food after the Twilight's Hammer cult took up residence, but the largest thresher in the water proved to be uncatchable, and those who persisted in hunting it inevitably died in the attempt.

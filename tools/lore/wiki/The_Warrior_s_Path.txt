@@ -1,0 +1,68 @@
+title: The Warrior's Path
+revision: 6889621
+part: whole
+quest: 92532
+url: https://warcraft.wiki.gg/wiki/The_Warrior%27s_Path
+
+== Objectives ==
+Read the Crumpled Note you've been given, then seek out Blademaster Ren inside the Thendal Village watchtower.
+
+Crumpled Note (Zephras Isle) (provided)
+
+
+== Description ==
+While you were gone our warrior trainer--Blademaster Ren--requested that we send you their way when you returned. She dropped this note off for you as well.
+Give it a read, then find Blademaster Ren inside the village watchtower.
+
+
+== Rewards ==
+You will receive:
+
+90 XP
++50 reputation with Windshapers ( only)
++50 reputation with High Order ( only)
+
+
+== Progress ==
+So you've come for training, then?
+
+
+== Completion ==
+You are about to embark upon a dangerous journey. Our world is changing and it will need those who have the will to lead and protect others if our people hope to survive. As you grow in power you will need guidance. Come to me--I will do what I can to train you as you progress.
+Good luck, <name>, may the winds guide you.
+
+
+== Progression ==
+ [1] Coming of Age
+ [1] Harmony in Balance → class quests
+ [2] Infestation Investigation →  [3] The Cirrusfly Queen
+ [2] Falling With Style
+ [2] The Anchors of Zephras
+ [4] Harvesting Windstones
+ [4] Reading the Leylines -or-  [4] The Gift of Skysight
+ [3] Elemental Unrest
+ [3] Agitators
+ [4] Return to Rorian
+ [4] Aetheen of the Gales
+ [5] Foul Matriarch
+ [4] Aggressive Encroachment
+ [5] The Next Step
+ [5] Al'Aketh Thugs,  [6] The Adventurer →
+Class quests:
+
+  [2] A Student of Nature
+  [2] The Way of the Hunter
+  [2] A Student of the Arcane
+  [2] At Home in the Shadows
+  [2] Embracing the Elements → Call of Earth (Zephras Isle) → Call of Earth (Zephras Isle 2)
+  [2] The Warrior's Path
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

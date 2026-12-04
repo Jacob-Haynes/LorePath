@@ -1,0 +1,13 @@
+title: Mutanus the Devourer
+revision: 6371875
+part: story
+url: https://warcraft.wiki.gg/wiki/Mutanus_the_Devourer
+
+Mutanus the Devourer is the last boss of the Wailing Caverns. Players must return to the entrance to summon him and will appear at the end of the escort event with Naralex.
+
+== Background ==
+Mutanus appears to disrupt any attempt by the Disciple of Naralex to wake the sleeping Naralex. Manifested from Naralex's Nightmare, Mutanus the Devourer has been ordered by whatever force has infected Naralex's dreams to prevent anyone from awakening him. Mutanus appears as a colossal albino murloc.
+When Mutanus crossed over from the Emerald Nightmare, he brought with him things that should not exist in Azeroth, including Deep Fathom Ring. The ring was removed from Mutanus' hand.
+
+=== Adventure Guide ===
+From the darkest corners of Naralex's twisted mind, the corruption plaguing the Emerald Dream has manifested in the form of the druid's worst enemy: murlocs. The aberration known as Mutanus has come to the waking world to devour any who seek to liberate Naralex from the Nightmare's clutches.

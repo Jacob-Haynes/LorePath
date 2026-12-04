@@ -1,0 +1,7 @@
+title: Pimgib
+revision: 6373443
+part: story
+url: https://warcraft.wiki.gg/wiki/Pimgib
+
+Pimgib is an imp that accompanies Lethtendris in eastern Dire Maul. Curiously, he is flagged as a humanoid, rather than a demon. He cannot be polymorphed, however.
+Note that the name Pimgib is an anagram of Bigimp, a reasonable description of Pimgib.

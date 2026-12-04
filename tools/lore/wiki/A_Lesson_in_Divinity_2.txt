@@ -1,0 +1,51 @@
+title: A Lesson in Divinity (2)
+revision: 6970866
+part: whole
+quest: 94434
+url: https://warcraft.wiki.gg/wiki/A_Lesson_in_Divinity_%282%29
+
+== Objectives ==
+Bring 10 Linen Cloth to Tanis Alderwood in the Undercity.
+
+ [Linen Cloth] (10)
+
+
+== Description ==
+Wait, you want to... help? Why would a paladin want to help a beggar like me?
+Well, I suppose that you could be of some assistance. 
+It's my wife you see. She, well... she's falling apart. I mean that literally. The apothecaries can stitch her back together right as rain, but they are about the Dark Lady's business and none are available to help. If you could perhaps bring me some fresh cloth then I could at least make her a wrapping to hold her together while we wait for the apothecaries.
+
+
+== Rewards ==
+You will receive:
+
+910 XP
++50 reputation with Undercity
+
+
+== Progress ==
+I hope that this is no imposition upon you, goodly paladin.
+
+
+== Completion ==
+This is very kind of you, paladin. Very kind indeed.
+
+
+== Progression ==
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,10 @@
+title: Stomper Kreeg
+revision: 6530416
+part: story
+url: https://warcraft.wiki.gg/wiki/Stomper_Kreeg
+
+Stomper Kreeg is an ogre boss found in the Gordok Commons of Dire Maul.
+If he is still alive when King Gordok dies, he will sell drinks and offer a quest.
+
+== Adventure Guide ==
+On more than one occasion, skulking assassins have met their doom after accidentally disturbing Kreeg's ale mug. Though he's often passed out drunk on duty, nothing rouses the ogre into a berserker fury faster than the sound of his precious drink splattering on the stone floor.

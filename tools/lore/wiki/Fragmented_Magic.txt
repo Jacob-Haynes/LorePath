@@ -1,0 +1,54 @@
+title: Fragmented Magic
+revision: 6088757
+part: whole
+quest: 9364
+url: https://warcraft.wiki.gg/wiki/Fragmented_Magic
+
+Fragmented Magic is the final step in a mage-only quest line to obtain the spell Polymorph: Pig.  This rank of Polymorph is mechanically the same as Polymorph (Rank 4) except the target is transformed into a pig instead of a sheep. 
+
+
+== Objectives ==
+Polymorph the Spitelash of Azshara and kill the clones that appear several seconds later. When you have slain 50 Polymorph Clones, return to Archmage Xylem in Azshara.
+
+Polymorph Clone slain (50)
+ [Prismatic Shell] (provided)
+
+
+== Description ==
+My research has revealed a unique purpose for the prismatic shell.
+Carry the shell and cast your polymorph spell on the Spitelash in Azshara. If you wait a few moments, the chaotic aura of the shell will cause them to split into several smaller clones for a few moments. Kill these clones as quickly as possible, and the shell will collect their essence.
+When the shell is full, return it to me.
+
+
+== Rewards ==
+You will receive:
+ Polymorph: Pig
+
+
+== Progress ==
+Have you collected the magic?
+
+
+== Completion ==
+Splendid!  Splendid!
+Now we are able to reform this magic into a new spell.  Behold!
+
+
+== Notes ==
+Polymorph the Spitelash Naga of Azshara and kill the clones that appear several seconds later. These have very few hit points and can be killed with AoE such as  [Arcane Explosion] easily.  Several clones will spawn with each Polymorph. When you have slain 50 Polymorph Clones, return to Archmage Xylem in Azshara.
+
+
+== Progression ==
+  [60] Warlord Krellian
+  [60] Fragmented Magic
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.11.0 (2006-06-19): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

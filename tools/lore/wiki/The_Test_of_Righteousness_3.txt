@@ -1,0 +1,57 @@
+title: The Test of Righteousness (3)
+revision: 6292928
+part: whole
+quest: 1806
+url: https://warcraft.wiki.gg/wiki/The_Test_of_Righteousness_%283%29
+
+== Objectives ==
+Wait for Jordan Stilwell to finish forging a weapon for you.
+
+
+== Description ==
+Why don't we go over to the forge and get started on this? I've been preparing for your arrival for some time, so it shouldn't take long at all.
+When we're done, you'll be far more prepared to defend the Light than you have been, this much I swear.
+I'll be somewhat honest, <name>, seeing the results of your exploits makes me somewhat envious. But knowing that I can contribute to your adventures in my own significant way does bring me some joy.
+
+
+== Rewards ==
+You will receive:
+
+2200 XP (or 13 20 at max level)
+ [Verigan's Fist]
+
+
+== Completion ==
+Here it is, <name>. A weapon worthy of a champion of the Light such as yourself. I've named it after a great dwarven <class> who was a friend of mine. His name was Verigan... Bosch Verigan. Please take it on behalf of myself and my wife. We owe you a great debt, and the world will be a safer place with one of your skill traveling the land.
+
+
+== Notes ==
+This cut scene is started by accepting this quest.
+
+Jorden Stilwell walks over to the anvil.
+Jorden Stilwell says: Lets get to work <name>.
+Jorden Stilwell says: I thank the light for this blessing. May it be used for justice and to defend all good creatures.
+Jorden Stilwell walks back.
+Jorden Stilwell says: Here you are, <name>.
+
+
+== Progression ==
+  [20] The Tome of Valor
+  [25] The Tome of Valor
+  [25] The Tome of Valor
+  [25] The Tome of Valor
+  [25] The Tome of Valor
+  [21D] The Test of Righteousness
+  [22D] The Test of Righteousness
+  [22] Bailor's Ore Shipment /   [22D] Seeking the Kor Gem
+  [22] The Test of Righteousness
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,6 +1,6 @@
 title: Watchman Doomgrip
 revision: 6361718
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Watchman_Doomgrip
 
 Watchman Doomgrip is a Dark Iron dwarf found in Blackrock Depths. He is summoned when you open all lockers of the Black Vault. The Secret Safe spawns upon his death.

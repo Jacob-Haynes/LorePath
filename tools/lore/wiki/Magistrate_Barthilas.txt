@@ -1,7 +1,21 @@
 title: Magistrate Barthilas
 revision: 6567069
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Magistrate_Barthilas
 
 Magistrate Barthilas was once the apprentice of the Lord Paladin Tirion Fordring, and the former ruler of Stratholme. When his mentor was exiled from the Order of the Silver Hand for defending the orc Eitrigg, Barthilas replaced Tirion at the head of Hearthglen for a time, before becoming the Magistrate of Stratholme until the Third War. He was killed along with his people by Arthas Menethil during the Culling of Stratholme.
 Barthilas was later brought back from death as a wight, in order to guard the Scourge side of Stratholme in the name of the Lich King, until he was finally killed by adventurers years later.
+
+== Background ==
+
+=== Of Blood and Honor ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+Barthilas was an ambitious young paladin who served under Tirion Fordring at Mardenholde Keep as his second. He was ordained a paladin of the Order of the Silver Hand just as the Second War ended, a war which claimed his parents' lives, and left the young man a deep hatred for all orcs. Years later, when Tirion was found injured and unconscious, Barthilas spent the entire night healing his mentor, mending his broken bones until he was exhausted. Once rested, he immediately assumed that Tirion had been attacked by an orc and began to scour the countryside for a force of them. Along Saidan Dathrohan and his men, Barthilas found the orc named Eitrigg and attempted to capture him, however, Tirion tried to defend Eitrigg but was arrested for treason.
+After Tirion was arrested, Barthilas personally oversaw the paladin's prosecution and served as a witness during his master's trial, which led the paladin to his excommunication and his exile. Barthilas also made plans for the torture and execution of Eitrigg, only to see the orc escape from Stratholme with Tirion, when Warchief Thrall and the New Horde attacked the city. During the raid, one of the orcs jabbed a spear into Barthilas's chest. Despite the grievous wound, he survived and eagerly assumed his new position as Lord of Mardenholde after Tirion went into exile. His title eventually passed to Tirion's son Taelan Fordring.
+
+=== Magistracy of Stratholme ===
+
+In the following years, Barthilas became Magistrate of Stratholme until the Culling of Stratholme by Prince Arthas Menethil in the Third War. He then had an assistant called Patricia O'Reilly, and evidently fell during this period, becoming a wight guarding the Scourge side of the burned city in the name of the Lich King. He was eventually encountered by the adventurers during their assault on Stratholme.
+
+== Adventure Guide ==
+Barthilas was among those innocents purged by Arthas and his forces during the Culling of Stratholme. The Lich King eventually raised the former magistrate from the grave and commanded the hulking undead monstrosity to guard his ruined home.

@@ -1,0 +1,46 @@
+title: Threat from Below (2)
+revision: 6986395
+part: whole
+quest: 99051
+url: https://warcraft.wiki.gg/wiki/Threat_from_Below_%282%29
+
+== Objectives ==
+Collect 9 Naga Spinefins.
+
+Naga Spinefin (9)
+
+
+== Description ==
+It wouldn't be the first time those snakes bothered us. They need to be taught that their presence is not tolerated here.
+Find where their scouts are setting up camp and slaughter them. Bring me back their fins as proof. We need to act fast to make sure they understand.
+
+
+== Rewards ==
+You will receive:
+
+3
+880 XP
++100 reputation with Orgrimmar
++100 reputation with Darkspear Trolls
+
+
+== Progress ==
+Hopefully those snake scum aren't giving you trouble?
+
+
+== Completion ==
+Hopefully that sends them packing back to the north. I'll have some grunts keep an eye out for any stragglers or funny business.
+
+
+== Progression ==
+...
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

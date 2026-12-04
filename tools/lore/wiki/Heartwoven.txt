@@ -1,0 +1,61 @@
+title: Heartwoven
+revision: 6945809
+part: whole
+quest: 95809
+url: https://warcraft.wiki.gg/wiki/Heartwoven
+
+== Objectives ==
+Return to Caitlin Grassman in Menethil Harbor.
+
+Reed-woven Heart (provided)
+
+
+== Description ==
+I need a moment to rest before I find my own way out.
+<He pulls some reeds from his pack and quickly braids and bends them into a heart.>
+Take this, and bring it back to Caitlin. Let her know I'll be home soon! Now that we have a path cleared out thanks to you, I'll gather my bushels and follow your trail.
+Thank you.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+4x  [Greater Healing Potion]
+4x  [Mana Potion]
+You will also receive:
+
+6,150 XP
+ [Swiftness Potion]
+ [Satchel of Potions]
+
+
+== Progress ==
+I'm more than worried about him!
+
+
+== Completion ==
+Goodness, that sounds terrible!
+By the light, I'm grateful he's one of the survivors.
+<She holds the reed-woven heart to her own.>
+I'll start cooking a hearty meal for him. Thank you for bringing me this. I'd like you to have something as a token of our appreciation.
+
+
+== Progression ==
+ [21] Daily Delivery →  [22] Young Crocolisk Skins →  [28D] Highland Hides and  [26] Apprentice's Duties
+ [31D] Horrors in the Highland
+ [31D] Seeking Caitlin →  [31D] Lost in the Thicket Things →  [31D] Heartwoven
+ [31D] Lost Relic Carry →  [31D] Prehistoric Prism
+ [31D] Songblade Search →  [31D] Fallen in the Fen
+ [31D] Changing Tastes
+ [31D] Elder Knowledge →  [31D] Earthen Echo
+ [31D] Dragonmaw Rumors →  [31D] Open the Maw
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,6 +1,14 @@
 title: Twilight Lord Kelris
 revision: 6952337
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Twilight_Lord_Kelris
 
 Twilight Lord Kelris is an orc boss found in the Moonshrine Sanctum of Blackfathom Deeps.
+
+== History ==
+Kelris was the leader of the Twilight's Hammer in the Deeps who eluded the Argent Dawn in Darnassus for some time. They even considered him dead or missing for some time, but they knew that whenever evil made its presence known in Kalimdor, Kelris had played a role. According to Bashana Runetotem, Kelris was a creature of evil and sought to bring the world back to a time of chaos by worshipping such creatures as the Old Gods. He supervised the growth of the hydra Aku'mai.
+Season of Discovery reveals that, after surviving his encounter in the Deeps, Kelris traveled to the Searing Gorge and took control over the local Flamebringers during the Blackrock Eruption. He used his sleep-related abilities to send stalkers against the Thorium Brotherhood in their dreams.
+When Twilight Lord Bathiel assumed control of the Deeps and the Twilight's Hammer after the Cataclysm, his first act was to throw Lord Kelris into the hungry maw of Aku'mai.
+
+== Adventure Guide ==
+When the cultists found a strange three-headed creature in the belly of Blackfathom Deeps, Twilight Lord Kelris was convinced the hydra was a herald of the Old Gods' return to Azeroth... and his ticket to immortality. Kelris personally supervises the growth of the monster, even feeding him his own subjects to satisfy his wild hunger.

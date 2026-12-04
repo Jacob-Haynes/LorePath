@@ -1,0 +1,30 @@
+title: Priest
+revision: 6953399
+part: story
+url: https://warcraft.wiki.gg/wiki/Priest
+
+The priest is the master of healing and preservation, restoring their wounded allies, shielding them in battle, and even resurrecting their fallen comrades from death. Priests use powerful healing magic to fortify themselves and their allies. They also wield powerful offensive spells from a distance, but can be overwhelmed by enemies due to their physical frailty and minimal armor. Experienced priests carefully balance the use of their offensive powers when tasked with keeping their party alive. Faith is the greatest strength of a priest and their toughest shield.
+While they have a variety of protective and enhancement spells to bolster their allies, the priest can also wreak terrible vengeance their enemies, using the grand powers of the Holy Light to smite and purge them or the devastating powers of the Void to decimate their minds. They can utilize their holy powers to restore their health and that of their comrades. By calling on mystic shielding and holy empowerment, priests can prevent incoming damage and improve their defenses and those of their allies. Priestly Shadow magic can deliver great amounts of immediate damage, or wracking pains that punish foes over longer periods of time. Their connection with the minds and spirits of living beings allows them to control and manipulate others. The priest is a diverse and powerful class, highly desirable in any group and capable of fulfilling multiple roles.
+Priest talents can strengthen their ability to heal the wounded, endanger their foes with the power of Shadow, or empower themselves and others with protective prayers.
+
+Discipline priests use magic to shield allies from taking damage as well as heal their wounds.
+Holy priests are versatile healers who can reverse damage on individuals or groups and even heal from beyond the grave.
+Shadow priests use sinister Shadow magic and terrifying Void magic to eradicate enemies.
+
+== Background ==
+
+Around 13,000 years BDP, the draenei were introduced to the Holy Light of Creation by the naaru while sailing across the cosmos aboard Oshu'gun. Fleeing from the Burning Legion that consumed their original home, Argus, the enigmatic holy beings taught them the ways of the Light, though they already had a certain experience with it through Velen and T'uure. They were eventually blessed with Light-given knowledge and power, namely the Gift of the Naaru, to signify their new connection to the Light. Deeply affected by the naaru's words, the draenei vowed to honor the Light and uphold the naaru's altruistic ideals. Anchorite is an honorific title they use for their priests, as well as a rank within their priesthoods.
+Founded long before the War of the Ancients, the Sisterhood of Elune is an of night elf priestesses dedicated to the worship and servitude of the moon goddess, Elune. Their priestesses of Elune epitomize the power and grace of the Mother Moon; ready to heal the war-weary Azeroth with her holy moonlight, and charged with the safekeeping of their lands.
+The humans were the first to discover the Holy Light on Azeroth. Founded around 1,200 BDP in Lordaeron, the Church of the Holy Light's precepts were codified from the different Light-based traditions and belief systems used by a religious movement under the Empire of Arathor, which was formed by the priestess Mereldar and her companions after they received mysterious visions from holy beings. For centuries, the Church spread its faith through the Seven Kingdoms, building temples, shrines, and churches throughout the far-flung human lands as places of worship. The clergy teaches its followers to be virtuous in life, and while the religion is more philosophical than theistic, its practitioners do believe their devotion connects them to a greater and mysterious force in the universe.
+The Clerics of Northshire were human priests who served the kingdom of Stormwind during the First War. The clerics served as healers on the battlefield, but were ill-prepared for the hazards of combat, and thus suffered heavy casualties. This order was largely destroyed, and the Second War saw fragile priests replaced on the battlefield by armored paladins, the Knights of the Silver Hand — established by the Church's leader Archbishop Alonsus Faol and his apprentice Uther the Lightbringer.
+
+=== Third War ===
+ This section concerns content related to Warcraft III: Reign of Chaos or its expansion The Frozen Throne.
+
+Despite the high elves' official departure from the Alliance, some elves still remained true to their former human and dwarven allies. The altruistic priests of Quel'Thalas refused to abandon their roles as healers and agreed to remain in Lordaeron despite the edicts from their reclusive masters in Silvermoon City. The high elven priests used their Light-given powers to heal the wounded and bolster the spirits of Lordaeron's fighting elite.
+Fallen Priests are wretched priests who were once counted as the most devout amongst the clergy of Lordaeron. But, after years of constant war and suffering, they have lost their sense of the Holy Light. Now, they exist only to spread their frustration and negativity to their fellow men and women.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+After the Third War, many Forsaken priests turned away from the Light and formed the Cult of the Forgotten Shadow based on the teachings of bishop Natalie Seline. Though they turn to dark energies to accomplish their goals, they believe there must be a balance between Light and darkness and members of the cult must know the Light as well.
+In Season of Discovery, priests from various faiths banded together to investigate mysterious shards of the Light that repelled the undead. The Scarlet Crusade attempted to use them for their "LW project", until the priests engaged in diplomacy and worked together to reclaim them. This led to a miracle, where the shards were fused into a being of Light at Karazhan, and better understanding happened between the various faiths.

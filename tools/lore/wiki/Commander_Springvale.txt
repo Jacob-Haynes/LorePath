@@ -1,0 +1,14 @@
+title: Commander Springvale
+revision: 6990200
+part: story
+url: https://warcraft.wiki.gg/wiki/Commander_Springvale
+
+Commander Springvale is a human ghost and the third boss in Shadowfang Keep. By dungeon teleport, he is located in the keep's council room.
+
+== History ==
+Prior to the Third War in 20 ADP, Commander Springvale served as a paladin of the Silver Hand and led the forces of Baron Silverlaine. He was ultimately killed alongside the other inhabitants of Silverlaine Keep by feral worgen, who had been summoned by Archmage Arugal from the Emerald Dream to aid the Gilneas against the Scourge. In the years that followed, his ghost haunted the keep's council room, striking intruders with unholy attacks to avenge his lord.
+In Season of Discovery, it was revealed that Commander Springvale had once been known as the "Dragonslayer". At the request of the knight errant Alonso, a warrior adventurer recovered the paladin's helm from the site of his passing within Shadowfang Keep. His lance, which had passed through numerous hands and occasionally surfaced in black-market arms deals, was eventually acquired from the Dark Iron Entrepreneur at Thandol Span. His shield was recovered from a wall in Stonewatch Keep, where it had reportedly been stolen by Warlord Gath'Ilzogg during a raid on a human settlement. Once Alonso had assembled Springvale's armor and weapons, the gnome knight was finally able to defeat his draconic foe.
+In 28 ADP, promising paladin and priest adventurers were sent to defeat Springvale and recover his holy symbol, which would be used to forge a special weapon in recognition of their accomplishments. When the Alliance and Horde assaulted the keep, Lord Vincent Godfrey placed the ghosts of Baron Silverlaine, Springvale, and their troops on their way, prompting Packleader Ivar Bloodfang and Deathstalker Commander Belmont to order their destruction.
+
+== Adventure Guide ==
+A loyal soldier, the ghost of Commander Springvale haunts the council room, using unholy strikes to avenge his lord, Baron Silverlaine.

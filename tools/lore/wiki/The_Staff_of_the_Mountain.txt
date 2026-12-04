@@ -1,0 +1,59 @@
+title: The Staff of the Mountain
+revision: 6989406
+part: whole
+quest: 90647
+url: https://warcraft.wiki.gg/wiki/The_Staff_of_the_Mountain
+
+== Objectives ==
+Bring the Staff of the Mountain to Tiala Whitemane at the Summit of Eternity.
+
+Staff of the Mountain (provided)
+
+
+== Description ==
+With all of the ingredients you assembled I was able infuse the staff you recovered with a new magic. You should now be able to bring this to bear to counteract the magic of the Wild Gods that Ve'han has so brazenly stolen.
+We will need to test it, however. Bring this to the druid known as Tiala Whitemane at the Summit of Eternity. She may be able to help.
+
+
+== Rewards ==
+You will receive:
+
+1 77 19
+6,000 XP
+
+
+== Progress ==
+What brings you to the summit, <class>?
+
+
+== Completion ==
+<Tiala studies the enchanted wand as you relay what has occurred in your journey so far.>
+Ketharas created this... to combat Ve'han Talongrasp? This is incredibly fortuitous timing, <name>. Ve'han and his Blackthorn Pact forces have been wreaking havoc here at the peak as of late.
+I think I know just the way to test this magic.
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

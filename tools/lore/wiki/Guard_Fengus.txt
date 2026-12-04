@@ -1,0 +1,10 @@
+title: Guard Fengus
+revision: 6363822
+part: story
+url: https://warcraft.wiki.gg/wiki/Guard_Fengus
+
+Guard Fengus is an ogre mini-boss found in the Gordok Commons of Dire Maul.
+He patrols around Fengus's Chest which contains the  [Gordok Courtyard Key]. If you gain the  [King of the Gordok] buff from completing the Tribute Run, he will become friendly and offer the buff  [Fengus' Ferocity] "Attack power increased by 200." for 2 hours. This buff does not function above level 30.
+
+== Adventure Guide ==
+Ever since Cho'Rush the Observer told him he was destined to meet a mate while on duty, Fengus has spent almost every waking moment patrolling Gordok territory.

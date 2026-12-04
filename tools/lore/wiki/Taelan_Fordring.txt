@@ -1,6 +1,31 @@
 title: Taelan Fordring
 revision: 6709046
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Taelan_Fordring
 
 Taelan Fordring was a human paladin found in Hearthglen in the Western Plaguelands. He was the son of Karandra and Tirion Fordring, who he succeeded as lord of Mardenholde Keep after his excommunication. A former member of the Order of the Silver Hand, Taelan became a high-ranking member of the Scarlet Crusade after the Third War, though he remained unaware of the true scale of the atrocities committed by the organization. Years later, his father eventually helped him see the truth with the support of the adventurer, and though Taelan was killed by Grand Inquisitor Isillien for his "betrayal", his death motivated Tirion to reorganize the Silver Hand in Lordaeron, eventually leading to the creation of the Argent Crusade.
+
+== History ==
+
+=== Of Blood and Honor ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+
+On his 7th birthday, Taelan received a toy hammer from his father. When he was young, he and his parents would often visit Caer Darrow. Once, Artist Renfray painted a family portrait.
+He was overjoyed when his father woke from his slumber after his fight with the orc Eitrigg. After Tirion sought out the orc hermit Eitrigg and conversed with him, he was convinced the orc knew honor, but his wife Karandra disagreed. The two then got into a fight when Tirion told their son Taelan that not all orcs were bad, and that the good ones were just harder to find. Karandra, however, was very stuck in the idea that orcs were evil and should all be killed, a very traditional and common view. When Tirion was eventually excommunicated and exiled for attacking Alliance soldiers and refusing to break the promise he made to the orc, Karandra didn't go with him for Taelan's sake.
+Before his departure into exile, Tirion left his son a note saying that he was his pride and joy, that he loved him and wished him to become a hero. On the other hand, Karandra told their son that Tirion had died, and took him to a false grave at the Undercroft, where Taelan buried the toy warhammer his father had given him, and the memory of him, forever.
+Fifteen years later, Taelan became a paladin and, during this time frame, was noted to have become good friends with Arden. He also had learned about his father's trial.
+
+=== The Ashbringer ===
+ This section concerns content related to the Warcraft manga or comics.
+
+During the Scourging of Lordaeron, Taelan offered the rest of the Order of the Silver Hand shelter in Hearthglen and helped fight back the undead, one of the target being Stratholme. Following the death of Alexandros Mograine, Taelan joined the ranks of the Scarlet Crusade. Blind to the atrocities committed by the Crusade, Taelan rose through their ranks under the tutelage of Saidan Dathrohan, secretly possessed by the nathrezim Balnazzar. When Renault Mograine was killed, Taelan was appointed Commander at the Scarlet Monastery in his place.
+At some point, he fought the Scourge in Northdale, and it was there that he renounced the Order of the Silver Hand.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+A few years later, Taelan became Highlord of the Scarlet Crusade and returned to Hearthglen.
+Eventually, with the help of adventurers sent by his father, Taelan recognized the corruption that had befallen the Scarlet Crusade and defected. While escaping from Hearthglen, however, he was killed by Grand Inquisitor Isillien for his betrayal. Tirion Fordring was waiting nearby for his son and saw him cut down and, overcome with loss and outrage, avenged Taelan's death by killing Isillien. Grieving over his son's body, Tirion resolved to reform the Silver Hand to once more be a force of good in the world.
+
+=== Legacy ===
+ This section concerns content related to Cataclysm.
+After the Lich King's defeat, Highlord Tirion Fordring returned to the Western Plaguelands and established the Argent Crusade's base in Hearthglen. Down the road, the tower where Taelan was slain by Isillien has been christened Taelan's Tower in his memory. In addition, Crusade Commander Eligor Dawnbringer sent adventurers into the Stratholme to reclaim a painting of Taelan and his family from the Scarlet Bastion.

@@ -1,0 +1,51 @@
+title: Call of Fire (Dwarf, 4)
+revision: 6990042
+part: whole
+quest: 94467
+url: https://warcraft.wiki.gg/wiki/Call_of_Fire_%28Dwarf%2C_4%29
+
+== Objectives ==
+Defeat the Minor Manifestation of Fire, and place the Glowing Ember in the brazier atop the Shrine of Eternal Flame.
+
+ [Glowing Ember]
+ [Torch of the Dormant Flame] (provided)
+
+
+== Description ==
+The fire sapta's ready, <name>. Now ye face the flame. Use it at the shrine, then climb to the peak. There, ye'll see the spirit--he'll not strike 'til ye do, but he'll know ye see him.
+Strike fast, lad. The longer ye wait, the stronger he burns. When he falls, take his glowing embers and place 'em in the brazier. Light the torch and earn the fire's favor.
+
+
+== Rewards ==
+You will receive:
+
+1,250 XP
+ [Torch of the Eternal Flame]
+
+
+== Progress ==
+The brazier stands about a third your height, with charred inscriptions along its smooth metal rails. The metal shows no signs of wear from the weather, and the bowl seated at the top of it feels cool to the touch.
+Blackrock Mountain looms in the distance, in clear view to honor from this sacred place.
+
+
+== Completion ==
+A white hot flame ignites within the bowl as you place the ember within. You can feel the magical effects of the sapta coursing through your body and the fire dances rhythmically before you.
+You place the top of the torch within the basin, and it immediately catches on fire. The smoke seems to drift towards the peak of the looming mountain.
+
+
+== Progression ==
+   [10] Call of Fire
+   [11] Call of Fire
+   [14] Call of Fire
+   [14] Call of Fire
+   [14] Call of Fire
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

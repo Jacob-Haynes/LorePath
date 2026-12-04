@@ -1,6 +1,9 @@
 title: Noxxion
 revision: 6372636
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Noxxion
 
 Noxxion is a water elemental boss in Maraudon. It is a living symbol of Maraudon's corruption, created by Lord Vyletongue.
+
+== Adventure Guide ==
+Noxxion is a living embodiment of corruption. Theradras ordered her ally Lord Vyletongue to create this putrid elemental to be a powerful servant and a loyal pet to ease the princess's loneliness. Noxxion spreads its toxic essence into areas of Maraudon that have not yet withered under Theradras's malign influence.

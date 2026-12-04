@@ -1,0 +1,28 @@
+title: Overseer Wrex
+revision: 6991371
+part: whole
+url: https://warcraft.wiki.gg/wiki/Overseer_Wrex
+
+Overseer Wrex is a dwarf boss found in the Alcaz Prison instance.
+
+
+== Abilities ==
+ Battle Shout — Increases the melee attack power of nearby party members by 4 for 2 min.
+ Mortal Strike — Inflicts 200% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by 50% for 5 sec.
+
+
+== Loot ==
+
+
+== Objective of ==
+Drops  [Blood Red Bandana] for  [53D] Blood Red Bandanas.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

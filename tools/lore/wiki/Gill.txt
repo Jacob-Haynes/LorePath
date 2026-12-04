@@ -1,0 +1,23 @@
+title: Gill
+revision: 6986914
+part: whole
+url: https://warcraft.wiki.gg/wiki/Gill
+
+Gill is a gilgoblin found in the Drowned City instance.
+
+
+== Abilities ==
+ Throw Dynamite — Inflicts 26 to 34 Fire damage to all enemies in a selected area.
+
+
+== Loot ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

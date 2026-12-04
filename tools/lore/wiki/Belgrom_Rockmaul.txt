@@ -1,6 +1,6 @@
 title: Belgrom Rockmaul
 revision: 6581467
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Belgrom_Rockmaul
 
 Belgrom Rockmaul was an orc quest giver located in the Valley of Honor in Orgrimmar.

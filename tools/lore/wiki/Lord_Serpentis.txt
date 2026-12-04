@@ -1,6 +1,12 @@
 title: Lord Serpentis
 revision: 6376565
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lord_Serpentis
 
 Lord Serpentis is a night elf located in the Wailing Caverns.
+
+== Background ==
+Once a druid of great power and prestige, Lord Serpentis has been corrupted by Naralex's nightmare and now leads the Druids of the Fang.
+
+=== Adventure Guide ===
+The Druids of the Fang's leader was once Naralex's finest student. His tragic downfall stemmed from his desire to become a shan'do, or honored teacher like Naralex. As insanity took root, Serpentis rallied his brethren to his side and formed the Druids of the Fang.

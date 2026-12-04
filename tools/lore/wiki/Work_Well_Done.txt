@@ -1,0 +1,60 @@
+title: Work Well Done
+revision: 6989424
+part: whole
+quest: 93848
+url: https://warcraft.wiki.gg/wiki/Work_Well_Done
+
+== Objectives ==
+Return to Ketharas and inform him of what occurred at the Summit of Eternity.
+
+
+== Description ==
+The magic that Ketharas was able to craft to counteract this threat was vital to this victory. Our druids should be able to replicate the magic and use it to dispel the wards empowering the Blackthorne Pact at scale.
+You should go back to Ketharas and let him know what transpired here. Tell him that he has the thanks of the Guardians of Hyjal and the Cenarion Circle. He should know that he is always welcome amongst us should he desire a place alongside his fellow druids once again.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Wild Wristguards]
+ [Ring of Nature's Cycles]
+ [Ketharas' Linked Belt]
+ [Horn of Ve'han]
+ [Hermit's Pauldron]
+You will also receive:
+
+6,600 XP
++150 reputation with Guardians of Hyjal
+
+
+== Completion ==
+I am relieved to know that the magic we created was effective. It seems that this "oldstone" had at least one more bit of useful magic inside of him. I will also consider Tiala's offer... perhaps. 
+We have done good work together, and I hope that you will not forget this lesson: the wilds are bounteous, and beautiful, and they are worth protecting.
+I give you one last gift, a memento of our time together.
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

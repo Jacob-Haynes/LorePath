@@ -1,6 +1,6 @@
 title: Tabetha
 revision: 6677531
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Tabetha
 
 Tabetha is a human quest giver located at Tabetha's Farm deep in the Quagmire in Dustwallow Marsh. She is a powerful mage living with two apprentices. A road leads to her shack, which can be found north of Stonemaul Ruins. She and Menara Voidrender have a history together. She has been training generations of apprentices at her farm, from both the Alliance and the Horde, though this shouldn't be possible as the humans only arrived in Kalimdor within the last decade.

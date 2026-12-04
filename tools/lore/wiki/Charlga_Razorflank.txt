@@ -1,6 +1,13 @@
 title: Charlga Razorflank
 revision: 6374574
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Charlga_Razorflank
 
 Charlga Razorflank <The Crone> is an elite quilboar boss found in Razorfen Kraul. She is the leader of the Razorfen tribe. Charlga is the figurehead and forward-facing leader the Death's Head tribe, but Amnennar the Coldbringer ultimately controls it.
+
+== Background ==
+Under her rule, the quilboar of the Razorfen Kraul drove the tauren away from the southern Barrens. Charlga had even been negotiating with agents of the Scourge - aligning her unsuspecting tribe with the ranks of the undead for some insidious purpose. Charlga is a tenacious leader and a powerful geomancer. Charlga manipulated her followers into attacking denizens of the Barrens, lying to her quilboar that they needed blood to revive Agamaggan. Charlga Razorflank also shaped most of the thorn dome of Razorfen Downs. She trained Chugara to maintain the dome.
+During the events of the war in Draenor, Charlga was beset by adventurers led by the Spirit of Agamaggan and Auld Stonespire, with Agamaggan requesting her heart be torn from her chest.
+
+== Adventure Guide ==
+The leader (or "crone") of the Razorfen tribes is Charlga Razorflank, a quilboar whose experimental and powerful Geomancy practices are second to none. Her meteoric rise to power and the rapidly increasing violence between quilboar tribesmen can only lead to one thing: war.

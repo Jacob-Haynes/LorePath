@@ -1,0 +1,12 @@
+title: Pip Quickwit
+revision: 6724550
+part: story
+url: https://warcraft.wiki.gg/wiki/Pip_Quickwit
+
+Pip Quickwit is a gnomish inventor, explorer, and a quest giver.
+
+== Background ==
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+Testing his lava suit, he was found at the Furnace in Upper Blackrock Spire within The Beast's stomach and was released by adventurers when The Beast was killed and skinned.

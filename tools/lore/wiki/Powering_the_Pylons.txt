@@ -1,0 +1,54 @@
+title: Powering the Pylons
+revision: 6989803
+part: whole
+quest: 96018
+url: https://warcraft.wiki.gg/wiki/Powering_the_Pylons
+
+== Objectives ==
+Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
+
+Mana Sieve 
+Western pylon repaired 
+Eastern pylon repaired 
+Pile of Pylon Parts (provided)
+Coalesced Mana Crystal
+
+
+== Description ==
+You may have seen the floating sparks of mana scattered throughout Shen'dralas. This is a new phenomenon, likely the result of the damage the pylons have endured.
+We need this mana back in a semicrystallized form. We can accomplish this by using the Mana Sieve found within the temple. Borrow the sieve and collect any floating mana orbs you find.
+The temple's denizens will not appreciate their precious artifact being borrowed without their consent, but they will understand in time.
+
+
+== Rewards ==
+You will receive:
+
+3,600 XP
+
+
+== Progress ==
+It is good to see you again, <name>.
+
+
+== Completion ==
+I see you have successfully repaired the pylons--how could I not notice?
+<Mordent gestures up and toward the skies, his gaze briefly followed in that direction as well. As his attention returns to you, he lofts his brow as he takes note of your seemingly lesser levels of enthusiasm.>
+
+
+== Progression ==
+ [43] Strange Pylons
+ [41] Fragments of the Pylons
+ [43] Powering the Pylons
+ [43] A Brief History Lesson
+ [43] Meeting the Magister
+
+
+== Patch changes ==
+ Hotfix (2026-11-17): Repairing pylon objectives is now shared with nearby party members. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

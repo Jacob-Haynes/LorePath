@@ -1,0 +1,29 @@
+title: Katerina the Cleaner
+revision: 6991367
+part: whole
+url: https://warcraft.wiki.gg/wiki/Katerina_the_Cleaner
+
+Katerina the Cleaner is a human boss found in the Alcaz Prison instance. She is accompanied by two Alcaz Chaplains.
+
+
+== Abilities ==
+ Deadly Poison — Inflicts 2 Nature damage to an enemy every 10 sec. for 2 min.
+ Grievous Garrote — The caster causes a hemorrhaging wound to the target, inflicting 100% weapon damage and an additional 215 Physical damage every 3 sec until healed past 90% of their maximum health.
+
+
+== Loot ==
+
+
+== Objective of ==
+ [53D] No Orc Left Behind
+Drops  [Blood Red Bandana] for  [53D] Blood Red Bandanas.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

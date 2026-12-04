@@ -1,6 +1,9 @@
 title: Mordresh Fire Eye
 revision: 6965891
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Mordresh_Fire_Eye
 
 Mordresh Fire Eye is an elite skeleton found in Razorfen Downs. In life, he was an orc shaman.
+
+== Adventure Guide ==
+Through necromantic magic Death Speaker Blackthorn was able to rekindle the flames of Mordresh Fire Eye's soul, returning him to undeath. As a former shaman, Mordresh has exerted his twisted control over the elements. He burns and scorches all those who threaten the Death Speaker's work.

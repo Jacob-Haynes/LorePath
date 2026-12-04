@@ -1,0 +1,53 @@
+title: The Green Drake
+revision: 6038137
+part: whole
+quest: 8232
+url: https://warcraft.wiki.gg/wiki/The_Green_Drake
+
+== Objectives ==
+Bring the Tooth of Morphaz to Ogtinc in Azshara. Ogtinc resides atop the cliffs northeast the Ruins of Eldarath.
+
+ [Tooth of Morphaz]
+
+
+== Description ==
+Now I set you on a dangerous hunt to slay the green drake, Morphaz, and bring his tooth to me. Morphaz dwells deep in Temple of Atal'Hakkar, the entrance to which lies in Swamp of Sorrows.
+If you wish to defeat him, you must not go alone. This drake is an enemy of many -- seek others who wish to destroy him.
+The drake's tooth represents the power a hunter will find in the company of others. Bring it to me and you will have learned much.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Devilsaur Eye]
+ [Devilsaur Tooth]
+ [Hunting Spear]
+You will gain:
+
+12,495 XP
+
+
+== Progress ==
+I see wisdom in your eyes, <name>. Has your hunt ended?
+
+
+== Completion ==
+You have learned the old ways, <name>, and for that I offer you a gift from my days as a hunter.
+
+
+== Progression ==
+  [52] The Hunter's Charm
+  [52] Courser Antlers
+  [52] Wavethrashing
+  [52D] The Green Drake
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.7.0 (2005-09-13): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

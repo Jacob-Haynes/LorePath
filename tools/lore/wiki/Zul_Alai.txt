@@ -1,0 +1,25 @@
+title: Zul'Alai
+revision: 6986904
+part: whole
+url: https://warcraft.wiki.gg/wiki/Zul%27Alai
+
+Zul'Alai is the first boss of the Drowned City instance.
+
+
+== Abilities ==
+ Monstrous Slam — Inflicts 70 Physical damage to all nearby players, stunning them for 5.2[sic] sec. The stun lasts 3 seconds.
+ Rotted Strike — Inflicts 47 to 53 Physical damage to nearby enemies, increasing the time between their attacks by 40% and slowing their movement by 40% for 10 sec.
+ Undying Oath — Increases attack speed by 30% and heals the caster for 3% of maximum health every 5 sec.
+
+
+== Loot ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

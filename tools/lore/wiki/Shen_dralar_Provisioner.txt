@@ -1,0 +1,6 @@
+title: Shen'dralar Provisioner
+revision: 6572315
+part: story
+url: https://warcraft.wiki.gg/wiki/Shen%27dralar_Provisioner
+
+The Shen'dralar Provisioner is a night elf drink vendor located in the Athenaeum in Dire Maul.

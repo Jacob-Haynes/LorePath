@@ -1,0 +1,9 @@
+title: Tuten'kash
+revision: 6383099
+part: story
+url: https://warcraft.wiki.gg/wiki/Tuten%27kash
+
+Tuten'kash is a crypt fiend mini-boss found in The Caller's Chamber of Razorfen Downs.
+
+== Adventure Guide ==
+Though blinded during the War of the Spider before his conversion to undeath, Tuten'kash still serves the Scourge as one of its deadliest crypt fiend commanders. Tutaen'kash compensates for his blindness by decorating his lair with fine, almost invisible webs that allow him to sense every footstep and the lightest touch, alerting him to send out minions to ambush his hapless prey. Strong vibrations can send him into a disoriented rage, drawing him from his hiding spot deep within Razorfen Downs' recesses.

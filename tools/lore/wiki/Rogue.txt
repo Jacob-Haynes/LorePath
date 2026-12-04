@@ -1,0 +1,12 @@
+title: Rogue
+revision: 6967509
+part: story
+url: https://warcraft.wiki.gg/wiki/Rogue
+
+The rogue is a lightly armored class that specializes in melee damage. Their role in the world is that of an elite assassin, sneaky pickpocket, waylaying bandit and more. Some aren't magic users but use magic items. Others utilize the Void to attain relative invisibility, with some being able to instantly become completely invisible even in broad daylight.
+Rogues often initiate combat with a surprise attack from the shadows, leading with vicious melee strikes. When in protracted battles, they utilize a successive combination of carefully chosen attacks to soften the enemy up for a killing blow. They must take special care when selecting targets so that their combo attacks are not wasted, and they must be conscious of when to hide or flee if a battle turns against them. By skillfully wielding dual-wielded weapons, rogues can deliver catastrophic damage to their targets. They sneak about the battlefield, hiding from enemies and delivering surprise attacks to the unwary when opportunity arises. Rogues coat their weapons in poison, allowing them to quickly dispatch weakened foes. By planning and combining successive melee attacks, they can build up combo points that allow them to deliver devastating finishing blows in combat. They are best known for being sneaky and very sharp in the slit-your-throat kind of way.
+Rogue talents can strengthen their ability to hide in shadows, kill foes with quick, deadly strikes, and survive in extended slugfests:
+
+Assassination rogues are deadly masters of poisons who dispatche victims with vicious dagger strikes.
+Outlaw rogues are ruthless fugitives who use agility and guile to stand toe-to-toe with enemies.
+Subtlety rogues are dark stalkers who leap from the shadows to ambush their unsuspecting prey.

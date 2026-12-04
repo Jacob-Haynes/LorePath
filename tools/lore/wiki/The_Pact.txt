@@ -1,0 +1,53 @@
+title: The Pact
+revision: 6989386
+part: whole
+quest: 93773
+url: https://warcraft.wiki.gg/wiki/The_Pact
+
+== Objectives ==
+Report back Ketharas on Mount Hyjal.
+
+
+== Description ==
+It seems that Ve'han has successfully stolen at least a portion of the power of a Wild God. Such a thing seems beyond belief to me, but here we are.
+And what is this "Pact" Ve'han spoke of? <name>, you must return to Ketharas. Tell him what you've learned.
+I'm sorry to say but it is likely well beyond your abilities to put a foe such as Ve'han down. Only the power of--well, the Wild Gods themselves may be able to counteract this magic.
+
+
+== Rewards ==
+You will receive:
+
+3,100 XP
+
+
+== Completion ==
+This is terrible. Why would a druid do this to a Wild God?
+As for this "Pact"... I've heard whispers of a group of apostate druids that broke away from the Circle. The Blackthorne Pact, they call themselves... but I'd never have dreamed that they would be capable of something like this.
+This is terrible. Just terrible.
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

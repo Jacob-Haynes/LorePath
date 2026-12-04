@@ -1,0 +1,6 @@
+title: Thandol Span
+revision: 6349904
+part: intro
+url: https://warcraft.wiki.gg/wiki/Thandol_Span
+
+The Thandol Span is a set of massive stone bridges connecting the Wetlands of northern Khaz Modan with the Arathi Highlands of southeastern Lordaeron. It is one of the greatest engineering projects ever completed by the dwarves, having been under the guard of the Anvilmars for at least three generations. The area where it is located was once known as the Thandol Valley.

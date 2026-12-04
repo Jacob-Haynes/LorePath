@@ -1,0 +1,43 @@
+title: In Search of The Temple
+revision: 6176724
+part: whole
+quest: 1448
+url: https://warcraft.wiki.gg/wiki/In_Search_of_The_Temple
+
+== Objectives ==
+Brohann Caskbelly in Stormwind wants you to search for the Temple of Atal'Hakkar.
+
+Search for the Temple of Atal'Hakkar
+
+
+== Description ==
+There was a time when I was young and full of vigor like you, <class>.
+But now I'm old and unable to explore the world like I once did. Ah, the things I saw!
+But there was one mystery that eluded me. For my final quest, the Explorers' League sent me in search of The Temple of Atal'Hakkar. It was rumored to be located in the Swamp of Sorrows.
+Because of my frail state, I traveled the skies by gryphon in search of it but never found it.
+Help an old dwarf out? Perhaps you will have better luck on foot.
+
+
+== Completion ==
+The Temple of Atal'Hakkar has been sunk beneath the Pool of Tears? And surrounded by the green dragonflight?
+An amazing discovery, <class>. But obviously something has gone terribly wrong.
+
+
+== Notes ==
+You need to travel to the temple which is in the middle of the lake in the eastern end of the Swamp of Sorrows. The area around the lake is patrolled by dragonkin. You also risk running into Horde players. You don't have to actually enter the temple. You only have to get near it.
+
+
+== Progression ==
+ [43G] In Search of The Temple
+ [43] To The Hinterlands
+ [43] Gryphon Master Talonaxe
+ [43] Rhapsody Shindigger
+ [43] Rhapsody's Kalimdor Kocktail
+ [43] Rhapsody's Tale
+ [50D] Into The Temple of Atal'Hakkar
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,54 @@
+title: Love's Gift
+revision: 6176813
+part: whole
+quest: 1512
+url: https://warcraft.wiki.gg/wiki/Love%27s_Gift
+
+Love's Gift is the 7th quest in the Devourer of Souls quest chain.
+
+
+== Objectives ==
+Bring the Dirt-caked Pendant to Gan'rul Bloodeye in Orgrimmar.
+
+ [Dirt-Caked Pendant] (provided)
+
+
+== Description ==
+Zankaja is young and beautiful. To be chained to an invalid... I will not allow her to suffer that injustice.
+Leave me, <name>. And thank you. I may end my life in glorious battle, instead of a lifeless husk.
+And please, I would ask you not to tell my mate of this... I do not want guilt on her conscience.
+
+
+== Rewards ==
+You will receive:
+
+390 XP
+
+
+== Progress ==
+You have returned. Are you ready to battle a succubus?
+
+
+== Completion ==
+If you tell me that this will suffice, then I trust you, <name>. Allow me to clean it though... Pristine and shining, it may be even more enticing to a succubus.
+
+
+== Progression ==
+  [20] Devourer of Souls
+  [20] Blind Cazul
+  [20] News of Dogran
+  [20] News of Dogran
+  [20] Ken'zigla's Draught
+  [20] Dogran's Captivity
+  [20] Love's Gift
+  [20] The Binding
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,6 @@
+title: Razorfen Spearhide
+revision: 6374560
+part: story
+url: https://warcraft.wiki.gg/wiki/Razorfen_Spearhide
+
+Razorfen Spearhides are quilboar located in Razorfen Kraul.

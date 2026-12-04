@@ -1,7 +1,10 @@
 title: Lord Roccor
 revision: 6971999
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lord_Roccor
 
 Lord Roccor is a lava elemental mini-boss found in the Halls of the Law inside Blackrock Depths.
 Before Mists of Pandaria's removal of personal class items, he was notable for dropping a druid idol, as well as the enchanting formula for the  [Smoking Heart of the Mountain].
+
+== Adventure Guide ==
+Lord Roccor loathes the scheming and backstabbing of his fellow fire elementals. To avoid serving alongside his kind in the Molten Core, the mighty being purposefully angered the Firelord. Roccor's risky gambit paid off: he was expelled from the core and forced to guard Blackrock Depths in isolation.

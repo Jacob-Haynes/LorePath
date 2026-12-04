@@ -1,0 +1,51 @@
+title: The Wrong Stuff
+revision: 5619489
+part: whole
+quest: 8421
+url: https://warcraft.wiki.gg/wiki/The_Wrong_Stuff
+
+== Objectives ==
+Bring 10 Rotting Wood and 4 Bloodvenom Essence to Impsy in Felwood.
+
+ [Rotting Wood] (10)
+ [Bloodvenom Essence] (4)
+
+
+== Description ==
+Now that I have my felcloth, I can really begin making *my* pet.
+It's going to need some eyes though. Perhaps you could rip some rotting wood from the irontree folk for me, so I can carve out some lovely eyes. They're up north in the Irontree Woods.
+I'll also need some bloodvenom essence to give it that new demon smell. The tainted oozes carry the essence, and they hang out right here near Niby and me.
+
+
+== Rewards ==
+7,350 XP
+
+
+== Progress ==
+Do you have the goods?
+
+
+== Completion ==
+This will work so very well.
+
+
+== Notes ==
+Rotting Wood is dropped by any of the tree-like creatures in the Irontree Woods.
+Bloodvenom Essence is dropped by any of the oozes around Impsy.
+
+
+== Progression ==
+  [52] An Imp's Request or   [52] Hot and Itchy
+  [52] The Wrong Stuff
+  [52D] Trolls of a Feather
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

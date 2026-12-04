@@ -1,0 +1,56 @@
+title: Chol'aruk the Ravener (Horde)
+revision: 6987079
+part: whole
+quest: 97003
+url: https://warcraft.wiki.gg/wiki/Chol%27aruk_the_Ravener_%28Horde%29
+
+== Objectives ==
+Bring the head of Chol'aruk to Gur'ak in the Barrens.
+
+Chol'aruk's Head
+
+
+== Description ==
+You there, <class>. I need your aid. There are rumors of a beast that makes its lair deep in a cave at Thorn Hill, northeast of here. The Razormane call it Chol'aruk or "The Ravener". It's supposedly five times the size of a normal quilboar with a thirst for blood that can never be sated.
+Most don't believe the tales. But I do--because I've fought its like before.
+Seek out its lair and slay Chol'aruk. Bring me its head. I warn you though--prepare well and do not go alone.
+Blood and thunder, <class>.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Chol'aruk's Trophy Sword]
+ [Big Bad Basher]
+ [Quilboar Toothpick]
+ [Thornwoven Shield]
+You will also receive:
+
+50
+4,100 XP
++150 reputation with Orgrimmar
++150 reputation with Ratchet
+
+
+== Progress ==
+It took the strength of six skilled fighters to defeat one of these creatures, and it still managed to fell four of us before we could put it down.
+If these monstrous beasts were to appear in greater numbers, the damage that the quilboar could inflict upon the land could be catastrophic.
+
+
+== Completion ==
+Impressive, <class>. None will doubt my tales when I return to Orgrimmar with this grim proof of the existence of these abominations. Rest assured this glory is yours however, and I will speak loudly of your deeds.
+Lok-tar!
+
+
+== Progression ==
+...
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

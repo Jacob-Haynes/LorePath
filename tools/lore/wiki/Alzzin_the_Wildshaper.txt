@@ -1,7 +1,15 @@
 title: Alzzin the Wildshaper
 revision: 6988462
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Alzzin_the_Wildshaper
 
 Alzzin the Wildshaper is a satyr found in the Warpwood Quarter of Dire Maul. He is the final boss of the wing. Old Ironbark opens the door to access Alzzin.
 The  [Felvine Shard] is located behind him. It is not required to have the quest  [15-30D] Shards of the Felvine to pick up the shards.
+
+== History ==
+Legends say that Alzzin was a talented arcane illusionist, one of the first students of the satyr Lord Xavius. After the defeat of the Burning Legion in the Battle of Mount Hyjal, Alzzin moved south to Feralas to continue his masters' mission. He set out to corrupt the forests of Kalimdor, but one satyr, armed only with tricks, could find little success. He found what he needed in his former home of Eldre'Thalas. He corrupted the Highborne Shrine of Eldretharr hosting the Fruit of Fertility, using its power to shape illusions all his own. With his success, Alzzin became feared as the Wildshaper, for his power over the enslaved protectors of nature.
+At some point, he ambushed and killed Isalien. He also created  [The Wildshaper's Clutch].
+The threat of Alzinn was taken care of years before the Fourth War by wandering adventurers, but traces of his power within the corrupted walls are still present. After the Fourth War, Zekhan confirmed that Alzzin is not in the ruins, which left him relieved and nervous.
+
+== Adventure Guide ==
+Alzzin the Wildshaper seeks nothing less than the total corruption of Feralas, but until he discovered the Shrine of Eldretharr in Dire Maul, he had little success. With the power of enslaved ancients at his command, Alzzin concentrated the vitality of the surrounding forest into his lair, allowing him to manipulate it at will.

@@ -1,0 +1,48 @@
+title: Dying Wish (Forever)
+revision: 6981278
+part: whole
+quest: 94892
+url: https://warcraft.wiki.gg/wiki/Dying_Wish_%28Forever%29
+
+== Objectives ==
+Return Marshal Ryan's crest to Knight Commander Demar Brant in Farholde Keep.
+
+Marshal Ryan's Crest (provided)
+
+
+== Description ==
+It's too late for me, stranger. I'm not going to be making it out of this one. Take my crest to the Knight Commander. Warn him...
+<Ryan's eyes begin to glaze over as he mumbles to himself.>
+I'm sorry. I should have come home. Abigail...
+
+
+== Rewards ==
+You will receive:
+
+4,200 XP
++100 reputation with Brotherhood of the Horse
+
+
+== Progress ==
+Did you find the Marshal?
+
+
+== Completion ==
+Ever dutiful till the end. Thank you for bringing this to me, <class>.
+
+
+== Progression ==
+ [40] Field Marshal's Log
+ [47] Saving Marshal Ryan
+ [47] Dying Wish
+ [47] Delivering Closure
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

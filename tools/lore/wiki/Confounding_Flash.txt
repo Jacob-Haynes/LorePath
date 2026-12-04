@@ -1,0 +1,17 @@
+title: Confounding Flash
+revision: 6974257
+part: whole
+url: https://warcraft.wiki.gg/wiki/Confounding_Flash
+
+Confounding Flash is a priest racial ability only available to gnomes.
+
+
+== Patch changes ==
+ Hotfix (2026-11-11): Can now correctly be used while in  [Shadowform]. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

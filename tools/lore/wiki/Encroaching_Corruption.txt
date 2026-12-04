@@ -1,0 +1,49 @@
+title: Encroaching Corruption
+revision: 6996952
+part: whole
+quest: 86799
+url: https://warcraft.wiki.gg/wiki/Encroaching_Corruption
+
+Encroaching Corruption is available with neutral reputation with the Timbermaw Hold.
+
+
+== Objectives ==
+Speak to Elder Bramblesnap about Furze's illness.
+
+
+== Description ==
+<Furze lets loose an ugly, hacking, cough.>
+Hear me, <race>, I haven't much strength to speak. I am stricken by an illness unlike any I have ever known. It is as if my blood itself is aflame, and my very essence is coming undone. I can hardly move, much less fetch help.
+Please, go find Elder Bramblesnap. Her tent is just northwest of here. She will know what to do.
+
+
+== Rewards ==
+You will receive:
+
+530 XP
++10 reputation with Timbermaw Hold
+
+
+== Completion ==
+Furze has fallen ill with an unusually vicious sickness, you say?
+It is as I feared; the satyr's corruption is upon us.
+
+
+== Progression ==
+ [53] Encroaching Corruption
+ [53] An Unlikely Source
+ [53] Toil and Trouble
+ [53] Felfire Burn, Cauldron Bubble
+ [53] Running Firewater
+ [53] Transmuted Tincture
+ [53] Potential Panacea
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

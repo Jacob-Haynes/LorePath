@@ -1474,12 +1474,13 @@ end
 -- them with Show spoilers), in story order, each with its Sources.
 local function RenderZoneStory(zone)
     Reset()
-    panel.titleText:SetText("Zone story")
+    panel.titleText:SetText(ns.StoryLabel(zone))
     for _, b in ipairs({ panel.mapButton, panel.logButton, panel.revealButton, panel.linkBox }) do
         b:Hide()
     end
     local lore = ns.GetZoneLore(zone)
-    AddText(ns.GetMapName(zone), "GameFontNormalLarge", { 1, 0.82, 0 }, 4)
+    local heading = zone == "class" and ns.LoreName(zone):gsub("^%l", string.upper) or ns.GetMapName(zone)
+    AddText(heading, "GameFontNormalLarge", { 1, 0.82, 0 }, 4)
     if lore then
         local linkable = ns.CanLink(content)
         AddText(ns.LinkPeople(lore.text, lore.people, linkable), "GameFontHighlightSmall", STORY_TEXT, 10)
@@ -1494,7 +1495,7 @@ local function RenderZoneStory(zone)
         end
         local _, _, more = ns.GetLoreView(lore)
         if more then
-            AddText("More of " .. ns.Possessive(ns.GetMapName(zone)) .. " story to uncover.", "GameFontDisableSmall", nil, 14)
+            AddText("More of " .. ns.Possessive(ns.LoreName(zone)) .. " story to uncover.", "GameFontDisableSmall", nil, 14)
         end
     end
     content:SetHeight(cursor + 12)
@@ -1539,8 +1540,9 @@ function ns.ToggleStory(storyline)
 end
 
 -- An NPC's page in the panel (issue #5): who they are, their chapters you or
--- your characters have unlocked (all with Show spoilers), their quests, and
--- the pages whose lore names them. Every quest giver has one, lore or not.
+-- your characters have unlocked (all with Show spoilers), the people connected
+-- to them (ns.NPCConnections), their quests, and the pages whose lore names
+-- them. Every quest giver has one, lore or not.
 local function RenderNPC(npcID)
     Reset()
     panel.titleText:SetText("Who's who")
@@ -1571,6 +1573,13 @@ local function RenderNPC(npcID)
     if foughtIn then
         AddHeader("Fought in")
         AddZoneLink(foughtIn)
+    end
+    local people = ns.NPCConnections(npcID)
+    if #people > 0 then
+        AddHeader("Connected to")
+        for _, id in ipairs(people) do
+            AddNPCLink(id, nil, 10)
+        end
     end
     local quests = ns.NPCQuests(npcID)
     if #quests > 0 then

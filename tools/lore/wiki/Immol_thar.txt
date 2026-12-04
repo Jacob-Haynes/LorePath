@@ -1,6 +1,16 @@
 title: Immol'thar
 revision: 6367776
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Immol%27thar
 
 Immol'thar is an elite void terror found in the Capital Gardens of Dire Maul.  All five of the pylons in Dire Maul West must be cleared before Immol'thar can be fought.
+
+== Background ==
+
+Immol'thar is an ancient void terror that is imprisoned within Dire Maul.
+After the destruction of the Well of Eternity, many Highborne slipped into lethargy. So it came to pass that Prince Tortheldrin ordered the building of five pylons. Those pylons created a force field that could imprison the mighty demon Immol'thar. Hungry for magic, the Shen'dralar quickly mastered siphoning the demonic energy from Immol'thar. The energy was then used to grant the elves immortality.
+Centuries later, the powers used to imprison Immol'thar and to control the pylons weakened. In order to maintain his vast power, Prince Tortheldrin turned upon his fellow Shen'dralar and began slaying them, draining their energies to replenish his own.
+In Year 25, the Horde raided Dire Maul and discovered the Shen'dralar elves feeding on Immol'thar before banishing him into the Twisting Nether. The Highborne had drained him to a husk, and all that remained from the beast was the Evil Eye Pendant.
+
+== Adventure Guide ==
+In a desperate bid to restore the power and immortality they lost when the Well of Eternity was destroyed, the Shen'dralar summoned a demon into the western wing of Dire Maul and captured him within a force field, allowing them to use the void terror's energy for their own spells. Unable to fight back or even move for nearly 10,000 years, Immol'thar could only watch and wait for the day he might break free and rend the flesh of his captors.

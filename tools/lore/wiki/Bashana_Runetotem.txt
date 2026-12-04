@@ -1,0 +1,12 @@
+title: Bashana Runetotem
+revision: 6941671
+part: story
+url: https://warcraft.wiki.gg/wiki/Bashana_Runetotem
+
+Bashana Runetotem is a tauren quest giver located on the Elder Rise in Thunder Bluff. She is the daughter of Hamuul Runetotem and a member of the Cenarion Circle like her father.
+
+== History ==
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+Hamuul Runetotem sent Horde adventurers to Bashana with a voucher for Tharlendris seeds so that they may aid them in their morrowgrain research. She gave them a pouch and directed them to gather Un'Goro soil samples to use with the seeds in order to cultivate samples of morrowgrain. She also had information about the Argent Dawn.

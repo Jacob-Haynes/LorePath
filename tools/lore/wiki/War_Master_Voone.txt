@@ -1,6 +1,13 @@
 title: War Master Voone
 revision: 6974330
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/War_Master_Voone
 
 War Master Voone is a forest troll mini-boss found in Tazz'Alor in Lower Blackrock Spire.
+
+== Adventure Guide ==
+During the Second War, Voone led small strike teams on daring missions into the heart of high elven territory. The cunning troll joined the false Horde because he wanted to be its chief strategist, not because he believed in Blackhand's ideology. Voone sees the splinter faction as an underdog, and he enjoys the satisfaction of overcoming insurmountable odds.
+
+== Background ==
+
+Note that directly behind him is the  [Sixth Mosh'aru Tablet] for the quest  [58D] The Final Tablets.  Watch the floor near him, as the  [Important Blackrock Documents], another quest item for the quest  [60D] Warlord's Command are there 1/4 of the time.  If the documents are not there, they are guarded by Highlord Omokk or Overlord Wyrmthalak, or are by the ogres just after the spiders. He tortured Mor Grayhoof nearly to death.

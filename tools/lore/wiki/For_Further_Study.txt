@@ -1,0 +1,41 @@
+title: For Further Study
+revision: 6989931
+part: whole
+quest: 98313
+url: https://warcraft.wiki.gg/wiki/For_Further_Study
+
+== Objectives ==
+Bring the Whelgar Relic Package to Historian Karnik in Ironforge.
+
+Whelgar Relic Package (Provided)
+
+
+== Description ==
+Whatever this is all about, <name>, it's epic stuff alright.
+I'll bundle everything up nice for you. Take it to Historian Karnik in the Hall of Explorers in Ironforge. You'll usually find him in the back, nose-deep in some tome or another in the library.
+It'll take a downright army to crack the case on this one, but if what we've seen so far is any indication it will well be worth it!
+
+
+== Rewards ==
+...
+
+
+== Progress ==
+Apologies, I'm terribly, terribly busy. Did you need something?
+
+
+== Completion ==
+Well I'll be...
+This is a lot to go through! Very exciting, though. VERY exciting!
+It'll take me some time to even put a plan together on this one. Come back another time and I can give you the latest. For now, please accept the thanks of the Explorers' League.
+
+
+== Patch changes ==
+ Hotfix (2026-11-23): This quest now has rewards. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

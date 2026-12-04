@@ -1,0 +1,9 @@
+title: Tinkerer Gizlock
+revision: 6704936
+part: story
+url: https://warcraft.wiki.gg/wiki/Tinkerer_Gizlock
+
+Tinkerer Gizlock is an elite goblin mini-boss that can be found in the Wicked Grotto wing of Maraudon.
+
+== Adventure Guide ==
+Tinkerer Gizlock and five other gem hunters snuck into Maraudon to mine its highly prized crystals. Their plan went horribly wrong when satyrs slaughtered everyone in the party save for Gizlock. The goblin, trapped within the caves and driven to the brink of madness, sees himself as the subterranean region's new ruler.

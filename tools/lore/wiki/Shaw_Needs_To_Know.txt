@@ -1,0 +1,69 @@
+title: Shaw Needs To Know
+revision: 6987243
+part: whole
+quest: 95264
+url: https://warcraft.wiki.gg/wiki/Shaw_Needs_To_Know
+
+== Objectives ==
+Bring the news to Matthias Shaw[sic] in Stormwind.
+
+
+== Description ==
+Shaw needs to know as soon as possible. Head back to Stormwind and deliver the news. Please, I beg ye, tell no one else. This could be disastrous for Stormwind and it needs to be handled delicately.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Courier's Clasp]
+ [Fatebound Buckler]
+ [Dustwallow Dirk]
+You will also receive:
+
+80
+1,300 XP
++100 reputation with Stormwind
+
+
+== Completion ==
+<Shaw reads the words on the page, but shows little outward emotion.>
+I... see. Thank you for bringing me this information. I'll take it from here, <class>. 
+I must emphatically insist that you keep this to yourself. If word gets out about this before we are ready it won't go well for the people of Stormwind.
+As bad as this news is, you've done a tremendous thing for Stormwind, and it won't be forgotten. Here--please, take this as a small token of SI:7's appreciation for your service.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

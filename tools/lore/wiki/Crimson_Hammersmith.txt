@@ -1,6 +1,6 @@
 title: Crimson Hammersmith
 revision: 6992516
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Crimson_Hammersmith
 
 The Crimson Hammersmith is an elite human found in Stratholme. He does not appear normally in the instance but will appear when a player tries to pick up a parchment called "Blacksmithing Plans". The Hammersmith will appear and will try to kill the players.

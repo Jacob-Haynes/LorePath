@@ -1,0 +1,23 @@
+title: Viktor the Vile
+revision: 6952367
+part: whole
+url: https://warcraft.wiki.gg/wiki/Viktor_the_Vile
+
+Viktor the Vile is a boss in the Ruins of Lordaeron instance, which is spawned by lighting the fire in the chimney of one of the ruined buildings at the Lordamere Overlook. There are five waves of adds before he spawns.
+
+
+== Abilities ==
+ Leech Poison — Drains 15 health from an enemy every 5 sec. over 40 sec., transferring it to the caster.
+
+
+== Drops ==
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

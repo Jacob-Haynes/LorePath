@@ -37,13 +37,13 @@ He was actually adopted not too long ago by a sweet woman out in Duskwood.
  [22D] Crest of Lordaeron
  [22D] Light's Justice
  [22D] Remember That I Love You →  [22] Remember That I Love You
- [22D] The New Plague
- [22D] The Wrath of Rath'mael
+ [12] A Recipe For Death →  [15] A Recipe For Death →  [18] A Recipe For Death →  [22D] The New Plague
+ [11] Rear Guard Patrol →  [13E] Rear Guard Patrol →  [22D] The Wrath of Rath'mael
  [21D] Unending Torment →  [21] Unending Torment →  [21] Unending Torment →  [21] Unending Torment →  [21] Unending Torment
 
 
 == Patch changes ==
- Patch 1.60.1 (Beta): Added.   
+ Patch 1.60.1 (2026-11-04): Added.   
 
 
 == External links ==

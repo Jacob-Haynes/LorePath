@@ -1,0 +1,45 @@
+title: Call of Water (Dwarf)
+revision: 6990119
+part: whole
+quest: 94494
+url: https://warcraft.wiki.gg/wiki/Call_of_Water_%28Dwarf%29
+
+== Objectives ==
+Find Norric Lochthane in Loch Modan.
+
+
+== Description ==
+Long has it been since ye were last tested, <name>. Ye have shown patience thus far in yer studies, but the time has come for ye to learn about the purity of water.
+Seek out Norric Lochthane in Loch Modan. He is along the north western edge o' the lake, south of Stonewrought Dam. Ye will find him there at his burrow hut. Good luck to ye, <name>.
+
+
+== Rewards ==
+You will receive:
+
+780 XP
+
+
+== Completion ==
+The wind's rushin' at yer back, the stone's firm beneath yer boots, and the fire in yer belly's burnin' bright. Aye, it's time ye learned the truth o' water's purity. Yer path's been long, but it's yer spirit that'll carry ye further still. Now, go on, take that first step. The mountain waits for no one.
+
+
+== Progression ==
+   [20] Call of Water
+   [22] Call of Water
+   [22] Call of Water
+   [22] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+   [23] Call of Water
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -790,6 +790,7 @@ end
 -- for each class and then share steps every class does. All of them go on the
 -- Class page, so the chain shows whole there, and the header gets no page.
 local CLASS_PAGE_HEADERS = { [-318] = true } -- Tier 0.5 Sets
+ns.CLASS_PAGE_HEADERS = CLASS_PAGE_HEADERS
 
 -- The page a quest lives on: its zone, or the Class page for those.
 function ns.HomePage(id)
@@ -893,8 +894,93 @@ end
 -- The attunement (Data/Attunements.lua) an "att:<id>" page shows, or nil.
 -- A page's lore summary from the Warcraft Wiki (issue #5, Data/Lore.lua):
 -- { articles = { wiki page titles it was summarised from }, text = summary }, or nil.
+-- The Class page's is the player's class's (ns.ClassPageLore).
 function ns.GetZoneLore(page)
+    if page == "class" then
+        return ns.ClassPageLore()
+    end
     return type(page) == "number" and ns.ZoneLore and ns.ZoneLore[page] or nil
+end
+
+-- The player's class ID (2 Paladin...), from the client.
+local function PlayerClassID()
+    local _, _, classID = UnitClass("player")
+    return classID
+end
+
+-- The Class page's lore (Data/ClassLore.lua): the player's class's summary and
+-- chapters, then the zones' chapters that follow the class's quests, then the
+-- chapters of the lore of the headers whose quests are on the Class page (the
+-- Tier 0.5 chains, which every class does). Built once per
+-- class, as a zone's lore is shaped; nil with none.
+local classPageLore = {}
+
+function ns.ClearClassPageLore()
+    classPageLore = {}
+end
+
+function ns.ClassPageLore()
+    local classID = PlayerClassID()
+    if classID and classPageLore[classID] ~= nil then
+        return classPageLore[classID] or nil
+    end
+    local own = classID and ns.ClassLore and ns.ClassLore[classID]
+    local lore
+    if own then
+        lore = { text = own.text, articles = own.articles, people = own.people, chapters = {} }
+        local seen = {}
+        for _, chapter in ipairs(own.chapters or {}) do
+            table.insert(lore.chapters, chapter)
+            seen[chapter.after] = true
+        end
+        -- A zone's chapters that follow this class's quests (the Forsaken
+        -- paladins' in Tirisfal), which are on the Class page too; by zone ID.
+        local zones = {}
+        for zone, zoneLore in pairs(ns.ZoneLore or {}) do
+            if type(zone) == "number" and zone > 0 and zoneLore.chapters then
+                table.insert(zones, zone)
+            end
+        end
+        table.sort(zones)
+        for _, zone in ipairs(zones) do
+            for _, chapter in ipairs(ns.ZoneLore[zone].chapters) do
+                local q = ns.Quests and ns.Quests[chapter.after]
+                if q and q.cl and not seen[chapter.after] and Contains(q.cl, classID) then
+                    table.insert(lore.chapters, chapter)
+                    seen[chapter.after] = true
+                end
+            end
+        end
+        for header in pairs(ns.CLASS_PAGE_HEADERS) do
+            local shared = ns.ZoneLore and ns.ZoneLore[header]
+            for _, chapter in ipairs(shared and shared.chapters or {}) do
+                table.insert(lore.chapters, chapter)
+            end
+        end
+    end
+    -- A class with no lore of its own still gets the Tier 0.5 lore.
+    for header in pairs(ns.CLASS_PAGE_HEADERS) do
+        lore = lore or (ns.ZoneLore and ns.ZoneLore[header])
+    end
+    if classID then
+        classPageLore[classID] = lore or false
+    end
+    return lore
+end
+
+-- The lore button's and panel's name: "Class story" on the Class page.
+function ns.StoryLabel(page)
+    return page == "class" and "Class story" or "Zone story"
+end
+
+-- What a page's lore is about, for "About ..." and "More of ...'s story": the
+-- zone's name, or for the Class page the class ("the Paladins").
+function ns.LoreName(page)
+    if page == "class" then
+        local className = UnitClass("player")
+        return className and ("the " .. className .. "s") or "your class"
+    end
+    return ns.GetMapName(page)
 end
 
 -- NPC lore (issue #5, Data/NPCLore.lua): { name, title, ids, articles, text,
@@ -936,7 +1022,8 @@ function ns.NPCName(npcID)
     if not npcID then
         return nil
     end
-    if C_TooltipInfo and C_TooltipInfo.GetHyperlink then
+    -- A figure who's never met in game has a negative ID: no NPC to look up.
+    if npcID > 0 and C_TooltipInfo and C_TooltipInfo.GetHyperlink then
         local ok, data = pcall(C_TooltipInfo.GetHyperlink, ("unit:Creature-0-0-0-0-%d-0000000000"):format(npcID))
         local line = ok and data and data.lines and data.lines[1]
         local text = line and line.leftText
@@ -996,18 +1083,74 @@ function ns.NPCAppearsIn(npcID)
             end
         end
     end
-    local pages = {}
-    for page, lore in pairs(ns.ZoneLore or {}) do
+    local pages, listed = {}, {}
+    local function check(page, lore)
         local found = mentions(lore.people)
         for _, chapter in ipairs(lore.chapters or {}) do
             found = found or mentions(chapter.people)
         end
-        if found then
+        if found and not listed[page] then
+            listed[page] = true
             pages[#pages + 1] = page
         end
     end
+    for page, lore in pairs(ns.ZoneLore or {}) do
+        -- A header's lore (Tier 0.5) is read on the Class page.
+        check(CLASS_PAGE_HEADERS[page] and "class" or page, lore)
+    end
+    local own = ns.ClassPageLore()
+    if own then
+        check("class", own)
+    end
     table.sort(pages, function(a, b) return (ns.GetMapName(a) or "") < (ns.GetMapName(b) or "") end)
     return pages
+end
+
+-- The people connected to an NPC: those their lore names, and those whose lore
+-- names them, from premises and the chapters shown so far (so a locked chapter
+-- doesn't give its people away). Each once, by NPC ID, sorted by name.
+function ns.NPCConnections(npcID)
+    local own = ns.GetNPCLore(npcID)
+    local ids = {}
+    for _, id in ipairs(ns.NPCIDs(npcID)) do
+        ids[id] = true
+    end
+    local function shownPeople(lore)
+        local lists = { lore.people }
+        for _, item in ipairs(ns.ZoneChapters(lore)) do
+            lists[#lists + 1] = item.chapter.people
+        end
+        return lists
+    end
+    local found, list = {}, {}
+    local function add(id)
+        local lore = ns.GetNPCLore(id)
+        local key = lore and lore.ids and lore.ids[1] or id
+        if lore and lore ~= own and not found[key] then
+            found[key] = true
+            list[#list + 1] = key
+        end
+    end
+    if own then
+        for _, people in ipairs(shownPeople(own)) do
+            for _, person in ipairs(people or {}) do
+                add(person[1])
+            end
+        end
+    end
+    for id, lore in pairs(ns.NPCLore or {}) do
+        if lore ~= own then
+            for _, people in ipairs(shownPeople(lore)) do
+                for _, person in ipairs(people or {}) do
+                    if ids[person[1]] then
+                        add(id)
+                    end
+                end
+            end
+        end
+    end
+    table.sort(list, function(a, b) return (ns.NPCName(a) or "") < (ns.NPCName(b) or "") end)
+    return list
 end
 
 -- Links in lore text (issue #5): the first mention of each person with lore, as
@@ -1057,7 +1200,7 @@ end
 
 -- The NPC ID in a "lorepath:npc:<id>" link, or nil.
 function ns.LinkedNPC(link)
-    return tonumber(string.match(link or "", "^lorepath:npc:(%d+)$"))
+    return tonumber(string.match(link or "", "^lorepath:npc:(%-?%d+)$"))
 end
 
 -- A name as a link to its NPC's page (where the frame can show links).
@@ -1201,7 +1344,7 @@ function ns.RecordLoreUnlocks()
     end
     LorePathDB.loreUnlocks = LorePathDB.loreUnlocks or {}
     local unlocks = LorePathDB.loreUnlocks
-    for _, source in ipairs({ ns.ZoneLore or {}, ns.NPCLore or {} }) do
+    for _, source in ipairs({ ns.ZoneLore or {}, ns.NPCLore or {}, ns.ClassLore or {} }) do
         for _, lore in pairs(source) do
             for _, chapter in ipairs(lore.chapters or {}) do
                 if not unlocks[chapter.after] and ns.IsDone(chapter.after) then
@@ -1270,18 +1413,26 @@ local chapterIndex
 
 function ns.ClearChapterIndex()
     chapterIndex = nil
+    ns.ClearClassPageLore()
 end
 
 function ns.GetChapter(questID)
     if not chapterIndex then
         chapterIndex = {}
-        for zone, lore in pairs(ns.ZoneLore or {}) do
+        local function index(zone, lore)
             for _, chapter in ipairs(lore.chapters or {}) do
                 chapterIndex[chapter.after] = {
                     after = chapter.after, articles = chapter.articles, text = chapter.text, zone = zone,
                     people = chapter.people,
                 }
             end
+        end
+        for zone, lore in pairs(ns.ZoneLore or {}) do
+            index(CLASS_PAGE_HEADERS[zone] and "class" or zone, lore)
+        end
+        -- A class's chapters are read on the Class page.
+        for _, lore in pairs(ns.ClassLore or {}) do
+            index("class", lore)
         end
     end
     return chapterIndex[questID]

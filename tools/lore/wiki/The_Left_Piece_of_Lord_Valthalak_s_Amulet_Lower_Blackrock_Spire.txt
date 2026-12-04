@@ -1,0 +1,99 @@
+title: The Left Piece of Lord Valthalak's Amulet (Lower Blackrock Spire)
+revision: 6985636
+part: whole
+quest: 8966
+url: https://warcraft.wiki.gg/wiki/The_Left_Piece_of_Lord_Valthalak%27s_Amulet_%28Lower_Blackrock_Spire%29
+
+== Objectives ==
+Use the Brazier of Beckoning to summon forth the spirit of Mor Grayhoof and slay him. Return to Bodley inside Blackrock Mountain with the  [Left Piece of Lord Valthalak's Amulet] and the Brazier of Beckoning.
+
+Mor Grayhoof slain
+ [Left Piece of Lord Valthalak's Amulet]
+ [Brazier of Beckoning] (Provided)
+
+
+== Description ==
+My friend, Mor Grayhoof, was the first to fall victim to possession of a piece of Lord Valthalak's amulet, and the corrupting spirit fragment that it contains. After stealing Valthalak's spellbook and amulet, we fled for our lives from the upper portion of Blackrock Spire. Along the way, Mor fell into the lower portion of the spire.
+Later, we discovered that he survived the fall, only to be captured and tortured by War Master Voone. A few spectral assassins snuck in and slew him right in front of Voone.
+
+
+== Rewards ==
+You will receive:
+
+11900 XP (or 72 at max level)
+
+
+== Progress ==
+Then it is done? You have retrieved the Left Piece of Lord Valthalak's Amulet and finally put to rest the spirit of my old companion, Mor Grayhoof?
+
+
+== Completion ==
+You have done a great thing, <name>. One spirit rests in peace, but there is still much work to be done before we can put all of this behind us.
+Unfortunately, I do not know the location of the one who died with the right piece of the amulet in their possession. But do not fear; in life I was a dabbler in the art of divination, so I have another task for you, which is going to enable us to ferret out the final piece.
+
+
+== Notes ==
+This is the fourth step in the quest chain to upgrade your Dungeon Set 1 Helm and Chestpiece into Dungeon Set 2.
+You will need to fight your way to the chamber of War Master Voone in Lower Blackrock Spire and use the brazier. That will summon Mor Grayhoof.
+Mor Grayhoof is a druid who will shift to bear and cat form during the fight. He also uses an AoE Moonfire spell, a Hurricane spell, and healing spells.
+When he starts to heal himself, you need to interrupt the spell quickly or hit him with a  [Mortal Strike] to lessen the healing power.
+Can still be summoned in the current patch if you still have Brazier of Beckoning.
+
+
+== Progression ==
+ [60D] An Earnest Proposition
+ [60] A Supernatural Device
+ [60] The Ectoplasmic Distiller
+ [60] Hunting for Ectoplasm
+ [60] A Portable Power Source
+ [60] A Shifty Merchant
+ [60] Return to Deliana /  [60] Return to Mokvar
+ [60D] Just Compensation
+ [60] In Search of Anthion
+ [60D] Dead Man's Plea
+ [60] Proof of Life
+ [60] Anthion's Strange Request
+ [60D] Anthion's Old Friend
+ [60D] Falrin's Vendetta
+ [60D] The Instigator's Enchantment
+ [60D] The Challenge
+ [60D] Anthion's Parting Words
+ [60] Bodley's Unfortunate Fate
+ [60R] Three Kings of Flame
+
+ [60] Components of Importance
+ [60] Components of Importance
+ [60G] Components of Importance
+ [60G] Components of Importance
+
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60D] The Left Piece of Lord Valthalak's Amulet
+ [60G] I See Alcaz Island In Your Future...
+
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+ [60G] More Components of Importance
+
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60D] The Right Piece of Lord Valthalak's Amulet
+ [60R] Final Preparations
+ [60R] Mea Culpa, Lord Valthalak
+ [60] Return to Bodley
+ [60] Back to the Beginning
+ [60D] Saving the Best for Last
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.10.0 (2006-03-28): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

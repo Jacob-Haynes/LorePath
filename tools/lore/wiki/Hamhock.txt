@@ -1,0 +1,7 @@
+title: Hamhock
+revision: 6952003
+part: story
+url: https://warcraft.wiki.gg/wiki/Hamhock
+
+Hamhock was a level 25 elite two-headed ogre mini-boss found in the Stormwind Stockade prior to the Cataclysm.
+He had no significant loot, nor was he associated with any quests.

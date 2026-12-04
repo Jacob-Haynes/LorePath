@@ -1,0 +1,6 @@
+title: Aurius
+revision: 6898035
+part: intro
+url: https://warcraft.wiki.gg/wiki/Aurius
+
+Aurius Rivendare is the lord of Stratholme. Formerly a paladin of the Silver Hand, he fell to the corruption of the Scourge and was raised into undeath as a death knight.

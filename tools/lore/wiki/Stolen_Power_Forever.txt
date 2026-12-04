@@ -1,0 +1,60 @@
+title: Stolen Power (Forever)
+revision: 6989383
+part: whole
+quest: 95006
+url: https://warcraft.wiki.gg/wiki/Stolen_Power_%28Forever%29
+
+== Objectives ==
+Speak with Orokai when you are ready to see what he learned from the Faintly Glowing Branch.
+
+Events Observed
+Concoction of Cleansing
+Ketharas' Note
+
+
+== Description ==
+<Orokai closes his eyes and becomes perfectly still as he communes with the branch. You can feel the stinging prickle of magic on your skin as he does so.>
+Oh my, little mortal. The tales this branch has to tell...
+Come, let me show you.
+
+
+== Rewards ==
+You will receive:
+
+620 XP
+
+
+== Progress ==
+What did you learn from Orokai?
+
+
+== Completion ==
+So... this Ve'han Talongrasp. The name is known to me. A former druid of the Cenarion Circle.
+But harming a Wild God? Why would he do this? To what end? To kill even a lesser demigod of the wilds is... Well, it's not something that a mortal should even be capable of.
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,6 +1,15 @@
 title: Zilzibin Drumlore
 revision: 6823813
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Zilzibin_Drumlore
 
 Zilzibin Drumlore is a jungle troll quest giver located in the Mighty Pen shop in the upper level of the Drag in Orgrimmar. He can be seen speaking with Nerog. His friends call him Zil.
+
+== History ==
+ This section concerns content related to the original World of Warcraft.
+Zilzibin is a scholar and historian who spent a lot of time studying life forms that are unique to the ecology of Azeroth and became known as an expert on alien creatures. By Year 25, he lived in the Mighty Pen of the Drag, had dealt with the silithid, and was known to have friends in high place within the Horde. Several of his friends and acquaintances were sending him reports about the silithid via Horde adventurers. This included Hadoken Swiftstrider in Feralas and Senior Surveyor Fizzledowser of Gadgetzan Water Company in Tanaris.
+Whenever he read a report, he pointed out that the silithid were a grave threat to both factions and to Azeroth and would say that the Horde was ignoring his pleas about the rising threat. He started working with the Horde adventurer on bringing the threat to light. He suspected that their strength comes from deeper in Kalimdor: Un'Goro Crater. He sent them to Gadgetzan to speak to Alchemist Pestlezugg about his theory, hoping he would aid them in fighting the silithid. Upon hearing this, Pestlezugg agreed.
+After Pestlezugg conducted his research, he sent it back to Zil and hoped the Horde would get involved to protect Tanaris. When the adventurer returned, Zilzibin reiterated his frustration over the Horde's focus on the Alliance instead of the silithid. As it turned out, his assumption that the silithid originated from Un'Goro was incorrect, and he thought that they must have a stronger presence elsewhere. Despite this, Zilzibin acknowledged the adventurer's help and gave them a bank voucher to give to Karus in the Bank of Orgrimmar to take a reward from his vault.
+
+ This section concerns content related to Cataclysm.
+After the Cataclysm, his home began housing scribes, and he was speaking with Nerog.

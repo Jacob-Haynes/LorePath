@@ -1,0 +1,17 @@
+title: Hunter
+revision: 6952868
+part: story
+url: https://warcraft.wiki.gg/wiki/Hunter
+
+The hunter is a damage dealing class that can engage in either melee or ranged combat. They start wearing leather and advance to mail armor later on. They use agility and cunning to stay out of reach of melee attackers, commanding their pets to attack while they launch devastating volleys from afar. Hunters are at a disadvantage when their foes close in, and may use an array of traps and snares to slow and disorient attackers who threaten to draw too close for comfort. Hunters can also send their pets to taunt and distract enemies, overwhelming targets with a snarling attacker that demands their full attention, leaving them too busy to notice the deadly shot being carefully aimed at them. 
+Hunters who are master marksmen use a plethora of different shots to take down their prey, from venomous barbs and magical projectiles to explosive volleys and penetrating powershots, while those who focus on melee combat do so with polearms, executing deft flanking maneuvers and being particularly skilled at throwing their weapon. Hunters are also masters of survival, and their familiarity with traps and misdirection can allow them to manipulate their quarry's attentions, leading them into deadly ambushes or camouflaging themselves so well that even the sharpest-eyed of foes cannot fix their aim upon them. True to their name, hunters are also skilled huntsmen, capable of tracking even the stealthiest of targets with incredible accuracy.
+Whether wielding bows, guns, or crossbows, hunters are deadly with ranged weapons. They are capable of dishing out consistently high damage. Hunters battle their foes at a distance or up close, commanding their pets to attack while they nock their arrows, fire their guns, or ready their polearms. Though their weapons are effective at short and long ranges, they are also highly mobile. They can evade or restrain their foes to control the arena of battle. Hunters are rugged trackers who can use venom, explosives, and traps to damage enemies up close. They tame the beasts of the wild, and those beasts serve in return by assaulting their enemies and shielding them from harm. Thanks to their pets and damage output, they are effective at completing quests and leveling quickly, even when they're alone.
+Hunter talents primarily strengthen their pets; improve the damage, effectiveness, and duration of their traps; and increase the speed and power of their ranged attacks:
+
+Beast Mastery hunters are masters of the wild who can tame a wide variety of beasts to assist them in combat.
+Marksmanship hunters are master sharpshooters who excel in bringing down enemies from afar.
+Survival hunters are adaptive rangers who favor using explosives, animal venom, and coordinated attacks with their bonded beast.
+
+== Background ==
+
+Hunters are relentless in their pursuit of prey, whether they’re after beasts with more cunning than wit, dangerous monsters, or monstrous people—the deadliest quarry of all. But beyond their skills as survivalists, they’re students of what they hunt, observing abilities and tactics and using that knowledge to make themselves more dangerous and unpredictable foes. A hunter draws strength from their connection to the natural world and respect for all creatures, not just their pets. As they set out across Azeroth to explore lands unknown, hunting all sort of dangerous and exotic quarry on the way, the hunters often find themselves alone in hostile territory, surviving only by their wits.

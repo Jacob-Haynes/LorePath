@@ -1,0 +1,9 @@
+title: Witch Doctor Zum'rah
+revision: 6992378
+part: story
+url: https://warcraft.wiki.gg/wiki/Witch_Doctor_Zum%27rah
+
+Witch Doctor Zum'rah is an elite sand troll found in Zul'Farrak. Zum'rah is friendly at first, but when you move near to him he will turn hostile.
+
+== Adventure Guide ==
+The powerful loa Bwonsamdi watches over the spirits of the Darkspear trolls, but many of the Sandfury tribe's fallen members are offered no such protection after death. These tortured spirits obey Zum'rah, a cruel witch doctor who uses his dark magic to force the city's dead into unending service.

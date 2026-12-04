@@ -1,0 +1,6 @@
+title: Aggem Thorncurse
+revision: 6382764
+part: story
+url: https://warcraft.wiki.gg/wiki/Aggem_Thorncurse
+
+Aggem Thorncurse is a quilboar ghost found in Razorfen Kraul as part of the Warlord Ramtusk encounter.

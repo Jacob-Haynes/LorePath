@@ -1,6 +1,9 @@
 title: Grimlok
 revision: 6366207
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Grimlok
 
 Grimlok is a trogg mini-boss found in the Stone Vault in Uldaman. He keeps a pet Basilisk.
+
+== Adventure Guide ==
+In trogg society, the biggest, strongest, and most vicious trogg often becomes chieftain through displays of power. Grimlok is a comparative genius in that he has maintained control of the Stonevault troggs through intimidation and what might be considered crude psychological warfare. Having trained a deadly basilisk, Grimlok uses the threat of petrification by his beast to keep any would-be usurpers in line.

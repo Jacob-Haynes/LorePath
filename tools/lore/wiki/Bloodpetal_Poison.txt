@@ -1,0 +1,54 @@
+title: Bloodpetal Poison
+revision: 6879041
+part: whole
+quest: 9052
+url: https://warcraft.wiki.gg/wiki/Bloodpetal_Poison
+
+== Objectives ==
+Collect 8 Bloodcap and 8 Gorishi Stings, and return to Torwa Pathfinder in Un'Goro Crater.
+
+ [Gorishi Sting] (8)
+ [Bloodcap] (8)
+
+
+== Description ==
+I would ask you to help me create a toxin of sorts, to pacify a great creature living here in the crater. It is not deadly, and only the keen eyes of a druid can hope to collect the ingredients.
+You can find the bloodcap mushrooms growing within the bloodpetal sprouts all across the crater. Gorishi stings are from the insects inside and around the Slithering Scar, located in the southern part of the crater.
+
+
+== Rewards ==
+You will receive:
+
+7350 XP
+2  [Major Healing Potion]
+
+
+== Progress ==
+Have you met with success?
+
+
+== Completion ==
+The ingredients at last!
+With the Un'Goro soil I have collected, the toxin is easily concocted...
+
+
+== Notes ==
+Bloodpetal sprouts can be found on the ground all over Un'Goro. They look like a green sphere on the ground. The herbalism skill is not needed to get these. The bloodcaps do not come from the bloodpetals that move around, only from the stationary sprouts.
+Even though the quest text says "wasp", the stingers drop off both the Gorishi Wasps and the Gorishi Stingers.
+
+
+== Progression ==
+  [52] Torwa Pathfinder
+  [52] Bloodpetal Poison
+  [52G] Toxic Test
+  [52D] A Better Ingredient
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

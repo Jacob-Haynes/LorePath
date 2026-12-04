@@ -1,0 +1,47 @@
+title: Khan Jehn (Gelkis)
+revision: 6982579
+part: whole
+quest: 93128
+url: https://warcraft.wiki.gg/wiki/Khan_Jehn_%28Gelkis%29
+
+== Objectives ==
+Maintain your reputation with the Gelkis, and slay Khan Jhen at Magram Village. Once you have succeeded, report to Uthek the Wise in Gelkis Village in Desolace.
+
+Khan Jehn slain
+Gelkis Clan Centaur (Honored)
+
+
+== Description ==
+As much as I would like Uthek or Khan Shaka to give the order, I fear our window of opportunity is short. Too short to consult those at Gelkis Village.
+I believe with the situation unfolding here at the Valley of Bones that the Magram have left Khan Jehn with minimal defenses. If there was ever a time to attack another clan's Khan, it is now.
+But <name>, a Khan is not to be trifled with, least of all Jehn. If you are brave enough to make your move, you must be swift but do not underestimate him.
+
+
+== Rewards ==
+You will be able to choose one of these rewards: 
+
+ [Abandoned Ferocity]
+ [Thrice-Damned Effigy]
+ [Bludgeon of Betrayed Virtues]
+You will also receive:
+
+Title Unlock: "of the Gelkis"
+3450 XP
++6000 reputation with Gelkis Clan Centaur
+
+
+== Completion ==
+Khan Jehn has been slain!?
+I do not believe it. I cannot believe it. This was brazen! Foolish! Nerlokh had no authority to suggest such an attack!
+Yet, if you are speaking the truth, I cannot deny that the defeat of Jehn bodes well for the future of our clan. A new Khan will soon take his place, but we have time to prepare our next move.
+I will speak with our Khan. For now, your work here is done. Bask in today's victory, but do not tempt fate further.
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

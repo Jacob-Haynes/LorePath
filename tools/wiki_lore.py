@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Zone and NPC lore from the Warcraft Wiki (issue #5).
+"""Zone, NPC and class lore from the Warcraft Wiki (issue #5).
 
 The summaries LorePath shows at the top of a zone's page are written by hand in
-tools/lore/zones.txt, and those for notable NPCs in tools/lore/npcs.txt, from
-one or more wiki articles each. Around that:
+tools/lore/zones.txt, those for notable NPCs in tools/lore/npcs.txt, and those
+for each class (the Class page) in tools/lore/classes.txt, from one or more
+wiki articles each. Around that:
 
   python3 tools/wiki_lore.py fetch [--report FILE]
       Refreshes tools/lore/wiki/: a snapshot of the text of every article a
@@ -24,12 +25,13 @@ one or more wiki articles each. Around that:
       "source:" line, and its quest or NPC ID.
 
   python3 tools/wiki_lore.py build
-      Writes Data/Lore.lua from tools/lore/zones.txt and Data/NPCLore.lua from
-      tools/lore/npcs.txt. Entries with no text yet are left out. Zone and NPC
-      text records the NPCs with lore it mentions (people), for links in game.
+      Writes Data/Lore.lua from tools/lore/zones.txt, Data/NPCLore.lua from
+      tools/lore/npcs.txt and Data/ClassLore.lua from tools/lore/classes.txt.
+      Entries with no text yet are left out. The text records the NPCs with
+      lore it mentions (people), for links in game.
 
 The Warcraft Wiki's text is CC BY-SA 4.0, and so are summaries made from it:
-Data/Lore.lua and Data/NPCLore.lua say so in their headers, and
+Data/Lore.lua, Data/NPCLore.lua and Data/ClassLore.lua say so in their headers, and
 Data/WarcraftWiki-LICENSE.txt has the notice. LorePath's code stays MIT.
 
 zones.txt format: an entry starts with "== <map ID> <name>" (the name is for
@@ -52,7 +54,16 @@ and its header can also have a "title: <title>" line ("Warchief of the Horde")
 and "alias: <name>" lines, for other names the lore calls them by ("Bolvar").
 The name and aliases are how zone and NPC text is matched to them. When an
 entry's source is the NPC's own article, fetch and status check that the
-article's NPC ID is one of the entry's.
+article's NPC ID is one of the entry's. A figure players never meet (Gul'dan,
+Anduin Lothar) has a negative ID of its own, so the people who talk about them
+can link to them. An NPC entry's articles keep more than their opening: their
+story sections up to the end of vanilla (part: story), to write from.
+
+classes.txt format: zones.txt's, with the class ID in place of the map ID
+("== 2 Paladin": 1 Warrior, 2 Paladin, 3 Hunter, 4 Rogue, 5 Priest, 7 Shaman,
+8 Mage, 9 Warlock, 11 Druid). The Class page shows the player's own class's
+entry, and its chapters follow the class's quest chains. Its summary's
+articles keep their story too, like an NPC's.
 """
 
 import json
@@ -67,10 +78,15 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ZONES = os.path.join(ROOT, "tools", "lore", "zones.txt")
 NPCS = os.path.join(ROOT, "tools", "lore", "npcs.txt")
+CLASSES = os.path.join(ROOT, "tools", "lore", "classes.txt")
 SNAPSHOTS = os.path.join(ROOT, "tools", "lore", "wiki")
 FOREVER_LIST = os.path.join(SNAPSHOTS, "_forever-articles.txt")
 OUT = os.path.join(ROOT, "Data", "Lore.lua")
 NPC_OUT = os.path.join(ROOT, "Data", "NPCLore.lua")
+CLASS_OUT = os.path.join(ROOT, "Data", "ClassLore.lua")
+# The classes of the time, by class ID, for classes.txt.
+CLASS_NAMES = {1: "Warrior", 2: "Paladin", 3: "Hunter", 4: "Rogue", 5: "Priest", 7: "Shaman",
+               8: "Mage", 9: "Warlock", 11: "Druid"}
 QUESTS = os.path.join(ROOT, "Data", "Quests.lua")
 
 WIKI = "https://warcraft.wiki.gg"
@@ -126,7 +142,7 @@ def parse_npcs(text):
 
 def _parse(text, where):
     npc = where == "npcs.txt"
-    what = "NPC ID" if npc else "map ID"
+    what = "NPC ID" if npc else "class ID" if where == "classes.txt" else "map ID"
     entries, entry, part, body = [], None, None, []
     in_header = False
 
@@ -185,7 +201,7 @@ def _parse(text, where):
             body.append(line)
     finish_part()
 
-    noun = "NPC" if npc else "map"
+    noun = "NPC" if npc else "class" if where == "classes.txt" else "map"
     seen = set()
     for e in entries:
         for i in e.get("ids", [e["id"]]):
@@ -244,22 +260,37 @@ def read_npcs():
         return []
 
 
+def read_classes():
+    """classes.txt's entries, each marked "class" (they have sources and chapters
+    like a zone's, but are no map)."""
+    try:
+        with open(CLASSES, encoding="utf-8") as f:
+            entries = _parse(f.read(), "classes.txt")
+    except FileNotFoundError:
+        return []
+    for e in entries:
+        if e["id"] not in CLASS_NAMES:
+            raise SystemExit(f"classes.txt: {e['id']} isn't a class ID ({', '.join(map(str, CLASS_NAMES))})")
+        e["class"] = True
+    return entries
+
+
 def read_all():
-    """zones.txt's entries, then npcs.txt's: everything with sources."""
-    return read_zones() + read_npcs()
+    """zones.txt's entries, npcs.txt's, then classes.txt's: everything with sources."""
+    return read_zones() + read_npcs() + read_classes()
 
 
 def find_people(text, npcs, skip=()):
     """[(NPC ID, the words matched)] for each NPC entry the text mentions, by its
     name or an alias as whole words, in order of first mention. A longer name
     wins where two overlap ("Warchief Thrall" over "Thrall"), and an entry in
-    `skip` (an NPC's own text) isn't matched."""
+    `skip` (an NPC's own text) isn't matched. A possessive counts ("Thrall's")."""
     found = []
     for e in npcs:
         if e["id"] in skip or not e["text"]:
             continue
         for name in [e["name"]] + e["aliases"]:
-            for m in re.finditer(r"(?<![\w'])" + re.escape(name) + r"(?![\w'])", text):
+            for m in re.finditer(r"(?<![\w'])" + re.escape(name) + r"(?=$|[^\w']|'s\b)", text):
                 found.append((m.start(), m.end(), e["id"], m.group(0)))
     found.sort(key=lambda f: (f[0], -(f[1] - f[0])))
     taken, people, seen = [], [], set()
@@ -282,15 +313,15 @@ def _people_lua(text, npcs, skip=()):
     return ",people={" + ",".join(f"{{{i},{lua_string(w)}}}" for i, w in people) + "}" if people else ""
 
 
-def render_lua(entries, npcs=()):
+def render_lua(entries, npcs=(), table="ZoneLore", source="zones.txt", what="Zone"):
     lines = [
-        "-- Generated by tools/wiki_lore.py from tools/lore/zones.txt. Do not edit by hand.",
-        "-- Zone lore summarised from the Warcraft Wiki (https://warcraft.wiki.gg), whose text is",
+        f"-- Generated by tools/wiki_lore.py from tools/lore/{source}. Do not edit by hand.",
+        f"-- {what} lore summarised from the Warcraft Wiki (https://warcraft.wiki.gg), whose text is",
         "-- CC BY-SA 4.0; these summaries are under the same licence (see Data/WarcraftWiki-LICENSE.txt).",
         "-- Each entry names the articles it was summarised from; a chapter is shown once its quest",
-    "-- (after) is done.",
+        "-- (after) is done.",
         "local _, ns = ...",
-        "ns.ZoneLore = {",
+        f"ns.{table} = {{",
     ]
     def articles(part):
         return "{" + ",".join(lua_string(title) for title, _ in part["sources"]) + "}"
@@ -339,8 +370,8 @@ def render_npc_lua(npcs):
 
 
 def build():
-    entries, npcs = read_zones(), read_npcs()
-    unknown = unknown_chapters(entries + npcs, quest_ids())
+    entries, npcs, classes = read_zones(), read_npcs(), read_classes()
+    unknown = unknown_chapters(entries + npcs + classes, quest_ids())
     if unknown:
         raise SystemExit("These chapters' quests aren't in Data/Quests.lua: " + ", ".join(
             f"{c['after']} {c['name']} ({e['name']})" for e, c in unknown))
@@ -354,6 +385,11 @@ def build():
     written = sum(1 for e in npcs if e["text"])
     chapters = sum(1 for e in npcs if e["text"] for c in e["chapters"] if c["text"])
     print(f"Wrote {NPC_OUT}: {written} of {len(npcs)} NPCs have lore, with {chapters} chapters.")
+    with open(CLASS_OUT, "w", encoding="utf-8") as f:
+        f.write(render_lua(classes, npcs, "ClassLore", "classes.txt", "Class"))
+    written = sum(1 for e in classes if e["text"])
+    chapters = sum(1 for e in classes if e["text"] for c in e["chapters"] if c["text"])
+    print(f"Wrote {CLASS_OUT}: {written} of {len(CLASS_NAMES)} classes have lore, with {chapters} chapters.")
 
 
 # ---------------------------------------------------------------------------
@@ -452,11 +488,60 @@ def fetch_category(category):
         params.update(data["continue"])
 
 
-def fetch_pages(titles, whole):
+# An NPC article's story sections (its intro is always kept), and the headings
+# that start what came after vanilla: a biography runs in order, so the rest of
+# a section from one of those on is left out.
+STORY_SECTIONS = {"history", "biography", "background", "lore", "personality", "appearance",
+                  "description", "adventure guide", "dungeon journal",
+                  # WoW Forever's own telling, which LorePath follows.
+                  "forever", "in forever", "world of warcraft: forever"}
+LATER = re.compile(r"Burning Crusade|Wrath of the Lich King|Cataclysm|Shattering|Mists of Pandaria|"
+                   r"Warlords of Draenor|Legion|Battle for Azeroth|Shadowlands|Dragonflight|War Within|"
+                   r"Midnight|Classic", re.I)
+STORY_LIMIT = 40000
+HEADING = re.compile(r"^(=+) (.*?) =+$")
+
+
+def story_part(text):
+    """An NPC article's opening and its story up to the end of vanilla: the
+    sections in STORY_SECTIONS, each up to its first subsection about a later
+    expansion. A big figure's whole article runs through every expansion."""
+    blocks, keep, later = [], True, False  # blocks: [heading level or 0, lines]
+    for line in text.splitlines():
+        heading = HEADING.match(line)
+        if heading:
+            level, name = len(heading.group(1)), heading.group(2).strip()
+            if level == 2:
+                keep, later = name.lower() in STORY_SECTIONS, False
+            elif LATER.search(name):
+                later = True
+            if keep and not later:
+                blocks.append([level, [line]])
+            continue
+        if keep and not later:
+            if not blocks:
+                blocks.append([0, []])
+            blocks[-1][1].append(line)
+    # Leave out headings with nothing under them, their own text or a subsection's.
+    out = []
+    for i, (level, lines) in enumerate(blocks):
+        has_text = any(l.strip() for l in lines[1 if level else 0:])
+        has_sub = i + 1 < len(blocks) and blocks[i + 1][0] > level
+        if not level or has_text or has_sub:
+            out.append("\n".join(lines).strip())
+    text = "\n\n".join(t for t in out if t)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    if len(text) > STORY_LIMIT:
+        text = text[:text.rfind("\n\n", 0, STORY_LIMIT)]
+    return text
+
+
+def fetch_pages(titles, whole, story=frozenset()):
     """{asked title: {title, revision, part, text}} for the titles that exist. An
     article in `whole` (WoW Forever's own, which are short, and quest articles,
     whose story is past their first heading) is kept whole, and so is one with no
-    opening section; for the rest, the opening section."""
+    opening section; one in `story` (an NPC's) keeps its Classic-era story
+    (story_part); for the rest, the opening section."""
     pages = {}
     for start in range(0, len(titles), BATCH):
         batch = titles[start:start + BATCH]
@@ -476,11 +561,16 @@ def fetch_pages(titles, whole):
                 pages[asked] = {"title": title, "revision": page["revisions"][0]["revid"],
                                 "part": "intro", "text": page.get("extract", "")}
     for asked, page in pages.items():
-        if page["title"] in whole or asked in whole or not page["text"].strip():
+        is_whole = page["title"] in whole or asked in whole or not page["text"].strip()
+        is_story = not is_whole and (page["title"] in story or asked in story)
+        if is_whole or is_story:
             # TextExtracts gives a whole article only one at a time.
             data = api_get({"action": "query", "prop": "extracts", "explaintext": 1, "titles": page["title"]})
-            page["text"] = data["query"]["pages"][0].get("extract", "")
-            page["part"] = "whole"
+            text = data["query"]["pages"][0].get("extract", "")
+            if is_story:
+                page["text"], page["part"] = story_part(text) or page["text"], "story"
+            else:
+                page["text"], page["part"] = text, "whole"
     return pages
 
 
@@ -626,7 +716,7 @@ def report(entries, forever_lists, new_forever=None, missing=(), quests=None):
     out.append("### Summaries to update")
     if stale:
         out.append("Their articles' text has changed since they were written. Update the summary in "
-                   "`tools/lore/zones.txt` (zones) or `tools/lore/npcs.txt` (NPCs), set the source's revision "
+                   "`tools/lore/zones.txt` (zones), `tools/lore/npcs.txt` (NPCs) or `tools/lore/classes.txt` (classes), set the source's revision "
                    "to the new one, and run `python3 tools/wiki_lore.py build`.")
         out.append("")
         for e, title, old, new in stale:
@@ -684,11 +774,15 @@ def report(entries, forever_lists, new_forever=None, missing=(), quests=None):
         out.append("")
 
     pages = lore_pages()
-    with_text = {e["id"] for e in entries if e["text"] and "ids" not in e}
+    with_text = {e["id"] for e in entries if e["text"] and "ids" not in e and "class" not in e}
     out.append(f"{len(pages & with_text)} of LorePath's {len(pages)} zone, dungeon and raid pages have a summary.")
     npcs = [e for e in entries if "ids" in e and e["text"]]
     if npcs:
         out.append(f"{len(npcs)} NPCs have lore.")
+    classes = {e["id"] for e in entries if "class" in e and e["text"]}
+    out.append(f"{len(classes)} of {len(CLASS_NAMES)} classes have lore"
+               + (f" (missing: {', '.join(CLASS_NAMES[c] for c in CLASS_NAMES if c not in classes)})."
+                  if len(classes) < len(CLASS_NAMES) else "."))
     return "\n".join(out) + "\n", stale
 
 
@@ -722,14 +816,33 @@ def fetch(report_file):
 def snapshot_titles(titles, entries, forever=frozenset()):
     """Fetch these titles and write their snapshots: ({title: page} found, how many
     changed). Kept whole: Forever articles and quest articles (their story is under
-    Objectives and Description). Others keep their opening section: for an NPC
-    that's who they are, and a big figure's article runs through every expansion."""
+    Objectives and Description). An NPC's article keeps its story up to the end of
+    vanilla (story_part); others keep their opening section."""
     forever = set(forever) | {t for t in titles if "(Forever)" in t}
     forever |= set(fetch_forever_members(titles))
     # Chapters' and NPCs' sources: which are quest or NPC articles, and whose.
-    boxed = sorted({title for title, _, e, c in all_sources(entries) if c or "ids" in e} & set(titles))
+    cited = {title for title, _, _, _ in all_sources(entries)}
+    # A title nothing cites yet (fetched with `snapshot` to write a new NPC entry
+    # from) is checked too: a quest article is kept whole, the rest keep their story.
+    new = set(titles) - cited
+    boxed = sorted(({title for title, _, e, c in all_sources(entries) if c or "ids" in e} | new) & set(titles))
     box_of = fetch_box_ids(boxed)
-    pages = fetch_pages(titles, forever | {t for t, ids in box_of.items() if ids["quest"]})
+    quests = {t for t, ids in box_of.items() if ids["quest"]}
+    # NPC entries' articles keep their story, except an article a zone also cites
+    # (kept as its opening for the zone) that isn't about the NPC themselves.
+    zone_cited = {title for title, _, e, _ in all_sources(entries) if "ids" not in e and "class" not in e}
+    story = {title for title, _, e, c in all_sources(entries) if not c and "ids" in e
+             and (title not in zone_cited or title in {e["name"]} | set(e["aliases"]))}
+    # A class summary's articles (the class's own, its orders') keep their story too.
+    story |= {title for title, _, e, c in all_sources(entries) if not c and "class" in e
+              and title not in zone_cited}
+    # Except a class's "<Class> races" article and the WoW Forever article, kept
+    # whole: they say which races can be the class (Forsaken paladins), in a
+    # section per race or a table, not a story section.
+    races = {title for title, _, e, _ in all_sources(entries) if "class" in e
+             and (title.endswith(" races") or title == "World of Warcraft: Forever")}
+    story = (story | new) - quests - races
+    pages = fetch_pages(titles, forever | quests | races, story)
     changed = 0
     for title in titles:
         page = pages.get(title)

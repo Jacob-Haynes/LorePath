@@ -1,0 +1,9 @@
+title: Skum
+revision: 6952324
+part: story
+url: https://warcraft.wiki.gg/wiki/Skum
+
+Skum is a thunder lizard boss in the Wailing Caverns.
+
+== Adventure Guide ==
+Skum first journeyed to the Wailing Caverns for relief from the Barrens' hostile environment. Like many of the caves' other inhabitants, he quickly succumbed to corruption. His veins now pulse with dark energies that have transformed him into a mighty and ruthless beast beyond redemption.

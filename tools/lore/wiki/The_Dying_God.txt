@@ -1,0 +1,61 @@
+title: The Dying God
+revision: 6989366
+part: whole
+quest: 96321
+url: https://warcraft.wiki.gg/wiki/The_Dying_God
+
+== Objectives ==
+Find someone on Mount Hyjal who may be interested in the Faintly Glowing Staff.
+
+Faintly Glowing Staff (provided)
+
+
+== Description ==
+I... don't have much time, mortal. You must take this staff, a branch of the world tree... corrupted... wrong. I carried it here...
+The Wild Gods... they must know. Take it to her. The... crow...
+<The dying Wild God grows still and his eyes stare blankly ahead. What little is left of his corporeal form seems to break apart and drift away. There is a faintly glowing branch on the ground, with a sickly green crystal affixed to its head.>
+
+
+== Rewards ==
+You will receive:
+
+620 XP
+
+
+== Progress ==
+What have you brought me, dirtwalker?
+
+
+== Completion ==
+<The crow hops back as you reveal the staff you found and show it to her.>
+By the wilds, what is that! Where did you find such a thing? It feels all kinds of wrong.
+<The crow fall silent as you recount your tale.>
+Wait, an owl? Velician? It couldn't be. She is demigod. She cannot just die. It takes tremendous power to even hurt a Wild God.
+There is more to this tale. Dirtwalker, this is grave indeed. Thankfully I know just the oldstone to help.
+
+
+== Progression ==
+ [58] The Dying God
+ [58] An Oldstone But An Old Friend
+ [58] Aid from Moonglade
+ [58] The Ancient, Orokai
+ [58] Stolen Power
+ [58] The Pact
+ [58] The Capricious Corvid
+ [58] Heading Up the Mountain
+ [59] A Clever Creature
+ [59] Ashes of the Legion Ascent
+ [57] The Staff of the Mountain
+ [59E] Paying Back the Pact
+ [60E] Ve'han's Fall
+ [60] Work Well Done
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,0 +1,51 @@
+title: Lost Thunderbrew Recipe (quest)
+revision: 6984886
+part: whole
+quest: 4134
+url: https://warcraft.wiki.gg/wiki/Lost_Thunderbrew_Recipe_%28quest%29
+
+== Objectives ==
+Bring the Lost Thunderbrew Recipe to Vivian Lagrave in Kargath. 
+
+ [Lost Thunderbrew Recipe]
+
+
+== Description ==
+It is rumored that the Dark Iron Hurley Blackbreath has stolen a recipe for ale. This ale, Thunderbrew Lager, is said to infuse its imbiber with great strength and courage. We wish to study the drink. Perhaps, we will find other applications for its virtues... applications more in line with Forsaken objectives.Delve into Blackrock Depths, find Hurley, take from him the recipe for Thunderbrew lager and bring it to me.
+And to find him, you may have to entice him by threatening his precious ale.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Swiftstrike Cudgel]
+ [Limb Cleaver]
+You will also receive:
+
+85
+5650 XP (or 34 at max level)
+5  [Superior Healing Potion]
+5  [Greater Mana Potion]
+
+
+== Progress ==
+Do you have the recipe for the Thunderbrew Lager, <name>?
+
+
+== Completion ==
+Very good.  I will send this recipe to the Apothecarium to be studied, and in time we will unlock its secrets.  One day, the dwarves of the Alliance may find the virtues of this drink used against them!I find that terribly amusing.  Perhaps death has an effect on one's sense of humor... do you think?
+
+
+== Progression ==
+ [55D] Vivian Lagrave
+ [55D] Lost Thunderbrew Recipe
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

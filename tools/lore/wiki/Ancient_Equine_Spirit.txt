@@ -1,0 +1,7 @@
+title: Ancient Equine Spirit
+revision: 6580093
+part: story
+url: https://warcraft.wiki.gg/wiki/Ancient_Equine_Spirit
+
+Ancient Equine Spirit is a ghostly horse found in Dire Maul West. It is held captive by Tendris Warpwood, which must be defeated for the spirit to appear.
+Once soothed with a special  [Manna-Enriched Horse Feed], he could bless the  [Arcanite Barding] of paladins willing to get their own chargers.

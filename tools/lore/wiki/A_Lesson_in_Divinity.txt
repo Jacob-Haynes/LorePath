@@ -1,0 +1,46 @@
+title: A Lesson in Divinity
+revision: 6970865
+part: whole
+quest: 94427
+url: https://warcraft.wiki.gg/wiki/A_Lesson_in_Divinity
+
+A Lesson in Divinity continues the Forever-exclusive Bandarion Keep storyline for Forsaken paladins. Check in with Danitha Morr at the keep after reaching level 12.
+
+
+== Objectives ==
+Speak to Tanis Alderwood in the Undercity.
+
+
+== Description ==
+A key tenent[sic] of being a paladin is the pursuit of divinity. This is not the pursuit of godhood, but merely the pursuit of good itself, for good's sake. We've all arrived at this place due to tragedy of one form or another, and it would be easy to lose that grace that defined us as paladins in life.
+Go to the Undercity and seek out Tanis Alderwood in the Trade Quarter. They are in need, and they could benefit greatly from some grace.
+
+
+== Rewards ==
+You will receive:
+
+230 XP
+
+
+== Completion ==
+You... you are a paladin? Please, do not hurt me. I-I know I'm not supposed to be panhandling. I have no quarrel with you or your order. Leave me be, I beg you!
+
+
+== Progression ==
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

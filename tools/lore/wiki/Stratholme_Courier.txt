@@ -1,6 +1,6 @@
 title: Stratholme Courier
 revision: 5610148
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Stratholme_Courier
 
 The Stratholme Courier is an elite human ghost found near Ezra Grimm's shop in Stratholme Main Gate. The courier is one of Postmaster Malown's lackeys and carries the keys needed to open the Stratholme postboxes. Opening 3 postboxes summons Malown.

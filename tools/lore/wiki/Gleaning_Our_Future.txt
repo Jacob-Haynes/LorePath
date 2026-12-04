@@ -1,0 +1,54 @@
+title: Gleaning Our Future
+revision: 6989932
+part: whole
+quest: 98310
+url: https://warcraft.wiki.gg/wiki/Gleaning_Our_Future
+
+== Objectives ==
+Use the Goaz Stone near Ados, Modr, Golm, and Neru and bring their hearts back to Prospector Whelgar.
+
+Heart of Ados
+Heart of Modr
+Heart of Golm
+Heart of Neru
+Goaz Stone (Forever) (provided)
+
+
+== Description ==
+There are other, larger golems all around the Wetlands. They each bear inscriptions marking them as Ados, Modr, Golm, and Neru--matching the missing pieces of the Goaz Stone you found!
+I'd be willing to bet if we can bring pieces of them as well, we'll reveal more of the Goaz Stone!
+You'll find Ados at the Dragonmaw Gates to the east, near Grim Batol. Modr is right outside Dun Modr to the north. Golm lies beneath Grim Batol, east of Dun Algaz. Neru's behind Direforge Hill, to the northeast.
+
+
+== Rewards ==
+You will be able to choose one of these rewards: 
+
+ [Golem War Cloak]
+ [Giantstone Medallion]
+ [Rune-Etched Ring]
+You will also receive:
+
+16
+3200 XP
+
+
+== Progress ==
+Be careful out there. I suspect these constructs will be tougher than the warder was.
+
+
+== Completion ==
+By Magni's beard, they're beautiful! Wait a second, do you see that?! Hold the hearts closer to the Goaz Stone for a moment...
+<New text reveals itself on the stone in a faint shimmering light.>
+Hmm, it's hard to make out. "Curse of Flesh... they will fail." What's that supposed to mean?!
+We've got to get this somewhere safe so we can study it further!
+
+
+== Patch changes ==
+ Hotfix (2026-11-23): Now rewards Ironforge reputation. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

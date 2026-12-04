@@ -1,0 +1,45 @@
+title: A Lesson in Divinity (3)
+revision: 6970930
+part: whole
+quest: 94435
+url: https://warcraft.wiki.gg/wiki/A_Lesson_in_Divinity_%283%29
+
+== Objectives ==
+Return to Danitha Morr at Bandarion Keep.
+
+
+== Description ==
+I don't know why you'd go out of your way to help me, but I appreciate it. If someone sent you my way, tell them I appreciate them too. You'll always have a friend in Tanis Alderwood, paladin.
+
+
+== Rewards ==
+You will receive:
+
+230 XP
+ [Symbol of Life]
+
+
+== Completion ==
+You have done well, <name>. It was a small thing, but even small acts of service such as this may help strengthen our connection to the light.
+The Dark Lady and many in her service mistrust us. Some even conspire against us, but we will visit their skepticism and fear with courage and righteousness. We will show them that we are members of the Forsaken and we are willing to do our part, be it large or small, to help our people prosper once again.
+Take this symbol, you will need it for what comes next.
+
+
+== Progression ==
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

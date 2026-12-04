@@ -1,0 +1,12 @@
+title: Kresh
+revision: 6952320
+part: story
+url: https://warcraft.wiki.gg/wiki/Kresh
+
+Kresh is a turtle that wanders along the river near the beginning of the Wailing Caverns instance.  Kresh is tameable by hunters.
+
+== Background ==
+Oddly, the turtles that inhabit the Wailing Caverns were not affected by Naralex's nightmare. Oblivious to the evil around him, the ancient tortoise Kresh wanders the caverns living his life normally.
+
+=== Adventure Guide ===
+An ancient resident of the Wailing Caverns, this giant turtle wanders the underground caves, his resilient mind unaffected by Naralex's relentless nightmares. Don't be fooled by his happy disposition; Kresh has thwarted many adventurers who longed to steal his massive shell.

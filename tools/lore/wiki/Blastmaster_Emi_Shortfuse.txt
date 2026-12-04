@@ -1,0 +1,6 @@
+title: Blastmaster Emi Shortfuse
+revision: 6573081
+part: story
+url: https://warcraft.wiki.gg/wiki/Blastmaster_Emi_Shortfuse
+
+Blastmaster Emi Shortfuse, an elite female gnome, is found within Gnomeregan, near two of the spots where the troggs started invading Gnomeregan. She wishes to find out where exactly the troggs are coming from and tries to stop them. When players talk to her, she will start an escort-like event, in which you'll have to protect her against waves of incoming troggs.  At the end, Grubbis and his pet Chomper will appear. After defending her for the duration of event, you will be able to loot  [Red Fireworks Rocket] from the crates behind her.

@@ -1,6 +1,6 @@
 title: Mor Grayhoof
 revision: 6974543
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Mor_Grayhoof
 
 Mor Grayhoof is a tauren ghost druid mini-boss summoned as part of the Dungeon Set 2 questline.

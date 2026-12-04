@@ -1,0 +1,10 @@
+title: Ring of Law
+revision: 6714124
+part: story
+url: https://warcraft.wiki.gg/wiki/Ring_of_Law
+
+Ring of Law is an encounter at the Ring of the Law in Blackrock Depths, overseen by High Justice Grimstone.
+The event is started when a player stands on the mesh circle at the center of this area. The entrance to the ring is closed, and High Justice Grimstone appears in the ring. This dark iron dwarf is flagged red, but cannot be attacked; his purpose is to explain what is about to happen.
+
+== Adventure Guide ==
+There is only one punishment for crimes committed against the Dark Iron dwarves: death. Ancient tradition calls for the guilty to pay the blood price in the Ring of the Law by battling savage creatures gathered from across Azeroth. To date, it is unknown if anyone has ever survived this brutal crucible.

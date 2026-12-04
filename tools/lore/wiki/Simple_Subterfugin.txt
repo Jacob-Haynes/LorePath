@@ -1,0 +1,41 @@
+title: Simple Subterfugin'
+revision: 5586557
+part: whole
+quest: 2238
+url: https://warcraft.wiki.gg/wiki/Simple_Subterfugin%27
+
+== Objective ==
+Find Onin MacHammar by Gnomeregan.
+
+
+== Description ==
+Ye see, the King be strip mining the quarry fer ore and gems. More riches than any one dwarf should see in ten lifetimes.
+The Hidden Circle has values, <name>. We value valuables. Can ye understand?
+Now we feels the King should be sharing some of that booty, but we don't want ol' 'Stinkbeard' to know he's sharin' - if ye catch me drift.
+We needs ye to speak with Onin MacHammar over by Gnomeregan and bring back a report. The crafty dwarf has hidden hisself amongst the lepers. Be careful.
+
+
+== Rewards ==
+You will gain:
+
+85-850 XP
+
+
+== Completion ==
+Shhhh! Keep it down you daft fool. They'll hear us. 
+
+
+== Progression ==
+  [10] Road to Salvation
+  [10] Simple Subterfugin'
+  [10] Onin's Report
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

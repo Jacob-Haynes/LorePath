@@ -1,0 +1,50 @@
+title: Threat from Below (3)
+revision: 6986393
+part: whole
+quest: 99052
+url: https://warcraft.wiki.gg/wiki/Threat_from_Below_%283%29
+
+== Objectives ==
+Kill the sea giant along Durotar's north coast and bring back proof of your accomplishment.
+
+Aggor's Belt
+
+
+== Description ==
+One of my scouts has reported a sea giant followed those naga down here. Not sure if they brought him intentionally or what, but he's dangerous in any case.
+It's a young one, but it could still rip an orc in half in a heartbeat if they were caught off guard. I need him gone. But I'd suggest you find some help to deal with it.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Pristine Orcish Dagger]
+ [Aggor's Refitted Belt]
+You will also receive:
+
+1,100 XP
++100 reputation with Orgrimmar
++100 reputation with Darkspear Trolls
+
+
+== Progress ==
+Give 'em blood and thunder!
+
+
+== Completion ==
+Ha! I could hear his body fall from here!
+Be proud of your kill today; not many can claim they survived a fight with a sea giant.
+
+
+== Progression ==
+...
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

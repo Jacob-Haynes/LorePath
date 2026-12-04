@@ -1,0 +1,62 @@
+title: Bad News for Folkar
+revision: 6989320
+part: whole
+quest: 96369
+url: https://warcraft.wiki.gg/wiki/Bad_News_for_Folkar
+
+== Objectives ==
+Report back to Commander Folkar.
+
+
+== Description ==
+<The King is dead--killed in an escape attempt just before the Naga attacked. Many Kor'kron died to learn this news, but this knowledge could shake the Alliance to its core. You need to return to Commander Folkar and tell him what you've learned as quickly as possible.>
+
+
+== Rewards ==
+You will receive:
+
+2,400 XP
++50 reputation with Orgrimmar
+
+
+== Completion ==
+So Wrynn is dead then...
+I will mourn the warriors who died here, but their deaths were not in vain. We know more than we did before, and knowledge of this kind is of value. Stormwind--nay, the Alliance itself has never been more vulnerable and that knowledge is powerful.
+Thank you for your service to the Horde. For my part, I owe you my life as well. That is a debt that I will not soon forget. I'll make my way out of here and see to Sergeant Ulka on my own.
+
+
+== Progression ==
+
+Alliance chain
+ [53D] The Dragon's Journal (from Dalaran)
+ [53] Our Man in Theramore
+ [53] Watch Yer Back
+ [53] The Return of the King?
+ [53D] The Secret Prison &  [53D] A Bit of Wet Work
+ [53D] Somber News
+ [53] Shaw Needs To Know
+
+Horde chain
+ [53] The Missing Kor'kron
+ [53E] The Elite of the Elite
+ [53] Right Place, Wrong Time
+ [53D] No Orc Left Behind
+ [53D] A Little Payback &  [53D] Blood Red Bandanas (both optional)
+ [53D] The Honor of the Kor'kron
+ [53D] Bad News for Folkar
+ [53D] Thrall Needs to Know
+
+Neutral (secret) chain
+ [53D] The Man in the Iron Chains
+ [53D] More Valuable Than Gold
+ [53] State Secrets -or-  [53] State Secrets
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

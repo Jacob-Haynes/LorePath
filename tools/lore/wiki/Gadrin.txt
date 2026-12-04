@@ -1,6 +1,19 @@
 title: Gadrin
 revision: 6948347
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Gadrin
 
 Master Gadrin is a an elderly jungle troll of the Darkspear tribe located in Sen'jin Village in Durotar. Bom'bay is his assistant.
+
+== Biography ==
+
+=== Third War and aftermath ===
+On the Darkspear islands, Gadrin was the chief witch doctor of the tribe and the mentor of Vol'jin and Zalazane, who also called him Gad. After the two returned from their adventure in First Home, Gadrin told them about the death of Sen'jin and orcs, but Vol'jin already knew this thanks to his visions while in First Home.
+As they had foreseen, the lord of the orcish clans, Thrall, arrived at the Darkspear islands and rescued the tribe from the powerful Sea Witch. After settling in Kalimdor, he invited the trolls into the Horde, where Gadrin became one of Vol'jin's most trusted advisors at their new home on the Echo Isles. Along with the young witch doctor Zalazane, Gadrin led the mystical training of many Darkspear priests and mages. However, Zalazane went mad from the mystical forces he had unleashed. The crazed witch doctor placed a curse upon the Echo Isles and drove Gadrin and his brethren away. Until Zalazane's Fall, Gadrin sought to end his rampage and put the souls of his cursed brethren to rest.
+
+=== World of Warcraft ===
+ This section concerns content related to the original World of Warcraft.
+
+Four years after the Third War, Gadrin received a report from Zureetha Fargaze about the Burning Blade in the Valley of Trials, but he was able to confirm that the cultists had not reached Sen'jin Village. Despite this, the village had its own problems, but he still recognized the threat and sent the adventurer to Orgnil Soulscar who policied Durotar against such evils.
+Gadrin's deceased brother, Minshina, was calling him during his dreams, so he decided to send young adventurers to retrieve Minshina's skull from the Echo Isles. He was aware of the threat Zalazane posed, so he sent adventurers to defeat the minions of Zalazane and the corrupt witchdoctor as well. Later, Apothecary Lydon asked him for help with obtaining venom used by the Witherbark tribe of forest trolls in the Hinterlands. Gadrin explained that the Witherbarks worshiped the spider loa, and it was from her that they got their poison. In order to summon, her full name was needed, so Gadrin sent the adventurer to Zul'Farrak in Tanaris to read a tablet with her name. The adventurer was successful, and Gadrin was able to create and write a spell of summoning and instructed how to summon Elortha no Shadra.
+After the Battle to reclaim the Echo Isles shortly before the Shattering, he instructed the adventurers to gather tiki masks in order to put deceased trolls from the isles to rest.

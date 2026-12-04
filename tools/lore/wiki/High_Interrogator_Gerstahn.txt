@@ -1,6 +1,13 @@
 title: High Interrogator Gerstahn
 revision: 6959018
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/High_Interrogator_Gerstahn
 
 High Interrogator Gerstahn is an elite human member of the Twilight's Hammer clan found in the center of the Detention Block in Blackrock Depths. She is the only person in the prison area that holds a  [Prison Cell Key] to all of the cells.
+
+== Background ==
+High Interrogator Gerstahn was originally a noblewoman.
+Gerstahn was Marshal Windsor's interrogator. She was defeated by Thargas Anvilmar in the company of King Varian "Lo'Gosh" Wrynn and Broll Bearmantle.
+
+=== Adventure Guide ===
+The Twilight's Hammer cultist Gerstahn has always indulged in life's finer things: exotic foods, fine clothes, and gem-encrusted torture tools. Day and night, her prisoners' bloodcurdling cries echo throughout the Dark Iron clan's infamous Detention Block. Gerstahn proudly calls this horrific noise her symphony of screams, and she is always eager to add another voice to the chorus.

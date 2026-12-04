@@ -1,7 +1,10 @@
 title: Electrocutioner 6000
 revision: 6437623
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Electrocutioner_6000
 
 Electrocutioner 6000 is an elite named spider tank found on the upper-level platform in the Launch Bay in Gnomeregan. This machine is driven by Lieutenant Tom "Sizzlepants" Crankle, one of the insane leper gnomes who still follow the leadership of Mekgineer Thermaplugg. It was once the sole source of the  [Workshop Key], which opened the back door entrance to the instance.
 After its destruction, some parts of the tank have been recovered and returned to a safe place in Tinker Town, in Ironforge. The  [Electrocutioner Leg] was among them.
+
+== Adventure Guide ==
+Mekgineer Thermaplugg is not a patient gnome. Rather than putting his inventions through a battery of tests to determine their safety and effectiveness, he rushes them into the field and moves on to the next project. The Electrocutioner 6000 was his first attempt at harnessing electricity as a weapon via a super-charged mechano-tank. Lieutenant Tom "Sizzlepants" Crankle, the only soldier to survive piloting the Electrocutioner, is now something of a hero among the leper gnomes.

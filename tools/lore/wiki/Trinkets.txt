@@ -1,0 +1,46 @@
+title: Trinkets...
+revision: 6581903
+part: whole
+quest: 3481
+url: https://warcraft.wiki.gg/wiki/Trinkets...
+
+== Objectives ==
+Open the chest. 
+
+
+== Description ==
+The chest appears locked. 
+
+
+== Rewards ==
+You will receive:
+
+675 XP
+ [Hoard of the Black Dragonflight]
+Additionally, you will find inside the chest there a  [Black Dragonflight Molt], something that Cyrus Therepentous in Burning Steppes wants.
+
+
+== Completion ==
+The chest opens at your touch. How much cheese could possibly be in here? There is only one way to find out. 
+
+
+== Progression ==
+ [48] Divine Retribution
+ [48] The Flawless Flame
+ [48] Forging the Shaft
+ [50] The Flame's Casing
+ [50] The Torch of Retribution
+ [50] The Torch of Retribution
+ [50] Squire Maltrake
+ [52] Set Them Ablaze!
+ [50] Trinkets...
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

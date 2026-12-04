@@ -1,7 +1,10 @@
 title: Cookie
 revision: 6952314
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Cookie
 
 Cookie is an elite murloc in the Deadmines in the service of Captain Greenskin and Edwin VanCleef. He is the only optional boss in instance.
 In Cataclysm, Cookie survived his encounter with players and now is a follower of Vanessa. He has been promoted to captain.
+
+== Adventure Guide ==
+No one except Edwin VanCleef knows how or why Cookie was promoted to be the ship's cook. For pirates, though, a meal is a meal.

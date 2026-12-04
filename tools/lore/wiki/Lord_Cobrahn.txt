@@ -1,6 +1,12 @@
 title: Lord Cobrahn
 revision: 6359570
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lord_Cobrahn
 
 Lord Cobrahn (formerly known as Jarlaxla) is an elite night elf in the Wailing Caverns.
+
+== Background ==
+One of the leaders in the Wailing Caverns. His unique traits that differ him from the other druids is a claw on his right hand, is surrounded by deviate pythons, and is much larger in size than the other druids.
+
+=== Adventure Guide ===
+Jarlaxla's skill at harnessing animal forms earned him renown among the druids of the Cenarion Circle. However, the Wailing Caverns' corruption twisted his unique abilities. Now, Jarlaxla has perfected a deadly serpentine form, renaming himself Cobrahn to reflect his vicious new found power.

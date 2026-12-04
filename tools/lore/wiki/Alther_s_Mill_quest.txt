@@ -1,0 +1,57 @@
+title: Alther's Mill (quest)
+revision: 6388606
+part: whole
+quest: 2282
+url: https://warcraft.wiki.gg/wiki/Alther%27s_Mill_%28quest%29
+
+This quest teaches Rogues how to lockpick.
+
+
+== Objectives ==
+Open Lucius's Lockbox, recover the Token of Thievery and return it to Lucius in Lakeshire.
+
+ [Token of Thievery]
+ [Thieves' Tools] (provided)
+
+
+== Description ==
+We've been training thieves here for years! After all, not every rapscallion is born with the grace and finesse of old Lucius.
+Up off the road here you'll find Alther's Mill. I got a chest up there with something important inside. Go get it for me! Bring back that token and you'll receive your Certificate of Thievery!
+
+
+== Rewards ==
+You will receive:
+
+1550 XP (or 9 60 at max level)
+ [Certificate of Thievery]
+
+
+== Progress ==
+Did I forget to mention the orcs?
+I hear they have been nosing around up by the mill.
+
+
+== Completion ==
+Cracked it open, did you? Nice work, <name>.
+If you die now, we can rest easy knowing it was due to your own stupidity and not inexperience.
+
+
+== Notes ==
+This quest requires you to go pick locks to retrieve a  [Certificate of Thievery]. The location of the chests are almost directly east of Lakeshire.
+The main goal of this quest is to train up lockpicking during the quest. The chests respawn rapidly. You can stand within reach of three chests and they will respawn as fast as you can pick them. Raise your skill while the opportunity is available.
+
+
+== Progression ==
+Varies by race (  [16] SI:7)
+  [16] Redridge Rendezvous
+  [20] Alther's Mill
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

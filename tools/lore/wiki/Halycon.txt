@@ -1,6 +1,9 @@
 title: Halycon
 revision: 6974629
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Halycon
 
 Halycon is a giant red and black worg owned by the Bloodaxe Legion. She produces the orcs' attack worgs with her mate Gizrul the Slavener — despite rumors of their origin being of demonic sources and supernatural works. Deep within lower Blackrock Spire she is housed with her brood of pups in Halycon's Nest and is heavily guarded by orcs and worgs alike.
+
+== Adventure Guide ==
+Halycon comes from a long line of great worgs bred for their ferocity and loyalty. Over the years, the den mother has produced an astonishing number of savage offspring. Rumors have spread that she is a demonic hound gifted to Rend Blackhand by a pit lord of the Burning Legion.

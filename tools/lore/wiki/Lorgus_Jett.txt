@@ -1,6 +1,6 @@
 title: Lorgus Jett
 revision: 6952465
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lorgus_Jett
 
 Lorgus Jett was a human member of the Twilight's Hammer in the Moonshrine Ruins of Blackfathom Deeps. He had a variable spawn point, the earliest of which was in a dead end tunnel just after Gelihast and the last of which was near the first pull of Twilight cultists.

@@ -1,6 +1,6 @@
 title: Vectus
 revision: 6992552
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Vectus
 
 Vectus is a skeletal mage mini-boss and one of the main necromancy teachers of Scholomance, the School of Necromancy. Vectus developed the plagued dragons found inside Scholomance, which he got by paying Tinkee Steamboil in the Burning Steppes to deliver dragon eggs from Blackrock Spire.

@@ -1,7 +1,26 @@
 title: King Gordok
 revision: 6410505
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/King_Gordok
 
 King Gordok is the title and name of the Gordunni king in the Gordok Commons of Dire Maul.
 The title of the king of the Gordunni ogres, residing inside Dire Maul. To become king, you'll have to kill the king that's ruling over the ogres at that point, whoever it is. The Gordoks will respect you through that, and will shower you with gifts. The only disadvantage of being King Gordok is that you can never leave Dire Maul — the ogres will appoint another when you stroll away.
+
+== Adventure Guide ==
+To rule the Gordok ogres, one must simply proclaim oneself king... and then destroy all who might disagree. King Gordok--then merely known as Ulrok--solidified his power by convincing a dozen of his people's strongest warriors to challenge the king at the same time. The wild melee left most of the contestants dead or wounded, and Ulrok's blade easily cut down the survivors and the battle-weary king. To this day, Gordok ogres speak in hushed tones about the "Day of Da Blood."
+
+== History ==
+Shortly after the Second War, Gordok led his people across the seas to Kalimdor. By year 10, Gordok and his Gordunni people settled among the ruins of Dire Maul, and fashioned it into a gladiatorial arena. Here they thrived for many years. Sometime before year 25, an ogre named Ulrok overthrew the current King Gordok and took his place. He then appointed Cho'Rush the Observer as his chief advisor.
+Terrible whispers from the Emerald Nightmare plagued King Gordok's mind, urging him to madness and slaughter. He commanded his clan to indiscriminately murder anyone they could find. In Year 25, the Horde dispatched its forces to scour the Gordunni ogres from Dire Maul. They expected only to kill Gordok, but soon they found the manifestation of Emerald Nightmare's power that drove Gordok to insanity and they knew they needed to eradicate it.
+
+=== Traveler ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+
+At some point, King Gordok paid Chugara Razorflank to build him a dome of thorns in Dire Maul. He sent raiders to get new slaves for his gladiatorial combats.
+King Gordok, seated on his throne in a great stone temple dedicated to a long-forgotten or long-ignored god, received new prisoners from Wordok.
+King Gordok then watched the matches of slaves his clan had enslaved, including the boy Aramar Thorne. He was constantly slapping a young ogre girl to show dominance and threatening the gladiators to kill their opponents. When Aram refused to kill the Woodpaw gnoll Hackle, Gordok ordered to summon the captured wyvern Old One-Eye.
+Soon the Hidden attacked Dire Maul and its leader, Captain Malus issued the mak'gora challenge to Gordok. The King initially refused, so Malus's companion the ogre Throgg agreed to issue the duel, but Malus chose to fight as Throgg's champion. Malus killed the ogre leader and became the new King Gordok.
+
+=== Exploring Azeroth: Kalimdor ===
+ This section concerns content related to the Warcraft novels, novellas, or short stories.
+After the Fourth War, Zekhan and Rexxar traveled to Dire Maul to gather information on its current status. Here they confirmed that Malus no longer held the title Gordok, implying there is now a new Gordok.

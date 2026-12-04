@@ -1,6 +1,6 @@
 title: Cannon Master Willey
 revision: 6385868
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Cannon_Master_Willey
 
 Cannon Master Willey is an elite human mini-boss found in the Armory of the Scarlet Bastion in Stratholme. He is a ranking member of the Scarlet Crusade.

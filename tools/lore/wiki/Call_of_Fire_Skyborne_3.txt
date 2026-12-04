@@ -1,0 +1,50 @@
+title: Call of Fire (Skyborne, 3)
+revision: 6990055
+part: whole
+quest: 97244
+url: https://warcraft.wiki.gg/wiki/Call_of_Fire_%28Skyborne%2C_3%29
+
+== Objectives ==
+Slay Skypriest Faladiel in the Gustberry Lowlands and collect Faladiel's Heart.
+
+Faladiel's Heart
+
+
+== Description ==
+There is an Al'Aketh Skypriest called Faladiel. He was once a caller of the flame and a stalwart Windshaper. Like so many Al'Aketh, he mortgaged his loyalty for power and his hands are now stained with the blood of his former brothers and sisters.
+You will find Skypriest Faladiel at the farm to the northeast past Valanaar, just to the south of the Shrine of Akir. Kill the betrayer. Bring me his heart. It is a gruesome task, but it is needed for the ritual we are to perform.
+
+
+== Rewards ==
+You will receive:
+
+3 50
+840 XP
++25 reputation with Windshapers
+
+
+== Progress ==
+The heart of a betrayer is a powerful reagent. The flames will eagerly accept such an offering and burn more intensely as it is consumed.
+
+
+== Completion ==
+The Windshapers do not forget, and blood is always paid with blood. It pleases me that you were able to deliver this final, painful reminder of our creed to this traitor.
+This heart will not be all that feeds the flames today, however. There is one other task that needs to be done.
+
+
+== Progression ==
+   [10] Call of Fire
+  [10] Call of Fire
+  [10] Call of Fire
+  [10] Call of Fire
+  [10] Call of Fire
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

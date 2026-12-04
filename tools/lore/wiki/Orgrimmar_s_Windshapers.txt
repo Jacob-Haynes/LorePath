@@ -1,0 +1,60 @@
+title: Orgrimmar's Windshapers
+revision: 6995636
+part: whole
+quest: 97988
+url: https://warcraft.wiki.gg/wiki/Orgrimmar%27s_Windshapers
+
+== Objectives ==
+Speak with Corswyn Aseril in Orgrimmar's Valley of Wisdom.
+
+
+== Description ==
+Around the time these cliffs collapsed, I heard elvish ballistae firing. Bolts struck dangerously close to my home along the road to Quel'Thalas.
+I fled, leaving the avalanche of trees and rubble behind. I heard shouts in what could only have been shen'dorei! It was harsh even to my ear. I caught only a few words: "traitor," "blood," "enemy."
+Take this knowledge to Corswyn Aseril, a windshaper skyborne in Orgrimmar's Valley of Wisdom. Though not of one line, our hearts once sought the same truth.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Windshaper Pendant]
+ [Shen'dorei Signet]
+You will also receive:
+
+6,000 XP
+
+
+== Completion ==
+Non-skyborne
+As you are not a windshaper skyborne, I see no reason to invite you into the political workings of our people.
+It would be in your best interest to remember it was not living bodies you stumbled onto this trail from.
+Skyborne
+Laughable. As if scraps and a sad tale would compromise me into divulging anything to you.
+Windshaper goals are best left to our elders, the wise, and the powerful.
+None of which you seem to be, speaking to me about this plainly.
+You, of all people, should know better.
+
+
+== Notes ==
+On complete:
+
+Corswyn Aseril says: Those unseasoned wings that fell from our perch now threaten the current. Tend to it. Let not this matter linger upon the winds.
+Aeigelyges says: By your command.
+
+
+== Progression ==
+ [57] River Ends
+ [57] Rapid Escape
+ [57] Argent Arbiter
+ [57] Bleeding Edge
+ [57] Stormwind's High Order or  [57] Orgrimmar's Windshapers
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

@@ -1,6 +1,10 @@
 title: Jergosh the Invoker
 revision: 6368544
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Jergosh_the_Invoker
 
 Jergosh the Invoker is an orc warlock.
+
+== Background ==
+Jergosh the Invoker rejected the ideals of the orcs and practiced the dark and demonic arts of the warlock. A leader of the Searing Blade Cultists, Jergosh dwelled within Ragefire Chasm, concocting a scheme dangerous enough that drew the attention of Thrall himself. He was guarding the Blood Filled Orb, which was needed to summon Zelemar the Wrathful if the player had the quest    [23D] The Path of the Adept.
+With the return of the Burning Legion, Gul'dan called upon the surviving leaders of the Shadow Council's sects: Jergosh, Nagaz, and Allaris Narassin. Jergosh, having survived his prior encounter with a group of adventurers in Ragefire Chasm, was sent with Braelyn Firehand to Caer Darrow to retrieve the Book of Medivh from the Cult of the Damned. After obtaining it, he and Braelyn were killed by a warlock adventurer.

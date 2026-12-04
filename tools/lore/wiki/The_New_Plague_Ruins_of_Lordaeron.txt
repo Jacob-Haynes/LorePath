@@ -1,0 +1,59 @@
+title: The New Plague (Ruins of Lordaeron)
+revision: 6982684
+part: whole
+quest: 95216
+url: https://warcraft.wiki.gg/wiki/The_New_Plague_%28Ruins_of_Lordaeron%29
+
+== Objectives ==
+Collect the Highly Toxic Strain from Witherfang in Ruins of Lordaeron for Theodore Griffs in Undercity.
+
+Highly Toxic Strain
+
+
+== Description ==
+Welcome to the most vital organ of the Undercity: The Apothecarium! Here we experiment on the most virulent of Azeroth's exotic specimens.
+You've caught me in a good mood, so I will let you in on my latest investigation. It appears there is a particularly venomous arthropod stalking the ruins above our fair city. Its toxins are said to eat through even undead flesh. How exhilarating!
+I wish to validate these claims. Should you find yourself withering away from its bite, I should love a sample.
+
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Plaguefang]
+ [Blight Gloves]
+You will also receive:
+
+5,450 XP
+
+
+== Progress ==
+Any fool can tell you the most potent transmission method will always be through the blood.
+I must see this strain for myself!
+
+
+== Completion ==
+You killed it??
+Hmmph. Lucky for you this should be enough ichor to reverse engineer its properties. You do not wish to be an enemy of the Royal Apothecary Society.
+Get out of my sight!
+
+
+== Progression ==
+ [21D] Abominable Creatures
+ [22D] A Frightened Request
+ [22D] Bloodied Insignia
+ [22D] Crest of Lordaeron
+ [22D] Light's Justice
+ [22D] Remember That I Love You →  [22] Remember That I Love You
+ [12] A Recipe For Death →  [15] A Recipe For Death →  [18] A Recipe For Death →  [22D] The New Plague
+ [11] Rear Guard Patrol →  [13E] Rear Guard Patrol →  [22D] The Wrath of Rath'mael
+ [21D] Unending Torment →  [21] Unending Torment →  [21] Unending Torment →  [21] Unending Torment →  [21] Unending Torment
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

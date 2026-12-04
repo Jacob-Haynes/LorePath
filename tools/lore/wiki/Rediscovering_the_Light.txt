@@ -1,0 +1,78 @@
+title: Rediscovering the Light
+revision: 6971354
+part: whole
+quest: 90902
+url: https://warcraft.wiki.gg/wiki/Rediscovering_the_Light
+
+== Objectives ==
+Heal 5 Injured Deathguard with your Holy Light ability.
+
+Injured Deathguard healed (5)
+
+
+== Description ==
+I am proud to welcome another newly risen paladin to our ranks. As you begin to reconnect with the light you may notice that certain abilities that were once second nature to you may cause you considerable pain to use now, particularly those involving channeling the light to heal yourself or others.
+The only way around this problem is--unfortunately--to go through it. Like any other muscle that has atrophied, you must push through the pain and exercise the flesh for it to return to full function.
+
+
+== Rewards ==
+The follwing will be cast on you:
+
+ [Holy Light]
+You will also receive:
+
+90 XP
++50 reputation with Undercity
+
+
+== Progress ==
+Mastery of the light will return, in time.
+
+
+== Completion ==
+Pain is nothing new to those who have endured death, and as such the Forsaken are particularly hardy to it. Pain has a purifying property as well that you should embrace as a badge of honor and evidence that you are, in fact, still a servant of the light despite your new circumstances.
+Be well and walk in the light once more, paladin.
+
+
+== Notes ==
+Despite the rewards text, players learn Holy Light the instant they accept the quest and are debuffed with:
+
+ Rediscovering the Light — As a newly risen Forsaken, calling upon the light to heal yourself or others will cause you considerable pain.
+Head outside to find Injured Deathguard all over Deathknell:
+
+Injured Deathguard says: A paladin... here? How?
+Injured Deathguard says: I need no help from the light. Begone, paladin.
+Injured Deathguard says: I'm feeling much better, thank you.
+Injured Deathguard says: I never thought I'd see the day that a paladin would be doing anything other than trying to destroy me.
+Injured Deathguard says: I... thank you, paladin.
+
+
+== Progression ==
+  [1] Rude Awakening
+ [2] The Mindless Ones &  [2] The Damned
+ [3] Rattling the Rattlecages, Class quests
+ [5] Marla's Last Wish,  [3] Scavenging Deathknell,  [4] Night Web's Hollow
+ [4] A Light in the Darkness ( only)
+ [4] The Scarlet Crusade
+ [5] The Red Messenger
+ [5] Vital Intelligence
+ [5] A Rogue's Deal,  [7] Fields of Grief,  [5] Gordo's Task →  [6] Doom Weed
+ [6] The Adventurer ( only)
+Class quests:
+
+   [2] Spell Research
+   [1] A Difficult Path →    [2] Rediscovering the Light →    [4] Coming to Terms &    [4] Continue Your Training ( only)
+   [2] Meditation on Undeath
+   [2] The Scarlet Rune
+   [2] The Lost Rune
+
+
+== Patch changes ==
+ Hotfix (2026-11-06): Resolved an issue with the quest where players were sometimes unable to heal NPCs. 
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

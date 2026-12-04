@@ -9,7 +9,7 @@ import sys
 from lupa import LuaRuntime
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", ".."))
-FILES = ["Data/Quests.lua", "Data/QuestNotes.lua", "Data/QuestStarts.lua", "Data/QuestText.lua", "Data/CommunityText.lua", "Data/BreadcrumbNPCs.lua", "Data/NPCNames.lua", "Data/Attunements.lua", "Data/Lore.lua", "Data/NPCLore.lua", "Core.lua", "UI.lua", "Detail.lua", "QuestLog.lua", "Share.lua", "Settings.lua", "Pins.lua", "Main.lua"]
+FILES = ["Data/Quests.lua", "Data/QuestNotes.lua", "Data/QuestStarts.lua", "Data/QuestText.lua", "Data/CommunityText.lua", "Data/BreadcrumbNPCs.lua", "Data/NPCNames.lua", "Data/Attunements.lua", "Data/Lore.lua", "Data/NPCLore.lua", "Data/ClassLore.lua", "Core.lua", "UI.lua", "Detail.lua", "QuestLog.lua", "Share.lua", "Settings.lua", "Pins.lua", "Main.lua"]
 
 lua = LuaRuntime(unpack_returned_tuples=True)
 lua.execute("unpack = table.unpack")  # WoW runs Lua 5.1, which has a global unpack
@@ -573,7 +573,9 @@ check("Long ago, a test." in canvas_texts(), "and clicking again shows it")
 # playing there can reveal it.
 HOME_RACES = {1429: ("Alliance", (1,)), 1426: ("Alliance", (3, 7)), 1438: ("Alliance", (4,)),
               1411: ("Horde", (2, 8)), 1412: ("Horde", (6,)), 1420: ("Horde", (5,)),
-              1413: ("Horde", (2, 5, 6, 8, 96)), 1442: ("Horde", (2, 5, 6, 8, 96))}
+              1442: ("Horde", (2, 5, 6, 8, 96))}
+# The Barrens is contested: Alliance warlocks (Heartswood) and WoW Forever's
+# Alliance quests (Chol'aruk the Ravener) are done there too.
 saved_who = (char["race"], char["class"], char["faction"])
 unreachable = []
 for zone, lore in ns.ZoneLore.items():
@@ -791,7 +793,84 @@ other_row["__scripts"]["OnClick"](other_row)
 check(section("lore:" + str(other_row["zoneID"])) is None and canvas_sources() == [],
       "a page with no lore has no About section")
 ns.ZoneLore[other_row["zoneID"]] = saved_other_lore
-check(ns.GetZoneLore("class") is None, "special pages have no lore")
+check(ns.GetZoneLore("prof:171") is None, "a profession page has no lore")
+
+# --- Class lore (Data/ClassLore.lua): the Class page shows your class's ---
+saved_class_lore, saved_tier = ns.ClassLore, ns.ZoneLore[-318]
+saved_who = (char["race"], char["class"], char["faction"])
+class_q = next(i for i, q in ns.Quests.items() if q["cl"] and 2 in list(q["cl"].values()) and q["z"] != -318)
+tier_q = next(i for i, q in ns.Quests.items() if q["z"] == -318)
+ns.ClassLore = lua.table_from({2: lua.table_from({
+    "articles": lua.table_from(["Paladin"]), "text": "Paladins wield the Light.",
+    "chapters": lua.table_from([lua.table_from({"after": class_q, "articles": lua.table_from(["Paladin Quest"]),
+                                                "text": "The charger answered."})])})})
+ns.ZoneLore[-318] = lua.table_from({"articles": lua.table_from(["Bodley"]), "text": "Deliana seeks heroes.",
+    "chapters": lua.table_from([lua.table_from({"after": tier_q, "articles": lua.table_from(["Tier Quest"]),
+                                                "text": "The amulet was whole."})])})
+ns.ClearChapterIndex()
+char["race"], char["class"], char["faction"] = 1, 2, "Alliance"
+ns.RefreshPlayer()
+pal = ns.GetZoneLore("class")
+zone_pal = [c["after"] for z in sorted(k for k in ns.ZoneLore.keys() if k > 0)
+            for c in (ns.ZoneLore[z]["chapters"] or lua.table()).values()
+            if ns.Quests[c["after"]] and ns.Quests[c["after"]]["cl"]
+            and 2 in list(ns.Quests[c["after"]]["cl"].values()) and c["after"] != class_q]
+check(pal is not None and pal["text"] == "Paladins wield the Light."
+      and [c["after"] for c in pal["chapters"].values()] == [class_q] + zone_pal + [tier_q],
+      "the Class page's lore is your class's, then its zone chapters, then the Tier 0.5 chapters")
+check(91317 in zone_pal and 95140 in zone_pal and 1806 not in zone_pal,
+      "the zone chapters are the ones after paladin quests: Bandarion Keep's and Old Fire-Eye's")
+check(ns.LoreName("class") == "the Paladins" and ns.StoryLabel("class") == "Class story"
+      and ns.StoryLabel(1429) == "Zone story" and ns.LoreName(1429) == ns.GetMapName(1429),
+      "it's about the Paladins, read in a Class story")
+check(ns.GetChapter(class_q)["zone"] == "class" and ns.GetChapter(tier_q)["zone"] == "class",
+      "a class chapter and a Tier 0.5 chapter are both read on the Class page")
+char["class"] = 1
+ns.RefreshPlayer()
+war = ns.GetZoneLore("class")
+check(war is not None and war["text"] == "Deliana seeks heroes.",
+      "a class with no lore of its own still gets the Tier 0.5 lore")
+char["class"] = 2
+ns.RefreshPlayer()
+g.LorePathDB["collapsed"] = lua.table()
+ns.HideDetail()
+ns.OpenZone("class")
+class_sec = section("lore:class")
+check(class_sec is not None and class_sec["title"]["__text"] == "About the Paladins",
+      "the Class page starts with About the Paladins")
+check("Paladins wield the Light." in canvas_texts() and "More of the Paladins' story to uncover" in canvas_texts(),
+      "with the class's summary, and more of its story to uncover")
+check(not zone_story_button().IsShown(zone_story_button()), "and no story button before a chapter is unlocked")
+char["completed"][class_q] = True
+ns.RefreshCompleted()
+ns.Refresh()
+zb = zone_story_button()
+check(zb.IsShown(zb) and zb["__text"] == "Class story" and tooltip_of(zb)[0] == "Class story",
+      "finishing the class quest gives it a Class story button")
+zb["__scripts"]["OnClick"](zb)
+check(panel_has("The Paladins") and panel_has("Paladins wield the Light.") and panel_has("The charger answered.")
+      and not panel_has("The amulet was whole.") and panel_has("More of the Paladins' story to uncover."),
+      "which opens the class's story with the unlocked chapter, and not the locked Tier 0.5 one")
+check(g.LorePathDetailFrame["titleText"]["__text"] == "Class story", "titled Class story")
+ns.HideDetail()
+char["completed"][class_q] = None
+ns.RefreshCompleted()
+ns.ClassLore, ns.ZoneLore[-318] = saved_class_lore, saved_tier
+char["race"], char["class"], char["faction"] = saved_who
+ns.RefreshPlayer()
+ns.ClearChapterIndex()
+
+# The real class lore: every class has a summary the size of a zone's, and each
+# chapter follows a quest of that class.
+CLASSES = {1: "Warrior", 2: "Paladin", 3: "Hunter", 4: "Rogue", 5: "Priest", 7: "Shaman", 8: "Mage",
+           9: "Warlock", 11: "Druid"}
+check(sorted(ns.ClassLore.keys()) == sorted(CLASSES), "every class has lore")
+long_class = [CLASSES[c] for c, lore in ns.ClassLore.items() if len(str(lore["text"]).split()) > 160]
+check(not long_class, f"each class summary is short enough for the About section: {long_class}")
+off_class = [(c, ch["after"]) for c, lore in ns.ClassLore.items() for ch in (lore["chapters"] or lua.table()).values()
+             if not (ns.Quests[ch["after"]] and ns.Quests[ch["after"]]["cl"]
+                     and c in list(ns.Quests[ch["after"]]["cl"].values()))]
+check(not off_class, f"each class chapter follows a quest for that class: {off_class}")
 back_row = [r for r in zone_rows() if r["zoneID"] is not None and ns.GetMapName(r["zoneID"]) == zone_before_lore][0]
 back_row["__scripts"]["OnClick"](back_row)
 
@@ -858,7 +937,8 @@ check(linked.count("|Hlorepath:npc:197|h") == 1 and linked.startswith("|cff8cc4f
       "only the first mention of a person is a link")
 check(ns.LinkPeople("Marshal McBride sent word.", people, False) == "Marshal McBride sent word.",
       "where the client can't show links, the text is plain")
-check(ns.LinkedNPC("lorepath:npc:197") == 197 and ns.LinkedNPC("item:5") is None, "a link names its NPC")
+check(ns.LinkedNPC("lorepath:npc:197") == 197 and ns.LinkedNPC("lorepath:npc:-3") == -3 and ns.LinkedNPC("item:5") is None,
+      "a link names its NPC, a figure's negative ID too")
 nested = ns.LinkPeople("Warchief Thrall and Thrall.", lua.table_from([lua.table_from([MCBRIDE, "Warchief Thrall"]), lua.table_from([MCBRIDE, "Thrall"])]), True)
 check("|hWarchief Thrall|h|r" in nested and nested.count("|H") == 2,
       "a name inside a link already made isn't linked again")
@@ -876,12 +956,69 @@ check(lore_zone in list(ns.NPCAppearsIn(MCBRIDE).values()) and panel_has("In the
       "their page lists the pages whose lore names them")
 zone_link = [f for f in harness["all"].values() if f["zone"] == lore_zone and f.IsShown(f) and in_detail(f)]
 check(len(zone_link) == 1, "with a link to each")
+# Connections: who their lore names, and whose lore names them, both ways; a
+# figure never met in game (a negative ID) has a page too.
+FIGURE = -1
+ns.NPCLore = lua.table_from({
+    MCBRIDE: lua.table_from({"name": "Marshal McBride", "articles": lua.table_from(["Marshal McBride"]),
+                             "text": "He served under Anduin Lothar.",
+                             "people": lua.table_from([lua.table_from([FIGURE, "Anduin Lothar"])]),
+                             "chapters": lua.table_from([lua.table_from({
+                                 "after": 15, "articles": lua.table_from(["Investigate Echo Ridge"]),
+                                 "text": "Brother Paxton was proud.", "people": lua.table_from([lua.table_from([925, "Brother Paxton"])])})])}),
+    FIGURE: lua.table_from({"name": "Anduin Lothar", "title": "Regent Lord of Stormwind", "articles": lua.table_from(["Anduin Lothar"]),
+                            "text": "The Lion of Azeroth."}),
+    925: lua.table_from({"name": "Brother Paxton", "articles": lua.table_from(["Brother Paxton"]), "text": "A priest."}),
+    823: lua.table_from({"name": "Deputy Willem", "articles": lua.table_from(["Deputy Willem"]),
+                         "text": "Marshal McBride's deputy.", "people": lua.table_from([lua.table_from([MCBRIDE, "Marshal McBride"])])}),
+})
+ns.ClearNPCIndex()
+check(list(ns.NPCConnections(MCBRIDE).values()) == [FIGURE, 823],
+      "an NPC is connected to the people their lore names and those whose lore names them, by name, not a locked chapter's")
+check(list(ns.NPCConnections(FIGURE).values()) == [MCBRIDE] and not list(ns.NPCConnections(925).values()),
+      "and it works both ways, but a locked chapter's mention doesn't count")
+ns.SetSetting("showSpoilers", True)
+check(925 in list(ns.NPCConnections(MCBRIDE).values()), "a chapter shown counts")
+ns.SetSetting("showSpoilers", False)
+ns.ShowNPC(MCBRIDE)
+connected = [b for b in npc_links() if b["npcID"] in (FIGURE, 823)]
+check(panel_has("Connected to") and len(connected) == 2, "their page links to each person connected to them")
+connected[0]["__scripts"]["OnClick"](connected[0])
+check(ns.detailNPC == FIGURE and panel_has("Anduin Lothar") and panel_has("The Lion of Azeroth.")
+      and not panel_has("LorePath has no lore") and ns.NPCName(FIGURE) == "Anduin Lothar",
+      "a figure with no NPC in game has a page, named from their lore")
 ns.HideDetail()
 ns.NPCLore, ns.ZoneLore[lore_zone] = saved_npc_lore, saved_zone_lore
 char["race"], char["class"], char["faction"], char["level"] = saved_char
 ns.RefreshPlayer()
 ns.ClearNPCIndex()
 ns.ClearChapterIndex()
+
+# The shipped NPC lore: figures of history have pages, links reach them both
+# ways, and every person a text names has a page to open.
+check(ns.GetNPCLore(-3) and ns.NPCName(-3) == "Gul'dan" and ns.GetNPCLore(-3)["title"],
+      "a figure of history (Gul'dan, -3) has lore, a name and a title")
+check(-4 in list(ns.NPCConnections(4949).values()) and 4949 in list(ns.NPCConnections(-4).values()),
+      "Thrall and his father Durotan are connected both ways")
+thrall_text = ns.LinkPeople(ns.GetNPCLore(4949)["text"], ns.GetNPCLore(4949)["people"], True)
+check("|Hlorepath:npc:-4|hDurotan|h" in thrall_text, "Thrall's lore links to Durotan's page")
+unlinked = []
+for npc_id, lore in ns.NPCLore.items():
+    for part in [lore] + list((lore["chapters"] or lua.table()).values()):
+        for person in (part["people"] or lua.table()).values():
+            if not ns.GetNPCLore(person[1]):
+                unlinked.append((npc_id, person[1]))
+check(not unlinked, f"every person named in NPC lore has a page ({unlinked[:5]})")
+ns.HideDetail()
+ns.Toggle(True)
+ns.ShowNPC(-3)
+check(ns.detailNPC == -3 and panel_has("Gul'dan") and not panel_has("LorePath has no lore") and panel_has("Connected to"),
+      "a figure's page shows their lore and who they're connected to")
+figure_links = [b for b in npc_links() if b["npcID"] == -8]
+check(figure_links, "including Ner'zhul, his old master")
+figure_links[0]["__scripts"]["OnClick"](figure_links[0])
+check(ns.detailNPC == -8 and panel_has("Ner'zhul"), "clicking a connection opens their page")
+ns.HideDetail()
 
 # Bosses (from ATT's encounters, in its order): listed under an instance's lore, each a link to their page.
 deadmines = ns.InstanceBosses(291)
@@ -1060,8 +1197,10 @@ check(all(rev for e in npc_entries if e["text"] for _, rev in e["sources"])
       and all(wiki_lore.read_snapshot(t) for e in npc_entries for t, _ in e["sources"]),
       "every NPC summary names its articles' revisions, and each has a snapshot")
 givers = {int(g) for g in re.findall(r"qg=(\d+)", open(os.path.join(ROOT, "Data", "Quests.lua")).read())}
-check(all(ns.NPCNames[i] == e["name"] for e in npc_entries for i in e["ids"] if i < 200000),
+check(all(ns.NPCNames[i] == e["name"] for e in npc_entries for i in e["ids"] if 0 < i < 200000),
       "every vanilla NPC with lore has the name pfQuest gives that ID (so the ID is right); WoW Forever's own aren't in pfQuest")
+check(all(len(e["ids"]) == 1 for e in npc_entries if e["id"] < 0),
+      "a figure never met in game (a negative ID) has just that ID")
 check(not wiki_lore.unknown_chapters(npc_entries, known_quests) and not wiki_lore.chapter_problems(npc_entries, known_quests),
       "every NPC chapter's quest is in Data/Quests.lua, and its quest article is its own")
 check(not wiki_lore.npc_problems(npc_entries), "every NPC entry's article is about them")
@@ -1082,7 +1221,8 @@ for bad, why in [("== 1 A\nsource: X @ 1\n\nT.\n== 1 B\nsource: Y @ 1\n\nT.\n", 
         refused = True
     check(refused, "npcs.txt refuses " + why)
 check(wiki_lore.find_people("Warchief Thrall met Bolvar. Thrall again; Thralls aren't him, nor Bolvarr.", npc_parsed)
-      == [(4949, "Warchief Thrall"), (1748, "Bolvar")],
+      == [(4949, "Warchief Thrall"), (1748, "Bolvar")]
+      and wiki_lore.find_people("Bolvar's word, not Thrall'd.", npc_parsed) == [(1748, "Bolvar")],
       "people in lore text: whole words, a longer name over a shorter one, each once, in order of first mention")
 npc_lua = wiki_lore.render_npc_lua(npc_parsed)
 check('[4949]={name="Thrall",title="Warchief of the Horde",ids={4949,99001},articles={"Thrall"},text="The warchief."' in npc_lua
@@ -1090,6 +1230,14 @@ check('[4949]={name="Thrall",title="Warchief of the Horde",ids={4949,99001},arti
       "Data/NPCLore.lua keeps each NPC's name, title, IDs, articles and the people their text mentions")
 check(',people={{4949,"Warchief Thrall"}}' in wiki_lore.render_lua(wiki_lore.parse_zones("== 7 Somewhere\nsource: Z @ 1\n\nWarchief Thrall came.\n"), npc_parsed),
       "Data/Lore.lua records the NPCs a zone's text mentions, for links in game")
+story = wiki_lore.story_part("Intro.\n\n== Biography ==\n\n=== Early ===\nYoung.\n\n=== World of Warcraft ===\nNow.\n\n"
+                             "=== The Burning Crusade ===\nLater.\n\n=== Afterwards ===\nEven later.\n\n== Gallery ==\nPictures.\n\n"
+                             "== Personality ==\nKind.\n\n== Quotes ==\n\n== Background ==\n=== Wrath of the Lich King ===\nNo.")
+check(story.startswith("Intro.") and "Young." in story and "Now." in story and "Kind." in story
+      and not any(t in story for t in ("Later.", "Even later.", "Pictures.", "No.", "Quotes", "== Background")),
+      "an NPC snapshot keeps the opening and the story sections up to the first later expansion, without empty headings")
+check(wiki_lore.parse_npcs("== -3 Anduin Lothar\nsource: Anduin Lothar @ 1\n\nThe Lion.\n")[0]["ids"] == [-3],
+      "npcs.txt takes a negative ID for a figure never met in game")
 check(wiki_lore.npcbox_id("{{Npcbox\n| name = X\n| id = 4949\n| image = {{a| id = 5}}\n}}") == 4949
       and wiki_lore.npcbox_id("{{Npcbox\n| name = Thrall\n}}") is None and wiki_lore.npcbox_id("{{Questbox| id = 7}}") is None,
       "an NPC article's ID is read from its own Npcbox field (a major figure's box has none)")

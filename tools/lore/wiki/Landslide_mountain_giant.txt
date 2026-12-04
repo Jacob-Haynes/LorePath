@@ -1,0 +1,9 @@
+title: Landslide (mountain giant)
+revision: 6369590
+part: story
+url: https://warcraft.wiki.gg/wiki/Landslide_%28mountain_giant%29
+
+Landslide is an elite mountain giant boss found in Maraudon.
+
+== Adventure Guide ==
+For years, the ancient mountain giant known as Landslide cultivated brilliant crystal gardens in Maraudon, but Theradras enthralled the behemoth when she took up residence there. This once-stoic giant now lives only to serve his tyrannical new master.

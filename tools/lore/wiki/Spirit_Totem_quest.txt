@@ -1,0 +1,60 @@
+title: Spirit Totem (quest)
+revision: 6720104
+part: whole
+quest: 8412
+url: https://warcraft.wiki.gg/wiki/Spirit_Totem_%28quest%29
+
+== Objectives ==
+Bring the pieces for the spirit totem to Bath'rah the Windwatcher.
+
+ [Bloodshot Spider Eye] (8)
+ [Thick Black Claw] (8)
+
+
+== Description ==
+The elemental spirits of this place don't be likin' me any more.
+You know about the totems more than any, and I be needin' a spirit totem to protect me. We already got the elements, now we need somethin' more with more nature. More primal.
+In the Western Plaguelands you can kill bears for claws and spiders for their eyes. The carrion birds eat everything, so they might have either one. 
+
+
+== Rewards ==
+You will receive:
+
+7,350 XP
+
+
+== Progress ==
+The spirits know what we're up to, and they been tryin' to kill me!  I hope you got the parts. 
+
+
+== Completion ==
+Great, mon!  Let's try it out.... 
+
+
+== Notes ==
+Bloodshot Spider Eyes come from: Plague Lurkers, Carrion Lurkers, Venom Mist Lurker, and Carrion Vultures.
+Thick Black Claws come from: Diseased Black Bears, Diseased Grizzlies, and Carrion Vultures.
+On completion
+Bath'rah the Windwatcher surveys the ground and nods approvingly.
+Bath'rah the Windwatcher says: I don't think it's strong enough.
+
+
+== Progression ==
+  [52] Elemental Mastery
+  [52] Spirit Totem
+  [52D] Da Voodoo
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== See also ==
+Spirit Totem, TCG card
+
+
+== External links ==
+
+Wowhead
+WoWDB

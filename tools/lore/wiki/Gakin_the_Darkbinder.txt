@@ -1,0 +1,7 @@
+title: Gakin the Darkbinder
+revision: 6899152
+part: story
+url: https://warcraft.wiki.gg/wiki/Gakin_the_Darkbinder
+
+Gakin the Darkbinder is a human warlock located in the Slaughtered Lamb in the Mage Quarter of Stormwind City. His student Surena Caledon stole a  [Bloodstone Choker] from him.
+During the Burning Legion's third invasion, Gakin traveled to the Dreadscar Rift to join the Black Harvest. He coordinates various warlock missions.

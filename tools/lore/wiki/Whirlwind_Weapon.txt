@@ -1,0 +1,44 @@
+title: Whirlwind Weapon
+revision: 6930908
+part: whole
+quest: 1792
+url: https://warcraft.wiki.gg/wiki/Whirlwind_Weapon
+
+== Rewards ==
+You will be able to choose one of these rewards:
+
+ [Whirlwind Axe]
+ [Whirlwind Warhammer]
+ [Whirlwind Sword]
+You will receive:
+
+3900 XP (or 23 40 at max level)
+
+
+== Completion ==
+I have the whirlwind heart, and am ready to place it within your vessel of choice.
+Choose your weapon, <name>, and know that its power is the power of Cyclonian.
+
+
+== Progression ==
+  [30] The Islander
+  [30] The Affray
+  [30] The Windwatcher
+  [40] Cyclonian
+  [37] Essence of the Exile
+  [40G] The Summoning
+  [40] Whirlwind Weapon
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+
+
+== See also ==
+Whirlwind Weapon, TCG card
+
+
+== External links ==
+
+Wowhead
+WoWDB

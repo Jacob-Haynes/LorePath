@@ -1,0 +1,6 @@
+title: Bruegal Ironknuckle
+revision: 6965948
+part: story
+url: https://warcraft.wiki.gg/wiki/Bruegal_Ironknuckle
+
+Bruegal Ironknuckle was an elite rare mob dwarf in the Stormwind Stockade prior to the Cataclysm. He was the only mob inside with significant loot.

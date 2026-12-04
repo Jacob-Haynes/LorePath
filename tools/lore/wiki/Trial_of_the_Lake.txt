@@ -1,0 +1,58 @@
+title: Trial of the Lake
+revision: 6230318
+part: whole
+quest: 29
+url: https://warcraft.wiki.gg/wiki/Trial_of_the_Lake
+
+The second of the series that leads a druid to gaining  [Aquatic Form].
+
+
+== Objectives ==
+Find a Shrine Bauble in Lake Elune'ara, and take it to the Shrine of Remulos in northwestern Moonglade. Once there, use the Shrine Bauble.
+You must speak with Tajarri at the shrine afterwards in order to complete the trial.
+
+ [Shrine Bauble]
+Complete the Trial of the Lake.
+
+
+== Description ==
+For your first trial, search the depths of Lake Elune'ara to locate a Shrine Bauble. It decays rapidly, so proceed with it to the Shrine of Remulos post haste. Use the bauble at the shrine, and then speak with Tajarri there; she is one of Moonglade's most trusted wardens.
+You only have a set amount of time to complete the task, and you may be competing against other druids searching for baubles themselves. Mental and physical dexterity will be critical to your success.
+Good luck, <name>.
+
+
+== Rewards ==
+You will receive:
+
+880 XP
++75 or +150 reputation with Cenarion Circle
+
+
+== Progress ==
+To complete the Trial of the Lake, you must use the Shrine Bauble within the boundaries of this shrine.  Until you do so, your trial remains unfinished and it is at risk of failure.
+
+
+== Completion ==
+Well now, it looks like yet another druid has successfully completed the Trial of the Lake! Well done, my young friend - well done.
+As I've said, my name is Tajarri. It is my duty and my privilege to serve as a warden for Moonglade, and specifically this shrine. Keeper Remulos guides the Cenarion Circle in preservation of nature and balance, and his shrine serves as a lasting tribute to such. By using the bauble here, it serves as a nod to the importance of this place within the Circle.
+
+
+== Notes ==
+The quest has a timer of 30 minutes.
+The Shrine bauble appears as a small urn at the bottom of the lake. Its location is random, so some searching is necessary.
+At the bottom of the lake, you will also discover bubbling fissures. While you are in the immediate area of such a fissure, you can regain your breath. It is useful, therefore, to swim down to one of these, get a full breath, then go off searching.
+The Shrine of Remulos is to the west of the lake. You should have no problems finding it before time runs out. Tajarri is just north of the shrine.
+
+
+== Progression ==
+  [16] A Lesson to Learn
+  [16] Trial of the Lake
+  [16] Trial of the Sea Lion
+  [16] Aquatic Form
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed   
+
+
+== External links ==

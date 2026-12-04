@@ -1,0 +1,9 @@
+title: Oggleflint
+revision: 6959829
+part: story
+url: https://warcraft.wiki.gg/wiki/Oggleflint
+
+Oggleflint is an elite trogg once found in Ragefire Chasm. His corpse can still be found in the cave but is now food for Adarogg.
+
+== Adventure Guide ==
+Oggleflint and the troggs once ruled unchallenged in the depths of Ragefire Chasm until the Searing Blade cultists moved in. Too weak to drive away the Searing Blade, Oggleflint and the troggs retreated near the entrance of Ragefire Chasm where they now wait patiently for their unwelcome guests to depart.

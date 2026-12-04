@@ -1,0 +1,11 @@
+title: Guard Slip'kik
+revision: 6580089
+part: story
+url: https://warcraft.wiki.gg/wiki/Guard_Slip%27kik
+
+Guard Slip'kik is an ogre mini-boss found in the Gordok Commons of Dire Maul.
+When you fix the frost trap near his patrol route, he'll get frozen. If you gain the  [King of the Gordok] buff from completing the Tribute Run, he will become friendly and offer the buff  [Slip'kik's Savvy]: "Chance for a critical hit with a spell increased by 3%." for 2 hours. This buff does not function above level 30.
+Slip'kik is still inside the ice block after you become King — amusingly, this does not prevent him from talking to you or buffing you.
+
+== Adventure Guide ==
+Some might think Slip'kik is merely cautious, but he's also lazy. Rather than challenge King Gordok directly, Slip'kik tinkers with traps and old, broken magical devices, hoping to eventually deliver a coup de grace without an ounce of risk or a drop of sweat.

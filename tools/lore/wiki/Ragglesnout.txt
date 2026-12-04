@@ -1,0 +1,6 @@
+title: Ragglesnout
+revision: 6374222
+part: story
+url: https://warcraft.wiki.gg/wiki/Ragglesnout
+
+Ragglesnout is a rare elite quilboar found in the Razorfen Downs instance. If he appears, he can be found in the Spiral of Thorns just after Glutton.

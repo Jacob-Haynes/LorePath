@@ -1,5 +1,57 @@
 # Changelog
 
+## Unreleased
+
+## 1.6.0
+
+Everything from the 1.6.0 betas (details below): who's who, lore for every boss, and lore for your class. The highlights:
+
+- **Who's who:** quest givers, bosses and the figures of history they talk about have their own pages in the side panel: who they are, their story as you uncover it, their quests, and the people connected to them. Their names are links wherever the lore mentions them, and a quest's giver shows their first line under "Quest giver".
+- **Every boss:** each dungeon and raid's About section lists its bosses in order, each with their lore, WoW Forever's own dungeons' bosses among them.
+- **Class lore:** the Class page has an About section for your class: who they are in Azeroth, every one of WoW Forever's race and class pairings, and a **Class story** whose chapters unlock as you finish your class's quest chains, the Tier 0.5 chains among them.
+- **Every place has its lore:** every zone, dungeon and raid page now has a summary, Mount Hyjal and Blackmaw Hold among them, with more chapters for Shen'dralas, Alterac Valley, the Riverglades, Zephras Isle and more.
+- **WoW Forever's own history:** lore written from Classic now follows WoW Forever where it differs, from Dalaran's lowered dome to the Windshapers joining the Horde.
+
+## 1.6.0-beta5
+
+The lore follows WoW Forever rather than Classic: every new race and class pairing, and Forever's own history where it differs.
+
+- **Dwarf shaman:** the Shaman lore now says that dwarves can be shaman in WoW Forever, with chapters for their fire and water trials under Bruegs Kindleborn and Norric Lochthane.
+- **WoW Forever's class pairings:** the class lore now covers all of them: the Forsaken paladins of Bandarion Keep, gnome priests, human hunters, orc mages, troll warlocks, and the Skyborne's rogues and Nightclaw Druids.
+- **WoW Forever's own history:** lore written from Classic now follows WoW Forever where it differs: Dalaran has lowered its dome (Mage, Archmage Ansirem Runeweaver), the Shal'nan's rebellion in Eldre'Thalas (Dire Maul, Prince Tortheldrin), Leonid Barthalomew's friendship with Danitha Morr, and the Earthen Ring bringing the Windshapers into the Horde.
+- **Class story:** the chapters about your class's quests that sit in a zone's story (the Forsaken paladins' in Tirisfal Glades and Silverpine Forest) are in your Class story too.
+
+## 1.6.0-beta4
+
+Class lore: who your class are in Azeroth, on the Class page, with chapters that unlock as you finish your class's quest chains.
+
+- **Class lore:** the Class page has an About section for your class: who they are in Azeroth, WoW Forever's new race and class pairings among them, with chapters that unlock as you finish your class's quest chains (**Class story**).
+- **The Tier 0.5 chains' lore now shows:** its chapters were written but never shown, since those quests are on the Class page. They're in Class story now.
+
+## 1.6.0-beta3
+
+The people who give you quests: pages for 96 quest givers, and 43 more chapters, the first for Mount Hyjal, Shen'dralas and Alterac Valley among them.
+
+- **The people who give you quests:** 96 more quest givers have a page, among them Baine Bloodhoof, Mankrik, Gazlowe, Hemet Nesingwary, Bodley and Marin Noggenfogger. Their first line shows under "Quest giver" in each quest they give.
+- **More chapters:** 43 more chapters, including the first for Mount Hyjal, Shen'dralas and Alterac Valley, and more for the Barrens, Stormwind, Alcaz Prison, the Riverglades and Zephras Isle.
+
+## 1.6.0-beta2
+
+Every boss and every place has its lore: the rest of the dungeon and raid bosses, Mount Hyjal, and more of WoW Forever's own stories.
+
+- **Every boss in the Bosses lists:** 99 more bosses have lore, among them Jandice and Alexei Barov, Commander Springvale, Mutanus the Devourer and Mother Smolderweb. So do the bosses of WoW Forever's own dungeons, which until now were left out of their Bosses line because LorePath didn't know their names.
+- **The Riverglades and Zephras Isle:** their summaries now tell the Siege of Farholde and the fall of Windstead, and name Zephras Isle's villages.
+- **Mount Hyjal:** WoW Forever's new zone now has its own lore: the sacred mountain, the second Well of Eternity and Nordrassil, and the battle against Archimonde. Every zone, dungeon and raid page now has a summary.
+- **More names are links:** a name followed by "'s" (Thrall's, Queen Azshara's) is now a link in the lore too.
+
+## 1.6.0-beta1
+
+Who's who grows up: fuller stories for every character and boss, the figures of history they talk about, and who's connected to whom.
+
+- **More to who's who:** every character and boss has a fuller story, from more of their Warcraft Wiki article: their past, who they serve or fight, and what they're doing now, with more chapters to unlock.
+- **Figures of history:** people you never meet but hear about all the time, such as Arthas, Gul'dan and Anduin Lothar, now have pages too, so the lore that names them links to them.
+- **Connected to:** each character's page lists the people connected to them: those their story names, and those whose stories name them. A locked chapter doesn't give its people away.
+
 ## 1.6.0-alpha1
 
 An early look at who's who: lore for the people and bosses of WoW Forever. Not yet checked in game, so links in the lore may show as plain text.

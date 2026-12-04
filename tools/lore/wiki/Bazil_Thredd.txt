@@ -1,6 +1,6 @@
 title: Bazil Thredd
 revision: 6992273
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Bazil_Thredd
 
 Bazil Thredd is an elite human, final boss of the Stormwind Stockade prior to the Cataclysm. As the lieutenant and most trusted assistant of Edwin VanCleef, he was caught during the Stonemasons riot leading to the death of Queen Tiffin and imprisoned, later taking lead over the bandits of the Defias Brotherhood in the Stockade. Warden Thelwater wanted his head.

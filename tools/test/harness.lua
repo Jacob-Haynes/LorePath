@@ -111,7 +111,12 @@ geterrorhandler = function() return function(err) table.insert(harness.errors, t
 -- The test character
 harness.char = { race = 1, class = 1, faction = "Alliance", level = 10, completed = {}, log = {}, map = 1429 }
 UnitRace = function() return "Human", "Human", harness.char.race end
-UnitClass = function() return "Warrior", "WARRIOR", harness.char.class end
+local CLASS_NAMES = { [1] = "Warrior", [2] = "Paladin", [3] = "Hunter", [4] = "Rogue", [5] = "Priest",
+                      [7] = "Shaman", [8] = "Mage", [9] = "Warlock", [11] = "Druid" }
+UnitClass = function()
+    local name = CLASS_NAMES[harness.char.class] or "Warrior"
+    return name, string.upper(name), harness.char.class
+end
 UnitFactionGroup = function() return harness.char.faction end
 UnitLevel = function() return harness.char.level end
 GetProfessions = function() return nil end

@@ -1,0 +1,50 @@
+title: Fragments of the Pylons
+revision: 6989806
+part: whole
+quest: 96010
+url: https://warcraft.wiki.gg/wiki/Fragments_of_the_Pylons
+
+== Objectives ==
+Recover shards and fragments of the pylons, found guarded at the Magram and Gelkis villages. Return them to Mordent Evenshade.
+
+Pylon Fragment (Desolace) 
+Pylon Shard 
+
+
+== Description ==
+Although I am sure we can attribute the damage to both pylons to the reckless centaur stomping about, I suspect the timing of their rampage resulted in the shards being separated. I know little about their quarrels, but I do know there are at least two main factions that have trespassed into Shen'dralas: the ferocious Magram and the cunning Gelkis.
+Keeping these treasures in the midst of a battlefield would be unwise. By now, I am assuming they have taken their trophies back to their own villages.
+
+
+== Rewards ==
+You will receive:
+
+2,450 XP
+
+
+== Progress ==
+I would rather not further draw the centaur's attention toward me or my fallen kin, else I would seek out the crystals myself.
+
+
+== Completion ==
+The crystals are in a few more pieces than I was expecting, but this looks to be all of it. I will hold onto these for the moment. Thank you, <name>.
+Your next step will be to gather mana that is malleable enough to serve as both an adhesive for the broken pieces, and a conduit for the leylines to surge through thereafter.
+It is quite a remarkable process, but gathering the mana may prove to be an inconvenience.
+
+
+== Progression ==
+ [43] Strange Pylons
+ [41] Fragments of the Pylons
+ [43] Powering the Pylons
+ [43] A Brief History Lesson
+ [43] Meeting the Magister
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

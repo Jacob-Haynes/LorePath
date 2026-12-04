@@ -1,6 +1,6 @@
 title: Isalien
 revision: 6696214
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Isalien
 
 Isalien is a priest spirit summoned in the Warpwood Quarter of Dire Maul as part of the Dungeon 2 quest line after killing Alzzin the Wildshaper. Of the four random summonable bosses for the Dungeon 2 upgrade questline, she is arguably the easiest to take down.

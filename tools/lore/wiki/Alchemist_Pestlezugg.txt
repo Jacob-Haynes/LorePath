@@ -1,6 +1,6 @@
 title: Alchemist Pestlezugg
 revision: 6988237
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Alchemist_Pestlezugg
 
 Alchemist Pestlezugg is a goblin alchemy vendor located at Gadgetzan in Tanaris. He and Senior Surveyor Fizzledowser have known each other for years.

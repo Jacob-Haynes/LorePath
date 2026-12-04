@@ -1,0 +1,39 @@
+title: The Forging of Quel'Serrar
+revision: 5638973
+part: whole
+quest: 7508
+url: https://warcraft.wiki.gg/wiki/The_Forging_of_Quel%27Serrar
+
+== Objectives ==
+Give the Dull and Flat Elven Blade to Lorekeeper Lydros. 
+
+ [A Dull and Flat Elven Blade] (Provided)
+
+
+== Description ==
+If you wish to take on this task, present Lydros with the dull blade. 
+
+
+== Progress ==
+Excellent, let us begin... 
+
+
+== Completion ==
+If you manage to enter the lair of the dragon, heat the blade under her fiery breath, and ultimately temper it in her blood, I shall bind the blade for your use.
+
+
+== Progression ==
+ [60D] Nostro's Compendium
+ [60D] The Forging of Quel'Serrar
+ [60R] The Forging of Quel'Serrar
+
+
+== Patch changes ==
+ Patch 3.2.2 (2009-09-22): Removed.   
+ Patch 1.3.0 (2005-03-07): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

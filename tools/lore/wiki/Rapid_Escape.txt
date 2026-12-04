@@ -1,0 +1,49 @@
+title: Rapid Escape
+revision: 6983261
+part: whole
+quest: 8152
+url: https://warcraft.wiki.gg/wiki/Rapid_Escape
+
+== Objectives ==
+Travel to Light's Hope Chapel and ask somebody about the waterlogged clues you found.
+
+Mudsoaked Scrap (Provided)
+
+
+== Description ==
+The volume of water flowing across the rocks below the falls makes it easy to lose your footing. Its source must be the violently coursing rapids pouring into the Plaguelands.
+Distinctly elvish regalia and equipment seem to be scattered amidst the watery death.
+You take the silver-trimmed scrap of dark cloth and the broken elven weapon hilt in your pack. Somebody at Light's Hope Chapel might know more about elf activity in these lands.
+
+
+== Rewards ==
+You will receive:
+
+3,000 XP
+
+
+== Progress ==
+What do ya need? A tourniquet?
+
+
+== Completion ==
+These are dark tidings, indeed.
+Not a pretty sight for you to see, I'm sure of it. Good of you to seek the proper identification for the soul's end.
+
+
+== Progression ==
+ [57] River Ends
+ [57] Rapid Escape
+ [57] Argent Arbiter
+ [57] Bleeding Edge
+ [57] Stormwind's High Order or  [57] Orgrimmar's Windshapers
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

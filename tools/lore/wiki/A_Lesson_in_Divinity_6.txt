@@ -1,0 +1,57 @@
+title: A Lesson in Divinity (6)
+revision: 6970946
+part: whole
+quest: 94440
+url: https://warcraft.wiki.gg/wiki/A_Lesson_in_Divinity_%286%29
+
+== Objectives ==
+Retrieve the Scarlet Crusade Attack Plans from the Scarlet Crusaders at Venomweb Vale, and return to Deathguard Billmuth at Bandarion Keep.
+
+Scarlet Crusade Attack Plans
+
+
+== Description ==
+These Scarlet Crusaders often carry satchels with their deployment orders. We know an attack is coming, but if we can recover their orders, we can warn the rest of the Deathguard and prepare an ambush.
+You are clearly an impressive paladin. Kill these scarlet animals and retrieve a copy of their orders and bring them back to Deathguard Billmuth. He'll take it from there.
+
+
+== Rewards ==
+You will receive:
+
+5
+680 XP
+
+
+== Progress ==
+What news of Deathguard Falgan?
+
+
+== Completion ==
+Thank you for saving my friend, <name>. I will take these plans back to my commander and we will give those crusaders a welcoming they won't forget.
+I know that many among our people mistrust you paladins, but it's clear to me that you are Forsaken through and through. I won't forget this, and I'll make sure others know of what you did here today.
+
+
+== Notes and trivia ==
+The attack plans drop from Scarlet Friars and Scarlet Zealots.
+
+In the Forever beta, Bandarion Keep was refered to as "Tyr's Watch", it has since been changed before the release.
+
+
+== Progression ==
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+   [12] A Lesson in Divinity
+
+
+== Patch changes ==
+ Patch 1.60.1 (2026-11-04): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB

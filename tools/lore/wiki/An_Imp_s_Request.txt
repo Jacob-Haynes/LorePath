@@ -1,0 +1,53 @@
+title: An Imp's Request
+revision: 6388607
+part: whole
+quest: 8419
+url: https://warcraft.wiki.gg/wiki/An_Imp%27s_Request
+
+== Objectives ==
+Bring a piece of felcloth to Impsy in Felwood.
+
+ [Felcloth]
+
+
+== Description ==
+<Name>, an imp in Felwood by the name of Impsy has requested your presence. It is somewhat strange, as he has asked that you bring a piece of felcloth as a sign of good faith. Considering the power you already wield as a warlock, I can only assume you know the satyrs of Felwood carry this felcloth.
+You can find Impsy just north of the Bloodvenom Falls, which I've heard is quite lovely this time of year.
+
+
+== Rewards ==
+You will receive:
+
+5,500 XP
+
+
+== Progress ==
+Do you have my felcloth?
+
+
+== Completion ==
+What a splendid warlock you are!
+<Impsy holds the felcloth to his face.>
+Oh how I love the feel of it, the way it burns your skin and weaves evil thoughts through the mind...
+
+
+== Notes ==
+You can farm the felcloth from the satyrs or just buy a piece from the Auction House. The satyrs hang out in the Ruins of Constellas (level 50-51) and Jadefire Run (level 53-54).
+Impsy is at coordinates 41,45.
+
+
+== Progression ==
+  [52] An Imp's Request or   [52] Hot and Itchy
+  [52] The Wrong Stuff
+  [52D] Trolls of a Feather
+
+
+== Patch changes ==
+ Patch 4.0.3a (2010-11-23): Removed.   
+ Patch 1.8.0 (2005-10-10): Added.   
+
+
+== External links ==
+
+Wowhead
+WoWDB
