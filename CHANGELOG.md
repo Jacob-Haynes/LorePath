@@ -2,8 +2,14 @@
 
 ## Unreleased
 
+## 1.7.0-beta2
+
+More quest text from players, and this week's quest data.
+
+- **Quest text from players:** text for 113 more quests, shared with `/lp share`. Shared text now addresses you by your own class, race and gender wherever the quest does, rather than by the sharer's.
+- **Quest data:** updated from AllTheThings. Quests WoW Forever hasn't opened yet are hidden until it does: the Silithus war effort, the Naxxramas-era Eastern Plaguelands quests, the Lok'delar chain and the Thorium Brotherhood's repeatables. Twenty quests are new, seven of them in Shen'dralas.
 - **Blackrock Spire's lore:** the Blackhand's Command chapter is held back until the quest can be done in WoW Forever: the Scarshield Quartermaster, who drops its starting item, won't appear until Blackwing Lair opens.
-- **Field of Honor:** Tanaris lists the PvP Season Journey's weekly Field of Honor quests again, weeks 4 and 5 included, now that AllTheThings files them under PvP.
+- **Field of Honor:** Tanaris lists weeks 4 and 5 of the PvP Season Journey's weekly Field of Honor quests too.
 
 ## 1.7.0-beta1
 
