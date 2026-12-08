@@ -1531,6 +1531,33 @@ function ns.GetAttunementRequirements(page)
     return list
 end
 
+-- An attunement's steps in their order in Data/Attunements.lua, for this
+-- character: { quest = ID } for each of its quests on the page (the other
+-- faction's are left out) and each of GetAttunementRequirements' entries
+-- (with kind and done) where its step is. Used by the pop-out (issue #110).
+function ns.AttunementSteps(page)
+    local att = ns.GetAttunement(page)
+    if not att then
+        return {}
+    end
+    local shown = {}
+    for _, id in ipairs(ns.GetZoneQuests(page)) do
+        shown[id] = true
+    end
+    local reqs, r, list = ns.GetAttunementRequirements(page), 0, {}
+    for _, step in ipairs(att.steps) do
+        if step.quest then
+            if shown[step.quest] then
+                table.insert(list, { quest = step.quest })
+            end
+        elseif step.item or step.level or step.rep then
+            r = r + 1
+            table.insert(list, reqs[r])
+        end
+    end
+    return list
+end
+
 -- The quests on a Class, profession or attunement page. Professions you don't
 -- have are included (as locked quests) only when "Show professions you don't
 -- have" is on.
@@ -1960,8 +1987,11 @@ end
 -- Returns quest IDs, each after every quest before it in the story, and the
 -- page where the story goes on next, when that's a quest you haven't done on
 -- another page (nil otherwise).
+-- With `whole`, quests on other pages are included whether you've done them or
+-- not, so the list is the whole chain (the pop-out, issue #110), and nothing
+-- is left to "go on".
 local MAX_STORY_EXTRA = 60
-function ns.StoryQuests(storyline)
+function ns.StoryQuests(storyline, whole)
     local S = ns.STATUS
     local cache, inStory, list, queue = {}, {}, {}, {}
     local function Before(id)
@@ -1984,7 +2014,7 @@ function ns.StoryQuests(storyline)
     local extra, i = 0, 1
     while i <= #queue and extra < MAX_STORY_EXTRA do
         for _, prev in ipairs(Before(queue[i])) do
-            if not inStory[prev] and extra < MAX_STORY_EXTRA and ns.GetStatus(prev) == S.DONE
+            if not inStory[prev] and extra < MAX_STORY_EXTRA and (whole or ns.GetStatus(prev) == S.DONE)
                 and ShownOnItsPage(prev, cache) then
                 inStory[prev] = true
                 extra = extra + 1
@@ -2014,7 +2044,7 @@ function ns.StoryQuests(storyline)
             local q = ns.Quests[nextID]
             if q and not inStory[nextID] and q.z ~= storyline.zone and extra < MAX_STORY_EXTRA
                 and ShownOnItsPage(nextID, cache) then
-                if ns.GetStatus(nextID) == S.DONE then
+                if whole or ns.GetStatus(nextID) == S.DONE then
                     inStory[nextID] = true
                     extra = extra + 1
                     table.insert(list, nextID)
