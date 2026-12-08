@@ -335,7 +335,7 @@ Shaw had sent five agents to look into strange Forsaken activity in the Eastern 
 == 928 Lord Grayson Shadowbreaker
 title: Lord of the Silver Hand
 alias: Grayson Shadowbreaker
-source: Grayson Shadowbreaker @ 6939629
+source: Grayson Shadowbreaker @ 7002376
 
 Lord Grayson Shadowbreaker is a human, among the foremost paladins of Stormwind and the Alliance: a tall, powerful man who lost his right eye in battle. As one of the lords of the Order of the Silver Hand, he meets promising young paladins at the Cathedral of Light, sends them to Commander Ashlam Valorfist to fight the Scourge in the Western Plaguelands, and guides the more experienced through the trials to win their holy chargers, sending them to Grimand Elmore, who made the barding for his own.
 
@@ -532,7 +532,7 @@ Pestlezugg's study of insect parts from the silithid of the Noxious Lair convinc
 == 251968 Ayessa Dawnsinger
 title: Grand Skyseer of the Windshapers
 alias: Ayessa
-source: Ayessa Dawnsinger @ 6985804
+source: Ayessa Dawnsinger @ 7001379
 source: Skyborne @ 6986649
 
 Ayessa Dawnsinger is a Skyborne of Valanaar on Zephras Isle and the leader of the Windshapers, the shaman who honour the elements, descended from the night elf commoners among the exiles who came to Skywall, who kept close to their ancestors' elemental ways. She was the apprentice of Elder Illaya Amberwind, who sees in her a hope for their people: as skysight fades among the shen'dorei, Ayessa can still faintly hear the song of the vanished wind spirits.
@@ -691,7 +691,7 @@ source: Ancient Equine Spirit @ 6580093
 Tendris Warpwood is a corrupted ancient in the Capital Gardens of Dire Maul. He was once a steadfast defender of Eldre'Thalas, his heart bound up with the city's fate, and his resolve held even through the Sundering; but over ten thousand years the corruption seeping into the ruins found its way into his spirit too. He holds an Ancient Equine Spirit prisoner, and only his death can set it free.
 
 after 7643 Ancient Equine Spirit
-source: Ancient Equine Spirit (quest) @ 6831757
+source: Ancient Equine Spirit (quest) @ 7002296
 source: Ancient Equine Spirit @ 6580093
 
 Tendris has been cut down, and the ghostly horse he held captive was freed. Calmed with specially enriched horse feed, the spirit gave its blessing to the barding of a paladin set on summoning a charger of their own.
@@ -759,7 +759,7 @@ Mordresh Fire Eye is a skeleton who walks Razorfen Downs; in life he was an orc 
 
 == 8567 Glutton
 source: Glutton @ 6992369
-source: Tartek the Enraged @ 3400771
+source: Tartek the Enraged @ 6999406
 
 Glutton is an abomination who patrols the lower tier of the Spiral of Thorns in Razorfen Downs. Amnennar the Coldbringer stitched him together from the remains of Tartek the Enraged, a champion of the Scourge who slew more than a thousand quilboar before he was destroyed; unable to restore Tartek to his full strength, the lich made this lesser copy instead. Glutton gorges on the spoiled corpses of boars and their quilboar masters, and the rotting meat in his gut gives off a cloud of noxious, disease-laden fumes. The hungrier he gets, the harder he hits.
 
@@ -1171,13 +1171,13 @@ Cookie is a murloc in the Deadmines, the cook aboard Captain Greenskin's ship, i
 
 == 260042 Captain Dreadrise
 source: Captain Dreadrise @ 6986905
-source: Drowned City @ 6986851
+source: Drowned City @ 7002123
 
 Captain Dreadrise is an orc captain who holds the Altar of the Serpent in the Drowned City, the sunken troll city of I'lalai told of in the Third Troll Legend, beneath the sea off Stranglethorn Vale. He fights with the power of the water, trapping his foes in bubbles that slowly drown them.
 
 == 258924 Var'Taka
 source: Var'Taka @ 6986900
-source: Drowned City @ 6986851
+source: Drowned City @ 7002123
 
 Var'Taka is a naga who holds the Deep Archives of the Drowned City, the sunken troll city of I'lalai off Stranglethorn Vale, with two Brinescale priestesses at his side. He fights with a harpoon, hurling it to drag his foes to him.
 
@@ -1492,7 +1492,7 @@ source: Find the Gems and Power Source @ 6258224
 Jarkal Mossmeld in Kargath translated the paladin's journal and learned that a trogg named Grimlok had the necklace's sapphire. It was taken from him and brought to Jarkal with the other gems and a power source from Uldaman's depths. Jarkal kept the power source for himself, confident he could now make such necklaces again.
 
 == 2748 Archaedas
-source: Archaedas @ 6946142
+source: Archaedas @ 7002388
 source: Ironaya @ 6992374
 
 Archaedas is one of the titan keepers set by the Pantheon of Order to watch over Azeroth, given mastery over earth and forging by the titan Khaz'goroth. In the war against the Black Empire he helped Freya defeat Therazane the Stonemother, undermining her citadel, and collapsed the aqiri's burrows to drive them into the open; when the Old Gods fell, it was he who built the underground chambers that hold them. Afterwards he and Mimiron made the Forge of Wills and the Forge of Origination to nurture Azeroth's slumbering spirit, he shaped the land with the Hammer of Khaz'goroth, and he built the secret Chamber of Heart. Through him Khaz'goroth also granted his blessing to Neltharion, making him Aspect of the earth and the deep places.
@@ -1755,7 +1755,7 @@ Lord Serpentis has fallen, and his dream gem is with Nara Wildmane in Thunder Bl
 
 == 258966 Slavecrusher Grox
 source: Slavecrusher Grox @ 6989340
-source: Krol'dok Stronghold @ 6989420
+source: Krol'dok Stronghold @ 7001464
 
 Slavecrusher Grox is an ogre of Krol'dok Stronghold, the cave fortress in the Riverglades where the Horde's broken army fled after the siege of Farholde, and whose ogres now serve the Twilight's Hammer. He is the first to stand in the way of those who come in, and he forces the stronghold's prisoners from Redridge to fight at his side.
 
@@ -1771,14 +1771,14 @@ source: War Handler Ashka @ 6989347
 War Handler Ashka is an orc of Krol'dok Stronghold who fights alongside her beasts, Snarlfang and Terrorhowl, and sets them on her foes at a word.
 
 == 258964 Nar'gurk
-source: Nar'gurk @ 6989297
+source: Nar'gurk @ 7001455
 
 Nar'gurk is an ogre of Krol'dok Stronghold who wields dark magic, attended by a Shadowhide Curseweaver and two Twilight Warlocks. He can bind an enemy's will to his own.
 
 == 258968 Overlord Mugg
 alias: Mugg
 source: Overlord Mugg @ 6989311
-source: Krol'dok Stronghold @ 6989420
+source: Krol'dok Stronghold @ 7001464
 
 Overlord Mugg is the ogre lord who leads Krol'dok Stronghold's ogres for the Twilight's Hammer, guarded by two Krol'dok Centurions. The stronghold is where the Horde's army fled, leaderless, after the siege of Farholde. He fights with a pair of maces or a pair of great mauls, and switches between them.
 
@@ -1843,7 +1843,7 @@ source: The Darkreaver Menace @ 6979456
 Sagorne Creststrider in Orgrimmar warned that Darkreaver meant to twist the spirit realm to his own bidding. The divination scryer called up his spirit minions in the Ossuary's basement, and when they fell, the death knight came forth and was slain; his head went to Sagorne, who hopes his demise will restore the fragile fetters that anchor the spirit realm.
 
 after 7647 Judgment and Redemption
-source: Judgment and Redemption @ 6655940
+source: Judgment and Redemption @ 7002386
 source: Darkreaver's Fallen Charger @ 5633406
 
 Lord Grayson Shadowbreaker in Stormwind wished to see Darkreaver's fallen charger redeemed and given to a truly devoted paladin. The spirits in the Ossuary's basement were judged, Darkreaver was slain, and the lost soul of his charger was taken back from him. Returned to the sad, hollow beast with blessed barding on its back, it brought a glimmer of life back to its eyes, and the charger now serves a paladin of the Light.
@@ -3325,7 +3325,7 @@ Plunder is found in the Hall of Thanes, deep beneath the High Seat of Ironforge,
 
 == 264773 Bossman Toof
 source: Bossman Toof @ 6989268
-source: Krol'dok Stronghold @ 6989420
+source: Krol'dok Stronghold @ 7001464
 
 Bossman Toof is an ogre of Krol'dok Stronghold, the cave fortress in the Riverglades where the Horde's broken army fled after the siege of Farholde, and whose ogres now serve the Twilight's Hammer under Overlord Mugg. A warrior, he bellows to sap his foes' strength, shakes the ground with thunderous blows, and leaves wounds that are slow to heal.
 
@@ -3490,25 +3490,25 @@ Katerina was among the prison's keepers who carried blood red bandanas. Eitrigg 
 
 == 258905 Zul'Alai
 source: Zul'Alai @ 6986904
-source: Drowned City @ 6986851
+source: Drowned City @ 7002123
 
 Zul'Alai is the first to stand in the way of those who enter the Drowned City, the sunken troll city of I'lalai told of in the Third Troll Legend, beneath the sea off Stranglethorn Vale. Bound by an undying oath that quickens its blows and mends its wounds, Zul'Alai slams the ground to stun those around him and strikes with a rotting touch that slows them.
 
 == 260202 Deathless Marrow
 source: Deathless Marrow @ 6986951
-source: Drowned City @ 6986851
+source: Drowned City @ 7002123
 
 The Deathless Marrow waits at the Eternal Amphitheater in the Drowned City, the sunken troll city of I'lalai beneath the sea off Stranglethorn Vale. Deathless guardians, sorcerers and watchers rise to fight for it without end, but each of them that falls poisons its blood and leaves it weaker.
 
 == 264177 Gill
 source: Gill @ 6986914
-source: Drowned City @ 6986851
+source: Drowned City @ 7002123
 
 Gill is a gilgoblin, a rare sight in the Drowned City, the sunken troll city of I'lalai beneath the sea off Stranglethorn Vale. Gill fights by hurling dynamite.
 
 == 264172 Umbra
 source: Umbra @ 6986912
-source: Drowned City @ 6986851
+source: Drowned City @ 7002123
 
 Umbra is a murloc, a rare sight in the Drowned City, the sunken troll city of I'lalai beneath the sea off Stranglethorn Vale, that rends its foes' flesh.
 
@@ -3617,7 +3617,7 @@ Marin Noggenfogger is the goblin baron of Gadgetzan, an eccentric schemer with a
 He grew up in Undermine, studied at its Commerce College, and joined the Steamwheedle Cartel around the same time as his old friend Gazlowe; the two left Undermine together and went their own ways in Kalimdor. He climbed the cartel's ranks by greasing palms and selling elixirs. His latest notion comes from tales of the Thistleshrub Dew Collectors southwest of the city, which store water in glands he believes could make a thirst-quenching brew. The chef Sprinkle, an old friend who has helped him before, thinks him eccentric.
 
 after 2662 Noggenfogger Elixir
-source: Noggenfogger Elixir (quest) @ 6176896
+source: Noggenfogger Elixir (quest) @ 6999184
 source: Marin Noggenfogger @ 6954035
 
 The first brew from the dew gland was so foul that Marin spat it out, so he turned to Sprinkle. Her secret was the Violet Tragan, a mushroom that grows only under the waters of Valorwind Lake in the Hinterlands, and with the violet powder she made from it, Marin spilled a little and perfected his Noggenfogger Elixir. He is sure it will make him millions, and laughs off Sprinkle's message that he owes her a favour.
