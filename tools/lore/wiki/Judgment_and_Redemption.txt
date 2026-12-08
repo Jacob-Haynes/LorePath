@@ -1,5 +1,5 @@
 title: Judgment and Redemption
-revision: 6655940
+revision: 7002386
 part: whole
 quest: 7647
 url: https://warcraft.wiki.gg/wiki/Judgment_and_Redemption
@@ -10,6 +10,12 @@ Judgment and Redemption concludes the Summoning the Charger quest chain, grantin
 == Objectives ==
 Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger.
 Give the Charger's Redeemed Soul and the Blessed Arcanite Barding to Darkreaver's Fallen Charger.
+
+ [Charger's Redeemed Soul]
+ [Blessed Arcanite Barding]
+ [Charger's Lost Soul]
+ [Divination Scryer]
+ [Lord Grayson's Satchel] (provided)
 
 
 == Description ==
@@ -66,7 +72,7 @@ After the last wave of mobs, the Death Knight Darkreaver will appear. Slay him a
 
 == Progression ==
   [60] Lord Grayson Shadowbreaker (optional)
-The paladin must complete both the Censer series, and the Barding series, after which he is offered the Scryer quests.  The two series are otherwise independent.
+The paladin must complete both the Censer series and the Barding series, after which he is offered the Scryer quests. The two series are otherwise independent.
 
 The Censer
   [60] Emphasis on Sacrifice

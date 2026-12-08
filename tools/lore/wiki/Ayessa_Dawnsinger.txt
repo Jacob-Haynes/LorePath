@@ -1,5 +1,5 @@
 title: Ayessa Dawnsinger
-revision: 6985804
+revision: 7001379
 part: whole
 url: https://warcraft.wiki.gg/wiki/Ayessa_Dawnsinger
 
@@ -7,16 +7,17 @@ Ayessa Dawnsinger is a Skyborne located in Valanaar on Zephras Isle. She is the 
 
 
 == Quests ==
- [9] A Firm Response 
-A Grand Adventure 
-Blood for Blood (Forever) 
-Confront Lorthuna 
-In Service of Zephras 
-The Earthen Ring (quest) 
-The Fate of Zephras 
-The Broken Construct 
-The Grand Skyseer 
+  [9] A Firm Response 
+  [12] A Grand Adventure 
+  [11] Blood for Blood 
+  [11] In Service of Zephras 
+  [9] The Broken Construct 
+  [9] The Broken Construct 
+  [9] The Grand Skyseer 
+  [12] Confront Lorthuna 
+  [12] The Fate of Zephras 
   [13] What Comes Next 
+  [13] The Earthen Ring 
 
 
 == Objective of ==

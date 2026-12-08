@@ -30,10 +30,10 @@ Let's see what you've got.
 
 
 == Progression ==
-A Token of Vengeance
+ [42D] A Token of Vengeance
  [45D] Eye of Mugg
  [41] Krol'dok Moulding →  [41] Key Ingredients
-Tome of Twilight
+ [44D] Tome of Twilight
 Twilight Mementos →  [42] Lingering Essence → Curios of Curiosity
 Vengeance of the Highborne
 

@@ -1,5 +1,5 @@
 title: To Serve Kum'isha
-revision: 6947617
+revision: 7002531
 part: whole
 quest: 2521
 url: https://warcraft.wiki.gg/wiki/To_Serve_Kum%27isha
@@ -20,7 +20,7 @@ So you stand before Kum'isha, knowing what Kum'isha has requested and still wish
 == Rewards ==
 You will receive:
 
-8450 XP (or 51 at level 70)
+8450 XP (or 51 at max level)
  [Emerald Encrusted Chest]
 
 

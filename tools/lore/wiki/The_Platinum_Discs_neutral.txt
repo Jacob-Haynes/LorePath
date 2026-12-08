@@ -1,5 +1,5 @@
 title: The Platinum Discs (neutral)
-revision: 6986638
+revision: 7000383
 part: whole
 quest: 2278
 url: https://warcraft.wiki.gg/wiki/The_Platinum_Discs_%28neutral%29
@@ -29,7 +29,14 @@ The voice of the stone watcher seems to resonate within your very inner being:
 
 == Completion ==
 Following the instructions of the stone watcher, you once again access the Discs of Norgannon now that you have learned about the history of the Earthen, the troggs, and the dwarves. A faint, brief hum is heard from within the discs. The stone watcher then speaks:
-"The discs have now been synthesized. Access the Discs of Norgannon once more to receive your personal copy." 
+"The discs have now been synthesized. Access the Discs of Norgannon once more to receive your personal copy."
+
+
+== Notes ==
+Upon accept
+Lore Keeper of Norgannon yells: Greetings, mortals!  I have been activated by the Discs of Norgannon to assist you!
+Objective completed
+Lore Keeper of Norgannon yells: Your discs are now ready!  Engage the Discs of Norgannon once again to retrieve them!
 
 
 == Progression ==

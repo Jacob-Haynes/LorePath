@@ -1,9 +1,13 @@
 title: Barrow Deeps (instance)
-revision: 6903506
+revision: 7000036
 part: whole
 url: https://warcraft.wiki.gg/wiki/Barrow_Deeps_%28instance%29
 
-The Barrow Deeps is a Forever-exclusive raid, intended for 60-leveled 20 players located at Mount Hyjal.
+The Barrow Deeps is a Forever-exclusive raid, intended for 10 level-60 players located at Mount Hyjal.
+
+
+== Getting there ==
+Entrances are located in Mount Hyjal, Winterspring, and Blackmaw Hold.
 
 
 == Encounters ==
@@ -15,6 +19,15 @@ Elder Tangleclaw
 Well of Sorrow
 Del'lynar Songwood
 Sonya Darkhallow
+
+
+== Gallery ==
+
+		
+		
+		
+		
+		
 
 
 == Patch changes ==

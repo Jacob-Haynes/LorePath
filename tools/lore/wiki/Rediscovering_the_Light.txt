@@ -1,7 +1,6 @@
 title: Rediscovering the Light
 revision: 6971354
 part: whole
-quest: 90902
 url: https://warcraft.wiki.gg/wiki/Rediscovering_the_Light
 
 == Objectives ==

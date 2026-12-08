@@ -1,10 +1,10 @@
 title: Druid
-revision: 6916696
+revision: 7000857
 part: story
 url: https://warcraft.wiki.gg/wiki/Druid
 
 The druid (occasionally druidess for females) is a shapeshifting hybrid class available to the night elf, worgen, tauren (including Highmountain), troll (including Zandalari), and Kul Tiran races. Druids are able to perform each of the three group roles (tanking, healing, and dealing damage) by utilizing their shapeshift forms. While a druid is most effective in the role determined by their active specialization and equipment, they can also use their shapeshifting abilities to temporarily switch to a different role in combat. In addition to combat forms, druids can shapeshift into forms that increase movement speed while running, swimming, or flying. The ability to switch roles out of combat - and temporarily perform a different role in combat - makes the druid class one of the most versatile in World of Warcraft.
-Druids have as many faces to them as nature itself: destruction, animal fury, transformation, healing. Everything about them is rooted in cycles and transience, and the Emerald Dream of what Azeroth would have been with nature unfettered. Although nature magic serves as the druid's source of power, they can also call upon Elune's moonlight, as well as the solar magic emitted by the suns and the god An'she.
+Druids have as many faces to them as nature itself: destruction, animal fury, transformation, healing. Everything about them is rooted in cycles and transience, and the Emerald Dream of what Azeroth would have been with nature unfettered. Although nature magic serves as the druid's source of power, they can also call upon Elune's moonlight, as well as the solar magic emitted by the sun and the god An'she.
 
 == Background ==
 

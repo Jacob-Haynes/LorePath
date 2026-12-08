@@ -1,8 +1,13 @@
 title: Lotwil Veriatus
 revision: 6383557
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Lotwil_Veriatus
 
 Lotwil Veriatus is a gnome located in a small camp just east of Kargath in the Badlands.
 He is a scholar of some renown in the field of elemental sciences.
 Lotwil and the goblin Bro'kin are good friends.
+
+== History ==
+Born in Kharanos, this gnome wanted to build a University for the Enlightened Assembly of Arcanology, Alchemy and Engineering Sciences. He was stationed together with his sarcastic assistant Lucien Tosselwrench and his robot guardian Servo, working on his last project: shackles of elemental binding. This proved to be quite unsuccessful, summoning an elemental of big proportions. He was very absent-minded, and was very focused on his work. He liked to join everything together: in his last project, engineering, alchemy and arcane arts were joined together to... fail.
+Before the Third War, Lotwil killed Golem Lord Argelmach.
+Lotwil has been missing since the Cataclysm. It is possible he was killed by the encroaching black dragonflight. This may help to explain why his assistant Lucien is now prone to drink heavily, and also why Lucien harbors a deep hatred for Deathwing.

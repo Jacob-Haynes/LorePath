@@ -1,6 +1,7 @@
 title: Lost in the Thicket Things
 revision: 6989338
 part: whole
+quest: 95647
 url: https://warcraft.wiki.gg/wiki/Lost_in_the_Thicket_Things
 
 == Objectives ==

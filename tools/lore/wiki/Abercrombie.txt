@@ -1,6 +1,13 @@
 title: Abercrombie
 revision: 6659654
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Abercrombie
 
 Abercrombie is a human quest giver located at Beggar's Haunt, northwest up the road from Darkshire in Duskwood. Originally, he was just northeast of Raven Hill Cemetery. He is a hermit who is also known as the Embalmer.
+
+== History ==
+He was a kindly alchemist and citizen of Raven Hill. He was driven mad by the death of his wife, Eliza. To restore her, he used dark magic to place his own heart within the bosom of his dead spouse. This revived Eliza, but it cursed her with a hunger for human flesh, forcing the Embalmer to keep her buried. His heart is his power. Through a series of quests, unsuspecting adventurers aid Abercrombie in creating the horrible abomination Stitches. He and Stitches then attack Darkshire and are put down by the Night Watch and Alliance adventurers.
+The story of the Embalmer is retold as a children's story in Darkshire.
+
+ This section concerns content related to Legion.
+Abercrombie survived his encounter in Darkshire, and during the Burning Legion's third invasion he sent Stitches Jr. Jr. to Dalaran.

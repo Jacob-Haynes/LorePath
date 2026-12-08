@@ -1,5 +1,5 @@
 title: Oakenscowl (Classic)
-revision: 6346471
+revision: 7000905
 part: whole
 quest: 2499
 url: https://warcraft.wiki.gg/wiki/Oakenscowl_%28Classic%29
@@ -17,11 +17,15 @@ I dared not get too close, but even from a distance, it is obvious: Oakenscowl i
 
 
 == Rewards ==
+You will be able to choose one of these rewards::
 
+ [Dirtwood Belt]
+ [Moss-covered Gauntlets]
 You will also receive:
 
 6
 980 XP
++150 or +250 reputation with Darnassus
 
 
 == Progress ==

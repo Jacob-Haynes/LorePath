@@ -1,11 +1,11 @@
 title: Ogre Head On A Stick = Party
-revision: 5637408
+revision: 7001992
 part: whole
 quest: 3825
 url: https://warcraft.wiki.gg/wiki/Ogre_Head_On_A_Stick_%3D_Party
 
 == Objectives ==
-Take  [Gor'tesh's Lopped Off Head] and place it at the top of Dreadmaul Rock. Look for a soft dirt mound to plant the pike. 
+Take Gor'tesh's Lopped Off Head and place it at the top of Dreadmaul Rock. Look for a soft dirt mound to plant the pike. 
 
 Gor'tesh Head Planted
  [Gor'tesh's Lopped Off Head] (provided)
@@ -18,11 +18,15 @@ I've taken the liberty of putting Gor'tesh's head on a pike. Now all you have to
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
 
-You will also receive: 2 40
+ [Maddening Gauntlets]
+ [Choking Band]
+You will also receive:
 
-7600 XP
-250 reputation with Ironforge
+2 40
+5,250 XP
++100 or +250 reputation with Ironforge
 
 
 == Progress ==

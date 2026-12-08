@@ -1,7 +1,6 @@
 title: The Warrior's Path
 revision: 6889621
 part: whole
-quest: 92532
 url: https://warcraft.wiki.gg/wiki/The_Warrior%27s_Path
 
 == Objectives ==

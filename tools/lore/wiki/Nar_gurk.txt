@@ -1,5 +1,5 @@
 title: Nar'gurk
-revision: 6989297
+revision: 7001455
 part: whole
 url: https://warcraft.wiki.gg/wiki/Nar%27gurk
 
@@ -15,7 +15,7 @@ Nar'gurk is an ogre boss found in the Krol'dok Stronghold instance. He is accomp
 
 
 == Objective of ==
-Drops  [Tome of Twilight] for Tome of Twilight.
+Drops  [Tome of Twilight] for  [44D] Tome of Twilight.
 
 
 == Patch changes ==

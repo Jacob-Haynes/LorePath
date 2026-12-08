@@ -1,6 +1,10 @@
 title: Fallen Hero of the Horde
 revision: 6945417
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Fallen_Hero_of_the_Horde
 
 The Fallen Hero of the Horde is an orc ghost located on the border of the Blasted Lands in the Swamp of Sorrows. He stands beside the road leading out of the swamp to the south and warns travelers of the dangers of the Blasted Lands, which consumed him and his men.
+
+== History ==
+The hero was a warrior of the Horde named Trebor who was specifically chosen to travel to the Blasted Lands with a group of assembled men. He learned of the horrors and the location of the Burning Legion within the Blasted Lands and sent a scout back to Stonard with this information. However, his orders were intercepted by an ambush of murlocs led by the Swamp Talker. After weeks of waiting for orders that never came, Trebor moved into the Blasted Lands to investigate; this proved to be unwise, as his troops were captured by the demonlord Razelikh the Defiler and his henchmen. It is unknown how many of his men were tortured and who specifically, but it is known that at least his lieutenant, Kirith, was tortured along with Trebor himself. Many of the troops became ensorcelled servants of Razelikh's henchmen.
+In the Serpent's Coil, their souls were used in experiments. Trebor escaped only to die shortly after. Kirith was not so lucky. His soul twisted, he now roams in the back cave of the Serpent's Coil as a huge felhunter; you must kill him to free Kirith's soul. The rest of Trebor's men were forced to serve under Archmage Allistarj, Lady Sevine, and Grol the Destroyer. Trebor - now known only as the Fallen Hero of the Horde - remains near the entrance to the Blasted Lands, hoping to enlist adventurers to free his enslaved men and finish the mission he never received.

@@ -1,10 +1,10 @@
 title: Valley of Bones
-revision: 6986500
+revision: 7000739
 part: intro
 url: https://warcraft.wiki.gg/wiki/Valley_of_Bones
 
 The Valley of Bones is a crag on the southern edge of Desolace, infested by skeletons and centaur necromancers and haunted by ghosts of the Magram clan. Collapsed against the cliff walls are a pair of massive skeletons of unknown origin called the Dead Goliaths.
 
  This section concerns content related to Forever.
-In Forever this area is considered part of Shen'dralas instead of Desolace. Some Gelkis clan centaurs have defected to the Magram and joined them in their necromancy.
+In Forever, this area is considered part of Shen'dralas instead of Desolace. Some Gelkis clan centaurs have defected to the Magram and joined them in their necromancy.
 Thousands of years ago, Mordent Evenshade witnessed two dying serpent creatures pinned to the walls of the valley, their black, boiling blood seeping into the rocks and being consumed by a living, festering wound in the world on the valley floor.
