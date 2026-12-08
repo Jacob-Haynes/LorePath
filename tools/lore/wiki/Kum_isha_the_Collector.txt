@@ -1,6 +1,6 @@
 title: Kum'isha the Collector
 revision: 6947391
-part: intro
+part: story
 url: https://warcraft.wiki.gg/wiki/Kum%27isha_the_Collector
 
 Kum'isha the Collector is a Lost One located near the Rise of the Defiler in the Blasted Lands. He believes that greed is the one responsible for the evils in the world and that all races smell of it.

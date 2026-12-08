@@ -1,5 +1,5 @@
 title: A Paladin's Steed
-revision: 6975904
+revision: 7001524
 part: whole
 quest: 94971
 url: https://warcraft.wiki.gg/wiki/A_Paladin%27s_Steed
@@ -26,6 +26,11 @@ You will also receive:
 == Completion ==
 The bestowing of a steed is a key rite of passage for all paladins. I am pleased to present you now with your very own warhorse.
 May this warhorse serve you well, paladin of the Forsaken.
+
+
+== Progression ==
+   [40] Report to Danitha
+   [40] A Paladin's Steed
 
 
 == Patch changes ==

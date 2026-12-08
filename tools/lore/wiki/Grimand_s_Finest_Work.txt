@@ -1,5 +1,5 @@
 title: Grimand's Finest Work
-revision: 5637072
+revision: 7002321
 part: whole
 quest: 7648
 url: https://warcraft.wiki.gg/wiki/Grimand%27s_Finest_Work
@@ -17,10 +17,10 @@ No doubt Grayson will want to see the work for himself as well. Take your bardin
 
 
 == Rewards ==
-Upon completion of this quest you will gain:
+You will receive:
 
-6600 XP (or 39 at level 70)
-250 reputation with Stormwind
+6600 XP (or 39 at max level)
++250 reputation with Stormwind
 
 
 == Progress ==
@@ -34,7 +34,7 @@ While this barding would be a fine addition to any normal steed, we are not deal
 
 == Progression ==
   [60] Lord Grayson Shadowbreaker (optional)
-The paladin must complete both the Censer series, and the Barding series, after which he is offered the Scryer quests.  The two series are otherwise independent.
+The paladin must complete both the Censer series and the Barding series, after which he is offered the Scryer quests. The two series are otherwise independent.
 
 The Censer
   [60] Emphasis on Sacrifice

@@ -1,5 +1,5 @@
 title: Ancient Equine Spirit (quest)
-revision: 6831757
+revision: 7002296
 part: whole
 quest: 7643
 url: https://warcraft.wiki.gg/wiki/Ancient_Equine_Spirit_%28quest%29
@@ -10,7 +10,7 @@ This quest is part of the Barding segment of the Summoning the Charger quest cha
 == Objectives ==
 Acquire special horse feed used for feeding a spirit horse. Merideth Carlson in Southshore apparently is the source for such food.
 Travel to the Dire Maul dungeon in Feralas and slay Tendris Warpwood. Doing so will free the Ancient Equine Spirit. Feed it the special horse feed, thereby soothing the spirit. Finally,
-give it the  [Arcanite Barding] so it may bless it.
+give it the Arcanite Barding so it may bless it.
 
  [Arcanite Barding] (provided)
  [Manna-Enriched Horse Feed]
@@ -41,7 +41,7 @@ Be prepared to shell out another 50 for the feed.  And do it before you enter Di
 
 == Progression ==
   [60] Lord Grayson Shadowbreaker (optional)
-The paladin must complete both the Censer series, and the Barding series, after which he is offered the Scryer quests.  The two series are otherwise independent.
+The paladin must complete both the Censer series and the Barding series, after which he is offered the Scryer quests. The two series are otherwise independent.
 
 The Censer
   [60] Emphasis on Sacrifice

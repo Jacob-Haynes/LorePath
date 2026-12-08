@@ -1,7 +1,6 @@
 title: Call of Water (Dwarf)
 revision: 6990119
 part: whole
-quest: 94494
 url: https://warcraft.wiki.gg/wiki/Call_of_Water_%28Dwarf%29
 
 == Objectives ==

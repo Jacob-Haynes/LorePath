@@ -1,5 +1,5 @@
 title: Khan Jehn (Gelkis)
-revision: 6982579
+revision: 7000800
 part: whole
 quest: 93128
 url: https://warcraft.wiki.gg/wiki/Khan_Jehn_%28Gelkis%29
@@ -26,8 +26,12 @@ You will be able to choose one of these rewards:
 You will also receive:
 
 Title Unlock: "of the Gelkis"
-3450 XP
-+6000 reputation with Gelkis Clan Centaur
+3,450 XP
++6,000 reputation with Gelkis Clan Centaur
+
+
+== Progress ==
+I felt a shift in the wind as you approached. Do you bring good news from the Valley of Bones?
 
 
 == Completion ==
@@ -35,6 +39,21 @@ Khan Jehn has been slain!?
 I do not believe it. I cannot believe it. This was brazen! Foolish! Nerlokh had no authority to suggest such an attack!
 Yet, if you are speaking the truth, I cannot deny that the defeat of Jehn bodes well for the future of our clan. A new Khan will soon take his place, but we have time to prepare our next move.
 I will speak with our Khan. For now, your work here is done. Bask in today's victory, but do not tempt fate further.
+
+
+== Progression ==
+ [35] Strange Alliance /  [33] Gelkis Alliance
+ [32] Raid on the Kolkar
+ [35] Stealing Supplies
+ [37] Ongeku
+ [38] Valley of Bones
+ [38] Ravaging Ravagers &  [40] Outing Outcasts
+ [38] Facing the Truth
+ [38] A Cleansing Cry
+ [38] Test Your Theory
+ [42] Bone Burying &  [42] Saving Our Own
+ [43] Checking Things Out
+ [42] Khan Jehn
 
 
 == Patch changes ==

@@ -1,5 +1,5 @@
 title: Drowned City
-revision: 6986851
+revision: 7002123
 part: whole
 url: https://warcraft.wiki.gg/wiki/Drowned_City
 
@@ -23,7 +23,7 @@ Ancient Gurubashi Secrets
 Magics of the Drowned City
  [33] The Second Rebellion &  [34] Bad Medicine →  [40] Troll Witchery → Take Two With Water
 Ancient Gurubashi Idol
-The Drowned City (quest) → Enemies in the Water → The Only Good Brinescale...
+ [40D] The Drowned City → Enemies in the Water → The Only Good Brinescale...
 Shady Saltseers
 The Saltseer Captain
 

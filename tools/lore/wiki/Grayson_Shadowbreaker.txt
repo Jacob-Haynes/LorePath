@@ -1,5 +1,5 @@
 title: Grayson Shadowbreaker
-revision: 6939629
+revision: 7002376
 part: story
 url: https://warcraft.wiki.gg/wiki/Grayson_Shadowbreaker
 
@@ -18,7 +18,7 @@ When Arator Windrunner traveled to Stormwind to become a paladin of the Silver H
 
 In Year 25 ADP, Grayson met new promising paladins at the Cathedral of Light, sending them to assist Commander Ashlam Valorfist against the Scourge in the Western Plaguelands.
 More experienced paladins were later redirected to the paladin master, who guided them through many trials to test if they were worthy of their chargers. At first, he tasked them to get High Priest Rohan's Exorcism Censer, in exchange for a large amount of gold to support their cause and the poorest dwarves in Ironforge, then to exorcise the evil spirits that tormented Terrordale in the Eastern Plaguelands. Once they succeeded, Grayson explained that a charger is nothing without proper barding, and that it must be created from the best possible materials while being sufficiently in harmony with the spirit realm. He thus sent them to Grimand Elmore, who made him his first barding when he went for his own charger, so that they could bring him the materials to create their Arcanite Barding.
-For the next step, the master paladin sent them to Dire Maul in Feralas, in order to eliminate the corrupt treant Tendris Warpwood and save the Ancient Equine Spirit, to then feed him with Manna-Enriched Horse Feed, created and provided by Merideth Carlson at Southshore, and get its special blessing on the barding. For the last step, he ordered the paladin adventurer to obtain two diamonds and assembled them with the censer to create a Divination Scryer. Then he sent them in the depths of the Great Ossuary of Scholomance to fight the Death Knight Darkreaver, saving its charger from the torment of its servitude by holding the Charger's Redeemed Soul and the Blessed Arcanite Barding, which bound it as the charger of the paladin.
+For the next step, the master paladin sent them to Dire Maul in Feralas in order to eliminate the corrupt treant Tendris Warpwood and save the Ancient Equine Spirit, to then feed him with Manna-Enriched Horse Feed, created and provided by Merideth Carlson at Southshore, and get its special blessing on the barding. For the last step, he ordered the paladin adventurer to obtain two diamonds and assembled them with the censer to create a Divination Scryer. Then he sent them in the depths of the Great Ossuary of Scholomance to fight the Death Knight Darkreaver, saving its charger from the torment of its servitude by holding the Charger's Redeemed Soul and the Blessed Arcanite Barding, which bound it as the charger of the paladin.
 
 === Invasion of Outland ===
 

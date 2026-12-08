@@ -1,5 +1,5 @@
 title: World of Warcraft: Forever
-revision: 6990541
+revision: 7003056
 part: whole
 url: https://warcraft.wiki.gg/wiki/World_of_Warcraft%3A_Forever
 
@@ -44,7 +44,7 @@ Early name reservation, starting 20:00 UTC, up to three reserved characters per 
 November 4/5
 Launch, at 23:00 UTC
 December 9
-Raids unlock: Barrow Deeps, Hyjal Summit, Onyxia's Lair
+Raids unlock globally at 23:00 UTC: Barrow Deeps, Hyjal Summit, Onyxia's Lair
 Winter 2026/2027
 Hardcore mode launches
 Spring 2027
@@ -282,7 +282,7 @@ The  [Tarnished Undermine Real] currency is present, dropping from level 55+ dun
 
 
 === Runes ===
-Many rune system puzzles have been carried over to Forever, but reward other items instead of runes. These secrets are open to all classes despite any class labels on quests. Library books are covered above, but additionally, for example, the puzzle to obtain the  [Pain Suppression] rune from the Remnant in the Scarlet Monastery Library instead awards the  [Scarlet Banner] for use while camping.
+Many rune system puzzles have been carried over to Forever, but reward other items instead of runes. These puzzles are mostly open to all classes despite any class labels on quests. Library books are covered above, but additionally, for example, the puzzle to obtain the  [Pain Suppression] rune from the Remnant in the Scarlet Monastery Library instead awards the  [Scarlet Banner] for use while camping.
 The  [Shockwave] quest chain, starting with   [60] Beach Bot at Land's End Beach in Tanaris is in, still rewarding the 16-slot  [Red Bag] and a cloth version of the  [Sun Shades].
 The  [Rune of Divine Light] secret quest for Alliance paladins is in, and paladins only can get the  [Unholy Icon] as a replacement from   [10] A Taste of Darkness.
 
@@ -323,6 +323,7 @@ The Warcraft Forever Collection is also available for a limited time that provid
 Unbowed (short story)
 Cost of Honor (short story)
 Al'Aketh Rising (comic)
+The Road to Eternity (short story)
 
 
 == Development ==

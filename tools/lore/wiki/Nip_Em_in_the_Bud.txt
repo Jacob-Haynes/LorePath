@@ -1,5 +1,5 @@
 title: Nip 'Em in the Bud
-revision: 6911909
+revision: 7002217
 part: whole
 quest: 96390
 url: https://warcraft.wiki.gg/wiki/Nip_%27Em_in_the_Bud
@@ -21,6 +21,10 @@ You will receive:
 910 XP
 +100 reputation with Ironforge
 +100 reputation with Gnomeregan Exiles
+
+
+== Progress ==
+How'd it go? Did ye give 'em what-for?
 
 
 == Completion ==

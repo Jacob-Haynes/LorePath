@@ -1,5 +1,5 @@
 title: Krol'dok Stronghold
-revision: 6989420
+revision: 7001464
 part: whole
 url: https://warcraft.wiki.gg/wiki/Krol%27dok_Stronghold
 
@@ -23,10 +23,10 @@ The instance line is located at  north of Sunnyglade in the Riverglades, not far
 == Quests ==
 Quests for Krol'dok Stronghold start in the Riverglades. The Alliance also have one quest that starts in Dalaran.
 
-A Token of Vengeance
+ [42D] A Token of Vengeance
  [45D] Eye of Mugg
  [41] Krol'dok Moulding →  [41] Key Ingredients
-Tome of Twilight
+ [44D] Tome of Twilight
 Twilight Mementos →  [42] Lingering Essence → Curios of Curiosity
 Vengeance of the Highborne
 

@@ -1,5 +1,5 @@
 title: Noggenfogger Elixir (quest)
-revision: 6176896
+revision: 6999184
 part: whole
 quest: 2662
 url: https://warcraft.wiki.gg/wiki/Noggenfogger_Elixir_%28quest%29
@@ -20,6 +20,7 @@ Come back and talk to me in a minute... after I have perfected the fabulous Nogg
 You will receive:
 
 70
+5  [Noggenfogger Elixir]
 
 
 == Completion ==

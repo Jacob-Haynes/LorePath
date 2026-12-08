@@ -1,7 +1,6 @@
 title: The Way of the Hunter
 revision: 6889618
 part: whole
-quest: 92482
 url: https://warcraft.wiki.gg/wiki/The_Way_of_the_Hunter
 
 == Objectives ==
