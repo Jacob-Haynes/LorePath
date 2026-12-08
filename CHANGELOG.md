@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Blackrock Spire's lore:** the Blackhand's Command chapter is held back until the quest can be done in WoW Forever: the Scarshield Quartermaster, who drops its starting item, won't appear until Blackwing Lair opens.
+
 ## 1.7.0-beta1
 
 Pop out a quest chain, or a whole attunement, into a small frame to follow it while you play.

@@ -1,8 +1,8 @@
-title: The Divination Scryer
-revision: 5613984
+title: The Divination Scryer (Alliance)
+revision: 7002379
 part: whole
 quest: 7646
-url: https://warcraft.wiki.gg/wiki/The_Divination_Scryer
+url: https://warcraft.wiki.gg/wiki/The_Divination_Scryer_%28Alliance%29
 
 The Divination Scryer starts the Scryer segment of the Summoning the Charger quest chain.
 
@@ -15,7 +15,7 @@ Bring an Azerothian Diamond and a Pristine Black Diamond to Lord Grayson Shadowb
 
 
 == Description ==
-We now must assemble a  [Divination Scryer] - this will begin the trial that will allow you to redeem the fallen charger. Your scryer, actually, is almost done. The exorcism censer used in Terrordale is the catalyst for it, and I will fashion a suitable housing for the device.
+We now must assemble a Divination Scryer - this will begin the trial that will allow you to redeem the fallen charger. Your scryer, actually, is almost done. The exorcism censer used in Terrordale is the catalyst for it, and I will fashion a suitable housing for the device.
 The last components needed, though, are two diamonds. They must be as juxtaposed in brilliance as they are in purpose - an Azerothian and a Pristine Black. These two will be the beacon by which the scryer will pierce the shadows!
 
 
@@ -42,7 +42,7 @@ Pristine Black Diamonds are considerably rarer, coming from elite creatures of a
 
 == Progression ==
   [60] Lord Grayson Shadowbreaker (optional)
-The paladin must complete both the Censer series, and the Barding series, after which he is offered the Scryer quests.  The two series are otherwise independent.
+The paladin must complete both the Censer series and the Barding series, after which he is offered the Scryer quests. The two series are otherwise independent.
 
 The Censer
   [60] Emphasis on Sacrifice

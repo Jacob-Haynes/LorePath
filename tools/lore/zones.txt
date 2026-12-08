@@ -1031,8 +1031,8 @@ source: The Perenolde Tiara @ 6770820
 The Perenolde Tiara, an heirloom of the family that ruled Alterac before the kingdom fell to ruin, was said to have been made by master jewellers in Ironforge and set with fine emeralds. It was lost when Alterac was destroyed, and found again by an ogre mage, Grel'borg the Miser, who wandered the Ruins of Alterac hunting for more treasure. Count Remington Ridgewell has it now: once cleaned, it will join his collection.
 
 after 7646 The Divination Scryer
-source: The Divination Scryer @ 5613984
-source: Exorcising Terrordale @ 6270470
+source: The Divination Scryer (Alliance) @ 7002379
+source: Exorcising Terrordale (Alliance) @ 7002375
 source: Grimand's Finest Work @ 5637072
 
 A paladin seeking a charger of their own has passed Lord Grayson Shadowbreaker's trials of sacrifice and judgment, driving the tormented spirits out of Terrordale in the Eastern Plaguelands with an exorcism censer, and has had arcanite barding made by Grimand Elmore, as fine as the barding Grimand once made for Grayson himself. The censer became the heart of a divination scryer, lit by two diamonds, one brilliant and one black. With it, the paladin is to go into the Great Ossuary of Scholomance, where the hollowed soul of a once-noble charger serves as the steed of Death Knight Darkreaver, and redeem it.
@@ -3681,10 +3681,15 @@ source: General Drakkisath's Command (quest) @ 6501009
 
 A letter found on Overlord Wyrmthalak, written by his superior General Drakkisath, made its way to Marshal Maxwell at Morgan's Vigil. Maxwell fights the black dragonflight on two fronts, from the Burning Steppes and inside Stormwind itself, and wanted Drakkisath, ruler of Nefarian's dragonspawn armies, destroyed. The general is dead, and Maxwell is already looking to strike at the dragon lords next.
 
-after 7761 Blackhand's Command
-source: Blackhand's Command (quest) @ 6988219
-
-A letter from Rend Blackhand, found on the Scarshield Quartermaster, gave away how to reach Nefarian's lair, Blackwing: an orb in the Spire carries visitors there, but only those branded with the Mark of Drakkisath may use it, and the general guards the brand himself. That brand has now been pressed into a stranger's hand, and the way to Blackwing Lair is open.
+# Held until Blackwing Lair opens: the Scarshield Quartermaster, who drops
+# Blackhand's Command's starting item, doesn't spawn in WoW Forever yet, and
+# AllTheThings marks the quest unavailable (u=1), so it isn't in Data/Quests.lua.
+# Uncomment this chapter once the quest is back in the quest data.
+#
+# after 7761 Blackhand's Command
+# source: Blackhand's Command (quest) @ 6988219
+#
+# A letter from Rend Blackhand, found on the Scarshield Quartermaster, gave away how to reach Nefarian's lair, Blackwing: an orb in the Spire carries visitors there, but only those branded with the Mark of Drakkisath may use it, and the general guards the brand himself. That brand has now been pressed into a stranger's hand, and the way to Blackwing Lair is open.
 
 after 6502 Drakefire Amulet
 source: Drakefire Amulet (quest) @ 6991524
