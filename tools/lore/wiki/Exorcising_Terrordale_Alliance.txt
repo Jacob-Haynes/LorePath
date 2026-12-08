@@ -1,8 +1,8 @@
-title: Exorcising Terrordale
-revision: 6270470
+title: Exorcising Terrordale (Alliance)
+revision: 7002375
 part: whole
 quest: 7640
-url: https://warcraft.wiki.gg/wiki/Exorcising_Terrordale
+url: https://warcraft.wiki.gg/wiki/Exorcising_Terrordale_%28Alliance%29
 
 This quest is part of the Censer segment of the Summoning the Charger quest chain.
 
@@ -10,7 +10,7 @@ This quest is part of the Censer segment of the Summoning the Charger quest chai
 == Objectives ==
 Use the Exorcism Censer to drive out the spirits that torment Terrordale. When you have slain 25 Terrordale Spirits, return to Lord Grayson Shadowbreaker in the Cathedral District of Stormwind.
 
-Terrordale Spirit  slain (25)
+Terrordale Spirit slain (25)
  [Exorcism Censer] (provided)
 
 
@@ -20,9 +20,9 @@ When you have passed sufficient judgment on the spirits there, you will be ready
 
 
 == Rewards ==
-Upon completion of this quest you will gain:
+You will receive:
 
-9500 XP (or 39 at level 70)
+9500 XP (or 39 at max level)
 +250 reputation with Stormwind
 
 
@@ -37,7 +37,7 @@ Your next steps will call on both sacrifice and judgment again as you now strive
 
 == Progression ==
   [60] Lord Grayson Shadowbreaker (optional)
-The paladin must complete both the Censer series, and the Barding series, after which he is offered the Scryer quests.  The two series are otherwise independent.
+The paladin must complete both the Censer series and the Barding series, after which he is offered the Scryer quests. The two series are otherwise independent.
 
 The Censer
   [60] Emphasis on Sacrifice

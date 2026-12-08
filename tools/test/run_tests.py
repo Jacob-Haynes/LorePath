@@ -1110,6 +1110,14 @@ known_quests = wiki_lore.quest_ids()
 check(known_quests == {int(q) for q in ns.Quests.keys()},
       "the build reads the quest IDs from Data/Quests.lua")
 check(not wiki_lore.unknown_chapters(lore_entries, known_quests), "every chapter's quest is in Data/Quests.lua")
+# A chapter whose quest isn't in game yet is held by commenting it out
+# (Blackhand's Command, until Blackwing Lair opens): it isn't read or shipped.
+held = wiki_lore.parse_zones("== 5 Somewhere\nsource: Some Page @ 42\n\nThe setting.\n\n"
+                             "# after 100 Held Quest\n# source: Quest Page @ 9\n#\n# Not yet.\n")
+check(held[0]["chapters"] == [] and held[0]["text"] == "The setting.",
+      "a commented-out chapter is held: it isn't read, and the summary's text is untouched")
+check(all(c["after"] != 7761 for c in ns.ZoneLore[250]["chapters"].values()),
+      "Blackhand's Command's chapter is held until the quest is in game (Blackwing Lair)")
 chaptered = wiki_lore.parse_zones(
     "== 5 Somewhere\nsource: Some Page @ 42\n\nThe setting.\n\n"
     "after 100 First Quest\nsource: Quest Page @ 9\nsource: Some Page @ 42\n\nWhat\nhappened.\n\n"
