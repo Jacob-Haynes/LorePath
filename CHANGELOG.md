@@ -3,6 +3,7 @@
 ## Unreleased
 
 - **Blackrock Spire's lore:** the Blackhand's Command chapter is held back until the quest can be done in WoW Forever: the Scarshield Quartermaster, who drops its starting item, won't appear until Blackwing Lair opens.
+- **Field of Honor:** Tanaris lists the PvP Season Journey's weekly Field of Honor quests again, weeks 4 and 5 included, now that AllTheThings files them under PvP.
 
 ## 1.7.0-beta1
 

@@ -303,6 +303,8 @@ def main():
         instance_zones[page] = "battleground"
         if icon:
             map_icons.setdefault(page, icon)
+    # And the PvP Season Journey's quests, on the zone they start in.
+    pvp_added = extract_pvp_headers(att_root, lua, lua_type, add_quest, quests, zones)
 
     # Live quests ATT keeps in ExpansionFeatures.lua (see extract_expansion_features).
     expansion_added = extract_expansion_features(att_root, lua, lua_type, add_quest, quests, zones, unavailable_pre)
@@ -332,6 +334,7 @@ def main():
     print(f"Profession quests: {sum(1 for q in quests.values() if q.get('sk'))} "
           f"({profession_added} from Professions.lua)")
     print(f"From ExpansionFeatures.lua: {expansion_added} quests")
+    print(f"PvP Season Journey: {pvp_added} quests")
     print(f"Notes: {len(notes)} quests")
     print(f"Repeatable: {sum(1 for q in quests.values() if q.get('rp'))}")
     print(f"Skipped: {skipped}")
@@ -572,6 +575,42 @@ def extract_battlegrounds(att_root, lua, lua_type, add_quest, quests):
         if collect(node, page) > 0:
             found[page] = number(node["icon"])
     return found
+
+
+# PvP quests outside the battlegrounds that LorePath keeps: the PvP Season
+# Journey (ATT's 2026-12-04 data moved Field of Honor's weeks there from
+# Tanaris). Each is placed by its first coordinate, on a zone LorePath already
+# has, as with Professions.lua; weeks ATT marks unavailable (u=1) are skipped.
+PVP_HEADERS = {-840}  # PvP Season Journey
+
+
+def extract_pvp_headers(att_root, lua, lua_type, add_quest, quests, zones):
+    path = os.path.join(att_root, "db", "Camelot", "Categories", "PVP.lua")
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding="utf-8-sig") as f:
+        root = lua.execute(LOADER, f.read())["PVP"]
+    added = 0
+
+    def visit(node, keep):
+        nonlocal added
+        if lua_type(node) != "table":
+            return
+        if node["__kind"] == "Quest":
+            qid = int(node["__id"])
+            coord = first_coord(node["coords"])
+            if keep and qid not in quests and coord and coord[0] in zones:
+                add_quest(node, zones[coord[0]], coord[0])
+                added += qid in quests
+            return
+        keep = keep or number(node["__id"]) in PVP_HEADERS
+        kids = node["g"]
+        if kids is not None and lua_type(kids) == "table":
+            for _, child in kids.items():
+                visit(child, keep)
+
+    visit(root, False)
+    return added
 
 
 # ============================================================================

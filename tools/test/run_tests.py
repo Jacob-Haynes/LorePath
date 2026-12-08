@@ -4162,6 +4162,31 @@ check(qs[6]["pre"] == [8] and "f" not in qs[6], "extract_att: an unavailable que
 check("f" not in qs[7], "extract_att: a faction is inferred one step from one ATT or a vendor gives, not further")
 check(fixed == {"pre": 2, "vendor": 1, "chain": 1}, f"extract_att: counts what it filled in: {fixed}")
 
+# --- tools/extract_att.py: the PvP Season Journey (ATT moved Field of Honor there from Tanaris) ---
+from extract_att import extract_pvp_headers
+with tempfile.TemporaryDirectory() as tmp:
+    os.makedirs(os.path.join(tmp, "db", "Camelot", "Categories"))
+    with open(os.path.join(tmp, "db", "Camelot", "Categories", "PVP.lua"), "w", encoding="utf-8") as f:
+        f.write("local appName, _ = ...\n_.AddEventHandler(\"OnBuildDataCache\", function(categories)\n"
+                "local h,m,q,qo=_.CreateCustomHeader,_.CreateMap,_.CreateQuest,_.CreateQuestObjective;\n"
+                "categories.PVP=h(-303,{g={\n"
+                "m(1460,{g={q(1,{coords={[1460]={{50,50}}}})}}),\n"   # a battleground's: extract_battlegrounds's
+                "h(-840,{g={\n"
+                "q(96912,{coords={[1446]={{51.8,27}}},lvl=60,qgs={267525},g={qo(1)}}),\n"
+                "q(96917,{lvl=60,u=1}),\n"                               # a week not in game yet
+                "q(96930,{coords={[9999]={{1,1}}}}),\n"                  # somewhere LorePath has no page
+                "}}),\n"
+                "h(-1,{g={q(7,{coords={[1446]={{1,1}}}})}}),\n"          # other PvP quests stay out
+                "}})\nend)\n")
+    pvp_lua = LuaRuntime(unpack_returned_tuples=True)
+    placed = {}
+    def pvp_add(node, continent, zone):
+        if node["u"] is None:
+            placed[int(node["__id"])] = (continent, zone, node["qgs"][1] if node["qgs"] else None)
+    pvp_added = extract_pvp_headers(tmp, pvp_lua, pvp_lua.eval("type"), pvp_add, placed, {1446: 1414})
+check(placed == {96912: (1414, 1446, 267525)} and pvp_added == 1,
+      f"extract_att: the PvP Season Journey's quests go in the zone they start in, skipping unavailable weeks: {placed}")
+
 # --- Pop out: follow a chain, or a whole attunement, in a small frame (issue #110) ---
 char["race"], char["class"], char["faction"], char["level"], char["map"] = 6, 1, "Horde", 60, 1456
 char["completed"], char["log"] = lua.table(), lua.table()
