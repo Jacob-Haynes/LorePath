@@ -79,12 +79,15 @@ local function OnEvent(event, arg1, arg2)
         -- Lore this character has unlocked, for your other characters to read.
         Later(5, "recording lore", ns.RecordLoreUnlocks)
         Later(5, "recording finished quests", ns.RecordCompletedQuests)
+        -- This character's popped-out chain, once its quests have loaded.
+        Later(2, "pop-out", ns.RestorePopout)
     elseif event == "QUEST_TURNED_IN" then
         ns.ClearChainTitles()
         Later(1, "recording lore", ns.RecordLoreUnlocks)
         Later(1, "recording finished quests", ns.RecordCompletedQuests)
         -- The completed-quest list updates a moment after the turn-in.
         ns.QueueRefresh(0.6)
+        ns.QueuePopoutRefresh(0.6)
         ns.QueueMapPinsRefresh(0.6)
     elseif event == "QUEST_ACCEPTED" then
         ns.ClearChainTitles()
@@ -92,6 +95,7 @@ local function OnEvent(event, arg1, arg2)
         local questID = arg2 or arg1
         Later(0.5, "saving a quest", ns.CaptureLogQuest, questID)
         ns.QueueRefresh(0.3)
+        ns.QueuePopoutRefresh(0.3)
         ns.QueueMapPinsRefresh(0.3)
     elseif event == "QUEST_PROGRESS" then
         -- Handing in mid-quest: keep what the quest giver says.
@@ -106,10 +110,12 @@ local function OnEvent(event, arg1, arg2)
         -- Quest names arrive in bursts while the window loads them; redraw once.
         ns.ClearChainTitles()
         ns.QueueRefresh(0.5)
+        ns.QueuePopoutRefresh(0.5)
     else
         -- Turn-ins, abandoned quests, levels, professions, reputation.
         ns.ClearChainTitles()
         ns.QueueRefresh(0.3)
+        ns.QueuePopoutRefresh(0.3)
         ns.QueueMapPinsRefresh(0.3)
     end
 end

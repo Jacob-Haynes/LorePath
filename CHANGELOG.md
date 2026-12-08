@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Pop out a chain:** **Pop out** in a storyline's header opens the chain in a small frame you can keep on screen while you play (#110). It lists every quest in order, including the ones in other zones, under each zone's name, ticks them off as you go, and highlights the next one. Hover a quest for its tooltip, click it to open it in LorePath, Ctrl+click it for a waypoint. On an attunement page it follows the whole attunement, its key included. Drag it anywhere and lock it there; it stays open, where you put it, after a reload or relog.
+
 ## 1.6.0
 
 Everything from the 1.6.0 betas (details below): who's who, lore for every boss, and lore for your class. The highlights:

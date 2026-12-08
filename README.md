@@ -50,6 +50,7 @@ LorePath supports English game clients only.
 
   **No spoilers by default:** a quest you haven't started shows "Find what awaits you." with a **Reveal** button, instead of its objectives and story. A quest in your log shows its objectives and description, but not how it ends. A completed quest shows everything. Reveal lasts until you look at another quest. **Show spoilers** in the settings shows everything always.
 - **Story so far:** once you've finished a quest in a storyline, its header has a **Story so far** button. It opens the storyline's story in the side panel: each finished quest's description and completion text, in order, so you can read the chain as one story. It follows the chain across zones: finished quests on other pages that led to this storyline, or came after it, are included in order, marked with their zone. When the chain goes on to a page where you haven't done the next quest, it says where. Quests you haven't finished are left out. When the chain began on another page and you haven't done that part, it says where. A quest that revealed a lore chapter is followed by the chapter, indented under **Lore**, with the wiki articles it's from.
+- **Pop out a chain:** **Pop out** in a storyline's header opens the chain in a small frame of its own, to keep on screen while you play; click it again, or the frame's close button, to put it away. It lists every quest in the chain in order, including those in other zones, each run of them under its zone's name. Each quest is ticked off as you finish it, and the next one is highlighted, with what to do next at the top. Hover a quest for its tooltip; click it to open it in LorePath with its details, Ctrl+click for a waypoint, or Shift+click a quest you're on to open it in your quest log. On an attunement page, Pop out follows the whole attunement: its quests in order, then its key (and any level or reputation it needs), each ticked off. One chain is popped out at a time. Drag the frame by its title to move it, and use the lock to keep it in place; each character keeps its own, open where you left it after a reload or relog.
 - **Search:** type part of a quest's name, or its ID, in the box above the zone list. The list shows up to 50 matching quests you can do, with their zone, status and level; click one to jump to it. Escape clears the search.
 - **Jumping around:** in a storyline's header, click **Next**, **In progress** or **First finish** to jump to that quest, even in another zone or dungeon. **Back** returns you. An open storyline whose next quest is on the page doesn't name it in its header, since its tile is right there; collapse it, or let the quest be elsewhere, and the header says it again.
 - **Waypoints:** Ctrl+click a quest, or use **Show on map** (in its details, or in a storyline's header for the next quest), to set the game's own waypoint where it starts and open the map there.
@@ -73,6 +74,8 @@ LorePath supports English game clients only.
 | Show or hide repeatable quests | The **Repeatable** tick box, or the settings page |
 | Reveal a quest's story | **Reveal** in its details; or **Show spoilers** in the settings for every quest |
 | Read a storyline as one story | **Story so far** in its header (once you've finished one of its quests) |
+| Follow a chain while you play | **Pop out** in its storyline's header (on an attunement page, the whole attunement); again, or the frame's close button, to close it |
+| Move or lock the pop-out | Drag it by its title; the lock beside its close button keeps it in place |
 | Show or hide the minimap button | The settings page |
 | Share the quest text you've collected | **Share quest text** on the settings page, or `/lp share`, then paste the code into the [share page](https://lorepath-share.jacobhaynes49.workers.dev) (no account needed) or a [Share quest text](https://github.com/Jacob-Haynes/LorePath/issues/new/choose) issue |
 | Move the window | Drag its title bar |
@@ -110,13 +113,16 @@ The settings page scrolls, and groups its options under three headings.
 
 ### What LorePath saves
 
-Everything is saved per account in `LorePathDB` (`WTF/Account/<account>/SavedVariables/LorePath.lua`):
+Almost everything is saved per account in `LorePathDB` (`WTF/Account/<account>/SavedVariables/LorePath.lua`):
 - **Settings:** the settings above, plus where the minimap button sits and the last page you looked at.
 - **Window layout:** which storylines and headings are collapsed, and whether the zone list is hidden.
 - **Quest text (`questCache`):** what the game shows you, saved as you play: description, objectives, progress and completion text. Your character's name is stored as `$N`. Gold, XP and reputation rewards are saved too, but not shown yet. So is where each quest was offered (`start`): by a creature or object (its ID) or an item, and your map and position, or just the instance when you're inside one.
 - **Quests your characters have finished (`doneOn`):** for each character, the quests in LorePath's data it has finished, updated when it logs in and turns in quests, so your other characters can show them.
 - **Lore unlocked (`loreUnlocks`):** each lore chapter one of your characters has unlocked, with the name of the first to do it, so your other characters can read it too.
 - **Characters (`characters`):** your account's character names, with each one's class and race, so `/lp share` and `tools/merge_quest_text.py` can replace any that slip into quest text with `$N`, `$C` and `$R`.
+
+Each character also has `LorePathCharDB` (`WTF/Account/<account>/<realm>/<character>/SavedVariables/LorePath.lua`):
+- **Pop-out:** which chain is popped out (`popout`), and where the frame sits and whether it's locked (`popoutPlace`).
 
 ### Sharing quest text
 

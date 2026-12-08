@@ -784,9 +784,33 @@ local function AcquireSection(parent)
         end)
         s.stepButton:SetScript("OnLeave", GameTooltip_Hide)
         -- A storyline's "Story so far": its finished quests' text, in order (issue #4).
+        -- "Pop out": follow the storyline (on an attunement page, the whole
+        -- attunement) in a small frame of its own (issue #110). Again to close it.
+        s.popout = CreateFrame("Button", nil, s, "UIPanelButtonTemplate")
+        s.popout:SetSize(70, 20)
+        s.popout:SetPoint("RIGHT", -4, 0)
+        s.popout:SetText("Pop out")
+        s.popout:SetScript("OnClick", function(self)
+            ns.TogglePopout(self.page, self.first)
+        end)
+        s.popout:SetScript("OnEnter", function(self)
+            GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+            GameTooltip:AddLine("Pop out", 1, 0.82, 0)
+            if ns.IsPoppedOut(self.page, self.first) then
+                GameTooltip:AddLine("Close the small frame that follows this chain.", 1, 1, 1, true)
+            elseif not self.first then
+                GameTooltip:AddLine("Follow this attunement in a small frame you can keep on screen: "
+                    .. "each quest, in order, and its other steps.", 1, 1, 1, true)
+            else
+                GameTooltip:AddLine("Follow this chain in a small frame you can keep on screen, "
+                    .. "including its quests in other zones.", 1, 1, 1, true)
+            end
+            GameTooltip:Show()
+        end)
+        s.popout:SetScript("OnLeave", GameTooltip_Hide)
         s.story = CreateFrame("Button", nil, s, "UIPanelButtonTemplate")
         s.story:SetSize(100, 20)
-        s.story:SetPoint("RIGHT", -4, 0)
+        s.story:SetPoint("RIGHT", s.popout, "LEFT", -4, 0)
         s.story:SetText("Story so far")
         s.story:SetScript("OnClick", function(self)
             ns.ToggleStory(self.storyline)
@@ -983,6 +1007,20 @@ local function NextStepText(kind, id, detail)
     end
     return "|cff6bd35fStoryline complete|r"
 end
+ns.ui.NextStepText = NextStepText
+
+-- An attunement's step that isn't a quest (issue #16), as a line of text:
+-- "Have [Drakefire Amulet] (in your bags or bank)", "Reach level 55", "Be Friendly with ...".
+function ns.ui.RequirementText(req)
+    if req.kind == "item" then
+        return "Have " .. ItemText(req.item) .. " (in your bags or bank)"
+    elseif req.kind == "level" then
+        return "Reach level " .. req.level
+    end
+    return "Be " .. ns.ReputationText(req.rep)
+end
+ns.ui.READY = "Interface\\RaidFrame\\ReadyCheck-Ready"
+ns.ui.NOT_READY = "Interface\\RaidFrame\\ReadyCheck-NotReady"
 
 local function NodeX(col)
     return PAD + col * (NODE_W + COL_GAP)
@@ -1103,6 +1141,8 @@ local function RenderSection(canvas, key, title, done, total, complete, width, t
     s.tooltipLines = nil
     s.story:Hide()
     s.story.storyline = nil
+    s.popout:Hide()
+    s.popout.page, s.popout.first = nil, nil
     return s, collapsed, top + HEADER_H + 8
 end
 
@@ -1128,6 +1168,11 @@ local function RenderStoryline(canvas, storyline, top, viewWidth)
     local s, collapsed, graphTop = RenderSection(canvas, "s" .. storyline.first,
         ns.GetQuestNameOrID(titleQuest), done, total, kind == "complete", viewWidth - PAD * 2, top, repeatables)
     s.tooltipLines = ns.ui.StorylineHeaderLines(storyline, titleQuest)
+    -- An attunement page pops out as a whole (its key too), however many
+    -- storylines its quests make.
+    s.popout.page = storyline.zone
+    s.popout.first = not ns.GetAttunement(storyline.zone) and storyline.first or nil
+    s.popout:Show()
     -- "Story so far" once there's a finished quest to read.
     if ns.StorySoFar and #ns.StorySoFar(storyline) > 0 then
         s.story.storyline = storyline
@@ -1323,18 +1368,10 @@ RenderZone = function()
         heading:SetText("Also needed")
         top = top + 20
         for _, req in ipairs(requirements) do
-            local text
-            if req.kind == "item" then
-                text = "Have " .. ItemText(req.item) .. " (in your bags or bank)"
-            elseif req.kind == "level" then
-                text = "Reach level " .. req.level
-            else
-                text = "Be " .. ns.ReputationText(req.rep)
-            end
-            local icon = req.done and "Interface\\RaidFrame\\ReadyCheck-Ready" or "Interface\\RaidFrame\\ReadyCheck-NotReady"
+            local icon = req.done and ns.ui.READY or ns.ui.NOT_READY
             local line = AcquireText(canvas, req.done and "GameFontHighlightSmall" or "GameFontDisableSmall")
             line:SetPoint("TOPLEFT", canvas, "TOPLEFT", PAD + 8, -top)
-            line:SetText("|T" .. icon .. ":14|t " .. text)
+            line:SetText("|T" .. icon .. ":14|t " .. ns.ui.RequirementText(req))
             top = top + 18
         end
         top = top + SECTION_GAP
@@ -2313,6 +2350,9 @@ function ns.Refresh()
     RenderZone()
     if ns.RefreshDetail then
         ns.RefreshDetail()
+    end
+    if ns.RefreshPopout then
+        ns.RefreshPopout()
     end
 end
 

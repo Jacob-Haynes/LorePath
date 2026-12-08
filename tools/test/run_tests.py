@@ -9,7 +9,7 @@ import sys
 from lupa import LuaRuntime
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", ".."))
-FILES = ["Data/Quests.lua", "Data/QuestNotes.lua", "Data/QuestStarts.lua", "Data/QuestText.lua", "Data/CommunityText.lua", "Data/BreadcrumbNPCs.lua", "Data/NPCNames.lua", "Data/Attunements.lua", "Data/Lore.lua", "Data/NPCLore.lua", "Data/ClassLore.lua", "Core.lua", "UI.lua", "Detail.lua", "QuestLog.lua", "Share.lua", "Settings.lua", "Pins.lua", "Main.lua"]
+FILES = ["Data/Quests.lua", "Data/QuestNotes.lua", "Data/QuestStarts.lua", "Data/QuestText.lua", "Data/CommunityText.lua", "Data/BreadcrumbNPCs.lua", "Data/NPCNames.lua", "Data/Attunements.lua", "Data/Lore.lua", "Data/NPCLore.lua", "Data/ClassLore.lua", "Core.lua", "UI.lua", "Detail.lua", "Popout.lua", "QuestLog.lua", "Share.lua", "Settings.lua", "Pins.lua", "Main.lua"]
 
 lua = LuaRuntime(unpack_returned_tuples=True)
 lua.execute("unpack = table.unpack")  # WoW runs Lua 5.1, which has a global unpack
@@ -4108,6 +4108,120 @@ check(qs[5]["pre"] == [2, 9] and "f" not in qs[5], "extract_att: a quest that ne
 check(qs[6]["pre"] == [8] and "f" not in qs[6], "extract_att: an unavailable quest with nothing before it adds nothing")
 check("f" not in qs[7], "extract_att: a faction is inferred one step from one ATT or a vendor gives, not further")
 check(fixed == {"pre": 2, "vendor": 1, "chain": 1}, f"extract_att: counts what it filled in: {fixed}")
+
+# --- Pop out: follow a chain, or a whole attunement, in a small frame (issue #110) ---
+char["race"], char["class"], char["faction"], char["level"], char["map"] = 6, 1, "Horde", 60, 1456
+char["completed"], char["log"] = lua.table(), lua.table()
+ns.RefreshPlayer(); ns.RefreshCompleted()
+tb = next(st for st in ns.BuildStorylines(1456)[0].values() if 1064 in [n["id"] for n in st["nodes"].values()])
+model = ns.PopoutModel(lua.table_from({"page": 1456, "first": tb["first"]}))
+quest_rows = [r["quest"] for r in model["rows"].values() if r["quest"]]
+zone_rows_po = [r["zone"] for r in model["rows"].values() if r["zone"]]
+check(quest_rows[:8] == [1061, 1062, 1063, 1064, 1065, 1066, 1067, 1086],
+      f"a popped-out chain lists its quests in other zones too, done or not, in order: {quest_rows}")
+check(zone_rows_po[:4] == [1442, 1456, 1424, 1456], f"each run of quests in one zone is under that zone's name: {zone_rows_po}")
+nexts = [r["quest"] for r in model["rows"].values() if r["next"]]
+check(model["step"]["kind"] == "available" and nexts == [model["step"]["id"]] and model["step"]["id"] == 1061,
+      f"the next quest is the chain's first, in Stonetalon, and only it is highlighted: {nexts}")
+check(ns.PopoutModel(lua.table_from({"page": 1456, "first": 999999})) is None, "a chain that isn't shown any more has nothing to pop out")
+
+hide_was = ns.GetSetting("hideCompleted")
+ns.SetSetting("hideCompleted", False)
+ns.Toggle(True)
+ns.FocusQuest(1064)
+header = next(f for f in harness["all"].values() if f["key"] == "s" + str(tb["first"]) and f.IsShown(f))
+pop = header["popout"]
+check(pop.IsShown(pop) and pop["page"] == 1456 and pop["first"] == tb["first"], "a storyline's header has a Pop out button")
+check(any("other zones" in t for t in tooltip_of(pop)), "its tooltip says what it does")
+pop["__scripts"]["OnClick"](pop)
+po = harness["frames"]["LorePathPopout"]
+check(po is not None and po.IsShown(po) and po["title"]["__text"] == ns.GetQuestNameOrID(ns.StorylineTitleQuest(tb)),
+      "clicking it opens the pop-out, named like the storyline")
+check(g.LorePathCharDB["popout"]["page"] == 1456 and g.LorePathCharDB["popout"]["first"] == tb["first"],
+      "which chain is popped out is kept for this character")
+def popout_rows():
+    return [f for f in harness["all"].values() if f["quest"] is not None and f.IsShown(f) and f["__parent"] is not None
+            and same(f["__parent"], po["content"])]
+def popout_row(qid):
+    return next((r for r in popout_rows() if r["quest"] == qid), None)
+check(len(popout_rows()) == len(quest_rows), f"it has a line for each quest: {len(popout_rows())}")
+check(po["step"]["__text"].startswith("|cffffd100Next:|r"), f"and says what's next: {po['step']['__text']!r}")
+check(popout_row(1061)["next"].IsShown(popout_row(1061)["next"]) and not popout_row(1062)["next"].IsShown(popout_row(1062)["next"]),
+      "the next quest's line is highlighted")
+check(any("Click to show it in LorePath." in t for t in tooltip_of(popout_row(1061))), "a quest's line has its tooltip, with what clicking does")
+
+char["completed"][1061] = True
+harness.Fire("QUEST_TURNED_IN", 1061)
+harness.RunTimers()
+check(popout_row(1061)["icon"]["__texture"] == ns.ui.READY and popout_row(1062)["next"].IsShown(popout_row(1062)["next"]),
+      "turning in a quest ticks it off, and the next one is highlighted")
+ns.Toggle(False)
+harness["waypoint"] = None
+harness["ctrl"] = True
+row = popout_row(1062)
+row["__scripts"]["OnClick"](row)
+harness["ctrl"] = False
+check(harness["waypoint"] is not None and not frame.IsShown(frame), "Ctrl+click on a line sets a waypoint, without opening the window")
+row["__scripts"]["OnClick"](row)
+check(frame.IsShown(frame) and ns.detailQuest == 1062 and frame["zoneTitle"]["__text"] == ns.GetMapName(1442),
+      "clicking a line opens LorePath on that quest, in its own zone, with its details")
+ns.HideDetail()
+
+po["lock"]["__scripts"]["OnClick"](po["lock"])
+check(g.LorePathCharDB["popoutPlace"]["locked"] is True, "the lock keeps it in place, saved for this character")
+po["lock"]["__scripts"]["OnClick"](po["lock"])
+check(g.LorePathCharDB["popoutPlace"]["locked"] is False, "and unlocks again")
+g.LorePathCharDB["popoutPlace"]["point"] = lua.table_from(["TOPLEFT", "TOPLEFT", 40, -50])
+
+po.Hide(po)  # as after a reload
+ns.RestorePopout()
+check(po.IsShown(po) and po["__points"][1][1] == "TOPLEFT" and po["__points"][1][4] == 40,
+      "after a reload it comes back with the same chain, where you put it")
+
+ns.FocusQuest(1064)
+header = next(f for f in harness["all"].values() if f["key"] == "s" + str(tb["first"]) and f.IsShown(f))
+check(any("Close" in t for t in tooltip_of(header["popout"])), "while it's popped out, the button says it closes it")
+header["popout"]["__scripts"]["OnClick"](header["popout"])
+check(not po.IsShown(po) and g.LorePathCharDB["popout"] is None and g.LorePathCharDB["popoutPlace"]["point"] is not None,
+      "clicking it again closes the pop-out, keeping where it was")
+header["popout"]["__scripts"]["OnClick"](header["popout"])
+po["close"]["__scripts"]["OnClick"](po["close"])
+check(not po.IsShown(po) and g.LorePathCharDB["popout"] is None, "its close button closes it too")
+ns.Toggle(False)
+ns.SetSetting("hideCompleted", hide_was)
+
+# An attunement pops out as a whole: its quests, then its key.
+char["race"], char["class"], char["faction"], char["level"], char["map"] = 1, 1, "Alliance", 60, 1429
+char["completed"], char["log"] = lua.table(), lua.table()
+ns.RefreshPlayer(); ns.RefreshCompleted()
+ony = list(ns.GetZoneQuests("att:onyxia").values())
+ns.Toggle(True)
+ns.OpenZone("att:onyxia")
+header = next(f for f in harness["all"].values() if f["popout"] is not None and f.IsShown(f) and f["popout"].IsShown(f["popout"]))
+check(header["popout"]["page"] == "att:onyxia" and header["popout"]["first"] is None
+      and any("attunement" in t for t in tooltip_of(header["popout"])),
+      "on an attunement page, Pop out follows the whole attunement")
+header["popout"]["__scripts"]["OnClick"](header["popout"])
+po_lines = sorted([f for f in harness["all"].values() if f["__kind"] == "Button" and f.IsShown(f) and f["text"] is not None
+                   and f["__parent"] is not None and same(f["__parent"], po["content"])],
+                  key=lambda f: -f["__points"][1][5])
+texts = [str(f["text"]["__text"]) for f in po_lines]
+check(po["title"]["__text"] == "Onyxia's Lair attunement" and len(popout_rows()) == len(ony),
+      f"it lists the attunement's quests: {len(popout_rows())} of {len(ony)}")
+check(texts and "Item16309" in texts[-1] and "(in your bags or bank)" in texts[-1], f"and ends with its key: {texts[-1:]}")
+for qid in ony:
+    char["completed"][qid] = True
+ns.RefreshPopout()
+check("Still needed:" in po["step"]["__text"] and "Item16309" in po["step"]["__text"],
+      f"with every quest done but no amulet, the key is what's next: {po['step']['__text']!r}")
+g.C_Item.GetItemCount = lua.eval("function(id) if id == 16309 then return 1 end return 0 end")
+ns.RefreshPopout()
+check("Complete" in po["step"]["__text"], "with the amulet too, it's complete")
+g.C_Item.GetItemCount = None
+ns.ClosePopout()
+ns.Toggle(False)
+char["completed"] = lua.table()
+ns.RefreshCompleted()
 
 unexpected = list(harness["errors"].values())
 check(len(unexpected) == 0, "no errors were caught anywhere else in the run: " + " | ".join(unexpected)[:300])
