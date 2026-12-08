@@ -2225,6 +2225,27 @@ check(mqt.player_words("Yes, mighty mage. Fear not the waters, orc. The blood of
       "and its report flags class and race words that may be the player's own")
 check(mqt.player_words("I thank you for one of our traditions, skyborne. Many skyborne adorn their hair.") == ["skyborne"],
       "WoW Forever's own race, the Skyborne, too")
+# The words #104's orc mage left in (194, 208, 606, 1118, 1166, 1168), and what isn't hers.
+check(mqt.player_words("Nicely done, m'lady! I see you're back, lass. Well done, old chap! What brings a noble orc "
+                       "such as you here? You good orc. You brave orc. Sir Erlgadin waits. A troll of my word. "
+                       "The Blackrock orcs. My son is lost. Nicely done, $gold chap:m'lady;!")
+      == ["m'lady", "lass", "chap", "orc", "orc", "orc"],
+      "it flags gender words said to you and races said to you, but not names, other people or $g")
+check(mqt.player_words("Haven't seen a mage here. Even by orc standards. Little orc pieces. Many mages fell. The orcs came.",
+                       (8, 2)) == ["mage", "orc", "orc"]
+      and mqt.player_words("Haven't seen a mage here. Even by orc standards.") == [],
+      "and, knowing who saw the text, that character's own class and race anywhere, but not plurals")
+check(mqt.code_sharer({"1": {"c": "x", "w": {"c": [8, 2]}}, "2": {"p": "y", "w": {"p": [8, 2]}}, "3": {"d": "z"}}) == (8, 2)
+      and mqt.code_sharer({"1": {"w": {"c": [8, 2]}}, "2": {"w": {"p": [1, 1]}}}) is None
+      and mqt.code_sharer({"1": {"d": "z"}}) is None,
+      "a code whose texts were all seen by one character names that character, for its texts saved without a seer")
+check(mqt.swapped_words("Haven't seen a shaman here, $N.", "Haven't seen a mage here, $N.") == [("shaman", "mage", "$c")]
+      and mqt.swapped_words("Powerful, even by tauren standards.", "Powerful, even by orc standards.") == [("tauren", "orc", "$r")]
+      and mqt.swapped_words("Nicely done, old chap!", "Nicely done, m'lady!") == [("old chap", "m'lady", "$g")]
+      and mqt.swapped_words("Haven't seen a shaman here.", "Haven't seen a mage around here.") == []
+      and mqt.swapped_words("A shaman came.", "A tauren came.") == []
+      and mqt.swapped_words("Same words.", "Same words.") == [],
+      "replaced wording that only swaps a class, race or gender word for another of its kind is two players' own words")
 # Sharing replaces every use of the sharer's classes and races, real quest words too.
 check(mqt.placeholder_words("The troll $c Deino. Earn your $c's wand. Ur was a great $c of Dalaran.")
       == ["troll $c Deino", "your $c's", "great $c of"]
@@ -2415,6 +2436,30 @@ check(end["d"] == "Do you find these words surprising?" and end["w"]["d"] == (1,
       f"a shared non-Shaman description becomes 92595's text for everyone, keeping the Shaman version: {end.get('w')}")
 check("everyone but Shaman characters" in reports[0] and "Nothing new" in reports[1],
       f"the report says so, and a second class with the same text adds nothing: {reports}")
+
+# #104, end to end: an orc mage's code replaces a shaman's "a shaman" with "a mage",
+# and leaves "orc" in a text saved before LorePath recorded who saw it.
+with tempfile.TemporaryDirectory() as tmp:
+    real_out = mqt.OUT
+    mqt.OUT = os.path.join(tmp, "CommunityText.lua")
+    with open(mqt.OUT, "w", encoding="utf-8") as f:
+        f.write("\n".join(mqt.HEADER + [mqt.entry_line(92595, {"c": "Haven't seen a shaman in years, $N."}), "}"]) + "\n")
+    sub, rep = os.path.join(tmp, "code.txt"), os.path.join(tmp, "report.md")
+    with open(sub, "w", encoding="utf-8") as f:
+        f.write("LP1:" + json.dumps({"v": 2, "q": {"92595": {"c": "Haven't seen a mage in years, $N.", "w": {"c": [8, 2]},
+                                                             "p": "Back so soon, little orc?"}}}) + "\n")
+    argv = sys.argv
+    sys.argv = ["merge_quest_text.py", "--dry-run", "--replace", "--report", rep, sub]
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            mqt.main()
+    finally:
+        sys.argv = argv
+        mqt.OUT = real_out
+    report = open(rep).read()
+check("put it back before merging: `92595.c` \"shaman\" for \"mage\" ($c)" in report
+      and "`92595.c` \"mage\"" in report and "`92595.p` \"orc\"" in report,
+      f"the report flags the swapped class word, and the sharer's own words in both texts: {report}")
 
 # The share page (share/worker.js) checks codes and opens the issues the merge
 # tool reads. Its own checks run under node, or macOS's jsc where node is missing.

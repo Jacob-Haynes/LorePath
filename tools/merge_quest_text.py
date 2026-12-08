@@ -33,9 +33,14 @@ Rules:
   - Quest text that the bundled vanilla text (Data/QuestText.lua) already has
     isn't duplicated: word for word, or once its $N/$C/$R/$G placeholders are
     filled in for any class, race or gender (spacing ignored).
-  - The report warns about class and race names left in new story text, which
-    may be the sharing player's own (the game fills in $C and $R): check them,
-    and put the placeholder back by hand if the text was talking to the player.
+  - The report warns about class, race and gender words left in new story
+    text, which may be the sharing player's own (the game fills in $C, $R and
+    $G): check them, and put the placeholder back by hand if the text was
+    talking to the player. Where the code says who saw the text, that
+    character's own class and race are flagged wherever they appear. It also
+    flags replaced wording that only swaps one such word for another ("a
+    shaman" for "a mage"): two players' own words, so the quest has a
+    placeholder there.
     It also warns about the opposite: a placeholder inside a phrase ("a great $c
     of Dalaran"), where sharing may have replaced a real class or race word.
     Text that is the bundled text with such words replaced is left out, since
@@ -59,6 +64,7 @@ submitted file can't do anything but define data. Share codes are plain JSON.
 """
 
 import argparse
+import difflib
 import json
 import os
 import re
@@ -245,6 +251,10 @@ SHARE_PREFIX = "LP1:"
 # Share.lua uses the account's own races.
 CLASSES = ("Warrior", "Paladin", "Hunter", "Rogue", "Priest", "Shaman", "Mage", "Warlock", "Druid")
 RACES = ("Human", "Dwarf", "Night Elf", "Gnome", "Orc", "Undead", "Tauren", "Troll", "Skyborne")
+# Words quest text uses to address you that depend on your gender, which the
+# game fills in from $g male:female; ("Nicely done, $gold chap:m'lady;!").
+GENDER_WORDS = ("lass", "lad", "lady", "m'lady", "milady", "sir", "madam", "ma'am", "mister", "miss", "chap", "bloke",
+                "gal", "fella", "brother", "sister", "boy", "girl")
 _WORD = lambda words: "|".join(re.escape(w) for w in words)
 
 
@@ -285,19 +295,70 @@ def same_text(new, old):
     return matches_bundled(new, old) or matches_bundled(old, new)
 
 
-def player_words(value):
-    """Class and race names in story text that may be the sharing player's own:
-    classes except after an article, races only when said to someone."""
-    found = []
+def player_words(value, seer=None):
+    """Class, race and gender words in story text that may be the sharing
+    player's own: classes except after an article; races said to someone
+    ("Fear not, orc.", "You brave orc.", "a noble orc such as you"); words for
+    you that depend on your gender ("Nicely done, m'lady!", "old chap!"); and,
+    when the code says who saw the text (`seer`, (classID, raceID)), that
+    character's own class and race wherever they are (not plurals: "the
+    Blackrock orcs" are someone else)."""
+    found = {}
     for m in re.finditer(r"\b(" + _WORD(CLASSES) + r")\b", value, re.I):
         before = re.search(r"([A-Za-z]+)\s+$", value[:m.start()])
         word = before.group(1) if before else ""
         if word.lower() in ("a", "an", "the") or (m.group(1)[0].isupper() and word[:1].isupper()):
             continue
-        found.append(m.group(1))
-    for m in re.finditer(r"(?:,\s+|^)(" + _WORD(RACES) + r")(?=[.!?,;])", value, re.I):
-        found.append(m.group(1))
-    return found
+        found[m.start(1)] = m.group(1)
+    races = _WORD(RACES)
+    for pattern in (r"(?:,\s+|^)(" + races + r")(?=[.!?,;])",
+                    r"\byou\s+(?:[a-z]+\s+)?(" + races + r")\b(?!['\w])",
+                    r"\ban?\s+(?:[a-z]+\s+)?(" + races + r")\s+(?:such as|like)\s+you\b"):
+        for m in re.finditer(pattern, value, re.I):
+            found[m.start(1)] = m.group(1)
+    for m in re.finditer(r"(?:,\s+|\b(?:old|young|dear)\s+)(" + _WORD(GENDER_WORDS) + r")(?=[.!?,;])", value, re.I):
+        found[m.start(1)] = m.group(1)
+    if seer:
+        own = [n for n in (CLASS_NAMES.get(seer[0]), RACE_NAMES.get(seer[1])) if n]
+        for m in re.finditer(r"\b(" + _WORD(own) + r")\b(?!['\w])", value, re.I):
+            found[m.start(1)] = m.group(1)
+    return [found[i] for i in sorted(found)]
+
+
+_MODIFIERS = ("old", "young", "dear", "little")
+
+
+def _kind(phrase):
+    """The placeholder a class, race or gender word stands for, or None."""
+    words = phrase.lower().split()
+    while len(words) > 1 and words[0] in _MODIFIERS:
+        words = words[1:]
+    word = " ".join(words)
+    for placeholder, names in (("$c", CLASSES), ("$r", RACES), ("$g", GENDER_WORDS)):
+        if word in {n.lower() for n in names}:
+            return placeholder
+    return None
+
+
+def swapped_words(old, new):
+    """[(old words, new words, placeholder)] when the only differences between
+    two texts are class, race or gender words put in each other's place
+    ("Haven't seen a shaman" and "...a mage"): two players' own words, so the
+    quest has a placeholder there. Otherwise []."""
+    if not isinstance(old, str) or not isinstance(new, str):
+        return []
+    tokens = lambda s: re.findall(r"[A-Za-z']+|[^\sA-Za-z']", s)
+    a, b = tokens(old), tokens(new)
+    swaps = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "equal":
+            continue
+        was, now = " ".join(a[i1:i2]), " ".join(b[j1:j2])
+        kind = _kind(was) if op == "replace" else None
+        if not kind or _kind(now) != kind:
+            return []
+        swaps.append((was, now, kind))
+    return swaps
 
 
 # A placeholder inside a phrase ("a great $c of Dalaran", "your $c's wand")
@@ -335,6 +396,17 @@ def witness_value(value):
     if len(items) == 2 and all(isinstance(v, int) and not isinstance(v, bool) and 0 < v < 1000 for v in items):
         return (items[0], items[1])
     return None
+
+
+def code_sharer(quests):
+    """(classID, raceID) when every text a code says who saw was seen by one
+    character, or None. Texts saved before LorePath recorded who saw them are
+    likely that character's too, so the report checks them for its words."""
+    seers = set()
+    for entry in quests.values():
+        seen = entry.get("w") if isinstance(entry, dict) and isinstance(entry.get("w"), dict) else {}
+        seers.update(s for s in (witness_value(v) for v in seen.values()) if s)
+    return seers.pop() if len(seers) == 1 else None
 
 
 def who(seer):
@@ -583,7 +655,8 @@ def main():
             report.append("- No share code found. It starts with `LP1:`; copy it with /lp share in game.")
             continue
         clean = cleaner(names)
-        new_quests, fields, skipped, changed, warnings, placeholders, versions = 0, 0, 0, [], [], [], []
+        sharer = code_sharer(quests)
+        new_quests, fields, skipped, changed, warnings, placeholders, versions, swaps = 0, 0, 0, [], [], [], [], []
         for key, entry in quests.items():
             try:
                 qid = int(key)
@@ -604,14 +677,17 @@ def main():
                     continue
                 seen = entry.get("w") if isinstance(entry.get("w"), dict) else {}
                 noted = len(versions)
-                had_field = field in target
+                had_field, before = field in target, target.get(field)
                 result = merge_text(target, qid, field, value, seen.get(field), args.replace, versions)
                 if result:
                     if result == "replaced" and had_field and len(versions) == noted:
                         changed.append(f"{qid}.{field}")
+                        swaps.extend(f"`{qid}.{field}` \"{was}\" for \"{now}\" ({kind})"
+                                     for was, now, kind in swapped_words(before, target.get(field)))
                     fields += 1
                     if field in ("d", "p", "c"):
-                        warnings.extend(f"`{qid}.{field}` \"{w}\"" for w in player_words(value))
+                        seer = witness_value(seen.get(field)) or sharer
+                        warnings.extend(f"`{qid}.{field}` \"{w}\"" for w in player_words(value, seer))
                         placeholders.extend(f"`{qid}.{field}` \"{w}\"" for w in placeholder_words(value))
             for field in REWARDS:
                 value = reward_value(field, entry.get(field))
@@ -644,10 +720,17 @@ def main():
         if fields == 0 and not skipped:
             line = "- Nothing new: LorePath already has all of this text. Thank you!"
         report.append(line)
+        if swaps:
+            print(f"{path}: earlier wording replaced by its own words: " + ", ".join(swaps))
+            report.append("- Replaced wording that differs from the earlier text only in a class, race or gender word, "
+                          "so both are players' own and the quest has a placeholder there (`$c`, `$r`, or "
+                          "`$g male:female;`): put it back before merging: " + ", ".join(swaps[:30])
+                          + (" and more" if len(swaps) > 30 else ""))
         if warnings:
-            print(f"{path}: check these class and race words: " + ", ".join(warnings))
-            report.append("- Class or race words that may be the sharing player's own (the game fills in `$C` and `$R`), "
-                          "to check before merging: " + ", ".join(warnings[:30]) + (" and more" if len(warnings) > 30 else ""))
+            print(f"{path}: check these class, race and gender words: " + ", ".join(warnings))
+            report.append("- Class, race or gender words that may be the sharing player's own (the game fills in `$C`, "
+                          "`$R` and `$G`), to check before merging: " + ", ".join(warnings[:30])
+                          + (" and more" if len(warnings) > 30 else ""))
         if versions:
             print(f"{path}: class and race versions:\n" + "\n".join(versions))
             report.extend(versions[:20])
