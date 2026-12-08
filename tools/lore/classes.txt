@@ -67,13 +67,13 @@ source: Forging the Mightstone @ 6983648
 At Chillwind Camp, Ashlam Valorfist wanted to turn the evil of the Scourge against itself, combining inert scourgestones into a weapon to shatter the ranks of the undead. Only the rare magic of the troll guardians in the Sunken Temple could do it; their voodoo feathers were brought back, and a Holy Mightstone was forged from them.
 
 after 7647 Judgment and Redemption
-source: Judgment and Redemption @ 6655940
+source: Judgment and Redemption @ 7002386
 
 Lord Grayson Shadowbreaker set one last trial for a paladin seeking a charger: the spirits called up in the Great Ossuary of Scholomance were judged and destroyed, and Death Knight Darkreaver, who came forth after them, was slain. The lost soul of his fallen charger was taken back from him and returned to the hollow-eyed beast, and with blessed barding on its back it was judged redeemed, and now answers a paladin's call.
 
 after 97185 Justice and Retribution
-source: Justice and Retribution @ 6985859
-source: A Paladin's Steed @ 6975904
+source: Justice and Retribution @ 7002387
+source: A Paladin's Steed @ 7001524
 
 A warhorse has always been a paladin's companion in battle, and Danitha Morr's order of Forsaken paladins is no different. For one of her paladins she sent a satchel to the Great Ossuary of Scholomance, where the accursed spirits were brought to justice and Darkreaver was slain. The lost soul of his fallen charger, shown the path of justice and retribution its new rider walks, took its place at a Forsaken paladin's side.
 
@@ -86,7 +86,7 @@ Word of a merchant on Theramore Isle carrying another strange orb drew Katherine
 == 3 Hunter
 source: Hunter @ 6952868
 source: The Way of the Hunter @ 6889618
-source: World of Warcraft: Forever @ 6990541
+source: World of Warcraft: Forever @ 7003056
 
 Hunters are trackers and survivalists who fight with bow, gun or crossbow, laying traps and snares for their prey. Their strength comes from their bond with the natural world and respect for all creatures: they tame wild beasts as companions, and those beasts fight beside them and shield them from harm. They study what they hunt, from cunning animals to monsters and the deadliest quarry of all, other people, and often roam alone far into hostile lands, living by their wits.
 
@@ -287,7 +287,7 @@ Archmage Xylem, in his tower in the mountains of northern Azshara, wanted the pr
 
 == 9 Warlock
 source: Warlock @ 6991346
-source: World of Warcraft: Forever @ 6990541
+source: World of Warcraft: Forever @ 7003056
 
 Warlocks wield fel and shadow magic, the dark arts born among the eredar, and bind demons to serve them. Kil'jaeden taught these arts to the orcs through Gul'dan, whose Shadow Council spread them across Draenor, while in the human kingdoms the Kirin Tor forbade demonology and stamped out those who practised it.
 
@@ -325,7 +325,7 @@ source: Impsy @ 6579676
 Impsy, the imp who serves Niby the Almighty in Felwood, thinks little of his master and envies him for being able to summon a minion, so he set out to make a pet of his own. It was sewn from felcloth, given eyes carved from the rotting wood of the Irontree Woods and the smell of bloodvenom essence, and stuffed with voodoo feathers from the troll guardians of the Sunken Temple. Impsy hugged the finished doll, and paid for the feathers with something of Niby's that he was sure his master would not miss.
 
 == 11 Druid
-source: Druid @ 6916696
+source: Druid @ 7000857
 source: Cenarion Circle @ 6971910
 source: Skyborne @ 6986649
 source: Druid races @ 6901242

@@ -125,7 +125,7 @@ Mori Hildelve, a siege engine pilot, broke his engine on a steep hill while sear
 
 after 96391 Underground Map
 source: Underground Map @ 6911907
-source: Nip 'Em in the Bud @ 6911909
+source: Nip 'Em in the Bud @ 7002217
 source: Farsen's Watch @ 6964366
 
 Earthseer Farsen, a visitor from Aerie Peak camped above Gol'Bolar Quarry, used his farsight to show how thick the Dark Iron dwarves have grown in Dun Morogh, and sent adventurers against their spies at Ironband's Compound. One carried a map of tunnels and underground highways, written in the Dark Irons' jagged runes, all meeting at a point beneath Ironforge itself. Farsen reads it as the plan for an incursion into the vaults under the city, and the spies as its scouts; if the dwarves hurry, they might beat the Dark Irons to their goal.
@@ -164,7 +164,7 @@ source: Zenn's Bidding @ 6196910
 Zenn Foulhoof, who paid well for nightsaber fangs, owl feathers and spider silk, is a satyr, an enemy of the forest, and those who ran his errands killed Nature's creatures for him. To win back the trust of the Council of the Forest, they fed him fel cones, corrupted seeds that fall from the trees, billowing green smoke. Thinking them a harmless snack, he ate them, and was turned into a frog.
 
 after 2499 Oakenscowl
-source: Oakenscowl (Classic) @ 6346471
+source: Oakenscowl (Classic) @ 7000905
 source: Return to Denalan @ 6346470
 source: Tumors @ 6992410
 source: Rellian Greenspyre (Classic) @ 6825820
@@ -1033,7 +1033,7 @@ The Perenolde Tiara, an heirloom of the family that ruled Alterac before the kin
 after 7646 The Divination Scryer
 source: The Divination Scryer (Alliance) @ 7002379
 source: Exorcising Terrordale (Alliance) @ 7002375
-source: Grimand's Finest Work @ 5637072
+source: Grimand's Finest Work @ 7002321
 
 A paladin seeking a charger of their own has passed Lord Grayson Shadowbreaker's trials of sacrifice and judgment, driving the tormented spirits out of Terrordale in the Eastern Plaguelands with an exorcism censer, and has had arcanite barding made by Grimand Elmore, as fine as the barding Grimand once made for Grayson himself. The censer became the heart of a divination scryer, lit by two diamonds, one brilliant and one black. With it, the paladin is to go into the Great Ossuary of Scholomance, where the hollowed soul of a once-noble charger serves as the steed of Death Knight Darkreaver, and redeem it.
 
@@ -1222,7 +1222,7 @@ Four Forsaken deserted the Undercity a few months ago, breaking into a secure va
 == 1416 Alterac Mountains
 source: Alterac Mountains (Classic) @ 6782138
 source: Syndicate @ 6855606
-source: Dalaran @ 6928259
+source: Dalaran @ 7002303
 
 The Alterac Mountains are high, rain-soaked peaks north of the Hillsbrad Foothills, once home to the human kingdom of Alterac and the city-state of Dalaran. Alterac's lords betrayed the Alliance in the Second War, and their kingdom never recovered: Crushridge ogres have claimed the ruins of Alterac City, and the Syndicate, a band of cutthroats led by Alterac's fallen nobles, hold the ruins of Strahnbrad and the Uplands.
 
@@ -1681,7 +1681,7 @@ The Burning Steppes were once part of the Redridge Mountains, until the Dark Iro
 Around the mountain live the Blackrock orcs, savage castoffs of the Second War who keep none of Thrall's truce, and their allies the Firegut ogres of Dreadmaul Rock. Stormwind has all but abandoned the region; the Alliance clings to the burned village of Morgan's Vigil in the southeast, and the Horde reaches it from the north, through Blackrock Mountain.
 
 after 3825 Ogre Head On A Stick = Party
-source: Ogre Head On A Stick = Party @ 5637408
+source: Ogre Head On A Stick = Party @ 7001992
 source: Oralius @ 6577960
 
 At Morgan's Vigil the dwarf Oralius, shell-shocked and forever confiding in an imaginary pirate friend he calls Captain Winky, ordered a strike against the Firegut ogres, who guard the mineral-rich Dreadmaul Rock for the Blackrock orcs and keep their supply lines open. Their brute lord Gor'tesh is dead, and his head on a pike now stands at the top of Dreadmaul Rock, sending the ogres running for the hills. Oralius is already dreaming of the medal he will get for it.
@@ -1772,7 +1772,7 @@ On the only road in, Nethergarde Keep keeps grim watch. Built at Archmage Khadga
 
 after 93686 Kum'isha's Endeavors
 source: Kum'isha's Endeavors (Classic) @ 6709355
-source: To Serve Kum'isha @ 6947617
+source: To Serve Kum'isha @ 7002531
 source: Kum'isha the Collector @ 6947391
 
 Near the Rise of the Defiler, the Lost One Kum'isha the Collector sneers that every race of Azeroth reeks of the same greed, yet pays richly for flawless spheres of draenethyst, the rarest of crystals. With their power he hopes to open a rift and lead his people back to their homeland. The first sphere let him try, and his conjuration failed; now a second is pulsing in his hands, and he dares to hope again.
@@ -2177,7 +2177,7 @@ Kravel Koalbeard, a dwarf at the raceway, runs errands for both teams while quie
 
 == 1443 Desolace
 source: Desolace (Classic) @ 5782334
-source: Valley of Bones @ 6986500
+source: Valley of Bones @ 7000739
 
 Desolace is a grey, ash-covered wasteland in western Kalimdor, where the skulls of ancient kodo stare from the dust and dead trees jut from the ground. It is the homeland of the centaur, born from the depths of Maraudon in its western canyons. Legend says the first khans were the children of Zaetar, a son of Cenarius, and the earth elemental princess Theradras, and their clans, the Kolkar, Gelkis, Magram and Maraudine, war on one another as fiercely as on outsiders.
 
@@ -2238,7 +2238,7 @@ source: Down the Scarlet Path @ 6428082
 Brother Anton of the Scarlet Crusade crossed the sea to Desolace on hearing rumours of an undead infestation, and made his base at Nijel's Point. A stranger destroyed the undead ravagers of the Valley of Bones and earned his commendation, and the Crusade's welcome. The letter goes to Raleigh the Devout in Southshore, who will lead its bearer on to the Scarlet Monastery, though Raleigh seemed surprised Anton was still preaching the Crusade's cause.
 
 after 93128 Khan Jehn
-source: Khan Jehn (Gelkis) @ 6982579
+source: Khan Jehn (Gelkis) @ 7000800
 
 With the Magram busy at the Valley of Bones, one of the Gelkis there judged that Khan Jehn had been left with few defences, and urged a strike before anyone at Gelkis Village could give the order. Jehn is dead. Uthek the Wise called the attack brazen and foolish, and said Nerlokh had no authority to suggest it, but he could not deny it boded well for the Gelkis: a new khan would soon take Jehn's place, and the clan had time to prepare its next move.
 
@@ -2802,7 +2802,7 @@ The Highborne of Kel'Theril once stole a sacred artifact, the Crystal of Zin-Mal
 == 2482 Mount Hyjal
 source: Mount Hyjal (Forever) @ 6912075
 source: Well of Eternity (Hyjal) @ 6981752
-source: Barrow Deeps (instance) @ 6903506
+source: Barrow Deeps (instance) @ 7000036
 source: Hyjal Summit (instance) @ 6928232
 
 Mount Hyjal is the great forested peak of northern Kalimdor, the first sacred refuge of the Wild Gods. The night elves have always held it holy: even Queen Azshara's empire left it untouched, outwardly from reverence, though she secretly feared the gods who dwelt there. When the first Well of Eternity was destroyed in the War of the Ancients and the world was sundered, the mountain endured, and the night elves who had fled to its summit came down to build their society again, this time without arcane magic.
@@ -2900,7 +2900,7 @@ Gray had been away from his wife Tessa Dawnbright and their baby daughter Emma a
 
 == 2652 Shen'dralas
 source: Shen'dralas @ 6988387
-source: Valley of Bones @ 6986500
+source: Valley of Bones @ 7000739
 source: Mordent Evenshade @ 6888033
 
 Shen'dralas is contested country in the heart of Kalimdor, southeast of Desolace, between Feralas and Mulgore. It is reached on foot from Desolace through the Valley of Bones, a crag haunted by ghosts of the Magram clan, where two colossal skeletons lie against the cliffs; some Gelkis centaurs have deserted their clan to join the Magram in their necromancy, and skeletons infest the bones.
@@ -3067,7 +3067,7 @@ source: Heart of Disruption (Horde) @ 6989287
 When Dalaran's barrier fell, Magus Wordeen Voidglare of Tarren Mill sent agents in through a sewer key found at the mages' lakeside camp. Archmage Modera, desperate, let them help: if Dalaran fell, it would take the Undercity with it. But Wordeen kept the arcane mote taken from the citadel, meaning to trade it back to the Kirin Tor for the one thing he wants, a way into their vast store of arcane knowledge. Archmage Celindra, surprised to see it handed over willingly, owned the value of the Horde's help but could grant no access to the city, not yet; for now, the Kirin Tor's thanks will have to suffice.
 
 == -3039 Krol'dok Stronghold
-source: Krol'dok Stronghold @ 6989420
+source: Krol'dok Stronghold @ 7001464
 source: Riverglades @ 6990004
 
 Krol'dok Stronghold is an ogre fortress in the mountains of the Riverglades, north of Sunnyglade, hidden in a network of caves. It was here that the Horde's broken army fled after the Siege of Farholde, and today it is a stronghold of the Twilight's Hammer, its ogres led by Overlord Mugg.
@@ -3088,7 +3088,7 @@ source: Lingering Essence @ 6989294
 Sergeant Riftan has battled the Twilight's Hammer for years, and the mementos his men took from the cultists unsettled him enough to send them to Farholde Keep at once. Ashe Amberhall, the keep's mage, worried that fatigue was wearing on the old soldier's mind, but on looking at the satchel she admitted his fears might be founded.
 
 == -2970 Drowned City
-source: Drowned City @ 6986851
+source: Drowned City @ 7002123
 
 The Drowned City lies beneath the waves off the western coast of Stranglethorn Vale, south of the Haunted Isle and due west of Grom'gol Base Camp, and the only way in is underwater. Its sunken ruins, with a ship beached among them, draw adventurers from Booty Bay, Grom'gol and the Rebel Camp alike.
 
@@ -3470,7 +3470,7 @@ While the Dark Lady deals with the Lich King to the north, Varimathras sees to m
 
 == 230 Uldaman
 source: Uldaman @ 6945804
-source: Discs of Norgannon @ 6928630
+source: Discs of Norgannon @ 6998283
 
 Uldaman is an ancient titan vault buried deep beneath the mountains of the Badlands: a ruined city of carved stone halls, watched over by great guardians of living rock. Before the Third War the dwarves of Ironforge dug into it in search of artifacts and knowledge, and woke the troggs sleeping in its depths, who slaughtered most of the diggers and drove the rest out.
 
@@ -3483,9 +3483,9 @@ source: The Lost Dwarves (quest) @ 6703372
 When the troggs overran the dig, a small band of dwarves led by Baelog was cut off deep inside, and Prospector Stormpike feared them lost. They are alive, holed up and trading bets on how long they will wait, but unable to leave. Baelog's journal told how to open the sealed door of the Chamber of Khaz'mul, a secret vault he was sure existed, and it has now been found. Stormpike hopes the discovery will stir Ironforge's leaders to retake Uldaman, so that the chamber's secrets can be theirs.
 
 after 2278 The Platinum Discs
-source: The Platinum Discs (neutral) @ 6986638
+source: The Platinum Discs (neutral) @ 7000383
 source: Lore Keeper of Norgannon @ 6580141
-source: Discs of Norgannon @ 6928630
+source: Discs of Norgannon @ 6998283
 
 At the bottom of Uldaman stand the Discs of Norgannon, four huge platinum discs covered in unknown sigils. At a touch they call up a stone watcher, a keeper of knowledge, which told how the Creators made the earthen: a race shaped from the stone of Azeroth itself, to work the world's deep places. Under strain the earthen's stone could break down, and the records name what they became: the brutish troggs, and the dwarves. The discs then made a miniature copy of themselves to carry out of the vault.
 
