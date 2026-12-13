@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.7.0-beta3
+
+Pop out every quest for a dungeon, with the quests that lead up to them.
+
 - **Pop out a whole dungeon:** **Pop out** in a dungeon's, raid's or battleground's About header lists every quest for it in the small frame (#110): its attunement first, key included, when it has one, then each of its quests with the quests in other zones that lead up to them, under each zone's name. Chains that start outside come first, so you can see what to pick up before you go in. An attunement's own pop-out now lists any quests that lead up to its steps too.
 
 ## 1.7.0-beta2
