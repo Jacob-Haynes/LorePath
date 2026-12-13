@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 1.7.0
+
+Everything from the 1.7.0 betas (details below), and a pop-out for a whole dungeon. The highlights:
+
+- **Pop out a chain:** **Pop out** in a storyline's header follows the chain in a small frame you can keep on screen while you play: every quest in order, the ones in other zones included, ticked off as you go, with the next one highlighted. On an attunement page it follows the whole attunement, its key included.
+- **Quest text from players:** text for 113 more quests, addressing you by your own class, race and gender.
+- **Quest data:** updated from AllTheThings, with quests WoW Forever hasn't opened yet hidden until it does.
+
+New since the betas:
+
 - **Pop out a whole dungeon:** **Pop out** in a dungeon's, raid's or battleground's About header lists every quest for it in the small frame (#110): its attunement first, key included, when it has one, then each of its quests with the quests in other zones that lead up to them, under each zone's name. Chains that start outside come first, so you can see what to pick up before you go in. An attunement's own pop-out now lists any quests that lead up to its steps too.
 
 ## 1.7.0-beta2
