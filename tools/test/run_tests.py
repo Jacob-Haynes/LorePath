@@ -4284,10 +4284,17 @@ po_lines = sorted([f for f in harness["all"].values() if f["__kind"] == "Button"
                    and f["__parent"] is not None and same(f["__parent"], po["content"])],
                   key=lambda f: -f["__points"][1][5])
 texts = [str(f["text"]["__text"]) for f in po_lines]
-check(po["title"]["__text"] == "Onyxia's Lair attunement" and len(popout_rows()) == len(ony),
-      f"it lists the attunement's quests: {len(popout_rows())} of {len(ony)}")
+ony_steps = [s["quest"] for s in ns.AttunementSteps("att:onyxia").values() if s["quest"]]
+ony_lead_up = [q for q in ony_steps if q not in ony]
+check(po["title"]["__text"] == "Onyxia's Lair attunement" and len(popout_rows()) == len(ony_steps)
+      and [q for q in ony_steps if q in ony] == ony,
+      f"it lists the attunement's quests, in order: {len(popout_rows())}, {len(ony)} of them its steps")
+ony_at = {q: i for i, q in enumerate(ony_steps)}
+check(len(ony_steps) == len(set(ony_steps)) and all(ns.IsEligible(q) for q in ony_lead_up)
+      and all(ony_at[p] < ony_at[q] for q in ony_steps for p in (ns.Quests[q]["pre"] or lua.table()).values() if p in ony_at),
+      f"with the quests that lead up to them before them, once each: {ony_lead_up}")
 check(texts and "Item16309" in texts[-1] and "(in your bags or bank)" in texts[-1], f"and ends with its key: {texts[-1:]}")
-for qid in ony:
+for qid in ony_steps:
     char["completed"][qid] = True
 ns.RefreshPopout()
 check("Still needed:" in po["step"]["__text"] and "Item16309" in po["step"]["__text"],
@@ -4297,6 +4304,84 @@ ns.RefreshPopout()
 check("Complete" in po["step"]["__text"], "with the amulet too, it's complete")
 g.C_Item.GetItemCount = None
 ns.ClosePopout()
+ns.Toggle(False)
+char["completed"] = lua.table()
+ns.RefreshCompleted()
+
+# A dungeon pops out as a whole: its quests, and the ones elsewhere that lead up to them.
+dm = list(ns.GetZoneQuests(291).values())
+dm_all = list(ns.InstanceQuests(291).values())
+lead_up = [q for q in dm_all if ns.Quests[q]["z"] != 291]
+check(len(dm_all) == len(set(dm_all)) and set(dm) <= set(dm_all), f"a dungeon's list has each of its quests once: {len(dm_all)}")
+check(len(lead_up) > 0 and all(ns.IsEligible(q) for q in lead_up),
+      f"and the quests in other zones that lead up to them, for this character: {lead_up}")
+def reaches_page(qid, page, seen=None):
+    seen = seen or set()
+    if qid in seen:
+        return False
+    seen.add(qid)
+    after = list(ns.GetFollowOns(qid).values()) + list((ns.Quests[qid]["nx"] or lua.table()).values())
+    return any(ns.Quests[n] is not None and (ns.Quests[n]["z"] == page or reaches_page(n, page, seen)) for n in after)
+check(all(reaches_page(q, 291) for q in lead_up), "every one of those leads to a Deadmines quest")
+at = {q: i for i, q in enumerate(dm_all)}
+check(all(at[p] < at[q] for q in dm_all for p in (ns.Quests[q]["pre"] or lua.table()).values() if p in at),
+      "each quest comes after the quests before it")
+first_inside = next(i for i, q in enumerate(dm_all) if not lead_up or i > at[lead_up[-1]])
+check(all(ns.Quests[q]["z"] == 291 for q in dm_all[first_inside:]) and first_inside < len(dm_all),
+      "chains that start elsewhere come first, then the ones wholly in the dungeon")
+model = ns.PopoutModel(lua.table_from({"page": 291}))
+check(model["title"] == ns.GetMapName(291) + " quests"
+      and [r["quest"] for r in model["rows"].values() if r["quest"]] == dm_all
+      and model["rows"][1]["zone"] == ns.Quests[dm_all[0]]["z"],
+      f"popped out, it's named for the dungeon and lists them under their zones: {model['title']}")
+check(ns.PopoutModel(lua.table_from({"page": 1429})) is None, "a zone has no list of the kind")
+ns.Toggle(True)
+ns.OpenZone(291)
+about = next(f for f in harness["all"].values() if f["key"] == "lore:291" and f.IsShown(f))
+pop = about["popout"]
+check(pop.IsShown(pop) and pop["page"] == 291 and pop["first"] is None and any("dungeon" in t for t in tooltip_of(pop)),
+      "a dungeon's About header has a Pop out button for all its quests")
+story_button = frame["zoneStoryButton"]
+check(not story_button.IsShown(story_button) or same(story_button["__points"][1][2], pop),
+      "the zone's story button sits beside it")
+pop["__scripts"]["OnClick"](pop)
+check(po.IsShown(po) and po["title"]["__text"] == ns.GetMapName(291) + " quests" and len(popout_rows()) == len(dm_all)
+      and g.LorePathCharDB["popout"]["page"] == 291 and g.LorePathCharDB["popout"]["first"] is None,
+      f"clicking it opens the pop-out with every one of them: {len(popout_rows())}")
+check(any("Close" in t and "dungeon" in t for t in tooltip_of(pop)), "while it's open, the button says it closes it")
+char["completed"][lead_up[0]] = True
+ns.RefreshPopout()
+check(popout_row(lead_up[0])["icon"]["__texture"] == ns.ui.READY, "a quest that leads up to the dungeon is ticked off when it's done")
+po.Hide(po)  # as after a reload
+ns.RestorePopout()
+check(po.IsShown(po) and po["title"]["__text"] == ns.GetMapName(291) + " quests", "after a reload the dungeon's list comes back")
+header = next(f for f in harness["all"].values() if str(f["key"] or "").startswith("s") and f.IsShown(f)
+              and f["popout"] is not None and f["popout"].IsShown(f["popout"]) and f["popout"]["first"] is not None)
+check(not any("Close" in t for t in tooltip_of(header["popout"])), "a storyline on the page still pops out on its own")
+pop["__scripts"]["OnClick"](pop)
+check(not po.IsShown(po) and g.LorePathCharDB["popout"] is None, "clicking the dungeon's button again closes it")
+# A dungeon with an attunement lists that first, its key included.
+scholo_att = [s["quest"] for s in ns.AttunementSteps("att:scholomance").values() if s["quest"]]
+model = ns.PopoutModel(lua.table_from({"page": 476}))
+rows = list(model["rows"].values())
+scholo_rows = [r["quest"] for r in rows if r["quest"]]
+key_at = next(i for i, r in enumerate(rows) if r["req"])
+check(len(scholo_att) > 0 and scholo_rows[:len(scholo_att)] == scholo_att and rows[key_at]["req"]["item"] == 13704
+      and all(r["quest"] in scholo_att for r in rows[:key_at] if r["quest"]),
+      f"Scholomance's list starts with its attunement, then the Skeleton Key: {len(scholo_att)} quests")
+check(len(scholo_rows) == len(set(scholo_rows)) and set(ns.GetZoneQuests(476).values()) <= set(scholo_rows)
+      and rows[key_at + 1]["zone"] is not None,
+      f"then the dungeon's quests, none twice, under their zones again: {len(scholo_rows)}")
+for qid in scholo_rows:
+    char["completed"][qid] = True
+ns.RefreshCompleted()
+model = ns.PopoutModel(lua.table_from({"page": 476}))
+check(model["step"]["kind"] == "req" and not model["complete"], "with every quest done, the key is still needed")
+char["completed"] = lua.table()
+ns.RefreshCompleted()
+ns.OpenZone(1429)
+check(not any(f["key"] == "lore:1429" and f.IsShown(f) and f["popout"].IsShown(f["popout"]) for f in harness["all"].values()),
+      "a zone's About header has no Pop out button")
 ns.Toggle(False)
 char["completed"] = lua.table()
 ns.RefreshCompleted()
