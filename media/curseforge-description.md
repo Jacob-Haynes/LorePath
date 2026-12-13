@@ -13,6 +13,7 @@ Built for **WoW Forever** on English clients. It's lightweight and doesn't track
 - **Class lore:** who your class are in Azeroth, on the Class page, with chapters that unlock as you finish your class's quest chains.
 - **Who's who:** click a quest giver for their page: who they are, their story as you uncover it, and their quests. Names in the lore link to them, each page lists the people connected to them, figures of history like Arthas and Gul'dan have pages too, and every dungeon lists its bosses, each with their own lore.
 - **Story so far:** reread any storyline's quests in order, with nothing ahead spoiled.
+- **Pop out a chain or a dungeon:** keep a quest chain, an attunement, or every quest for a dungeon in a small frame on screen while you play, ticked off as you go.
 - **Only your quests:** filtered for your faction, race, class and professions, coloured by status and difficulty.
 - **Quest details:** where it starts, what drops the item that starts it, handy tips, rewards and a Wowhead link. Spoilers stay hidden unless you want them.
 - **Quest pins on the world map** and one-click waypoints.
