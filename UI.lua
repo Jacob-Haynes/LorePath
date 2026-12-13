@@ -785,7 +785,8 @@ local function AcquireSection(parent)
         s.stepButton:SetScript("OnLeave", GameTooltip_Hide)
         -- A storyline's "Story so far": its finished quests' text, in order (issue #4).
         -- "Pop out": follow the storyline (on an attunement page, the whole
-        -- attunement) in a small frame of its own (issue #110). Again to close it.
+        -- attunement; in a dungeon's About header, all its quests) in a small
+        -- frame of its own (issue #110). Again to close it.
         s.popout = CreateFrame("Button", nil, s, "UIPanelButtonTemplate")
         s.popout:SetSize(70, 20)
         s.popout:SetPoint("RIGHT", -4, 0)
@@ -796,8 +797,13 @@ local function AcquireSection(parent)
         s.popout:SetScript("OnEnter", function(self)
             GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
             GameTooltip:AddLine("Pop out", 1, 0.82, 0)
+            local kind = not self.first and ns.GetInstanceKind(self.page)
             if ns.IsPoppedOut(self.page, self.first) then
-                GameTooltip:AddLine("Close the small frame that follows this chain.", 1, 1, 1, true)
+                GameTooltip:AddLine(kind and "Close the small frame that lists this " .. kind .. "'s quests."
+                    or "Close the small frame that follows this chain.", 1, 1, 1, true)
+            elseif kind then
+                GameTooltip:AddLine("List every quest for this " .. kind .. " in a small frame you can keep on screen, "
+                    .. "with the quests in other zones that lead up to them.", 1, 1, 1, true)
             elseif not self.first then
                 GameTooltip:AddLine("Follow this attunement in a small frame you can keep on screen: "
                     .. "each quest, in order, and its other steps.", 1, 1, 1, true)
@@ -1314,19 +1320,30 @@ RenderZone = function()
     -- read in the side panel: the Zone story button in the header.
     frame.zoneStoryButton:Hide()
     local lore = ns.GetZoneLore(selectedZone)
+    -- A dungeon, raid or battleground pops out as a whole: all its quests, and
+    -- the ones that lead up to them. The button is in its About header.
+    local wholePage = ns.GetInstanceKind(selectedZone) and #ns.GetZoneQuests(selectedZone) > 0
     if lore then
         local width = viewWidth - PAD * 2
         local s, collapsed
         s, collapsed, top = RenderSection(canvas, "lore:" .. selectedZone, "About " .. ns.LoreName(selectedZone),
             0, 0, false, width, top)
         s.count:SetText("")
+        if wholePage then
+            s.popout.page = selectedZone
+            s.popout:Show()
+        end
         local _, _, more = ns.GetLoreView(lore)
         if #ns.ZoneChapters(lore) > 0 then
             local button = frame.zoneStoryButton
             button.zone = selectedZone
             button:SetText(ns.StoryLabel(selectedZone))
             button:ClearAllPoints()
-            button:SetPoint("RIGHT", s, "RIGHT", -4, 0)
+            if wholePage then
+                button:SetPoint("RIGHT", s.popout, "LEFT", -4, 0)
+            else
+                button:SetPoint("RIGHT", s, "RIGHT", -4, 0)
+            end
             button:Show()
         end
         if not collapsed then

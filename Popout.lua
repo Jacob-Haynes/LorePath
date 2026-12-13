@@ -1,7 +1,8 @@
--- The pop-out (issue #110): one quest chain, or a whole attunement, as a small
--- list in a frame of its own that you keep on screen while you play. Opened
--- from Pop out in a storyline's header. It's kept per character, with where
--- you put it, and follows your quests as they change.
+-- The pop-out (issue #110): one quest chain, a whole attunement, or every quest
+-- for a dungeon or raid, as a small list in a frame of its own that you keep on
+-- screen while you play. Opened from Pop out in a storyline's header, or in a
+-- dungeon's About header. It's kept per character, with where you put it, and
+-- follows your quests as they change.
 
 local _, ns = ...
 
@@ -18,7 +19,7 @@ local rows = {}
 
 -- Kept per character (LorePathCharDB): popout = { page = ..., first = ... },
 -- the chain that's popped out, where `first` is its storyline's first quest
--- (nil on an attunement page); popoutPlace = { point = { ... }, locked = bool },
+-- (nil for a whole attunement or instance page); popoutPlace = { point = { ... }, locked = bool },
 -- where you put the frame, kept for the next chain too.
 local function Saved()
     LorePathCharDB = LorePathCharDB or {}
@@ -75,6 +76,27 @@ function ns.PopoutModel(spec)
     if ns.GetAttunement(spec.page) then
         steps = ns.AttunementSteps(spec.page)
         title = ns.GetMapName(spec.page) .. " attunement"
+    elseif not spec.first and ns.GetInstanceKind(spec.page) then
+        -- A whole dungeon: its attunement first, when it has one (its quests
+        -- and its key), then its quests and the ones elsewhere that lead to them.
+        steps = {}
+        local listed = {}
+        for _, att in ipairs(ns.Attunements or {}) do
+            if att.instance == spec.page then
+                for _, step in ipairs(ns.AttunementSteps("att:" .. att.id)) do
+                    if not (step.quest and listed[step.quest]) then
+                        listed[step.quest or step] = true
+                        table.insert(steps, step)
+                    end
+                end
+            end
+        end
+        for _, id in ipairs(ns.InstanceQuests(spec.page)) do
+            if not listed[id] then
+                table.insert(steps, { quest = id })
+            end
+        end
+        title = ns.GetMapName(spec.page) .. " quests"
     else
         local storyline = FindStoryline(spec.page, spec.first)
         if not storyline then
@@ -102,6 +124,7 @@ function ns.PopoutModel(spec)
         else
             table.insert(model.rows, { req = step })
             reqsDone = reqsDone and step.done
+            zone = nil -- quests after it get their zone's name again
         end
     end
     local kind, id, detail = ns.GetNextStep({ nodes = nodes })
@@ -408,9 +431,9 @@ function ns.RefreshPopout()
     Render(model)
 end
 
--- Shows the pop-out for a storyline (page and its first quest) or an
--- attunement page (page, no first quest), replacing any other, where you
--- last put it.
+-- Shows the pop-out for a storyline (page and its first quest), or for an
+-- attunement or instance page as a whole (page, no first quest), replacing any
+-- other, where you last put it.
 function ns.OpenPopout(page, first)
     Saved().popout = { page = page, first = first }
     frame = frame or CreatePopout()

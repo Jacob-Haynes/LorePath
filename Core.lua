@@ -1534,7 +1534,10 @@ end
 -- An attunement's steps in their order in Data/Attunements.lua, for this
 -- character: { quest = ID } for each of its quests on the page (the other
 -- faction's are left out) and each of GetAttunementRequirements' entries
--- (with kind and done) where its step is. Used by the pop-out (issue #110).
+-- (with kind and done) where its step is. Before each quest come the quests
+-- that lead up to it and aren't steps themselves, done or not (see
+-- StoryQuests), so the list is everything the attunement takes. Used by the
+-- pop-out (issue #110).
 function ns.AttunementSteps(page)
     local att = ns.GetAttunement(page)
     if not att then
@@ -1544,10 +1547,21 @@ function ns.AttunementSteps(page)
     for _, id in ipairs(ns.GetZoneQuests(page)) do
         shown[id] = true
     end
+    local listed = {}
+    for id in pairs(shown) do
+        listed[id] = true
+    end
     local reqs, r, list = ns.GetAttunementRequirements(page), 0, {}
     for _, step in ipairs(att.steps) do
         if step.quest then
             if shown[step.quest] then
+                local chain = { zone = ns.Quests[step.quest].z, nodes = { { id = step.quest, col = 0 } } }
+                for _, id in ipairs((ns.StoryQuests(chain, true, true))) do
+                    if not listed[id] then
+                        listed[id] = true
+                        table.insert(list, { quest = id })
+                    end
+                end
                 table.insert(list, { quest = step.quest })
             end
         elseif step.item or step.level or step.rep then
@@ -1989,9 +2003,10 @@ end
 -- another page (nil otherwise).
 -- With `whole`, quests on other pages are included whether you've done them or
 -- not, so the list is the whole chain (the pop-out, issue #110), and nothing
--- is left to "go on".
+-- is left to "go on". With `leadUpOnly` as well, only the quests before it are
+-- added, not those it goes on to (a dungeon's pop-out, ns.InstanceQuests).
 local MAX_STORY_EXTRA = 60
-function ns.StoryQuests(storyline, whole)
+function ns.StoryQuests(storyline, whole, leadUpOnly)
     local S = ns.STATUS
     local cache, inStory, list, queue = {}, {}, {}, {}
     local function Before(id)
@@ -2039,7 +2054,7 @@ function ns.StoryQuests(storyline, whole)
         table.insert(queue, n.id)
     end
     extra, i = 0, 1
-    while i <= #queue and extra < MAX_STORY_EXTRA do
+    while not leadUpOnly and i <= #queue and extra < MAX_STORY_EXTRA do
         for _, nextID in ipairs(After(queue[i])) do
             local q = ns.Quests[nextID]
             if q and not inStory[nextID] and q.z ~= storyline.zone and extra < MAX_STORY_EXTRA
@@ -2093,6 +2108,43 @@ function ns.StoryQuests(storyline, whole)
         return a < b
     end)
     return list, goesOn
+end
+
+-- Every quest for a dungeon, raid or battleground page, with the quests on
+-- other pages that lead up to them, done or not: what its pop-out lists. One
+-- chain after another, each in its own order (see StoryQuests): first the
+-- chains that start somewhere else, then the ones that are all in the instance.
+-- A quest that leads up to two chains is listed with the first.
+function ns.InstanceQuests(page)
+    local storylines, others = ns.BuildStorylines(page)
+    local chains = {}
+    for _, storyline in ipairs(storylines) do
+        table.insert(chains, storyline)
+    end
+    for _, id in ipairs(others) do
+        table.insert(chains, { zone = page, first = id, nodes = { { id = id, col = 0 } } })
+    end
+    local seen, outside, inside = {}, {}, {}
+    for _, chain in ipairs(chains) do
+        local travels, ids = false, {}
+        for _, id in ipairs((ns.StoryQuests(chain, true, true))) do
+            if not seen[id] then
+                seen[id] = true
+                table.insert(ids, id)
+                travels = travels or ns.Quests[id].z ~= page
+            end
+        end
+        table.insert(travels and outside or inside, ids)
+    end
+    local list = {}
+    for _, group in ipairs({ outside, inside }) do
+        for _, ids in ipairs(group) do
+            for _, id in ipairs(ids) do
+                table.insert(list, id)
+            end
+        end
+    end
+    return list
 end
 
 -- A storyline's title: its first quest's name, unless that quest is an errand
