@@ -1,5 +1,5 @@
 title: The Man in the Iron Chains
-revision: 6989316
+revision: 7004517
 part: whole
 quest: 96335
 url: https://warcraft.wiki.gg/wiki/The_Man_in_the_Iron_Chains
@@ -64,6 +64,7 @@ Neutral (secret) chain
 
 
 == Patch changes ==
+ Hotfix (2026-12-09): Can now be handed in to Mason Connery at the entrance to Alcaz Prison after being freed from his cell near the final boss of the dungeon. 
  Patch 1.60.1 (2026-11-04): Added.   
 
 

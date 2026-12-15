@@ -1,5 +1,5 @@
 title: Order Must Be Restored
-revision: 6857640
+revision: 7005125
 part: whole
 quest: 6187
 url: https://warcraft.wiki.gg/wiki/Order_Must_Be_Restored
@@ -22,10 +22,16 @@ I wish you luck, <name>. Truly, you will need it for this battle.
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
 
+ [Gorewood Bow]
+ [Stormrager]
+ [Sacred Protector]
 You will also receive:
 
-+500 reputation with Stormwind
+9,950 XP
+5 57
++200 or +500 reputation with Stormwind
 
 
 == Progress ==

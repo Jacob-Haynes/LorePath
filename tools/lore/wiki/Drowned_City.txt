@@ -19,13 +19,13 @@ The nearest neutral flight path is Booty Bay, while Horde characters can fly in 
 == Quests ==
 Alliance quests start in the Rebel Camp and Dalaran. Horde quests start in Grom'gol Base Camp and the Skywatcher Plateau in Mulgore. Neutral quests start in Booty Bay.
 
-Ancient Gurubashi Secrets
-Magics of the Drowned City
- [33] The Second Rebellion &  [34] Bad Medicine →  [40] Troll Witchery → Take Two With Water
-Ancient Gurubashi Idol
- [40D] The Drowned City → Enemies in the Water → The Only Good Brinescale...
-Shady Saltseers
-The Saltseer Captain
+ [40D] Ancient Gurubashi Secrets
+ [40D] Magics of the Drowned City
+ [33] The Second Rebellion &  [34] Bad Medicine →  [40] Troll Witchery →  [40D] Take Two With Water
+ [40D] Ancient Gurubashi Idol
+ [40D] The Drowned City →  [37] Enemies in the Water →  [38D] The Only Good Brinescale...
+ [40D] Shady Saltseers
+ [40D] The Saltseer Captain
 
 
 == Encounters ==

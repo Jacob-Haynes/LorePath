@@ -1,5 +1,5 @@
 title: Skyborne
-revision: 6986649
+revision: 7004192
 part: whole
 url: https://warcraft.wiki.gg/wiki/Skyborne
 
@@ -89,7 +89,7 @@ The Circle also accommodated the distinct druidic traditions of the shen'dorei. 
 Windstones contain concentrated elemental energy and serve as both a power source and currency on Zephras Isle. Their importance increased after the wind spirits disappeared and the magic sustaining the island began to fade. Small white recall crystals preserve spoken recordings, which can be heard when the crystals are touched.
 Mining continues on the floating islands despite thousands of years of habitation. One miner suggests that an unseen force periodically creates new mineral deposits, although this explanation is presented as conjecture.
 The magesmiths of Ban'aethal were widely regarded as the finest artisans in the Skyborne Isles. Following the settlement's ruin, the Nightclaw Druids recovered crafting plans from the site, which Vayn Moongaze offered to trusted allies. Their craft preserved ancient traditions: Falfaan Halfwind was trained by Antarion of Ban'aethal using secrets handed down from the ancient master magesmiths of Kalimdor.
-Among the Skyborne's most renowned ancient craftsmen was Luminarian, a legendary magesmith who accompanied their ancestors during their flight from Kalimdor and continued his work in the Skyborne Isles for centuries. According to Ealaane Nimbuswalker, many of the weapons and pieces of armor still used on Zephras Isle are fashioned in the style of his creations. Luminarian was responsible for the twin swords  [Eluvi'ana] and Eluvi'tor, whose remnants survived long after his death. His works bear distinctive arcane markers, one of which Ealaane also recognizes on an  [Ancient Heirloom] ring.
+Among the Skyborne's most renowned ancient craftsmen was Luminarian, a legendary magesmith who accompanied their ancestors during their flight from Kalimdor and continued his work in the Skyborne Isles for centuries. According to Ealaane Nimbuswalker, many of the weapons and pieces of armor still used on Zephras Isle are fashioned in the style of his creations. Luminarian was responsible for the twin swords  [Eluvi'ana] and  [Eluvi'tor], whose remnants survived long after his death. His works bear distinctive arcane markers, one of which Ealaane also recognizes on an  [Ancient Heirloom] ring.
 The wind spirits provided the Skyborne with magical constructs and other devices maintained by the Windshapers. Constructs also served practical purposes, including trawling Windsong Lake for fish. Many constructs have ceased functioning, and repairs require recovering and reusing components. Some fell into Windsong Lake when the pylons failed. Windshaper custodians restrict the High Order's access to this machinery and object to its magisters experimenting with it.
 Aamelia Windfield and her husband Alvarion Windfield maintain Windfield Orchard. Aamelia Windfield describes a Malfunctioning Cyclone Construct that has wandered the fields for decades, possibly since the wind elementals departed. Alvarion Windfield suspected that it once transported harvests or tended livestock before the land became their orchard; Aamelia suggests that this earlier use could date back a thousand years. The construct also demonstrates defensive capabilities, intervening against the bandits threatening Windfield Orchard before returning to its resting state. Despite this intervention, Aamelia subsequently asks that a Windshaper inspect it to ensure that it is safe for her family.
 Engineering as practiced by outsiders is unfamiliar to at least some Skyborne: a Valanaar peacekeeper does not recognize the profession when asked for directions to a trainer.
@@ -167,6 +167,7 @@ One of the Skyborne facial-marking customization options resembles the ancient E
 Skyborne may be inspired by Air genasi from Dungeons & Dragons, which are blue-skinned humans with air elemental ancestry.
 The translation of shen'dorei as "hidden people" recalls the huldufólk, the hidden people associated with elves in Icelandic folklore.
 The Skyborne Isles' floating settlements, magical minerals, and surviving ancient constructs recall elements of Hayao Miyazaki's Castle in the Sky.
+The Skyborne skycutters share their name and some physical similarities with the airborne chariots used by the High Elves of Warhammer Fantasy (setting).
 Skyborne may also draw inspiration from J. R. R. Tolkien's Calaquendi, the Elves of the Light, who dwelt in Aman under the protection and instruction of the Ainur.
 Their close relationship with the wind spirits, particularly among the Windshapers, recalls the Vanyar's closeness to the Valar, especially Manwë, the ruler of the winds and skies.
 The magesmiths of Ban'aethal, renowned throughout the Skyborne Isles and preserving the secrets of ancient craftsmanship originally from Kalimdor, recall the Noldor, renowned for their craftsmanship and learning under Aulë.
@@ -177,7 +178,7 @@ The removal of Zephras Isle to Skywall by the wind spirits recalls Tol Eressëa,
 The High Order's departure from their elemental patrons' realm to reclaim their ancestral knowledge and achieve greater independence loosely recalls the Noldor's departure from Aman and return to Middle-earth.
 The name Valanaar resembles Valinor, while sharing the -naar ending found in Darnassian place names such as Dolanaar and Astranaar.
 The epithet "The Night Dancer" borne by  [Eluvi'ana] may allude to Lúthien, whose dancing in the forest of Neldoreth first attracted the attention of Beren in Tolkien's legendarium.
-The name Eluvi'tor bears a phonetic resemblance to Eru Ilúvatar, the supreme creator in Tolkien's legendarium.
+The name  [Eluvi'tor] bears a phonetic resemblance to Eru Ilúvatar, the supreme creator in Tolkien's legendarium.
 Several Skyborne names recall other settlements or evoke winds and weather:
 Zephras may derive from Zephyrus, the personification of the west wind in Greek mythology, whose name also gives the English word zephyr, meaning a gentle breeze.
 Siroccas and Sirocca "Swimmers" Starfeather resemble the Sirocco, a warm southerly Mediterranean wind that also gives the  [Scimitar of the Sirocco] its name.

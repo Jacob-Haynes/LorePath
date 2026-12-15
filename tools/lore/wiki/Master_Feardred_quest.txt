@@ -1,5 +1,5 @@
 title: Master Feardred (quest)
-revision: 6983373
+revision: 7007316
 part: whole
 quest: 86777
 url: https://warcraft.wiki.gg/wiki/Master_Feardred_%28quest%29
@@ -38,7 +38,15 @@ Be well, <name>, and keep up the fight.
 
 
 == Progression ==
-...
+ [53] The Legashi Threat
+ [53] Report to Rageroar
+ [53] Missing Blackmaw Scouts
+ [53] Master Feardred,  [54] Thinning Their Forces &  [54] Later, Satyr
+ [53] Return to Rageroar
+ [55] Timbermaw Reinforcements
+ [55] Chieftain Bloodmaw
+ [55E] Blackmaw Counter-Offensive
+ [60D] Blackmaw Reclamation
 
 
 == Patch changes ==
