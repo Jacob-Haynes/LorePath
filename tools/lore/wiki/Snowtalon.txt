@@ -1,9 +1,17 @@
 title: Snowtalon
-revision: 6971394
+revision: 7007783
 part: whole
 url: https://warcraft.wiki.gg/wiki/Snowtalon
 
-Snowtalon is a raptor found in the Shaper's Terrace.
+Snowtalon is a raptor boss spawned by depositing 15 Blue Power Crystals into the Archival Panel inside the cave near the blue crystal area in the Shaper's Terrace instance.
+
+
+== Abilities ==
+ Frost Nova — Inflicts Frost damage to nearby enemies, immobilizing them for up to 8 sec.
+ Howling Blast — Blast the target with a frigid wind inflicting 1039 to 1148 Frost damage to all enemies within 8 yds and reducing their movement speed by 80% for 6 sec.
+
+
+== Loot ==
 
 
 == Patch changes ==

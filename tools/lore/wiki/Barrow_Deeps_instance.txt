@@ -1,5 +1,5 @@
 title: Barrow Deeps (instance)
-revision: 7000036
+revision: 7006412
 part: whole
 url: https://warcraft.wiki.gg/wiki/Barrow_Deeps_%28instance%29
 
@@ -11,7 +11,7 @@ Entrances are located in Mount Hyjal, Winterspring, and Blackmaw Hold.
 
 
 == Encounters ==
-Deepscar Matriarch
+Chillhowl
 Khalith the Dreadspinner
 Amethrax
 Ravus and Darlissa
@@ -31,6 +31,7 @@ Sonya Darkhallow
 
 
 == Patch changes ==
+ Hotfix (2026-12-10): All enemies' melee damage reduced by 25%. 
  Patch 1.60.1 (2026-11-04): Added.   
 
 
@@ -38,3 +39,5 @@ Sonya Darkhallow
 
 Wowhead
 WoWDB
+
+Wago

@@ -1,5 +1,5 @@
 title: World of Warcraft: Forever
-revision: 7003056
+revision: 7004525
 part: whole
 url: https://warcraft.wiki.gg/wiki/World_of_Warcraft%3A_Forever
 
@@ -14,6 +14,7 @@ Expanded original zones
 Dalaran in the Alterac Mountains
 Updated world visuals
 New lighting and global illumination, volumetric fog and god rays, improved water graphics (with flowing water) and shadows.
+Improved weather; Cities, such as Stormwind City and Orgrimmar, will have weather now.
 New dungeons and raids
 New skills and talents
 New race and class combinations
@@ -335,6 +336,7 @@ The world is the main character:  New zones, quests, and rewards across all leve
 Journey before destination: No level cap increases; players can only catch up through levelling.
 Protect and nurture social experiences: Systems are designed with the understanding that quality-of-life concessions can affect how players interact with each other.
 The idea of a "WoW Mythos" was looked at when developing Forever. The "mythos" in question was the unfinished content of the original World of Warcraft; elements such as raids, dungeons, zones, battlegrounds, incomplete storylines, unused characters, etc. The level journey of 1–60 was important to retain, due to it only being found in Classic. Another focus was to retain the traditional World of Warcraft art style.
+Forever may explore continents such as Pandaria and Northrend, but will not recreate the storylines that featured in Retail. These scenarios have been described as quick jaunts to these continents, while Kalimdor and the Eastern Kingdoms remain the game's core continents. Any such events on other continents will be tied to the timeframe of Forever.
 
 
 == End of beta event ==

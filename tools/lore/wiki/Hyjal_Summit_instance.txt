@@ -1,28 +1,29 @@
 title: Hyjal Summit (instance)
-revision: 6928232
+revision: 7006353
 part: whole
 url: https://warcraft.wiki.gg/wiki/Hyjal_Summit_%28instance%29
 
-Hyjal Summit is a Forever-exclusive raid, intended for level 60 20 players located at Mount Hyjal.
+Hyjal Summit is a Forever-exclusive raid, intended for a group of 20 level 60 players. It is accessed through the top of Mount Hyjal.
 
 
 == Encounters ==
-Bandalar
-Time-Lost Battalion
-Old Gloomlurker
-Kathris the Haunted
-Elder Minderel
-Council of Thorns
-The Wild King
+Bandalar, Summit Guardian
 Ancient of Decay
+Time-Lost Battalion
 Sylvesteris Dusksong
+Old Gloomlurker
 Gharalis the Abyssal
+Kathris the Haunted
 Anara Chillwind
+Elder Minderel
 Tracker Stillwind
+Council of Thorns
 Nythus the Dreambound
+The Wild King
 
 
 == Patch changes ==
+ Hotfix (2026-12-10): All enemies' melee damage reduced by 25%. 
  Patch 1.60.1 (2026-11-04): Added.   
 
 
