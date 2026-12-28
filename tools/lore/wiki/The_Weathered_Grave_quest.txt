@@ -37,7 +37,7 @@ The location of the Weathered Grave is  just north of Forlorn Rowe. Hold on to t
 == Progression ==
  [10-30] The Weathered Grave
  [10-30] Morgan Ladimore
- [10-30G3] Mor'ladim
+ [10-30G3] Mor'Ladim
  [10-30] The Daughter Who Lived
  [10-30] A Daughter's Love
 

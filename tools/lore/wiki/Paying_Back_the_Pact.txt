@@ -48,7 +48,8 @@ The time for testing is over, <name>.
  [57] The Staff of the Mountain
  [59E] Paying Back the Pact
  [60E] Ve'han's Fall
- [60] Work Well Done
+ [60] Challenger of the Gods
+ [60] Work Well Done &  [60] Return to Jereman
 
 
 == Patch changes ==

@@ -1,5 +1,5 @@
 title: Malin's Request (2)
-revision: 6839635
+revision: 7016083
 part: whole
 quest: 697
 url: https://warcraft.wiki.gg/wiki/Malin%27s_Request_%282%29
@@ -20,6 +20,7 @@ You will be able to choose one of these rewards:
 
  [Vigilant Buckler]
  [Wingborne Boots]
+ [Tower Boots] 
 You will also receive:
 
 90

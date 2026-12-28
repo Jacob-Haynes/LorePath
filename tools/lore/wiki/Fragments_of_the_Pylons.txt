@@ -1,5 +1,5 @@
 title: Fragments of the Pylons
-revision: 6989806
+revision: 7011169
 part: whole
 quest: 96010
 url: https://warcraft.wiki.gg/wiki/Fragments_of_the_Pylons
@@ -7,7 +7,7 @@ url: https://warcraft.wiki.gg/wiki/Fragments_of_the_Pylons
 == Objectives ==
 Recover shards and fragments of the pylons, found guarded at the Magram and Gelkis villages. Return them to Mordent Evenshade.
 
-Pylon Fragment (Desolace) 
+Pylon Fragment (Forever) 
 Pylon Shard 
 
 
@@ -38,6 +38,10 @@ It is quite a remarkable process, but gathering the mana may prove to be an inco
  [43] Powering the Pylons
  [43] A Brief History Lesson
  [43] Meeting the Magister
+ [43] Forlorn Gardens ↗
+ [43] Going Home
+ [42] Phantasmal Problems or  [42] Phantasmal Problems ⟶  [42] Spectral Iron Ore &  [42] Tempered Expectations
+ [43] A Heart of Crystal ⟶  [43E] Mana Mania
 
 
 == Patch changes ==

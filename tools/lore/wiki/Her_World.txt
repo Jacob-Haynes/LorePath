@@ -1,5 +1,5 @@
 title: Her World
-revision: 6983630
+revision: 7006313
 part: whole
 quest: 95975
 url: https://warcraft.wiki.gg/wiki/Her_World
@@ -32,6 +32,16 @@ Oh these are lovely! Gray got these for me? He's always such a ray of sunshine. 
 Isn't that right Emma? Daddy's coming home soon! Say daddy. Daddy.
 <The baby stops crying and spits up on her blankets.>
 It's a start. Thank you for everything, <name>. You've been such a blessing. Feel free to visit us any time!
+
+
+== Progression ==
+ [40] Saving Sunnyglade
+ [38] Apple of My Eye
+ [38] Fit for a Princess
+ [38] Stepped Out
+ [38] Goes Down Smooth
+ [38] Drink Up!
+ [41] Her World
 
 
 == Patch changes ==

@@ -1,5 +1,5 @@
 title: A Lesson in Divinity (5)
-revision: 6970935
+revision: 7004121
 part: whole
 quest: 94438
 url: https://warcraft.wiki.gg/wiki/A_Lesson_in_Divinity_%285%29
@@ -48,6 +48,7 @@ Deathguard Falgan says: Thank you, stranger. I'd have never expected a paladin t
 
 
 == Patch changes ==
+ Hotfix (2026-12-08): Danitha Morr will now more reliably offer you a replacement  [Symbol of Life] should you misplace it. 
  Patch 1.60.1 (2026-11-04): Added.   
 
 

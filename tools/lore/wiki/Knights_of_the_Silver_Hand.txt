@@ -1,5 +1,5 @@
 title: Knights of the Silver Hand
-revision: 6992857
+revision: 7015505
 part: story
 url: https://warcraft.wiki.gg/wiki/Knights_of_the_Silver_Hand
 
@@ -73,7 +73,7 @@ At the time, everyone in the order thought that Merideth Carlson was mad for com
 When Taelan Fordring was assassinated by Grand Inquisitor Isillien, his father Tirion avenged him and vowed over his son's body to reform the Silver Hand once more as a force of good dedicated to extinguishing the evil, regardless of its politics or pleasantries, that plagued the world. The order was mentioned to be active during the initial assault on Naxxramas. When the tone rose during a meeting between Argent Dawn and the Scarlet Crusade at Light's Hope Chapel, Eligor Dawnbringer threatened Scarlet Commander Marjhan to inform the Silver Hand that they were no longer here on amicable terms, and that Lord Fordring would take great pleasure in seeing to their "atonement".
 
 === Season of Discovery ===
- This section is unique to the World of Warcraft Classic: Season of Discovery.
+ This section is unique to World of Warcraft Classic: Season of Discovery.
 
 In Season of Discovery, an Alliance paladin adventurer discovered an Echoing Orb in the Tower of Althalaxx, which was used by an unknown entity to watch Azeroth from the Twisting Nether. After an examination was requested by Delgren the Purifier, Katherine the Pure at the Cathedral of Light required help from the Slaughtered Lamb's warlock coven to destroy it, since it was impervious to most damage. An unknown group, with spies among the SI:7 and Silver Hand, soon attempted to trap the paladin adventurer by reporting a merchant on Theramore Isle with another orb. One of them posed as Elrick, a fake paladin of the Silver Hand, but the trail ended up cold after he was killed. The Mannoroc Orb later surfaced in Felwood, where Aeonas the Vindicated ended up collaborating with the death knight Gregory, once known as Sage Truthbearer of the Champions of Truth, to recover it from the Mannoroc Coven. When Gregory tried to sacrifice the paladin adventurer to perform a ritual to destroy the orb, Aeonas struck Gregory down with the Light, and with no known way to destroy it, the orb was stored in the Silver Hand's deepest vault in Stormwind City.
 At some point, the young paladin Ada Gelhardt apostatized herself from the Light and joined the Cult of the Damned by getting in touch with an undercover agent.

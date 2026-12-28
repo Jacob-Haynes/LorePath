@@ -1,5 +1,5 @@
 title: Saving Sharpbeak
-revision: 5622407
+revision: 7016544
 part: whole
 quest: 2994
 url: https://warcraft.wiki.gg/wiki/Saving_Sharpbeak
@@ -19,12 +19,18 @@ Fight your way to the top of Jintha'Alor in the heart of Vilebranch territory, g
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
 
+ [Gryphon Rider's Stormhammer]
+ [Gryphon Rider's Leggings]
+ [Gryphon Rider's Crop] 
 You will also receive:
 
 2 25
 7350 XP
  +200 reputation with Wildhammer Clan
+ [Cleansed Vilebranch Icon] 
+ [Cleansed Vilebranch Medallion] 
 
 
 == Progress ==

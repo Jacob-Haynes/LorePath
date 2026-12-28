@@ -1,5 +1,5 @@
 title: Mai'Zoth (quest)
-revision: 6309567
+revision: 7016097
 part: whole
 quest: 206
 url: https://warcraft.wiki.gg/wiki/Mai%27Zoth_%28quest%29
@@ -17,11 +17,15 @@ Kill him, and bring me his Mind's Eye, the artifact he uses to corrupt others.
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
+
+ [Tranquil Orb]
+ [Rebel Breastplate] 
+ [Archer's Leggings] 
 You will receive:
 
 5050 XP (or 30 at max level)
 +350 reputation with Stormwind
- [Tranquil Orb]
 
 
 == Progress ==

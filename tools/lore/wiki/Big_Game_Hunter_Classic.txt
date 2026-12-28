@@ -1,5 +1,5 @@
 title: Big Game Hunter (Classic)
-revision: 6858207
+revision: 7016397
 part: whole
 quest: 208
 url: https://warcraft.wiki.gg/wiki/Big_Game_Hunter_%28Classic%29
@@ -20,6 +20,8 @@ You will be able to choose one of these rewards:
 
  [Master Hunter's Bow]
  [Master Hunter's Rifle]
+ [Master Hunter's Wand] 
+ [Master Hunter's Spellsword] 
 You will also receive:
 
 60

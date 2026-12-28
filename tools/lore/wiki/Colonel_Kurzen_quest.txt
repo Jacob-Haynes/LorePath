@@ -1,11 +1,11 @@
 title: Colonel Kurzen (quest)
-revision: 5749290
+revision: 7016413
 part: whole
 quest: 202
 url: https://warcraft.wiki.gg/wiki/Colonel_Kurzen_%28quest%29
 
 == Objectives ==
-Kill 6 Kurzen Elite, 4 Kurzen Subchiefs, and bring  [Kurzen's Head] to Lieutenant Doren at the Rebel Camp. 
+Kill 6 Kurzen Elite, 4 Kurzen Subchiefs, and bring Kurzen's Head to Lieutenant Doren at the Rebel Camp. 
 
 Kurzen Elite slain (6)
 Kurzen Subchief slain (4)
@@ -19,11 +19,15 @@ Farewell, <name>. My hope, and the fate of my men, go with you.
 
 
 == Rewards ==
-You will gain:
+You will be able to choose one of these rewards:
 
-3150 XP (or 19 20 at level 70)
-100 reputation with Stormwind
  [Shrapnel Blaster]
+ [Madman's Blade] 
+ [Dark Hearted Hammer] 
+You will receive:
+
+3150 XP (or 19 20 at max level)
++100 reputation with Stormwind
 
 
 == Progress ==

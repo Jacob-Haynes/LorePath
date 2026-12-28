@@ -1,5 +1,5 @@
 title: Return to Primal Torntusk
-revision: 5636440
+revision: 7016537
 part: whole
 quest: 7847
 url: https://warcraft.wiki.gg/wiki/Return_to_Primal_Torntusk
@@ -13,7 +13,11 @@ Return to my mate, Primal Torntusk at Revantusk Village. Tell her that I am comi
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
 
+ [Highland Bow]
+ [Flask of Forest Mojo]
+ [Forest Troll Leggings] 
 You will also receive:
 
 2 25

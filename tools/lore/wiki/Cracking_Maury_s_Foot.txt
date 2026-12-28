@@ -1,5 +1,5 @@
 title: Cracking Maury's Foot
-revision: 6898974
+revision: 7016100
 part: whole
 quest: 613
 url: https://warcraft.wiki.gg/wiki/Cracking_Maury%27s_Foot
@@ -17,10 +17,14 @@ But if they do, you might have to kill a load of them to find the right one...
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
+
+ [Collection Plate]
+ [Beggar's Leggings] 
+ [Seadog's Battered Cuffs] 
 You will receive:
 
 6600 XP (or a 39 compensation at level 80)
- [Collection Plate]
 -350 reputation with Bloodsail Buccaneers
 +350 reputation with Booty Bay
 

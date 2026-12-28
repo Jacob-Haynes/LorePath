@@ -1,5 +1,5 @@
 title: An Ambassador of Evil
-revision: 6342296
+revision: 7016406
 part: whole
 quest: 762
 url: https://warcraft.wiki.gg/wiki/An_Ambassador_of_Evil
@@ -21,12 +21,16 @@ It is in your hands now.
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
+
+ [Dwarf Captain's Sword]
+ [Thane's Hammer] 
+ [Ironforge Agent's Gloves] 
 You will receive:
 
 1 25
 6600 XP
 +350 reputation with Ironforge
- [Dwarf Captain's Sword]
 
 
 == Progress ==

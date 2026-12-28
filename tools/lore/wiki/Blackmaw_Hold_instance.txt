@@ -1,5 +1,5 @@
 title: Blackmaw Hold (instance)
-revision: 6996543
+revision: 7007137
 part: whole
 url: https://warcraft.wiki.gg/wiki/Blackmaw_Hold_%28instance%29
 
@@ -14,13 +14,17 @@ Template:Blackmaw Hold quests
 
 
 == Encounters ==
+Blackmaw Behemoth and Clawbert
 Bonesnout the Unbroken
 Elder Shaman Bloodmane
 Impaan the Imprisoner
 Unbound Spirit
 Varrox Bleakhoof
 Withermaw
+Gortek the Apprentice (rare)
 Moontouched Wanderer (rare)
+Mopes (rare)
+Sabella No-Eyes (rare)
 Tunnelweb Matriarch (rare)
 
 

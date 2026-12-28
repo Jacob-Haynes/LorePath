@@ -19,9 +19,9 @@ Go to Furze and give him this panacea. He has suffered for long enough. Return t
 == Rewards ==
 You will be able to choose one of these rewards:
 
-Timbermaw Prayer Beads
-Mourner's Shroud
-Amice of Sorrow
+ [Timbermaw Prayer Beads]
+ [Mourner's Shroud]
+ [Amice of Sorrow]
 You will also receive:
 
 2,650 XP

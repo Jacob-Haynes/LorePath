@@ -1,5 +1,5 @@
 title: It's Dangerous to Go Alone
-revision: 6972652
+revision: 7010239
 part: whole
 quest: 3962
 url: https://warcraft.wiki.gg/wiki/It%27s_Dangerous_to_Go_Alone
@@ -10,7 +10,7 @@ Find Blazerunner and use the totem to remove his protective aura. Once he has be
 
 Blazerunner slain
  [Golden Flame]
- [Silver Totem of Aquementas] (Provided)
+ [Silver Totem of Aquementas] (provided)
 
 
 == Description ==

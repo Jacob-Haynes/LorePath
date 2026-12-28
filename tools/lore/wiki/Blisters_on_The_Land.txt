@@ -1,5 +1,5 @@
 title: Blisters on The Land
-revision: 6878484
+revision: 7014902
 part: whole
 quest: 275
 url: https://warcraft.wiki.gg/wiki/Blisters_on_The_Land
@@ -7,7 +7,7 @@ url: https://warcraft.wiki.gg/wiki/Blisters_on_The_Land
 == Objectives ==
 Kill 8 Fen Creepers, then return to Rethiel the Greenwarden in the Wetlands. 
 
-Fen Creeper slain: (12)
+Fen Creeper slain (12)
 
 
 == Description ==
@@ -31,7 +31,11 @@ The Wetlands still weep, and the Feen Creepers still rage. Return to me when you
 
 
 == Completion ==
-This land is soothed by your efforts, and for this I will grant you a boon. 
+This land is soothed by your efforts, and for this I will grant you a boon.
+
+
+== Trivia ==
+In Forever, the quest is spelled Blisters on the Land.
 
 
 == Progression ==
@@ -39,6 +43,7 @@ This land is soothed by your efforts, and for this I will grant you a boon.
  [21] Tramping Paws
  [23] Fire Taboo
  [26] Blisters on The Land
+ [30E] Carnage 
 
 
 == Patch changes ==

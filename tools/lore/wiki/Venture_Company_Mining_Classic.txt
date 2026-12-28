@@ -1,5 +1,5 @@
 title: Venture Company Mining (Classic)
-revision: 5637309
+revision: 7016394
 part: whole
 quest: 600
 url: https://warcraft.wiki.gg/wiki/Venture_Company_Mining_%28Classic%29
@@ -18,7 +18,11 @@ And... um... bring me those crystals as proof!
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
 
+ [Goblin Igniter]
+ [Silver Spade]
+ [Goblin Switchblade] 
 You will gain:
 
 3300 XP (or 19 80 at level 70)

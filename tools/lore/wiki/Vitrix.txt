@@ -1,9 +1,14 @@
 title: Vitrix
-revision: 6989736
+revision: 7011602
 part: whole
 url: https://warcraft.wiki.gg/wiki/Vitrix
 
-Vitrix is a raptor boss encounter found in the Shaper's Terrace.
+Vitrix is a raptor boss spawned by depositing 15 Green Power Crystals into the Archival Panel at the Regrowth Vestibule in the Shaper's Terrace instance.
+
+
+== Abilities ==
+ Leech Poison — Drains X health from an enemy every 2 sec over 16 sec, transferring it to you.
+ Poison Shock — Inflicts 1503 to 1933 Nature damage to enemies within 10 yds of the current target.
 
 
 == Drops ==
@@ -11,6 +16,7 @@ Vitrix's loot pool is that of Cinder, Snowtalon, and Bolt.
 
 
 == Patch changes ==
+ Hotfix (2026-12-15): Now drops  [Tarnished Undermine Real]s when defeated. 
  Hotfix (2026-11-19): Poison Shock now deals less damage. 
  Hotfix (2026-11-09): Now correctly drops loot and higher-level skinning materials. 
  Patch 1.60.1 (2026-11-04): Added.   

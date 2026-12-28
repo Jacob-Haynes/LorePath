@@ -1,5 +1,5 @@
 title: Celebrating Good Times
-revision: 6897728
+revision: 7019614
 part: whole
 quest: 7496
 url: https://warcraft.wiki.gg/wiki/Celebrating_Good_Times
@@ -46,7 +46,7 @@ Major Mattingly yells: Behold the might of the Alliance!  The dread lady, Onyxia
 == Patch changes ==
  Patch 3.2.2 (2009-09-22): Removed.   
  Patch 3.0.2 (2008-10-14): Quest giver changed from Bolvar Fordragon to Varian Wrynn.   
- Patch 1.3.0 (2005-03-07):    
+ Patch 1.3.0 (2005-03-07): Added.   
 
 
 == External links ==
