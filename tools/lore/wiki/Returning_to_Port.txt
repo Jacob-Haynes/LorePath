@@ -1,5 +1,5 @@
 title: Returning to Port
-revision: 6979175
+revision: 7016417
 part: whole
 quest: 97048
 url: https://warcraft.wiki.gg/wiki/Returning_to_Port
@@ -15,19 +15,24 @@ Listen, I can't repay you right now, but I'm a cook on Captain Aransas' ship. I'
 == Rewards ==
 You will be able to choose one of these rewards: 
 
-Kurzen Headmaster's Cinch
-Jailer's Discarded Chain
-Crusty Cuffs
+ [Kurzen Headshrinker's Cinch]
+ [Jailer's Discarded Chain]
+ [Crusty Cuffs]
 You will also receive:
 
-2850 XP
 45
+2,850 XP
 
 
 == Completion ==
 Ah, ye must be <name>. Mathers tells me ye busted out of Kurzen's compound together. Said the two of ye really let some heads roll. Some proper swashbucklers the pair of ye are!
 Ha har! I know it's all a fib, matey. Mathers is a good boy, but the only blade he's fit to wield is a kitchen knife.
 All the same, I appreciate ye saving a member of me crew. A good cook is priceless in this line o' work.
+
+
+== Progression ==
+ [38] The Cook in the Cage
+ [38] Returning to Port
 
 
 == Patch changes ==

@@ -1,5 +1,5 @@
 title: Dunston Checks Out
-revision: 6990558
+revision: 7005888
 part: whole
 quest: 94927
 url: https://warcraft.wiki.gg/wiki/Dunston_Checks_Out
@@ -30,6 +30,20 @@ You will also receive:
 == Completion ==
 Dunston's gone back to Farholde? Finally! Next time I see him, he'll be paying for our drinks.
 Thank you for the help. I might finally get to see a real bed soon.
+
+
+== Notes ==
+ Please add any available information to this section.
+Dunston Willis says: Freedom! Let's put some distance between us and them. Stay close.
+Dunston Willis says: I need to rest a moment before going to Farholde. I'll make it back on my own. You can go to Cornelius and send word of my rescue.
+Dunston Willis says: Quickly, let's go before we raise too much of an alarm.
+Dunston Willis says: Thank you, friend. I owe you my life.
+
+
+== Progression ==
+ [43] In Need of Relief
+ [44] An Ogre's Captive
+ [44] Dunston Checks Out
 
 
 == Patch changes ==

@@ -1,5 +1,5 @@
 title: The Greenwarden
-revision: 5586848
+revision: 7014903
 part: whole
 quest: 463
 url: https://warcraft.wiki.gg/wiki/The_Greenwarden
@@ -12,6 +12,12 @@ Find the Greenwarden.
 You've heard of the Greenwarden? You're not looking for him, are you? Well I say you're crazy if you are, but who am I to keep a fool from his death?
 If you are seeking that beast, then I hear he is in the marsh, east of the road where it forks to Dun Modr. He's lurking there among the crocs...and worse!
 And leave your money here. You won't need it where you're going...and you don't want to chip ol' Greenie's tooth on your gold when he bites you in half, do you?
+
+
+== Rewards ==
+You will receive:
+
+830 XP
 
 
 == Completion ==
@@ -28,6 +34,7 @@ Rethiel the Greenwarden is at .
  [21] Tramping Paws
  [23] Fire Taboo
  [26] Blisters on The Land
+ [30E] Carnage 
 
 
 == Patch changes ==

@@ -1,5 +1,5 @@
 title: The Dying God
-revision: 6989366
+revision: 7001178
 part: whole
 quest: 96321
 url: https://warcraft.wiki.gg/wiki/The_Dying_God
@@ -48,7 +48,8 @@ There is more to this tale. Dirtwalker, this is grave indeed. Thankfully I know 
  [57] The Staff of the Mountain
  [59E] Paying Back the Pact
  [60E] Ve'han's Fall
- [60] Work Well Done
+ [60] Challenger of the Gods
+ [60] Work Well Done &  [60] Return to Jereman
 
 
 == Patch changes ==

@@ -1,5 +1,5 @@
 title: Foul Magics (2)
-revision: 6941291
+revision: 7016080
 part: whole
 quest: 673
 url: https://warcraft.wiki.gg/wiki/Foul_Magics_%282%29
@@ -24,6 +24,7 @@ You will be able to choose one of these rewards:
 
  [White Drakeskin Cap]
  [Radiant Silver Bracers]
+ [Stromgarde Cuffs] 
 You will receive:
 
 4350 XP

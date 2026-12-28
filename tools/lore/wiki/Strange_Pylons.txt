@@ -44,6 +44,10 @@ I hope the temple's denizens didn't frighten you. They are friendly enough, just
  [43] Powering the Pylons
  [43] A Brief History Lesson
  [43] Meeting the Magister
+ [43] Forlorn Gardens ↗
+ [43] Going Home
+ [42] Phantasmal Problems or  [42] Phantasmal Problems ⟶  [42] Spectral Iron Ore &  [42] Tempered Expectations
+ [43] A Heart of Crystal ⟶  [43E] Mana Mania
 
 
 == Patch changes ==

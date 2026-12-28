@@ -1,5 +1,5 @@
 title: Barrow Deeps (instance)
-revision: 7000036
+revision: 7014098
 part: whole
 url: https://warcraft.wiki.gg/wiki/Barrow_Deeps_%28instance%29
 
@@ -11,7 +11,7 @@ Entrances are located in Mount Hyjal, Winterspring, and Blackmaw Hold.
 
 
 == Encounters ==
-Deepscar Matriarch
+Chillhowl
 Khalith the Dreadspinner
 Amethrax
 Ravus and Darlissa
@@ -19,6 +19,7 @@ Elder Tangleclaw
 Well of Sorrow
 Del'lynar Songwood
 Sonya Darkhallow
+After defeating Sonya Darkhallow, casting a resurrection spell on her will cause her to open a hidden passage to the secret final boss, Umbrinoth.
 
 
 == Gallery ==
@@ -31,6 +32,8 @@ Sonya Darkhallow
 
 
 == Patch changes ==
+ Hotfix (2026-12-17): Players who die inside the Barrow Deeps raid instance may now speak with a ghostly Fallen Warden near the Winterspring entrance while in ghost form to teleport their spirit to the Mount Hyjal entrance. 
+ Hotfix (2026-12-10): All enemies' melee damage reduced by 25%. 
  Patch 1.60.1 (2026-11-04): Added.   
 
 
@@ -38,3 +41,5 @@ Sonya Darkhallow
 
 Wowhead
 WoWDB
+
+Wago

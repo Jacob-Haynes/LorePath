@@ -1,5 +1,5 @@
 title: Tramping Paws
-revision: 5587125
+revision: 7014901
 part: whole
 quest: 276
 url: https://warcraft.wiki.gg/wiki/Tramping_Paws
@@ -7,14 +7,20 @@ url: https://warcraft.wiki.gg/wiki/Tramping_Paws
 == Objectives ==
 Kill 15 Mosshide Gnolls and 10 Mosshide Mongrels, then return to Rethiel the Greenwarden in the Wetlands.
 
-Mosshide Gnoll slain: (15)
-Mosshide Mongrel slain: (10)
+Mosshide Gnoll slain (15)
+Mosshide Mongrel slain (10)
 
 
 == Description ==
 The Mosshide Gnolls have lived in the Wetlands peacefully for many years, but now grow in numbers. Their feet stamp flat the fen's bushes and flowers, and their foul axes cut too much wood to fuel their fires.
 They are no longer in balance with the land. For the Wetlands to survive, the Gnolls must be reduced.
 Kill 15 Mosshide Gnolls and 10 Mosshide Mongrels. Hunt them to the south, near the Dwarven gate of Algaz. After you do this, return to me.
+
+
+== Rewards ==
+You will receive:
+
+1,250 XP
 
 
 == Progress ==
@@ -30,6 +36,7 @@ By reducing the Gnolls' number, you have tended to the health of the Wetlands.  
  [21] Tramping Paws
  [23] Fire Taboo
  [26] Blisters on The Land
+ [30E] Carnage 
 
 
 == Patch changes ==

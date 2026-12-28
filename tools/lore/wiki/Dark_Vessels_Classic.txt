@@ -1,5 +1,5 @@
 title: Dark Vessels (Classic)
-revision: 6903217
+revision: 7016535
 part: whole
 quest: 7850
 url: https://warcraft.wiki.gg/wiki/Dark_Vessels_%28Classic%29
@@ -17,11 +17,16 @@ Steal those vessels and return them to me so that I may remove the taint and ult
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
+
+ [Nature's Breath]
+ [Vicious Throwing Stars] 
+ [Bloodstained Longbow] 
+ [Bloodied Longmace] 
 You will receive:
 
 10,065 XP
 +150 reputation with Revantusk Trolls
- [Nature's Breath]
 
 
 == Progress ==

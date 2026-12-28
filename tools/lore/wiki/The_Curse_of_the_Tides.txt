@@ -1,5 +1,5 @@
 title: The Curse of the Tides
-revision: 5633994
+revision: 7016447
 part: whole
 quest: 611
 url: https://warcraft.wiki.gg/wiki/The_Curse_of_the_Tides
@@ -8,7 +8,7 @@ The Curse of the Tides is an Alliance-only quest in Stranglethorn Vale that conc
 
 
 == Objectives ==
-Destroy the Altar of the Tides with  [Catelyn's Blade], kill Gazban and bring the  [Stone of the Tides] and  [Catelyn's Blade] back to Baron Revilgaz.
+Destroy the Altar of the Tides with Catelyn's Blade, kill Gazban and bring the Stone of the Tides and Catelyn's Blade back to Baron Revilgaz.
 
  [Stone of the Tides]
  [Catelyn's Blade] (provided)
@@ -20,11 +20,15 @@ You got my knife back for me, so I guess you can borrow it... but I want it back
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
 
+ [Robe of Crystal Waters]
+ [Tidal Bracers] 
+ [Undertow Legguards] 
 You will gain:
 
 4350 XP
-350 reputation with Booty Bay
++350 reputation with Booty Bay
 -350 reputation with Bloodsail Buccaneers
 
 

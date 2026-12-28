@@ -15,7 +15,7 @@ Var'Taka is a naga boss found at the Deep Archives in the Drowned City instance.
 
 
 == Objective of ==
-The Only Good Brinescale...
+ [38D] The Only Good Brinescale...
 
 
 == Patch changes ==

@@ -1,5 +1,5 @@
 title: The Bloodsail Buccaneers (5)
-revision: 6219457
+revision: 7016106
 part: whole
 quest: 608
 url: https://warcraft.wiki.gg/wiki/The_Bloodsail_Buccaneers_%285%29
@@ -19,12 +19,16 @@ But why send the entire fleet to do the work of one brave adventuring party? <na
 
 
 == Rewards ==
+You will be able to choose one of these rewards:
+
+ [Blackwater Tunic]
+ [Blackwater Scimitar] 
+ [Blackwater Cap] 
 You will receive:
 
 4850 XP (or 29 40 at level 70)
 +350 reputation with Booty Bay
 -350 reputation with Bloodsail Buccaneers
- [Blackwater Tunic]
 
 
 == Progress ==

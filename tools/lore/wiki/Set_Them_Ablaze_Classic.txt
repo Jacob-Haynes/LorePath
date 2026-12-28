@@ -1,5 +1,5 @@
 title: Set Them Ablaze! (Classic)
-revision: 6700855
+revision: 7016827
 part: whole
 quest: 3463
 url: https://warcraft.wiki.gg/wiki/Set_Them_Ablaze%21_%28Classic%29
@@ -26,6 +26,7 @@ You will be able to choose one of these rewards:
  [Dragonflight Leggings]
  [Drakefire Headguard]
  [Axe of the Ebon Drake]
+ [Dragonscale Pants] 
 You will also receive:
 
 2 30
